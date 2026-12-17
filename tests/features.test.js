@@ -45,6 +45,22 @@ const server = http.createServer((q, r) => {
   ok(mins.every((v, i) => !i || mins[i - 1] <= v), 'sort: shortest first');
   await p.click('[data-fth="2"]'); await p.waitForTimeout(150);
   ok(await p.evaluate(() => [...document.querySelectorAll('.cards .card')].every(c => ST.find(s => s.id == c.getAttribute('href').split('/')[1]).edx === 2) && document.querySelector('#sortsel').value === 'short'), 'sort works together with the theme filter');
+  // infinite reading: one at a time, random, no repeats, never completed, Next button, scroll to top
+  await p.evaluate(() => { F.th = 0; });
+  await go(p, 'infinite');
+  const seen = [], idOf = () => p.evaluate(() => +document.querySelector('.story').dataset.id);
+  ok(await p.evaluate(() => document.querySelectorAll('.story').length) === 1 && await p.isVisible('.next-liquid'), 'infinite: one article and a Next Article button');
+  ok(await p.evaluate(() => getComputedStyle(document.querySelector('.next-liquid'), ':before').animationName === 'liq'), 'infinite: liquid border is animated');
+  await p.evaluate(() => { S.read = ST.filter(s => s.id > 6).map(s => s.id); });   // only articles 1-6 (some of them) remain unread
+  const unread = await p.evaluate(() => ST.filter(s => !S.read.includes(s.id)).map(s => s.id));
+  await p.evaluate(() => { INF.cur = null; INF.shown = new Set(); route(); });
+  for (let i = 0; i < unread.length; i++) { seen.push(await idOf()); await p.evaluate(() => scrollTo(0, 800)); await p.click('.next-liquid'); await p.waitForTimeout(80); }
+  ok(new Set(seen).size === unread.length && seen.every(i => unread.includes(i)), 'infinite: no repeats until all unread shown, completed ones never shown (' + seen + ')');
+  ok(await p.evaluate(() => scrollY) < 50, 'infinite: Next scrolls to the top');
+  await p.evaluate(() => { S.read = ST.map(s => s.id); INF.cur = null; route(); });
+  ok((await p.textContent('main')).includes('You Have Read Every Article') && !!(await p.$('[data-act="resetread"]')) && !!(await p.$('a[href="#stories"].btn')), 'infinite: friendly all-read message with reset and library buttons');
+  await p.click('[data-act="resetread"]'); await p.waitForTimeout(150);
+  ok(await p.evaluate(() => S.read.length === 0 && document.querySelectorAll('.story').length === 1), 'infinite: reset brings articles back');
   // title case
   await go(p, 'home');
   const heads = await p.$$eval('main h1,main h2', a => a.map(x => x.textContent.trim()));

@@ -91,3 +91,14 @@ body{position:relative}
 body:after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='52' height='30'%3E%3Cpath d='M0 0L26 15L52 0M0 30L26 15L52 30M0 0V30M26 0V30M52 0V30' fill='none' stroke='%23f7f5f0' stroke-opacity='.055' stroke-width='1'/%3E%3C/svg%3E");background-size:52px 30px;-webkit-mask-image:radial-gradient(circle at var(--dx,85%) var(--dy,8rem),transparent var(--dr,0px),#000 calc(var(--dr,0px) + 9rem));mask-image:radial-gradient(circle at var(--dx,85%) var(--dy,8rem),transparent var(--dr,0px),#000 calc(var(--dr,0px) + 9rem))}
 @media(max-width:640px){table.st thead{display:none}table.st,table.st tbody,table.st tr,table.st td{display:block;width:100%}table.st tr{padding:.6rem 0;border-bottom:1px solid var(--line2)}table.st td{border:0;padding:.25rem .2rem}table.st td:before{content:attr(data-l);display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--dim)}table.st td[data-l="#"]:before{display:none}table.st{table-layout:auto}.tw{padding:.3rem .8rem .8rem}main section.signin{align-items:center;flex-wrap:nowrap;gap:.5rem;padding:.8rem .8rem .8rem 1rem}main section.signin>b{white-space:nowrap}}
 .tools.rate{flex-wrap:nowrap}.rate .btn{flex:1;min-width:0;padding:.45rem .2rem}
+
+/* Next Article: liquid border (rotating conic gradient in red and gold); static gradient under reduced motion */
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
+.next-liquid{position:relative;display:block;width:min(100%,22rem);margin:1.6rem auto 0;padding:1rem 2rem;border:0;border-radius:18px;background:transparent;color:#fff;font:700 1.1rem var(--lat);cursor:pointer;isolation:isolate;-webkit-tap-highlight-color:transparent}
+.next-liquid:before{content:'';position:absolute;inset:0;border-radius:18px;z-index:-2;background:conic-gradient(from var(--ang),#AB2330,#DAA520 18%,#AB2330 38%,#e86a78 55%,#DAA520 75%,#AB2330);animation:liq 5s linear infinite}
+.next-liquid:after{content:'';position:absolute;inset:2.5px;border-radius:15.5px;background:var(--s1);z-index:-1;transition:background .2s}
+.next-liquid .gl{position:absolute;inset:-4px;border-radius:22px;z-index:-3;background:conic-gradient(from var(--ang),#AB2330,#DAA520,#AB2330,#DAA520,#AB2330);filter:blur(12px);opacity:.38;animation:liq 5s linear infinite}
+.next-liquid:hover:after{background:var(--s2)}.next-liquid:active{transform:scale(.985)}
+@keyframes liq{to{--ang:360deg}}
+@media(prefers-reduced-motion:reduce){.next-liquid:before,.next-liquid .gl{animation:none!important}.next-liquid .gl{opacity:.2}}
+section.done{text-align:center;padding:2rem 1.2rem}section.done b{font-size:1.25rem}

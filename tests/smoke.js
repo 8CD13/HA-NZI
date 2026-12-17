@@ -62,11 +62,9 @@ const ok = (c, m) => { if (!c) { fails.push(m); console.log('FAIL', m); } else c
   await p.click('[data-p="add"]');
   ok(await p.evaluate(() => S.vocab.some(v => v.c === '准备')), 'Add to bank from selection');
 
-  // 5. infinite feed loads more
+  // 5. infinite reading shows one article at a time (details in features.test.js)
   await p.goto(FILE + '#infinite'); await p.waitForTimeout(600);
-  const before = await p.evaluate(() => document.querySelectorAll('.story').length);
-  await p.evaluate(() => loadMore()); await p.waitForTimeout(200);
-  ok(await p.evaluate(() => document.querySelectorAll('.story').length) > before, 'infinite feed appends a story');
+  ok(await p.evaluate(() => document.querySelectorAll('.story').length) === 1, 'infinite reading shows exactly one article');
 
   // 6. Anki CSV: no header, no BOM, three fields, RFC 4180 quoting only where needed
   const rows = [{ c: '独生子女政策', p: 'dúshēngzǐnǚ zhèngcè', e: 'one-child policy' }, { c: '好', p: 'hǎo', e: 'good, "fine"' }];

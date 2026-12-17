@@ -67,19 +67,24 @@ function paraHTML(id,i,x){const sw=(S.swaps[id+':'+i]||[]).slice().sort((a,b)=>a
 const bodyOf=k=>{const[id,i]=k.split(':');return ST.find(x=>x.id==id)?.body[+i]?.[1]||''};
 const redrawPara=k=>$$(`[data-sp="${k}"]`).forEach(P=>{P.innerHTML=paraHTML(...k.split(':').slice(0,2).map((v,j)=>j?+v:v),bodyOf(k))});
 function origOffset(P,node,off){let t=0;for(const c of P.childNodes){if(c===node)return t+off;t+=c.nodeType===3?c.data.length:(c.dataset?.o||'').length}return -1}
-function storyHTML(s){return `<article class="story" id="s-${s.id}" data-id="${s.id}" data-ctx="Article: ${esc(s.en)}" style="--ac:${COL[s.edx-1]}"><div style="display:flex;justify-content:space-between;gap:.5rem"><h2>${esc(s.en)}</h2>${star('s:'+s.id)}</div><p class="zt" lang="zh">${esc(s.title)}</p><div>${storyTags(s)}</div>
+function storyHTML(s,inf){return `<article class="story" id="s-${s.id}" data-id="${s.id}" data-ctx="Article: ${esc(s.en)}" style="--ac:${COL[s.edx-1]}"><div style="display:flex;justify-content:space-between;gap:.5rem"><h2>${esc(s.en)}</h2>${star('s:'+s.id)}</div><p class="zt" lang="zh">${esc(s.title)}</p><div>${storyTags(s)}</div>
 <div class="read" lang="zh">${s.body.map(([t,x],i)=>t==='h'?`<h4>${esc(x)}</h4>`:`<p data-sp="${s.id}:${i}">${paraHTML(s.id,i,x)}</p>`).join('')}</div>
 <div class="tools"><button class="btn small ${S.read.includes(s.id)?'on':''}" data-done="${s.id}">${S.read.includes(s.id)?'Read ✓':'Mark as Read'}</button></div>
 <details><summary>Comprehension questions</summary>${s.qa.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</details>${note('s:'+s.id,'Notes on This Article')}
-<div class="tools"><button class="btn small" data-next>Next Article ↓</button></div></article>`}
+${inf?`<button class="next-liquid" data-inext><b class="gl"></b><span>Next Article</span></button>`:''}</article>`}
 routes.stories=id=>{if(id)return storyHTML(ST.find(s=>s.id==id)||ST[0]);
 const L=sortedStories();return `<h1>Article Library</h1><p class="dim">${ST.length} articles. Tap a card to read; highlight any Chinese to translate, swap or save it.</p><p><a class="btn big" href="#infinite">Infinite Reading</a></p><p class="dim">Endless articles, one after another, as you scroll.</p><div class="tools"><button class="btn small ${F.th?'':'on'}" data-fth="0">All Themes</button>${[1,2,3,4].map(n=>`<button class="btn small ${F.th==n?'on':''}" data-fth="${n}">Theme ${n}</button>`).join('')}</div><div class="tools"><label>Sort by <select id="sortsel" aria-label="Sort by">${SORTS.map(([k,l])=>`<option value="${k}" ${F.sort===k?'selected':''}>${l}</option>`).join('')}</select></label> <small>${L.length} shown</small></div><div class="cards">${L.map(s=>`<a class="card" style="--c:${COL[s.edx-1]}" href="#stories/${s.id}"><b>${esc(s.en)}</b><span lang="zh" class="dim">${esc(s.title)}</span><br>${storyTags(s).split('</span>').slice(0,3).join('</span>')}</span>${S.read.includes(s.id)?'<br><small>Read ✓</small>':''}${S.time[s.id]?`<small> ${Math.round(S.time[s.id]/60)} min spent</small>`:''}</a>`).join('')}</div>`};
-let feed={order:[],i:0};
-function nextFeed(){if(feed.i>=feed.order.length){const un=ST.filter(s=>(!F.th||s.edx==F.th));const pool=un.filter(s=>!S.read.includes(s.id)),src=pool.length?pool:un;feed.order=feed.order.concat(src.map(s=>s.id).sort(()=>Math.random()-.5))}
-const id=feed.order[feed.i++];return ST.find(s=>s.id===id)}
-routes.infinite=()=>{feed={order:[],i:0};return `<h1>Infinite Reading</h1><p class="dim">A new article appears as you scroll. Unread articles come first.</p><div class="tools"><button class="btn small ${F.th?'':'on'}" data-fth="0" data-feed>All themes</button>${[1,2,3,4].map(n=>`<button class="btn small ${F.th==n?'on':''}" data-fth="${n}" data-feed>Theme ${n}</button>`).join('')}</div><div id="feed"></div><div id="sentinel" style="height:1px"></div>`};
-function loadMore(){const f=$('#feed');if(!f)return;const s=nextFeed();if(!s)return;f.insertAdjacentHTML('beforeend',storyHTML(s))}
-let io=null;function setupFeed(){io?.disconnect();const sn=$('#sentinel');if(!sn)return;loadMore();io=new IntersectionObserver(e=>{if(e[0].isIntersecting)loadMore()},{rootMargin:'600px'});io.observe(sn)}
+/* Infinite Reading: one article at a time, random order (shuffled once per visit), never a completed article, no repeats until all have been shown. */
+let INF={order:null,shown:new Set(),cur:null};
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const infPool=()=>ST.filter(s=>(!F.th||s.edx==F.th)&&!S.read.includes(s.id));
+function infNext(){const pool=infPool();if(!pool.length){INF.cur=null;return null}if(!INF.order)INF.order=shuffle(ST.map(s=>s.id));
+let id=INF.order.find(i=>pool.some(s=>s.id===i)&&!INF.shown.has(i));if(id==null){INF.shown=new Set();INF.order=shuffle(INF.order);id=INF.order.find(i=>pool.some(s=>s.id===i)&&(pool.length<2||i!==INF.cur))}
+INF.shown.add(id);INF.cur=id;return ST.find(s=>s.id===id)}
+routes.infinite=()=>{let s=INF.cur&&infPool().some(x=>x.id===INF.cur)?ST.find(x=>x.id===INF.cur):infNext();const left=infPool().length;
+const head=`<h1>Infinite Reading</h1><p class="dim">One random article at a time, never one you have marked as read.${left?` ${left} left${F.th?' in this theme':''}.`:''}</p><div class="tools"><button class="btn small ${F.th?'':'on'}" data-fth="0" data-feed>All Themes</button>${[1,2,3,4].map(n=>`<button class="btn small ${F.th==n?'on':''}" data-fth="${n}" data-feed>Theme ${n}</button>`).join('')}</div>`;
+if(!s){const any=ST.some(x=>!S.read.includes(x.id));return head+(any?`<section class="done"><b>Nothing Unread in This Theme</b><p class="dim">You have finished every article here. Try another theme.</p><button class="btn red" data-fth="0" data-feed>All Themes</button></section>`:`<section class="done"><b>You Have Read Every Article</b><p class="dim">Brilliant work. Reset your read marks to go round again, or browse the library.</p><button class="btn red" data-act="resetread">Reset Read Marks</button> <a class="btn" href="#stories">Browse the Library</a></section>`)}
+return head+storyHTML(s,true)};
 /* ---------- vocab bank (lives under Account) ---------- */
 const cf=x=>/[",\r\n]/.test(x)?'"'+String(x).replace(/"/g,'""')+'"':String(x);
 /* Anki: no header row, no BOM, RFC 4180 quoting only where needed. en: english,chinese,pinyin  zh: chinese,pinyin,english */
@@ -228,11 +233,11 @@ main.innerHTML=`<h1>Results for “${esc(q)}”</h1>`+(sec('Speaking questions',
 /* ---------- router ---------- */
 const PARENT={pigeon:'setworks',bicycle:'setworks',irp:'speaking',infinite:'stories',grammar:'reference',phrases:'reference',words:'reference',exercises:'practice',translate:'practice',listening:'practice',paper1:'practice',resources:'account'};
 const NAMES={home:'Home',speaking:'Speaking',setworks:'Set Works',stories:'Articles',practice:'Practice',reference:'Reference',account:'Account',search:'Search'};
-function route(){const h0=location.hash.replace(/^#\/?/,'');if(h0==='essays'){location.replace('#setworks');return}closePop();clearInterval(timer);io?.disconnect();const h=location.hash.replace(/^#\/?/,'')||'home',[r,...a]=h.split('/');$$('#q,#mq').forEach(i=>i.value='');const fn=routes[r]||routes.home;const top=PARENT[r]||(r==='stories'&&a[0]?'stories':(r==='speaking'&&a[0]?'speaking':r));let crumb='';
+function route(){const h0=location.hash.replace(/^#\/?/,'');if(h0==='essays'){location.replace('#setworks');return}closePop();clearInterval(timer);const h=location.hash.replace(/^#\/?/,'')||'home',[r,...a]=h.split('/');$$('#q,#mq').forEach(i=>i.value='');const fn=routes[r]||routes.home;const top=PARENT[r]||(r==='stories'&&a[0]?'stories':(r==='speaking'&&a[0]?'speaking':r));let crumb='';
 if(PARENT[r]||a[0])crumb=`<nav class="crumb" aria-label="Breadcrumb"><a href="#${PARENT[r]||r}">${NAMES[PARENT[r]||r]}</a></nav>`;
 const DECO={home:'汉',speaking:'说',setworks:'书',stories:'读',practice:'练',reference:'典',account:'我'},dz=r==='speaking'&&a[0]?['','家','文','网','改'][+a[0]]:DECO[top]||'汉';main.innerHTML=`<div class="deco" lang="zh" aria-hidden="true" style="--ac:${COL[(r==='speaking'&&+a[0]?+a[0]:(({home:1,speaking:1,setworks:3,stories:3,practice:2,reference:4,account:1})[top]||1))-1]}">${dz}</div>`+crumb+fn(...a);
 $$('.tab a,.ib[data-nav],.menu a').forEach(x=>x.classList.toggle('on',x.dataset.nav===(NAMES[top]?top:'home')));$('#mb,#mb2')&&$$('#mb,#mb2').forEach(b=>b.classList.toggle('on',!!$('.menu a.on')));closeMenu();
-if(r==='infinite')setupFeed();if(r==='account')accountInit();
+if(r==='account')accountInit();
 if(r==='speaking'&&a[1]){const d=document.getElementById('q-'+a[1]);if(d){d.open=true;setTimeout(()=>d.scrollIntoView({block:'start'}),50)}}else scrollTo(0,0);
 tcPass(main);placeGlow();document.body.classList.toggle('nopy',!S.py);document.body.classList.toggle('noen',!S.en)}
 let timer;
@@ -278,7 +283,7 @@ const key=P.dataset.sp,at=origOffset(P,n,r.startOffset)+s.indexOf(w);if(at<0)ret
 function undoSwap(el){const k=el.dataset.sw,i=k.lastIndexOf(':'),key=k.slice(0,i),at=+k.slice(i+1),l=(S.swaps[key]||[]).filter(x=>x[0]!==at);if(l.length){S.swaps[key]=l;touch('w:'+key)}else{delete S.swaps[key];tomb('w:'+key)}save();redrawPara(key);toast('Swap undone')}
 document.addEventListener('selectionchange',()=>{clearTimeout(selT);selT=setTimeout(()=>{const s=getSelection();if(!s||s.isCollapsed||!s.rangeCount)return;const t=s.toString().trim();if(!ZH.test(t)||t.length>80||!main.contains(s.anchorNode)||s.anchorNode.parentElement?.closest('textarea,input'))return;const r=s.getRangeAt(0);openPop(t,r.getBoundingClientRect(),s.anchorNode,r.cloneRange())},500)});
 /* ---------- events ---------- */
-document.addEventListener('click',e=>{const t=e.target,d=t.closest('[data-w],[data-p],[data-rep],[data-star],[data-set],[data-done],[data-del],[data-edit],[data-saveedit],[data-act],[data-addt],[data-addall],[data-f],[data-rate],[data-o],[data-r],[data-fth],[data-say],[data-delp],[data-jump],[data-next]');
+document.addEventListener('click',e=>{const t=e.target,d=t.closest('[data-w],[data-p],[data-rep],[data-star],[data-set],[data-done],[data-del],[data-edit],[data-saveedit],[data-act],[data-addt],[data-addall],[data-f],[data-rate],[data-o],[data-r],[data-fth],[data-say],[data-delp],[data-jump],[data-inext]');
 if(pop&&!pop.contains(t)&&!t.closest('.chip')&&getSelection().isCollapsed)closePop();
 const sw=t.closest('.swp');if(sw&&getSelection().isCollapsed){undoSwap(sw);return}
 if(!d)return;const D_=d.dataset;
@@ -290,8 +295,9 @@ if(D_.rep){const[w,a]=D_.rep.split('|');doRep(w,a)}
 if(D_.star){e.preventDefault();const k=D_.star;S.marks=S.marks.includes(k)?S.marks.filter(x=>x!==k):[...S.marks,k];S.marks.includes(k)?touch('m:'+k):tomb('m:'+k);save();$$(`[data-star="${k}"]`).forEach(b=>b.textContent=S.marks.includes(k)?'★':'☆')}
 if(D_.set){S[D_.set]=!S[D_.set];touch('s:'+D_.set);save();route()}
 if(D_.done){const id=+D_.done;S.read=S.read.includes(id)?S.read.filter(x=>x!==id):[...S.read,id];S.read.includes(id)?touch('r:'+id):tomb('r:'+id);save();$$(`[data-done="${id}"]`).forEach(b=>{const on=S.read.includes(id);b.textContent=on?'Read ✓':'Mark as Read';b.classList.toggle('on',on)})}
-if(D_.next!==undefined&&d.hasAttribute('data-next')){const a=d.closest('.story');if(!a.nextElementSibling?.classList.contains('story'))loadMore();(a.nextElementSibling||a).scrollIntoView({block:'start'})}
-if(D_.fth!==undefined){F.th=+D_.fth;route()}
+if(d.hasAttribute('data-inext')){infNext();route();return}
+if(D_.act==='resetread'){S.read.forEach(i=>tomb('r:'+i));S.read=[];INF.shown=new Set();INF.cur=null;save();route();return}
+if(D_.fth!==undefined){F.th=+D_.fth;INF.cur=null;route()}
 if(D_.jump){const n=$('#'+D_.jump);if(n){e.preventDefault();n.scrollIntoView({block:'start'})}}
 if(D_.addt){const[c,src]=D_.addt.split('|');const g=SPK.gloss[c]||(CORE_FLAT[c]);const e1=g?[g[0],g[1]]:[DICT[c]?.[0],DICT[c]?.[1]?.split(';')[0]];if(addWord(c,e1[0],e1[1],'','Speaking '+src))toast('Added “'+c+'”','#account/bank')}
 if(D_.addall){const q=SPK.qs.find(x=>x.id===D_.addall);let n=0;[...q.keys,...q.qw].forEach(c=>{const g=SPK.gloss[c];if(addWord(c,g?g[0]:DICT[c][0],g?g[1]:DICT[c][1].split(';')[0],'','Speaking '+q.id))n++});toast(n+' words added','#account/bank')}
