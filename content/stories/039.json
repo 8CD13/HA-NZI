@@ -1,0 +1,301 @@
+{
+ "id": 39,
+ "title": "免签以后：去中国更容易了",
+ "type": "新闻报道",
+ "theme": "中英关系、旅游、文化交流",
+ "level": "HSK 4",
+ "mins": "11 min",
+ "body": [
+  [
+   "h",
+   "一个让人高兴的消息"
+  ],
+  [
+   "p",
+   "以前，如果一个英国人想去中国旅游，他不能只买一张机票就出发。他得先填写很长的表格，准备照片、护照和旅行计划，然后去签证中心，交一笔钱，再等几天。有些人认为这个过程太麻烦，最后不得不放弃，选择了别的国家。"
+  ],
+  [
+   "p",
+   "2026年，情况发生了变化。1月底，英国首相斯塔默访问北京。访问期间，他宣布英国人以后去中国短期旅行不再需要签证。不到一个月，从2月17日开始，这个新政策就正式实行了。很巧，那一天正好是中国的春节。"
+  ],
+  [
+   "h",
+   "新政策是什么？"
+  ],
+  [
+   "p",
+   "按照新的规定，拿英国普通护照的人可以免签进入中国，最多住三十天。无论是旅游、做生意，还是看家人和朋友，都可以享受这个政策。不过，不管是谁，如果想在中国工作，或者住的时间超过三十天，仍然需要提前申请签证。"
+  ],
+  [
+   "p",
+   "这个政策本来只到2026年12月31日。因此，秋天的时候，不少人开始怀疑：明年还能免签吗？12月1日，中国外交部给出了答案：对包括英国在内的49个国家，免签政策会继续实行到2028年年底。"
+  ],
+  [
+   "h",
+   "谁会得到好处？"
+  ],
+  [
+   "p",
+   "最高兴的当然是喜欢旅行的人。2024年，大约有62万英国人坐飞机去中国。现在手续简单了，不但节约了时间，而且省了钱，估计以后会有更多人去参观著名的长城和兵马俑，欣赏上海的夜景，顺便尝尝各地的小吃。"
+  ],
+  [
+   "p",
+   "对做生意的人来说，这也是个好消息。以前，公司想派人去中国出差，至少要提前一两个星期准备材料。现在，如果突然有一场重要的会议，他们可以今天买票，明天起飞。对规模比较小的公司来说，降低成本尤其重要。"
+  ],
+  [
+   "p",
+   "学校也可能得到好处。许多英国中学有中文课，可是学生缺少真正的语言环境。现在，组织一次短期的文化交流活动比以前容易多了。对正在学中文的学生来说，没有什么比逛中国的市场，用中文跟售货员聊天更让人兴奋的了。即使语法有错误，也没关系。"
+  ],
+  [
+   "h",
+   "还有一些问题"
+  ],
+  [
+   "p",
+   "不过，免签并不能解决所有的问题。首先，机票还是不便宜，从伦敦飞到北京也需要十个小时左右。其次，在中国，人们几乎什么都用手机付款，很少用现金，信用卡也不是到处都能用。另外，许多外国人熟悉的网站打不开，因此，出发以前，最好先在手机上准备好需要的软件。"
+  ],
+  [
+   "p",
+   "还有一点值得注意：这个政策是单方面的。也就是说，英国人去中国不需要签证，但是中国人来英国旅游，仍然需要申请签证，也要花不少钱。有些中国网友感觉这不太公平；也有人表示支持，认为先把门打开，让更多外国人亲眼看看真正的中国，能减少误会，对两个国家都有好处。"
+  ],
+  [
+   "h",
+   "门开了，然后呢？"
+  ],
+  [
+   "p",
+   "这些年，中国和英国的关系有时好，有时不太好。两国政府在一些问题上的态度完全不同。一个旅游政策当然不能让这些矛盾马上消失，可是它能让普通人有更多见面的机会，逐渐建立友谊。"
+  ],
+  [
+   "p",
+   "中国有句老话：“百闻不如一见。”意思是，听别人说一百次，也不如自己去看一次。现在，对英国人来说，“去看一次”终于变得简单多了。"
+  ]
+ ],
+ "en": "Visa-Free: Going to China Just Got Easier",
+ "typeEn": "News report",
+ "themeEn": [
+  "China–UK relations",
+  "Travel",
+  "Cultural exchange"
+ ],
+ "edx": 4,
+ "qa": [
+  [
+   "Why did some British travellers use to choose other countries instead of China?",
+   "Getting a visa was too much trouble: forms, documents, a visit to the visa centre, a fee and several days' wait."
+  ],
+  [
+   "What exactly does the new policy allow, and what does it not cover?",
+   "Ordinary British passport holders can stay up to 30 days without a visa for travel, business or visits, but not to work or stay longer."
+  ],
+  [
+   "What was announced on 1 December 2026?",
+   "The visa-free policy for 49 countries, including the UK, would be extended to the end of 2028."
+  ],
+  [
+   "How could the policy help British students of Chinese?",
+   "Short exchange trips are now easier to organise, so they have more chances to practise in China."
+  ],
+  [
+   "Why do some Chinese internet users think the policy is unfair?",
+   "It is one-sided: Chinese tourists still have to apply and pay for a visa to visit the UK."
+  ],
+  [
+   "How does the final proverb support the writer's argument?",
+   "It says seeing something once beats hearing about it a hundred times, so easier travel helps ordinary people understand each other."
+  ]
+ ],
+ "source": "claude-original",
+ "glossary": [
+  [
+   "免签",
+   "visa-free"
+  ],
+  [
+   "签证",
+   "visa"
+  ],
+  [
+   "护照",
+   "passport"
+  ],
+  [
+   "表格",
+   "form"
+  ],
+  [
+   "首相",
+   "prime minister"
+  ],
+  [
+   "斯塔默",
+   "Starmer (name)",
+   "Sītǎmò"
+  ],
+  [
+   "访问",
+   "to visit (formally)"
+  ],
+  [
+   "宣布",
+   "to announce"
+  ],
+  [
+   "政策",
+   "policy"
+  ],
+  [
+   "实行",
+   "to put into practice"
+  ],
+  [
+   "外交部",
+   "Ministry of Foreign Affairs"
+  ],
+  [
+   "年底",
+   "end of the year"
+  ],
+  [
+   "兵马俑",
+   "Terracotta Army"
+  ],
+  [
+   "夜景",
+   "night view"
+  ],
+  [
+   "手续",
+   "formalities; procedures"
+  ],
+  [
+   "现金",
+   "cash"
+  ],
+  [
+   "欣赏",
+   "to enjoy; to appreciate"
+  ],
+  [
+   "小吃",
+   "snack"
+  ],
+  [
+   "规模",
+   "scale; size"
+  ],
+  [
+   "降低成本",
+   "to reduce costs"
+  ],
+  [
+   "矛盾",
+   "conflict; contradiction"
+  ],
+  [
+   "消失",
+   "to disappear"
+  ],
+  [
+   "建立",
+   "to build; to establish"
+  ],
+  [
+   "成本",
+   "cost"
+  ],
+  [
+   "软件",
+   "software; app"
+  ],
+  [
+   "单方面",
+   "one-sided; unilateral"
+  ],
+  [
+   "网友",
+   "internet user"
+  ],
+  [
+   "公平",
+   "fair"
+  ],
+  [
+   "亲眼",
+   "with one's own eyes"
+  ],
+  [
+   "老话",
+   "old saying"
+  ],
+  [
+   "百闻不如一见",
+   "seeing once is better than hearing a hundred times (idiom)",
+   "bǎi wén bùrú yí jiàn"
+  ],
+  [
+   "英国人",
+   "British person"
+  ]
+ ],
+ "sub": "4B",
+ "kind": "factual",
+ "tr": [
+  "A welcome piece of news",
+  "In the past, if a British person wanted to travel to China, they could not just buy a plane ticket and set off. They first had to fill in a long form, prepare photos, a passport and a travel plan, then go to the visa centre, pay a fee and wait a few days. Some people felt the process was too much trouble; in the end they had to give up and choose another country.",
+  "In 2026 the situation changed. At the end of January, the British Prime Minister, Keir Starmer, visited Beijing. During the visit he announced that British people would no longer need a visa for short trips to China. Less than a month later, from 17 February, the new policy officially came into effect. By coincidence, that day was Chinese New Year.",
+  "What is the new policy?",
+  "Under the new rules, holders of ordinary British passports can enter China without a visa and stay for up to thirty days. Whether they are travelling, doing business or seeing family and friends, they can all benefit from this policy. However, whoever they are, anyone who wants to work in China, or to stay longer than thirty days, still needs to apply for a visa in advance.",
+  "The policy was originally only valid until 31 December 2026. So in the autumn quite a few people began to have doubts: will it still be visa-free next year? On 1 December, China's Ministry of Foreign Affairs gave the answer: for 49 countries including the UK, the visa-free policy will continue until the end of 2028.",
+  "Who will benefit?",
+  "The happiest are of course people who love travelling. In 2024, around 620,000 British travellers flew to China. Now that the formalities are simple, it saves not only time but also money, and it is likely that more people will go to visit the famous Great Wall and Terracotta Army, enjoy Shanghai by night, and try local snacks from around the country while they are at it.",
+  "For business people this is good news too. Before, if a company wanted to send someone to China on business, it had to prepare documents at least a week or two ahead. Now, if an important meeting suddenly comes up, they can buy a ticket today and fly tomorrow. For smaller companies, reducing costs is especially important.",
+  "Schools may benefit as well. Many British secondary schools have Chinese classes, but students lack a real language environment. Now, organising a short cultural exchange is much easier than before. For students who are learning Chinese, nothing is more exciting than wandering round a Chinese market and chatting with the shop assistants in Chinese. Even if there are grammar mistakes, it doesn't matter.",
+  "Some problems remain",
+  "However, visa-free entry does not solve every problem. First, plane tickets are still not cheap, and the flight from London to Beijing takes around ten hours. Second, in China people pay for almost everything by phone and rarely use cash, and credit cards do not work everywhere either. In addition, many websites that foreigners are familiar with will not open, so before setting off, it is best to get the apps you need ready on your phone.",
+  "One more point is worth noting: the policy is one-sided. That is to say, British people do not need a visa to go to China, but Chinese people coming to the UK as tourists still have to apply for one, and it costs them quite a lot of money. Some Chinese internet users feel this is not very fair; others express support, believing that opening the door first and letting more foreigners see the real China with their own eyes can reduce misunderstandings and is good for both countries.",
+  "The door is open. What next?",
+  "In recent years, relations between China and the UK have sometimes been good and sometimes not so good. The two governments take completely different attitudes on some issues. A travel policy certainly cannot make these conflicts disappear at once, but it can give ordinary people more chances to meet and gradually build friendships.",
+  "There is an old Chinese saying: \"Hearing a hundred times is not as good as seeing once.\" It means that hearing about something from others a hundred times is not as good as going to see it for yourself once. Now, for British people, \"going to see once\" has finally become much simpler."
+ ],
+ "sources": [
+  [
+   "China grants 30-day visa-free travel to British citizens (CBBC)",
+   "https://www.cbbc.org/news-insights/china-grants-30-day-visa-free-travel-british-citizens"
+  ],
+  [
+   "对49国单方面免签政策延长至2028年12月31日 (Beijing Daily, 1 Dec 2026)",
+   "https://xinwen.bjd.com.cn/content/s6b0e76d6e4b039a8e2f441dd.html"
+  ],
+  [
+   "List of countries covered, including the UK (ATV News)",
+   "https://atvnewsonline.com/world/%E4%B8%AD%E5%9B%BD%E5%AF%B949%E5%9B%BD%E5%8D%95%E6%96%B9%E9%9D%A2%E5%85%8D%E7%AD%BE%E6%94%BF%E7%AD%96-%E5%BB%B6%E9%95%BF2%E5%B9%B4%E8%87%B32028%E5%B9%B4%E5%BA%95/"
+  ],
+  [
+   "British visitor numbers, 2024 (Secret London)",
+   "https://secretldn.com/uk-passport-holders-visa-free-to-mainland-china-from-2026/"
+  ],
+  [
+   "UK rules for Chinese visitors unchanged (DavidsonMorris)",
+   "https://www.davidsonmorris.com/uk-china-visa-free-travel-2026/"
+  ]
+ ],
+ "py": [
+  "Yī gè ràng rén gāoxìng de xiāoxi",
+  "Yǐqián, rúguǒ yī gè Yīngguórén xiǎng qù Zhōngguó lǚyóu, tā bù néng zhǐ mǎi yī zhāng jīpiào jiù chūfā. Tā děi xiān tiánxiě hěn cháng de biǎogé, zhǔnbèi zhàopiān, hùzhào hé lǚxíng jìhuà, ránhòu qù qiānzhèng zhōngxīn, jiāo yī bǐ qián, zài děng jǐ tiān. Yǒuxiē rén rènwéi zhè gè guòchéng tài máfan, zuìhòu bùdebù fàngqì, xuǎnzé le biéde guójiā.",
+  "2026 nián, qíngkuàng fāshēng le biànhuà. 1 yuèdǐ, Yīngguó shǒuxiàng Sītǎmò fǎngwèn Běijīng. Fǎngwèn qījiān, tā xuānbù Yīngguórén yǐhòu qù Zhōngguó duǎnqī lǚxíng bùzài xūyào qiānzhèng. Bù dào yī gè yuè, cóng 2 yuè 17 rì kāishǐ, zhè gè xīn zhèngcè jiù zhèngshì shíxíng le. Hěn qiǎo, nà yī tiān zhènghǎo shì Zhōngguó de Chūnjié.",
+  "Xīn zhèngcè shì shénme?",
+  "Ànzhào xīn de guīdìng, ná Yīngguó pǔtōng hùzhào de rén kěyǐ miǎnqiān jìnrù Zhōngguó, zuì duō zhù sān shí tiān. Wúlùn shì lǚyóu, zuòshēngyì, háishi kàn jiā rén hé péngyou, dōu kěyǐ xiǎngshòu zhè gè zhèngcè. Bùguò, bùguǎn shì shéi, rúguǒ xiǎng zài Zhōngguó gōngzuò, huòzhě zhù de shíjiān chāoguò sān shí tiān, réngrán xūyào tíqián shēnqǐng qiānzhèng.",
+  "Zhè gè zhèngcè běnlái zhǐ dào 2026 nián 12 yuè 31 rì. Yīncǐ, qiūtiān de shíhou, bùshǎo rén kāishǐ huáiyí: míngnián hái néng miǎnqiān ma? 12 yuè 1 rì, Zhōngguó wàijiāobù gěi chū le dá'àn: duì bāokuò Yīngguó zàinèi de 49 gè guójiā, miǎnqiān zhèngcè huì jìxù shíxíng dào 2028 nián niándǐ.",
+  "Shéi huì dédào hǎochu?",
+  "Zuì gāoxìng de dāngrán shì xǐhuan lǚxíng de rén. 2024 nián, dàyuē yǒu 62 wàn Yīngguórén zuò fēijī qù Zhōngguó. Xiànzài shǒuxù jiǎndān le, bùdàn jiéyuē le shíjiān, érqiě shěng le qián, gūjì yǐhòu huì yǒu gèng duō rén qù cānguān zhùmíng de Chángchéng hé Bīngmǎyǒng, xīnshǎng Shànghǎi de yèjǐng, shùnbiàn cháng cháng gèdì de xiǎochī.",
+  "Duì zuòshēngyì de rén lái shuō, zhè yě shì gè hǎo xiāoxi. Yǐqián, gōngsī xiǎng pài rén qù Zhōngguó chūchāi, zhìshǎo yào tíqián yī liǎng gè xīngqī zhǔnbèi cáiliào. Xiànzài, rúguǒ tūrán yǒu yī chǎng zhòngyào de huìyì, tāmen kěyǐ jīntiān mǎi piào, míngtiān qǐfēi. Duì guīmó bǐjiào xiǎo de gōngsī lái shuō, jiàngdīchéngběn yóuqí zhòngyào.",
+  "Xuéxiào yě kěnéng dédào hǎochu. Xǔduō Yīngguó zhōngxué yǒu Zhōngwén kè, kěshì xuésheng quēshǎo zhēnzhèng de yǔyán huánjìng. Xiànzài, zǔzhī yī cì duǎnqī de wénhuà jiāoliú huódòng bǐ yǐqián róngyì duō le. Duì zhèngzài xué Zhōngwén de xuésheng lái shuō, méiyǒu shénme bǐ guàng Zhōngguó de shìchǎng, yòng Zhōngwén gēn shòuhuòyuán liáotiān gèng ràng rén xīngfèn de le. Jíshǐ yǔfǎ yǒu cuòwù, yě méiguānxi.",
+  "Háiyǒu yīxiē wèntí",
+  "Bùguò, miǎnqiān bìng bù néng jiějué suǒyǒu de wèntí. Shǒuxiān, jīpiào háishi bù piányi, cóng Lúndūn fēi dào Běijīng yě xūyào shí gè xiǎoshí zuǒyòu. Qícì, zài Zhōngguó, rénmen jīhū shénme dōu yòng shǒujī fùkuǎn, hěn shǎo yòng xiànjīn, xìnyòngkǎ yě bùshì dàochù dōu néng yòng. Lìngwài, xǔduō wàiguó rén shúxī de wǎngzhàn dǎ bù kāi, yīncǐ, chūfā yǐqián, zuìhǎo xiān zài shǒujī shàng zhǔnbèi hǎo xūyào de ruǎnjiàn.",
+  "Háiyǒu yī diǎn zhíde zhùyì: zhè gè zhèngcè shì dānfāngmiàn de. Yějiùshìshuō, Yīngguórén qù Zhōngguó bù xūyào qiānzhèng, dànshì Zhōngguórén lái Yīngguó lǚyóu, réngrán xūyào shēnqǐng qiānzhèng, yě yào huā bùshǎo qián. Yǒuxiē Zhōngguó wǎngyǒu gǎnjué zhè bù tài gōngpíng; yě yǒurén biǎoshì zhīchí, rènwéi xiān bǎ mén dǎkāi, ràng gèng duō wàiguó rén qīnyǎn kàn kàn zhēnzhèng de Zhōngguó, néng jiǎnshǎo wùhuì, duì liǎng gè guójiā dōu yǒu hǎochu.",
+  "Mén kāi le, ránhòu ne?",
+  "Zhèxiē nián, Zhōngguó hé Yīngguó de guānxi yǒushí hǎo, yǒushí bù tài hǎo. Liǎng guó zhèngfǔ zài yīxiē wèntí shàng de tàidu wánquán bùtóng. Yī gè lǚyóu zhèngcè dāngrán bù néng ràng zhèxiē máodùn mǎshàng xiāoshī, kěshì tā néng ràng pǔtōngrén yǒu gèng duō jiànmiàn de jīhuì, zhújiàn jiànlì yǒuyì.",
+  "Zhōngguó yǒu jù lǎohuà: “Bǎiwénbùrúyījiàn.” Yìsi shì, tīng biéren shuō yībǎi cì, yě bùrú zìjǐ qù kàn yī cì. Xiànzài, duì Yīngguórén lái shuō, “qù kàn yī cì” zhōngyú biàn de jiǎndān duō le."
+ ]
+}

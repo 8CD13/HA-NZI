@@ -1,0 +1,331 @@
+{
+ "id": 42,
+ "title": "北京的蓝天回来了",
+ "type": "环境报道",
+ "theme": "空气污染、环境保护、城市生活",
+ "level": "HSK 4",
+ "mins": "11 min",
+ "body": [
+  [
+   "h",
+   "看不见的大楼"
+  ],
+  [
+   "p",
+   "十几年以前，北京的冬天常常是灰色的。有时候，早上拉开窗帘，竟然连对面的大楼都看不清楚。出门的人都戴着口罩，学校不得不取消体育课，医院里咳嗽的儿童特别多，护士们忙得来不及休息。许多家庭花钱买了空气净化器，从早到晚都开着，窗户却始终不敢打开。"
+  ],
+  [
+   "p",
+   "那时候，“雾霾”成了大家聊得最多的词。人们每天起床以后的第一件事，不是看天气怎么样，而是打开手机，看看今天的空气有多脏。"
+  ],
+  [
+   "h",
+   "几个重要的数字"
+  ],
+  [
+   "p",
+   "空气究竟有多脏？科学家常用一个叫PM2.5的标准来判断。PM2.5是空气中非常小的东西，比头发还细得多，可是它能进入人的身体，对健康的影响很大。简单地说，这个数字越高，空气质量就越差。"
+  ],
+  [
+   "p",
+   "2013年，北京PM2.5的年平均数是89.5，一年里有58天污染特别严重。到了2025年，这个数字降到了27，差不多减少了百分之七十。同一年，空气好的日子有311天，污染特别严重的日子只有一天。"
+  ],
+  [
+   "p",
+   "换句话说，十几年以前，蓝天是一件值得拍照发到网上的事；现在，蓝天已经成了普通的一天。"
+  ],
+  [
+   "h",
+   "这是怎么做到的？"
+  ],
+  [
+   "p",
+   "改变不是自己发生的。首先是煤的问题。以前，北京很多工厂和家庭都用煤，冬天用得更多。煤很便宜，但是烧煤会产生很多污染。后来，城市里的大工厂和普通家庭逐渐放弃了煤，改用更干净的天然气和电。"
+  ],
+  [
+   "p",
+   "其次，一些污染严重的工厂被关掉了，或者搬到了别的地方。路上的老汽车也越来越少，电动汽车和电动公共汽车越来越多。同时，政府积极发展公共交通，地铁修到了更远的地方，住在郊区的人即使不开车也能准时上班。"
+  ],
+  [
+   "p",
+   "最后，北京明白了一个道理：空气是不分城市的。如果旁边的城市污染严重，风一吹，脏空气很快就到了北京。因此，北京跟附近的天津、河北等地方一起制定计划，互相支持，共同解决污染问题。"
+  ],
+  [
+   "p",
+   "联合国环境署在一份报告里说，北京的经验值得其他城市学习，因为空气变好不是偶然的，而是花了大量的时间、钱和精力才获得的。"
+  ],
+  [
+   "h",
+   "谁付出了代价？"
+  ],
+  [
+   "p",
+   "当然，保护环境也有代价。工厂关门以后，有些工人失去了工作，不得不重新学习技术，或者伤心地离开北京。在河北的一些农村，天然气比煤贵得多，有的老人为了省钱，冬天舍不得开暖气。这些困难提醒我们，保护环境的时候，也要考虑收入比较低的人，及时给他们提供帮助。"
+  ],
+  [
+   "p",
+   "而且，这项任务还没有结束。尽管北京的空气已经符合中国自己的标准，但是跟世界卫生组织建议的标准比起来，仍然有不小的距离。夏天的时候，另外一种叫臭氧的污染也需要重视。"
+  ],
+  [
+   "h",
+   "每个人都能做一点儿"
+  ],
+  [
+   "p",
+   "环境保护不仅是政府和工厂的责任。出门的时候少开一次车，离开房间的时候随手关灯，购物的时候少用塑料袋，这些都是小事。可是，如果两千多万北京人每天都做一件这样的小事，那就不小了。"
+  ],
+  [
+   "p",
+   "现在，北京的孩子画画儿的时候，又把天空画成蓝色的了。对他们来说，蓝天是十分正常的。也许，这才是最值得骄傲的成绩：让下一代感觉干净的空气一点儿也不特别。"
+  ]
+ ],
+ "en": "Beijing's Blue Skies Are Back",
+ "typeEn": "Environment report",
+ "themeEn": [
+  "Air pollution",
+  "Environmental protection",
+  "City life"
+ ],
+ "edx": 3,
+ "qa": [
+  [
+   "Describe two effects of smog on daily life in Beijing in the past.",
+   "Any two of: people wore masks, schools cancelled PE, hospitals were full of coughing children, and families bought air purifiers."
+  ],
+  [
+   "How did Beijing's PM2.5 level change between 2013 and 2025?",
+   "It fell from 89.5 to 27, a drop of nearly 70%."
+  ],
+  [
+   "Why did Beijing need to work with Tianjin and Hebei?",
+   "Wind carries dirty air between cities, so one city cannot solve the problem alone."
+  ],
+  [
+   "Who suffered because of the environmental measures, and how?",
+   "Some factory workers lost their jobs, and some older villagers in Hebei could not afford to heat their homes with gas."
+  ],
+  [
+   "Why does the writer say the work is not finished?",
+   "The air still falls well short of the World Health Organization's recommended level, and ozone is a problem in summer."
+  ],
+  [
+   "What does the writer mean by saying this is \"the achievement most worth being proud of\"?",
+   "The next generation now sees clean air as completely normal."
+  ]
+ ],
+ "source": "claude-original",
+ "glossary": [
+  [
+   "净化器",
+   "purifier"
+  ],
+  [
+   "环境署",
+   "environment agency"
+  ],
+  [
+   "霾",
+   "haze"
+  ],
+  [
+   "画画儿",
+   "to draw pictures"
+  ],
+  [
+   "窗帘",
+   "curtain"
+  ],
+  [
+   "口罩",
+   "face mask"
+  ],
+  [
+   "空气净化器",
+   "air purifier"
+  ],
+  [
+   "雾霾",
+   "smog"
+  ],
+  [
+   "平均",
+   "average"
+  ],
+  [
+   "污染",
+   "to pollute; pollution"
+  ],
+  [
+   "煤",
+   "coal"
+  ],
+  [
+   "烧",
+   "to burn"
+  ],
+  [
+   "产生",
+   "to produce; to give rise to"
+  ],
+  [
+   "天然气",
+   "natural gas"
+  ],
+  [
+   "电动",
+   "electric"
+  ],
+  [
+   "郊区",
+   "suburbs"
+  ],
+  [
+   "道理",
+   "principle; reason"
+  ],
+  [
+   "制定",
+   "to draw up; to formulate"
+  ],
+  [
+   "共同",
+   "together; jointly"
+  ],
+  [
+   "儿童",
+   "child"
+  ],
+  [
+   "细",
+   "fine; thin"
+  ],
+  [
+   "精力",
+   "energy"
+  ],
+  [
+   "始终",
+   "all along; (with negative) never"
+  ],
+  [
+   "项",
+   "measure word for tasks"
+  ],
+  [
+   "蓝色",
+   "blue"
+  ],
+  [
+   "天津",
+   "Tianjin (city)",
+   "Tiānjīn"
+  ],
+  [
+   "河北",
+   "Hebei (province)",
+   "Héběi"
+  ],
+  [
+   "联合国环境署",
+   "United Nations Environment Programme",
+   "Liánhéguó Huánjìngshǔ"
+  ],
+  [
+   "偶然",
+   "accidental; by chance"
+  ],
+  [
+   "代价",
+   "price; cost"
+  ],
+  [
+   "暖气",
+   "heating"
+  ],
+  [
+   "舍不得",
+   "to be reluctant to (spend or part with)"
+  ],
+  [
+   "世界卫生组织",
+   "World Health Organization",
+   "Shìjiè Wèishēng Zǔzhī"
+  ],
+  [
+   "臭氧",
+   "ozone"
+  ],
+  [
+   "随手",
+   "without extra effort; while one is at it"
+  ],
+  [
+   "蓝天",
+   "blue sky"
+  ],
+  [
+   "付出",
+   "to pay; to give"
+  ]
+ ],
+ "sub": "3B",
+ "kind": "factual",
+ "tr": [
+  "The buildings you couldn't see",
+  "Over ten years ago, winter in Beijing was often grey. Sometimes, when you opened the curtains in the morning, you actually could not even see the building opposite clearly. People going out all wore masks, schools had to cancel PE lessons, and there were so many coughing children in the hospitals that the nurses were too busy to rest. Many families paid for air purifiers and kept them on from morning to night, but never dared to open the windows.",
+  "At that time, \"smog\" became the word everyone talked about most. The first thing people did after getting up each day was not to check the weather, but to open their phones and see how dirty the air was.",
+  "Some important numbers",
+  "Just how dirty was the air? Scientists often judge this by a measure called PM2.5. PM2.5 refers to very small particles in the air, much finer than a hair, but they can enter the human body and have a big effect on health. Put simply, the higher the number, the worse the air quality.",
+  "In 2013, Beijing's annual average PM2.5 figure was 89.5, and 58 days of the year were heavily polluted. By 2025 the figure had fallen to 27, a drop of almost seventy per cent. In the same year there were 311 days of good air, and only one day of especially serious pollution.",
+  "In other words, a little over ten years ago a blue sky was something worth photographing and posting online; now, blue sky has become just an ordinary day.",
+  "How was it done?",
+  "The change did not happen by itself. First, there was the problem of coal. In the past, many factories and homes in Beijing used coal, and even more of it in winter. Coal is cheap, but burning it produces a lot of pollution. Later, the city's big plants and ordinary homes gradually gave up coal and switched to cleaner natural gas and electricity.",
+  "Second, some heavily polluting factories were closed down or moved elsewhere. There were also fewer and fewer old cars on the roads, and more and more electric cars and electric buses. At the same time, the government actively developed public transport and the underground was extended further out, so that people living in the suburbs could get to work on time even without driving.",
+  "Finally, Beijing came to understand one thing: air does not recognise city boundaries. If a neighbouring city is badly polluted, as soon as the wind blows the dirty air quickly reaches Beijing. So Beijing made plans together with nearby places such as Tianjin and Hebei supporting one another and tackling pollution jointly.",
+  "The United Nations Environment Programme said in a report that Beijing's experience is worth other cities learning from, because the improvement in the air was not accidental, but was achieved only with a great deal of time, money and energy.",
+  "Who paid the price?",
+  "Of course, protecting the environment has its price too. After factories closed, some workers lost their jobs and had no choice but to learn new skills, or sadly leave Beijing. In some villages in Hebei, natural gas is much more expensive than coal, and some elderly people were reluctant to turn the heating on in winter in order to save money. These difficulties remind us that when protecting the environment, we must also consider people on lower incomes and give them help in good time.",
+  "Moreover, the task is not finished yet. Although Beijing's air now meets China's own standard, there is still a considerable gap compared with the level recommended by the World Health Organization. In summer, another kind of pollution called ozone also needs to be taken seriously.",
+  "Everyone can do a little",
+  "Environmental protection is not only the responsibility of governments and factories. Driving one time fewer when you go out, turning off the light as you leave a room, using fewer plastic bags when you shop: these are all small things. But if more than twenty million Beijingers each do one such small thing every day, it is no longer small.",
+  "Now, when children in Beijing draw pictures, they colour the sky blue again. To them, blue sky is perfectly normal. Perhaps this is the achievement most worth being proud of: making the next generation feel that clean air is not special in the least."
+ ],
+ "sources": [
+  [
+   "北京PM2.5年均浓度首次低于30微克 (Beijing News)",
+   "https://www.bjnews.com.cn/detail/1767494399129673.html"
+  ],
+  [
+   "2025年北京市生态环境状况公报 (Beijing Ecology and Environment Bureau)",
+   "https://sthjj.beijing.gov.cn/bjhrb/index/xxgk69/sthjlyzwg/1718880/1718881/1718882/743964860/2026040209282992911.pdf"
+  ],
+  [
+   "多措并举破解部分农村“取暖贵”问题 (Xinhua)",
+   "https://www.news.cn/politics/20260119/591efa2ba10a4f5795d608cc927fbbbb/c.html"
+  ],
+  [
+   "Beijing air improvements provide model for other cities (UNEP)",
+   "https://www.unep.org/news-and-stories/press-release/beijing-air-improvements-provide-model-other-cities"
+  ]
+ ],
+ "py": [
+  "Kàn bùjiàn de dàlóu",
+  "Shí jǐ nián yǐqián, Běijīng de dōngtiān chángcháng shì huīsè de. Yǒushíhou, zǎoshang lākāi chuānglián, jìngrán lián duìmiàn de dàlóu dōu kàn bù qīngchu. Chūmén de rén dōu dài zhe kǒuzhào, xuéxiào bùdebù qǔxiāo tǐyù kè, yīyuàn lǐ késou de értóng tèbié duō, hùshìmen máng de láibùjí xiūxi. Xǔduō jiātíng huā qián mǎi le kōngqìjìnghuàqì, cóngzǎodàowǎn dōu kāi zhe, chuānghu què shǐzhōng bù gǎn dǎkāi.",
+  "Nàshíhou, “wùmái” chéng le dàjiā liáo de zuì duō de cí. Rénmen měitiān qǐchuáng yǐhòu de dìyī jiàn shì, bùshì kàn tiānqì zěnmeyàng, érshì dǎkāi shǒujī, kàn kàn jīntiān de kōngqì yǒu duō zàng.",
+  "Jǐ gè zhòngyào de shùzì",
+  "Kōngqì jiūjìng yǒu duō zàng? Kēxuéjiā chángyòng yī gè jiào PM2.5 de biāozhǔn lái pànduàn. PM2.5 shì kōngqì zhōng fēicháng xiǎo de dōngxī, bǐ tóufa hái xì de duō, kěshì tā néng jìnrù rén de shēntǐ, duì jiànkāng de yǐngxiǎng hěn dà. Jiǎndān de shuō, zhè gè shùzì yuè gāo, kōngqì zhìliàng jiù yuè chà.",
+  "2013 nián, Běijīng PM2.5 de nián píngjūn shù shì 89.5, yī nián lǐ yǒu 58 tiān wūrǎn tèbié yánzhòng. Dào le 2025 nián, zhè gè shùzì jiàng dào le 27, chàbùduō jiǎnshǎo le bǎi fēn zhī qī shí. Tóng yī nián, kōngqì hǎo de rìzi yǒu 311 tiān, wūrǎn tèbié yánzhòng de rìzi zhǐyǒu yī tiān.",
+  "Huàn jù huà shuō, shí jǐ nián yǐqián, lántiān shì yī jiàn zhíde pāizhào fā dào wǎngshàng de shì; xiànzài, lántiān yǐjīng chéng le pǔtōng de yī tiān.",
+  "Zhè shì zěnme zuòdào de?",
+  "Gǎibiàn bùshì zìjǐ fāshēng de. Shǒuxiān shì méi de wèntí. Yǐqián, Běijīng hěnduō gōngchǎng hé jiātíng dōu yòng méi, dōngtiān yòng de gèng duō. Méi hěn piányi, dànshì shāo méi huì chǎnshēng hěnduō wūrǎn. Hòulái, chéngshì lǐ de dà gōngchǎng hé pǔtōng jiātíng zhújiàn fàngqì le méi, gǎi yòng gèng gānjìng de tiānránqì hé diàn.",
+  "Qícì, yīxiē wūrǎn yánzhòng de gōngchǎng bèi guāndiào le, huòzhě bān dào le biéde dìfang. Lùshang de lǎo qìchē yě yuèláiyuè shǎo, diàndòng qìchē hé diàndòng gōnggòngqìchē yuèláiyuè duō. Tóngshí, zhèngfǔ jījí fāzhǎn gōnggòng jiāotōng, dìtiě xiū dào le gèng yuǎn de dìfang, zhù zài jiāoqū de rén jíshǐ bù kāichē yě néng zhǔnshí shàngbān.",
+  "Zuìhòu, Běijīng míngbai le yī gè dàoli: kōngqì shì bù fēn chéngshì de. Rúguǒ pángbiān de chéngshì wūrǎn yánzhòng, fēng yī chuī, zàng kōngqì hěn kuài jiù dào le Běijīng. Yīncǐ, Běijīng gēn fùjìn de Tiānjīn, Héběi děng dìfang yīqǐ zhìdìng jìhuà, hùxiāng zhīchí, gòngtóng jiějué wūrǎn wèntí.",
+  "Liánhéguó Huánjìngshǔ zài yī fèn bàogào lǐ shuō, Běijīng de jīngyàn zhíde qítā chéngshì xuéxí, yīnwèi kōngqì biàn hǎo bùshì ǒurán de, érshì huā le dàliàng de shíjiān, qián hé jīnglì cái huòde de.",
+  "Shéi fùchū le dàijià?",
+  "Dāngrán, bǎohù huánjìng yě yǒu dàijià. Gōngchǎng guānmén yǐhòu, yǒuxiē gōngrén shīqù le gōngzuò, bùdebù chóngxīn xuéxí jìshù, huòzhě shāngxīn de líkāi Běijīng. Zài Héběi de yīxiē nóngcūn, tiānránqì bǐ méi guì de duō, yǒu de lǎorén wèile shěngqián, dōngtiān shěbùde kāi nuǎnqì. Zhèxiē kùnnan tíxǐng wǒmen, bǎohù huánjìng de shíhou, yě yào kǎolǜ shōurù bǐjiào dī de rén, jíshí gěi tāmen tígōng bāngzhù.",
+  "Érqiě, zhè xiàng rènwu hái méiyǒu jiéshù. Jǐnguǎn Běijīng de kōngqì yǐjīng fúhé Zhōngguó zìjǐ de biāozhǔn, dànshì gēn Shìjiè Wèishēng Zǔzhī jiànyì de biāozhǔn bǐ qǐlai, réngrán yǒu bù xiǎo de jùlí. Xiàtiān de shíhou, lìngwài yī zhǒng jiào chòuyǎng de wūrǎn yě xūyào zhòngshì.",
+  "Měi gè rén dōu néng zuò yīdiǎnr",
+  "Huánjìng bǎohù bùjǐn shì zhèngfǔ hé gōngchǎng de zérèn. Chūmén de shíhou shǎo kāi yī cì chē, líkāi fángjiān de shíhou suíshǒu guāndēng, gòuwù de shíhou shǎo yòng sùliàodài, zhèxiē dōu shì xiǎo shì. Kěshì, rúguǒ liǎng qiān duō wàn Běijīngrén měitiān dōu zuò yī jiàn zhèyàng de xiǎo shì, nà jiù bù xiǎo le.",
+  "Xiànzài, Běijīng de háizi huàhuàr de shíhou, yòu bǎ tiānkōng huà chéng lánsè de le. Duì tāmen lái shuō, lántiān shì shífēn zhèngcháng de. Yěxǔ, zhè cái shì zuì zhíde jiāo'ào de chéngjì: ràng xiàyīdài gǎnjué gānjìng de kōngqì yīdiǎnr yě bù tèbié."
+ ]
+}

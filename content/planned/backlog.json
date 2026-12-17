@@ -67,7 +67,8 @@
   "type": "短篇小说",
   "level": "HSK 4",
   "brief": "Gaokao countdown from a student, a teacher and a mother; ends on exam morning.",
-  "status": "planned"
+  "status": "written",
+  "id": 43
  },
  {
   "slot": "B08",
@@ -107,7 +108,8 @@
   "type": "短篇小说",
   "level": "HSK 4",
   "brief": "A second-hand novel passes through five readers; reading culture.",
-  "status": "planned"
+  "status": "written",
+  "id": 44
  },
  {
   "slot": "B12",
@@ -167,7 +169,8 @@
   "type": "短篇小说",
   "level": "HSK 4",
   "brief": "A Chinese exchange student stays with a family in Leeds; food, rain and manners.",
-  "status": "planned"
+  "status": "written",
+  "id": 45
  },
  {
   "slot": "B18",
@@ -217,7 +220,8 @@
   "type": "短篇小说",
   "level": "HSK 4–5",
   "brief": "Redevelopment of an old lane in a megacity; grandfather's shop.",
-  "status": "planned"
+  "status": "written",
+  "id": 48
  },
  {
   "slot": "B23",
@@ -307,7 +311,8 @@
   "type": "科普文章",
   "level": "HSK 4–5",
   "brief": "How to check a news story; a rumour that spread in one school.",
-  "status": "planned"
+  "status": "written",
+  "id": 47
  },
  {
   "slot": "B32",
@@ -357,7 +362,8 @@
   "type": "日记",
   "level": "HSK 4",
   "brief": "Family visit to a grandfather's grave; remembering and spring outing.",
-  "status": "planned"
+  "status": "written",
+  "id": 46
  },
  {
   "slot": "B37",
