@@ -31,7 +31,7 @@ const server = http.createServer((q, r) => {
   ok(JSON.stringify(await p.$$eval('#menu a', a => a.map(x => x.textContent.trim()))) === JSON.stringify(['Speaking', 'Set Works', 'Articles', 'Practice']), 'menu items and order');
   await p.mouse.click(600, 600); ok(!(await p.isVisible('#menu')), 'outside click closes menu');
   await p.click('#mb'); await p.keyboard.press('Escape'); ok(!(await p.isVisible('#menu')), 'Esc closes menu');
-  await p.click('#mb'); await p.click('#menu a[href="#stories"]'); await p.waitForTimeout(200);
+  await p.click('#mb'); await p.click('#menu a[href="#articles"]'); await p.waitForTimeout(200);
   ok(!(await p.isVisible('#menu')) && (await p.textContent('main h1')).trim() === 'Article Library', 'menu link navigates and closes; page is "Article Library"');
   ok(!(await p.evaluate(() => /\bstor(y|ies)\b/i.test([...document.querySelectorAll('main h1,main p,main label,main .btn')].map(x => x.innerText).join(' ')))), 'articles page has no "story/stories" wording in headings, text or buttons');
   // Infinite Reading button sits straight under the sub-heading, bigger than normal buttons
@@ -58,7 +58,7 @@ const server = http.createServer((q, r) => {
   ok(new Set(seen).size === unread.length && seen.every(i => unread.includes(i)), 'infinite: no repeats until all unread shown, completed ones never shown (' + seen + ')');
   ok(await p.evaluate(() => scrollY) < 50, 'infinite: Next scrolls to the top');
   await p.evaluate(() => { S.read = ST.map(s => s.id); INF.cur = null; route(); });
-  ok((await p.textContent('main')).includes('You Have Read Every Article') && !!(await p.$('[data-act="resetread"]')) && !!(await p.$('a[href="#stories"].btn')), 'infinite: friendly all-read message with reset and library buttons');
+  ok((await p.textContent('main')).includes('You Have Read Every Article') && !!(await p.$('[data-act="resetread"]')) && !!(await p.$('a[href="#articles"].btn')), 'infinite: friendly all-read message with reset and library buttons');
   await p.click('[data-act="resetread"]'); await p.waitForTimeout(150);
   ok(await p.evaluate(() => S.read.length === 0 && document.querySelectorAll('.story').length === 1), 'infinite: reset brings articles back');
   // reference moved into Practice; grammar and idioms
@@ -108,6 +108,7 @@ const server = http.createServer((q, r) => {
   await p.click('[data-exact="next"]'); for (const idx of [0, 1, 2, 3, 4]) { const ok0 = await p.evaluate(() => EXS.items[1].chunks.length); if (idx < ok0) await p.click('.ozone.bank [data-ox="bank:' + idx + '"]'); }
   await p.click('[data-exact="check"]'); ok(await p.evaluate(() => !document.querySelector('.res-h') || /Not Quite|Correct/.test(document.querySelector('.res-h').textContent)), 'ordering: wrong order is marked');
   await go(p, 'stories/1'); ok(await p.evaluate(() => [...document.querySelectorAll('a')].some(a => /#exercises\/\d[AB]|#exercises\/t\d/.test(a.getAttribute('href') || ''))), 'story pages link to Practise This Sub-Theme');
+  await go(p, 'stories/3'); ok(await p.evaluate(() => location.hash === '#articles/3'), 'old #stories links redirect to #articles');
   // title case
   await go(p, 'home');
   const heads = await p.$$eval('main h1,main h2', a => a.map(x => x.textContent.trim()));

@@ -18,7 +18,7 @@ const ok = (c, m) => { if (!c) { fails.push(m); console.log('FAIL', m); } else c
   await p.goto(FILE); await p.waitForTimeout(400);
 
   // 1. every route renders something
-  const routes = ['home','speaking','speaking/1','speaking/2','speaking/3','speaking/4','irp','setworks','account','infinite','stories','stories/3',
+  const routes = ['home','speaking','speaking/1','speaking/2','speaking/3','speaking/4','irp','setworks','account','infinite','articles','articles/3',
     'pigeon','bicycle','listening','paper1','practice','translate','exercises','grammar','phrases','idioms','account/bank','account/cards','account/bookmarks','account/notes','account/history','account/settings','resources'];
   for (const r of routes) {
     await p.evaluate(h => (location.hash = h), r); await p.waitForTimeout(120);
@@ -88,7 +88,7 @@ const ok = (c, m) => { if (!c) { fails.push(m); console.log('FAIL', m); } else c
 
   // 7. mobile: no horizontal overflow
   const m = await mk({ width: 390, height: 800 }, { isMobile: true, hasTouch: true, deviceScaleFactor: 2 });
-  for (const h of ['home', 'speaking/2/2.1a', 'stories', 'account/bank', 'practice', 'account']) {
+  for (const h of ['home', 'speaking/2/2.1a', 'articles', 'account/bank', 'practice', 'account']) {
     await m.goto(FILE + '#' + h); await m.waitForTimeout(300);
     const w = await m.evaluate(() => [document.documentElement.scrollWidth, innerWidth]);
     ok(w[0] <= w[1], 'mobile #' + h + ' has no horizontal scroll (' + w.join(' vs ') + ')');

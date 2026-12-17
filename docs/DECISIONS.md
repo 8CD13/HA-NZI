@@ -39,7 +39,7 @@
 
 ## Phase 5: UI round (17 Dec 2026)
 - Top bar now has the logo, search, a Home icon, a hamburger and the profile icon. The hamburger opens a dropdown (Speaking, Set Works, Articles, Practice, Reference) that closes on outside click, Esc and link click. On mobile the bottom bar is Home, Menu, Search, Profile and the dropdown opens above it.
-- "Stories" is now "Articles" in all visible text. Routes and file names (`#stories`, `content/stories`) are unchanged.
+- "Stories" is now "Articles" in all visible text. The route is now `#articles` (old `#stories` links redirect); `content/stories` is unchanged.
 - Title case is applied by `tcPass()` in `app.js` after every render (headings, buttons, tags, card titles, option labels, bold section labels, label-style summaries). It skips Chinese, body copy and questions. Small words (a, an, the, and, but, or, of, in, on, to, for, with, at, by) stay lowercase unless first or last, or after a colon.
 - Answer structures live in `content/answer-structures.json` (n, zh_title, en_title, zh, py, en, use) and render as a collapsed table on the Speaking page; add rows to the file and rebuild.
 - Essay plans moved onto Set Works, grouped under each set work. The work pages no longer repeat them. `#essays` redirects to `#setworks`.

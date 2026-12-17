@@ -115,7 +115,7 @@ def main():
     svg = lambda k: f'<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="{ICON[k]}"/></svg>'
     uri = lambda f: 'data:image/png;base64,' + base64.b64encode((ROOT / 'assets/brand' / f).read_bytes()).decode()
     lock, icon, fav = uri('embed-lockup.png'), uri('embed-icon.png'), uri('favicon-32.png')
-    NAV = [('speaking', 'Speaking'), ('setworks', 'Set Works'), ('stories', 'Articles'), ('practice', 'Practice')]
+    NAV = [('speaking', 'Speaking'), ('setworks', 'Set Works'), ('articles', 'Articles'), ('practice', 'Practice')]
     menu = ''.join(f'<a href="#{k}" data-nav="{k}">__{k}__<span>{l}</span></a>' for k, l in NAV)
     html = rd('src/index.template.html')
     for k, v in {'{{LOGO_LOCKUP}}': lock, '{{LOGO_ICON}}': icon, '{{FAVICON}}': fav, '{{STYLE}}': rd('src/style.css'), '{{MENU}}': menu,
