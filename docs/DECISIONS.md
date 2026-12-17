@@ -36,3 +36,19 @@
 - Added CSV import (both Anki orders, header and duplicates skipped), a note field on bank entries, and bank filters by search, theme, HSK level and tag.
 - Settings keeps pinyin and English toggles. Theme is dark only and the character style is simplified only, stated in the UI, no toggle built.
 - `npm test` now also runs `tests/api.test.mjs`, which exercises the API against in-memory SQLite with a fake Google key (token checks, username rules, cooldowns, sync merging, logout).
+
+## Phase 5: UI round (17 Dec 2026)
+- Top bar now has the logo, search, a Home icon, a hamburger and the profile icon. The hamburger opens a dropdown (Speaking, Set Works, Articles, Practice, Reference) that closes on outside click, Esc and link click. On mobile the bottom bar is Home, Menu, Search, Profile and the dropdown opens above it.
+- "Stories" is now "Articles" in all visible text. Routes and file names (`#stories`, `content/stories`) are unchanged.
+- Title case is applied by `tcPass()` in `app.js` after every render (headings, buttons, tags, card titles, option labels, bold section labels, label-style summaries). It skips Chinese, body copy and questions. Small words (a, an, the, and, but, or, of, in, on, to, for, with, at, by) stay lowercase unless first or last, or after a colon.
+- Answer structures live in `content/answer-structures.json` (n, zh_title, en_title, zh, py, en, use) and render as a collapsed table on the Speaking page; add rows to the file and rebuild.
+- Essay plans moved onto Set Works, grouped under each set work. The work pages no longer repeat them. `#essays` redirects to `#setworks`.
+- Article sort: newest, oldest, theme, easiest, hardest, shortest, longest, title, unread. Works with the theme filter. Difficulty is the first HSK number in `level`; length is `mins`.
+- Swap for easier now rewrites the text in the article, in gold. A swap is stored as `[offset in original paragraph, original word, replacement]` in `S.swaps["<id>:<paragraph>"]`, so the original is always recoverable; clicking the gold word undoes it. Swaps persist in localStorage and sync.
+- Flashcards: built in. SM-2 style (Again 10 min, Hard x1.2, Good, Easy), 20 new cards a day, state in `S.srs[word]`, synced. Keys: space, 1-4.
+- Anki: AnkiConnect push, see `docs/ANKI.md`.
+- Background: an SVG isometric grid (52x30 tile) on `body:after`, masked by a radial gradient centred on the big `.deco` character (`placeGlow()` sets `--dx --dy --dr`).
+- Profile icon: custom uploaded picture if set, else the Google picture (stored from the sign-in token as setting `s:gpic`, so other devices get it), else first letter of the name; generic icon when signed out or if the picture fails to load.
+- Username lock: a lock icon (tooltip with the unlock time) replaces Save while the 24 hour limit applies.
+- Sync keys: v vocab, n notes, m bookmarks, p passages, r read, t time, s settings (py, en, ankiMode, gpic), plus new `w` (swaps) and `c` (flashcard schedule). `functions/api/sync.js` accepts `[vnmprtscw]`, so deploy the functions together with the site. Not synced on purpose: the pasted copy of the set work (browser only, copyright), list filters and the "continue" pointer (removed).
+- `tests/features.test.js` runs two browser contexts against a fake in-memory API to check a second device receives the data.

@@ -5,7 +5,7 @@ An all-in-one **Edexcel A-level Chinese (9CN0)** revision site for one student (
 ## Product rules (decided by the user - do not change without asking)
 1. **All navigation and main content is English.** Only the learning content is Chinese (reading texts, speaking key vocabulary, Chinese examples). Never put Chinese in menus, headings, buttons or explanations. One exception: large faint decorative glyphs behind page headers (`.deco`, `aria-hidden`).
 2. **One file.** The site must keep working as a single HTML file (it is previewed inside the Claude app). Only split data out if the file passes about 3 MB and performance suffers - and then keep a `--single` build.
-3. **Look and feel (ink, lacquer and seal, see docs/DECISIONS.md):** background `#202020` with four surface levels, grain, blur only on the top bar, mobile bar and popup. Royal red `#AB2330` for fills, borders and seal badges (red text uses `--rt`), royal gold `#DAA520` ONLY for hairlines, stars, HSK tags and the A* in the logo, four theme accent colours (`COL` in `src/content.js`). Fonts: Bricolage Grotesque (Latin) and Noto Sans SC (Chinese); Gloock, Schibsted Grotesk and Noto Serif SC are retired. Nav (desktop pill / mobile bottom bar): Home, Speaking, Set works, Stories, Practice, Reference, Search, Account. Home has three square cards (Speaking, Listening, Reading), **no progress bars** (the Account dashboard may have them).
+3. **Look and feel (ink, lacquer and seal, see docs/DECISIONS.md):** background `#202020` with four surface levels, grain, blur only on the top bar, mobile bar and popup. Royal red `#AB2330` for fills, borders and seal badges (red text uses `--rt`), royal gold `#DAA520` ONLY for hairlines, stars, HSK tags and the A* in the logo, four theme accent colours (`COL` in `src/content.js`). Fonts: Bricolage Grotesque (Latin) and Noto Sans SC (Chinese); Gloock, Schibsted Grotesk and Noto Serif SC are retired. Top pill: logo, search, home icon, hamburger (Speaking, Set Works, Articles, Practice, Reference), profile icon; mobile bottom bar: home, menu, search, profile. "Stories" is called Articles in the UI. Titles use title case (`tcPass` in app.js). Home has three square cards (Speaking, Listening, Reading), **no progress bars** (the Account dashboard may have them).
 4. **Copyright:** never embed text from the set works 《一只叫凤的鸽子》 / 《十七岁的单车》 (or any other copyrighted book/film script). Own-words notes and a "paste your own copy" box (stored in the browser only) are fine. Stories in `content/stories` are the user's own or original.
 5. Be honest in the UI: fictional people/data are labelled as fictional in the story text; no invented statistics presented as real.
 
@@ -16,7 +16,7 @@ npm install && npx playwright install chromium   # tests only
 npm run dict         # rebuild dict/ shards from CC-CEDICT (data/cedict_raw, git-ignored)
 npm run validate     # content checks (schema, glossary coverage, resources)   <- run first
 npm run build        # content/ + src/ -> dist/index.html  (+ syntax check)
-npm test             # headless smoke test of dist/index.html (desktop + 390px mobile)
+npm test             # smoke test + API test + tests/features.test.js (two-device sync, menu, swap, flashcards)
 npm run all          # all three
 npm run serve        # http://localhost:8080
 ```
@@ -41,7 +41,7 @@ content/planned/          story backlog (briefs, not yet written)
 assets/                   logo data URIs (.b64) and the brand pack PNG
 scripts/build.py          the whole build; scripts/validate.py content checks
 tests/smoke.js            Playwright smoke test
-docs/                     ARCHITECTURE, CONTENT_GUIDE, ROADMAP, DEPLOY, STORY_BACKLOG
+docs/                     ARCHITECTURE, CONTENT_GUIDE, ROADMAP, DEPLOY, STORY_BACKLOG, DECISIONS, ANKI, SETUP_ACCOUNTS
 ```
 
 ## How things work (read docs/ARCHITECTURE.md for detail)
