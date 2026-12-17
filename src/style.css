@@ -119,3 +119,12 @@ section.done{text-align:center;padding:2rem 1.2rem}section.done b{font-size:1.25
 .seg{display:inline-flex;gap:.2rem;margin-left:.3rem}
 
 .next-liquid.start{margin:1rem 0 .3rem}
+
+/* exercises */
+.gp{font-size:1.5rem;line-height:2}.gin{font:inherit;font-family:var(--zh);font-size:1.4rem;text-align:center;padding:.1rem .3rem;border:0;border-bottom:2px solid var(--red);border-radius:6px 6px 0 0;background:var(--s0);max-width:100%}
+.exq .res-h{font-weight:800;font-size:1.15rem;margin:.4rem 0}.exq.right .res-h,.ok{color:#4cc38a}.exq.wrong .res-h,.no{color:#f08790}.tag.ok{border-color:#4cc38a}
+.okm,.nom{background:none;border-bottom:2px solid;border-radius:0}.okm{color:#4cc38a}.nom{color:#f08790}
+.ozone{display:flex;flex-wrap:wrap;gap:.4rem;min-height:3.4rem;padding:.6rem;margin:.6rem 0;border-radius:12px;border:1px dashed var(--line2);background:rgba(0,0,0,.18);align-items:center}.ozone.bank{background:transparent}
+.och{font-size:1.25rem;cursor:grab;touch-action:manipulation;-webkit-user-select:none;user-select:none}.och:active{cursor:grabbing}
+.gc.flash{animation:flash 1.8s ease-out}@keyframes flash{0%{box-shadow:0 0 0 3px var(--gold)}100%{box-shadow:var(--sh1)}}
+.setc .tag{margin-top:.4rem}

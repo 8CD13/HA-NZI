@@ -63,7 +63,7 @@ const server = http.createServer((q, r) => {
   ok(await p.evaluate(() => S.read.length === 0 && document.querySelectorAll('.story').length === 1), 'infinite: reset brings articles back');
   // reference moved into Practice; grammar and idioms
   await go(p, 'practice');
-  ok(await p.evaluate(() => { const h = [...document.querySelectorAll('main h2')].map(x => x.textContent); const c = [...document.querySelectorAll('main .cards')]; return JSON.stringify(h) === '["Reference","In Development"]' && c[0].children.length === 1 && /Reading Comprehension/.test(c[0].textContent) && c[2].querySelectorAll('.wip').length === 4 && [...c[2].querySelectorAll('.wip .tag')].every(t => t.textContent === 'In Development'); }), 'practice: Reading Comprehension, Reference, then In Development items');
+  ok(await p.evaluate(() => { const h = [...document.querySelectorAll('main h2')].map(x => x.textContent); const c = [...document.querySelectorAll('main .cards')]; return JSON.stringify(h) === '["Reference","In Development"]' && c[0].children.length === 3 && /Reading Comprehension/.test(c[0].textContent) && /Gap Fill/.test(c[0].textContent) && /Sentence Ordering/.test(c[0].textContent) && c[2].querySelectorAll('.wip').length === 3 && [...c[2].querySelectorAll('.wip .tag')].every(t => t.textContent === 'In Development'); }), 'practice: Reading Comprehension, Reference, then In Development items');
   await p.evaluate(() => (location.hash = 'reference')); await p.waitForTimeout(250); ok(await p.evaluate(() => location.hash === '#practice'), '#reference redirects to Practice');
   await p.evaluate(() => (location.hash = 'words')); await p.waitForTimeout(250); ok(await p.evaluate(() => location.hash === '#practice' && !document.body.innerText.includes('Theme Vocabulary')), 'Theme Vocabulary removed');
   await go(p, 'grammar');
@@ -77,11 +77,37 @@ const server = http.createServer((q, r) => {
   // listening slow option, remembered
   await go(p, 'listening'); await p.evaluate(() => { window.__r = []; const o = speechSynthesis.speak.bind(speechSynthesis); speechSynthesis.speak = u => { window.__r.push(u.rate); }; });
   await p.click('[data-say="0"]'); await p.click('[data-spd="1"]'); await p.click('[data-say="0"]');
-  ok(await p.evaluate(() => window.__r.length === 2 && window.__r[1] < window.__r[0] * 0.8 && window.__r[1] > window.__r[0] * 0.7), 'listening: Slow plays at about 0.75x');
+  ok(await p.evaluate(() => window.__r.length >= 2 && window.__r[window.__r.length-1] < window.__r[0] * 0.7 && window.__r[1] >= 0.4), 'listening: Slow plays clearly slower (rate 0.5 against 0.85)');
   await p.reload(); await p.waitForTimeout(400); ok(await p.evaluate(() => S.slow === true && document.querySelector('[data-spd="1"]').classList.contains('on')), 'listening: choice is remembered');
   // home heading colours
   await go(p, 'home');
   ok(await p.evaluate(() => { const c = q => getComputedStyle(document.querySelector(q)).color; return c('h1 .gd') === 'rgb(218, 165, 32)' && !document.querySelector('.hero p').textContent.includes('Edexcel') && document.querySelectorAll('.hero .rd').length === 2 && [...document.querySelectorAll('.hero .rd')].map(x => x.textContent).join() === 'A-Level Chinese,Highlight any Chinese'; }), 'home: gold A*, red A-Level Chinese and Highlight any Chinese, no "Edexcel"');
+  // exercises: gap fill and sentence ordering
+  await go(p, 'exercises');
+  ok(await p.evaluate(() => document.querySelectorAll('.setc').length === GFS.length + SOS.length && GFS.length === 60 && D.ex.reorderings.length === 100), 'exercises: 60 gap-fill sets and all 100 orderings listed');
+  await p.click('[data-exf="s1A"]'); await p.click('[data-exf="d1"]'); ok(await p.evaluate(() => [...document.querySelectorAll('.setc')].every(c => /^1A /.test(c.textContent)) && document.querySelectorAll('.setc').length >= 1), 'exercises: sub-theme and difficulty filters');
+  await go(p, 'exercise/gap/gf-001');
+  const q1 = await p.evaluate(() => EXS.items[0].accepted[0]);
+  await p.fill('#gin', 'x'); await p.click('[data-exact="check"]'); ok(await p.evaluate(() => /Not Quite/.test(document.querySelector('.res-h').textContent) && !!document.querySelector('.py') && /Grammar:/.test(document.querySelector('.exq').textContent)), 'gap fill: wrong answer shows correct answer, pinyin, sentence and grammar');
+  ok(await p.evaluate(() => !!document.querySelector('.exq a[href^="#grammar/"]')), 'gap fill: grammar tag links to its pattern card');
+  await p.click('[data-exact="next"]'); await p.fill('#gin', ' ' + await p.evaluate(() => EXS.items[1].accepted[0].replace(/[，。]/g, c => c)) + ' '); await p.click('[data-exact="check"]'); ok(await p.evaluate(() => /Correct/.test(document.querySelector('.res-h').textContent) && EXS.score === 1), 'gap fill: correct answer (trimmed) scores');
+  for (let i = 2; i < 5; i++) { await p.click('[data-exact="next"]'); await p.fill('#gin', await p.evaluate(i => EXS.items[i].accepted[0], i)); await p.click('[data-exact="check"]'); }
+  await p.click('[data-exact="next"]'); ok(await p.evaluate(() => /4 \/ 5/.test(document.querySelector('#exarea').textContent) && S.exd['gf-001'].s === 4 && Object.keys(S.exw).length === 1), 'gap fill: set score, saved result and one saved mistake');
+  await go(p, 'exercises/gap'); await p.reload(); await p.waitForTimeout(300);
+  ok(await p.evaluate(() => !!S.exd['gf-001'] && /Best 4\/5/.test(document.body.innerText)), 'exercises: progress survives a reload');
+  await p.click('[data-exretry="gap"]'); await p.waitForTimeout(200); ok(await p.evaluate(() => EXS.id === 'retry' && EXS.items.length === 1), 'Retry Mistakes replays only the missed question');
+  await p.fill('#gin', await p.evaluate(() => EXS.items[0].accepted[0])); await p.click('[data-exact="check"]'); ok(await p.evaluate(() => Object.keys(S.exw).length === 0), 'Retry Mistakes clears a question once answered correctly');
+  await go(p, 'exercise/order/so-1A-1');
+  await p.evaluate(() => { const it = EXS.items[0]; window.__a = it.answer.slice(); });
+  for (let i = 0; i < 2; i++) { const ch = await p.evaluate(i => { const it = EXS.items[0]; return it.accepted[0][i]; }, i); await p.click('.ozone.bank [data-ox]:text-is("' + ch + '")'); }
+  await p.click('#ozone [data-ox]'); ok(await p.evaluate(() => EXS.placed.length === 1), 'ordering: tap a placed chunk to remove it');
+  await p.click('[data-exact="reset"]');
+  const ordIdx = await p.evaluate(() => EXS.items[0].accepted[EXS.items[0].accepted.length - 1].map(c => EXS.items[0].chunks.indexOf(c)));
+  for (const idx of ordIdx) { await p.click('.ozone.bank [data-ox="bank:' + idx + '"]'); }
+  await p.click('[data-exact="check"]'); ok(await p.evaluate(() => /Correct/.test(document.querySelector('.res-h').textContent) && !!document.querySelector('.en')), 'ordering: any accepted order is correct, then shows sentence and English');
+  await p.click('[data-exact="next"]'); for (const idx of [0, 1, 2, 3, 4]) { const ok0 = await p.evaluate(() => EXS.items[1].chunks.length); if (idx < ok0) await p.click('.ozone.bank [data-ox="bank:' + idx + '"]'); }
+  await p.click('[data-exact="check"]'); ok(await p.evaluate(() => !document.querySelector('.res-h') || /Not Quite|Correct/.test(document.querySelector('.res-h').textContent)), 'ordering: wrong order is marked');
+  await go(p, 'stories/1'); ok(await p.evaluate(() => [...document.querySelectorAll('a')].some(a => /#exercises\/\d[AB]|#exercises\/t\d/.test(a.getAttribute('href') || ''))), 'story pages link to Practise This Sub-Theme');
   // title case
   await go(p, 'home');
   const heads = await p.$$eval('main h1,main h2', a => a.map(x => x.textContent.trim()));

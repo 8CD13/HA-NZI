@@ -1,0 +1,7900 @@
+{
+  "version": 1,
+  "created": "2026-12-17",
+  "notes": {
+    "blank": "__ marks the gap",
+    "gapFill": "Mark correct if the typed text is in accepted[]; answer is the one to display. Difficulty 1 (easier) to 3 (harder).",
+    "reorder": "Show chunks[] as given (already scrambled). Compare the joined text with each joined array in accepted[]; punctuation is part of the chunk.",
+    "subTheme": "Edexcel sub-theme code, or null for mixed grammar"
+  },
+  "counts": {
+    "gapFillSets": 60,
+    "gapFillItems": 300,
+    "reorderings": 100
+  },
+  "gapFillSets": [
+    {
+      "id": "gf-001",
+      "subTheme": "1A",
+      "topicZh": "家庭",
+      "topicEn": "Family",
+      "setNumber": 1,
+      "difficulty": 1,
+      "items": [
+        {
+          "id": "gf-001-1",
+          "prompt": "爷爷__奶奶大三岁。",
+          "answer": "比",
+          "accepted": [
+            "比"
+          ],
+          "answerPinyin": "bǐ",
+          "fullSentence": "爷爷比奶奶大三岁。",
+          "english": "Grandpa is three years older than Grandma.",
+          "grammar": "A 比 B + adj"
+        },
+        {
+          "id": "gf-001-2",
+          "prompt": "我__姐姐一起照顾爷爷。",
+          "answer": "跟",
+          "accepted": [
+            "跟",
+            "和",
+            "同",
+            "与"
+          ],
+          "answerPinyin": "gēn",
+          "fullSentence": "我跟姐姐一起照顾爷爷。",
+          "english": "My older sister and I look after Grandpa together.",
+          "grammar": "跟…一起"
+        },
+        {
+          "id": "gf-001-3",
+          "prompt": "他从小__跟爷爷奶奶一起生活。",
+          "answer": "就",
+          "accepted": [
+            "就"
+          ],
+          "answerPinyin": "jiù",
+          "fullSentence": "他从小就跟爷爷奶奶一起生活。",
+          "english": "He has lived with his grandparents since he was little.",
+          "grammar": "从…就"
+        },
+        {
+          "id": "gf-001-4",
+          "prompt": "我从来没见__我的曾祖父。",
+          "answer": "过",
+          "accepted": [
+            "过"
+          ],
+          "answerPinyin": "guo",
+          "fullSentence": "我从来没见过我的曾祖父。",
+          "english": "I have never met my great-grandfather.",
+          "grammar": "从来没…过"
+        },
+        {
+          "id": "gf-001-5",
+          "prompt": "爸爸每天晚上__陪我聊天。",
+          "answer": "都",
+          "accepted": [
+            "都"
+          ],
+          "answerPinyin": "dōu",
+          "fullSentence": "爸爸每天晚上都陪我聊天。",
+          "english": "Dad chats with me every evening.",
+          "grammar": "每…都"
+        }
+      ]
+    },
+    {
+      "id": "gf-002",
+      "subTheme": "1A",
+      "topicZh": "家庭",
+      "topicEn": "Family",
+      "setNumber": 2,
+      "difficulty": 1,
+      "items": [
+        {
+          "id": "gf-002-1",
+          "prompt": "请你__这张全家福挂在墙上。",
+          "answer": "把",
+          "accepted": [
+            "把"
+          ],
+          "answerPinyin": "bǎ",
+          "fullSentence": "请你把这张全家福挂在墙上。",
+          "english": "Please hang this family photo on the wall.",
+          "grammar": "把 + object + verb"
+        },
+        {
+          "id": "gf-002-2",
+          "prompt": "弟弟__爸爸批评了一顿。",
+          "answer": "被",
+          "accepted": [
+            "被",
+            "让",
+            "叫"
+          ],
+          "answerPinyin": "bèi",
+          "fullSentence": "弟弟被爸爸批评了一顿。",
+          "english": "My younger brother was told off by Dad.",
+          "grammar": "被 passive"
+        },
+        {
+          "id": "gf-002-3",
+          "prompt": "孩子们高兴__跑向奶奶。",
+          "answer": "地",
+          "accepted": [
+            "地"
+          ],
+          "answerPinyin": "de",
+          "fullSentence": "孩子们高兴地跑向奶奶。",
+          "english": "The children ran happily towards Grandma.",
+          "grammar": "adj + 地 + verb"
+        },
+        {
+          "id": "gf-002-4",
+          "prompt": "奶奶做的饺子好吃__很。",
+          "answer": "得",
+          "accepted": [
+            "得"
+          ],
+          "answerPinyin": "de",
+          "fullSentence": "奶奶做的饺子好吃得很。",
+          "english": "The dumplings Grandma makes are really delicious.",
+          "grammar": "adj + 得很"
+        },
+        {
+          "id": "gf-002-5",
+          "prompt": "这是我爸爸小时候住__房子。",
+          "answer": "的",
+          "accepted": [
+            "的"
+          ],
+          "answerPinyin": "de",
+          "fullSentence": "这是我爸爸小时候住的房子。",
+          "english": "This is the house my dad lived in as a child.",
+          "grammar": "relative clause + 的"
+        }
+      ]
+    },
+    {
+      "id": "gf-003",
+      "subTheme": "1A",
+      "topicZh": "家庭",
+      "topicEn": "Family",
+      "setNumber": 3,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-003-1",
+          "prompt": "__父母工作很忙，但是他们每天都陪孩子吃晚饭。",
+          "answer": "虽然",
+          "accepted": [
+            "虽然",
+            "尽管",
+            "虽说"
+          ],
+          "answerPinyin": "suīrán",
+          "fullSentence": "虽然父母工作很忙，但是他们每天都陪孩子吃晚饭。",
+          "english": "Although the parents are busy with work, they have dinner with their children every day.",
+          "grammar": "虽然…但是…"
+        },
+        {
+          "id": "gf-003-2",
+          "prompt": "__爷爷身体不好，所以爸爸常常回老家看他。",
+          "answer": "因为",
+          "accepted": [
+            "因为",
+            "由于"
+          ],
+          "answerPinyin": "yīnwèi",
+          "fullSentence": "因为爷爷身体不好，所以爸爸常常回老家看他。",
+          "english": "Because Grandpa is in poor health, Dad often goes back to their hometown to see him.",
+          "grammar": "因为…所以…"
+        },
+        {
+          "id": "gf-003-3",
+          "prompt": "__父母不理解孩子，孩子就不愿意说心里话。",
+          "answer": "如果",
+          "accepted": [
+            "如果",
+            "要是",
+            "假如",
+            "若"
+          ],
+          "answerPinyin": "rúguǒ",
+          "fullSentence": "如果父母不理解孩子，孩子就不愿意说心里话。",
+          "english": "If parents do not understand their children, the children will not want to say what is on their minds.",
+          "grammar": "如果…就…"
+        },
+        {
+          "id": "gf-003-4",
+          "prompt": "只有互相尊重，__能减少矛盾。",
+          "answer": "才",
+          "accepted": [
+            "才"
+          ],
+          "answerPinyin": "cái",
+          "fullSentence": "只有互相尊重，才能减少矛盾。",
+          "english": "Only through mutual respect can conflicts be reduced.",
+          "grammar": "只有…才…"
+        },
+        {
+          "id": "gf-003-5",
+          "prompt": "独生子女__要照顾父母，而且要照顾祖父母。",
+          "answer": "不但",
+          "accepted": [
+            "不但",
+            "不仅",
+            "不光",
+            "不只"
+          ],
+          "answerPinyin": "búdàn",
+          "fullSentence": "独生子女不但要照顾父母，而且要照顾祖父母。",
+          "english": "Only children have to look after not only their parents but also their grandparents.",
+          "grammar": "不但…而且…"
+        }
+      ]
+    },
+    {
+      "id": "gf-004",
+      "subTheme": "1A",
+      "topicZh": "家庭",
+      "topicEn": "Family",
+      "setNumber": 4,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-004-1",
+          "prompt": "随着社会的发展，家庭结构也发生__很大的变化。",
+          "answer": "了",
+          "accepted": [
+            "了"
+          ],
+          "answerPinyin": "le",
+          "fullSentence": "随着社会的发展，家庭结构也发生了很大的变化。",
+          "english": "As society has developed, family structure has also changed greatly.",
+          "grammar": "verb + 了"
+        },
+        {
+          "id": "gf-004-2",
+          "prompt": "父母应该多听听孩子__意见。",
+          "answer": "的",
+          "accepted": [
+            "的"
+          ],
+          "answerPinyin": "de",
+          "fullSentence": "父母应该多听听孩子的意见。",
+          "english": "Parents should listen more to their children's opinions.",
+          "grammar": "possessive 的"
+        },
+        {
+          "id": "gf-004-3",
+          "prompt": "老人觉得自己的生活__孤单。",
+          "answer": "越来越",
+          "accepted": [
+            "越来越"
+          ],
+          "answerPinyin": "yuèláiyuè",
+          "fullSentence": "老人觉得自己的生活越来越孤单。",
+          "english": "The elderly feel that their lives are getting lonelier and lonelier.",
+          "grammar": "越来越 + adj"
+        },
+        {
+          "id": "gf-004-4",
+          "prompt": "在中国，很多孩子是__祖父母带大的。",
+          "answer": "由",
+          "accepted": [
+            "由",
+            "被"
+          ],
+          "answerPinyin": "yóu",
+          "fullSentence": "在中国，很多孩子是由祖父母带大的。",
+          "english": "In China, many children are brought up by their grandparents.",
+          "grammar": "由 + agent"
+        },
+        {
+          "id": "gf-004-5",
+          "prompt": "父母__孩子的要求太高了。",
+          "answer": "对",
+          "accepted": [
+            "对"
+          ],
+          "answerPinyin": "duì",
+          "fullSentence": "父母对孩子的要求太高了。",
+          "english": "Parents' demands on their children are too high.",
+          "grammar": "对 + target"
+        }
+      ]
+    },
+    {
+      "id": "gf-005",
+      "subTheme": "1A",
+      "topicZh": "家庭",
+      "topicEn": "Family",
+      "setNumber": 5,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-005-1",
+          "prompt": "我跟父母之间有代沟，__我们很少聊天。",
+          "answer": "因此",
+          "accepted": [
+            "因此",
+            "所以",
+            "因而"
+          ],
+          "answerPinyin": "yīncǐ",
+          "fullSentence": "我跟父母之间有代沟，因此我们很少聊天。",
+          "english": "There is a generation gap between me and my parents, so we rarely chat.",
+          "grammar": "…，因此…"
+        },
+        {
+          "id": "gf-005-2",
+          "prompt": "__工作多忙，他周末都会回家看父母。",
+          "answer": "无论",
+          "accepted": [
+            "无论",
+            "不管",
+            "不论"
+          ],
+          "answerPinyin": "wúlùn",
+          "fullSentence": "无论工作多忙，他周末都会回家看父母。",
+          "english": "No matter how busy work is, he goes home to see his parents at weekends.",
+          "grammar": "无论…都…"
+        },
+        {
+          "id": "gf-005-3",
+          "prompt": "她__带孩子，一边上班，非常辛苦。",
+          "answer": "一边",
+          "accepted": [
+            "一边"
+          ],
+          "answerPinyin": "yìbiān",
+          "fullSentence": "她一边带孩子，一边上班，非常辛苦。",
+          "english": "She looks after her child while working, which is very tiring.",
+          "grammar": "一边…一边…"
+        },
+        {
+          "id": "gf-005-4",
+          "prompt": "除了经济压力__，年轻父母还要面对教育压力。",
+          "answer": "以外",
+          "accepted": [
+            "以外",
+            "之外",
+            "外"
+          ],
+          "answerPinyin": "yǐwài",
+          "fullSentence": "除了经济压力以外，年轻父母还要面对教育压力。",
+          "english": "Besides financial pressure, young parents also have to face pressure over education.",
+          "grammar": "除了…以外，还…"
+        },
+        {
+          "id": "gf-005-5",
+          "prompt": "你应该跟父母好好儿谈__谈。",
+          "answer": "一",
+          "accepted": [
+            "一"
+          ],
+          "answerPinyin": "yī",
+          "fullSentence": "你应该跟父母好好儿谈一谈。",
+          "english": "You should have a proper talk with your parents.",
+          "grammar": "V 一 V"
+        }
+      ]
+    },
+    {
+      "id": "gf-006",
+      "subTheme": "1A",
+      "topicZh": "家庭",
+      "topicEn": "Family",
+      "setNumber": 6,
+      "difficulty": 3,
+      "items": [
+        {
+          "id": "gf-006-1",
+          "prompt": "__你已经长大了，就应该自己做决定。",
+          "answer": "既然",
+          "accepted": [
+            "既然"
+          ],
+          "answerPinyin": "jìrán",
+          "fullSentence": "既然你已经长大了，就应该自己做决定。",
+          "english": "Since you have grown up, you should make your own decisions.",
+          "grammar": "既然…就…"
+        },
+        {
+          "id": "gf-006-2",
+          "prompt": "代沟不是年龄的问题，__沟通的问题。",
+          "answer": "而是",
+          "accepted": [
+            "而是"
+          ],
+          "answerPinyin": "érshì",
+          "fullSentence": "代沟不是年龄的问题，而是沟通的问题。",
+          "english": "The generation gap is not a matter of age but a matter of communication.",
+          "grammar": "不是…而是…"
+        },
+        {
+          "id": "gf-006-3",
+          "prompt": "__父母说错了，你也不应该大喊大叫。",
+          "answer": "即使",
+          "accepted": [
+            "即使",
+            "就算",
+            "哪怕",
+            "即便"
+          ],
+          "answerPinyin": "jíshǐ",
+          "fullSentence": "即使父母说错了，你也不应该大喊大叫。",
+          "english": "Even if your parents are wrong, you should not shout.",
+          "grammar": "即使…也…"
+        },
+        {
+          "id": "gf-006-4",
+          "prompt": "中国从2016年起__允许所有夫妻生两个孩子。",
+          "answer": "开始",
+          "accepted": [
+            "开始"
+          ],
+          "answerPinyin": "kāishǐ",
+          "fullSentence": "中国从2016年起开始允许所有夫妻生两个孩子。",
+          "english": "From 2016 China began to allow all couples to have two children.",
+          "grammar": "从…起开始"
+        },
+        {
+          "id": "gf-006-5",
+          "prompt": "人口老龄化给社会__了很大的压力。",
+          "answer": "带来",
+          "accepted": [
+            "带来",
+            "造成"
+          ],
+          "answerPinyin": "dàilái",
+          "fullSentence": "人口老龄化给社会带来了很大的压力。",
+          "english": "Population ageing has brought great pressure to society.",
+          "grammar": "给…带来"
+        }
+      ]
+    },
+    {
+      "id": "gf-007",
+      "subTheme": "1A",
+      "topicZh": "家庭",
+      "topicEn": "Family",
+      "setNumber": 7,
+      "difficulty": 3,
+      "items": [
+        {
+          "id": "gf-007-1",
+          "prompt": "很多年轻人__晚一点儿结婚，也不愿意放弃工作。",
+          "answer": "宁可",
+          "accepted": [
+            "宁可",
+            "宁愿",
+            "宁肯"
+          ],
+          "answerPinyin": "nìngkě",
+          "fullSentence": "很多年轻人宁可晚一点儿结婚，也不愿意放弃工作。",
+          "english": "Many young people would rather marry a little later than give up work.",
+          "grammar": "宁可…也不…"
+        },
+        {
+          "id": "gf-007-2",
+          "prompt": "他忙得__给妈妈打电话的时间都没有。",
+          "answer": "连",
+          "accepted": [
+            "连"
+          ],
+          "answerPinyin": "lián",
+          "fullSentence": "他忙得连给妈妈打电话的时间都没有。",
+          "english": "He is so busy that he does not even have time to phone his mum.",
+          "grammar": "连…都…"
+        },
+        {
+          "id": "gf-007-3",
+          "prompt": "__老人来说，家人的陪伴比钱更重要。",
+          "answer": "对于",
+          "accepted": [
+            "对于",
+            "对"
+          ],
+          "answerPinyin": "duìyú",
+          "fullSentence": "对于老人来说，家人的陪伴比钱更重要。",
+          "english": "For the elderly, the company of family matters more than money.",
+          "grammar": "对…来说"
+        },
+        {
+          "id": "gf-007-4",
+          "prompt": "他__回老家工作，是因为想照顾父母。",
+          "answer": "之所以",
+          "accepted": [
+            "之所以"
+          ],
+          "answerPinyin": "zhīsuǒyǐ",
+          "fullSentence": "他之所以回老家工作，是因为想照顾父母。",
+          "english": "The reason he went back to his hometown to work is that he wants to look after his parents.",
+          "grammar": "之所以…是因为…"
+        },
+        {
+          "id": "gf-007-5",
+          "prompt": "父母要多跟孩子沟通，__矛盾会越来越大。",
+          "answer": "否则",
+          "accepted": [
+            "否则",
+            "不然",
+            "要不然",
+            "要不"
+          ],
+          "answerPinyin": "fǒuzé",
+          "fullSentence": "父母要多跟孩子沟通，否则矛盾会越来越大。",
+          "english": "Parents need to communicate more with their children, otherwise the conflict will keep growing.",
+          "grammar": "…，否则…"
+        }
+      ]
+    },
+    {
+      "id": "gf-008",
+      "subTheme": "1B",
+      "topicZh": "教育与就业",
+      "topicEn": "Education and work",
+      "setNumber": 1,
+      "difficulty": 1,
+      "items": [
+        {
+          "id": "gf-008-1",
+          "prompt": "学校__我家很远。",
+          "answer": "离",
+          "accepted": [
+            "离"
+          ],
+          "answerPinyin": "lí",
+          "fullSentence": "学校离我家很远。",
+          "english": "The school is far from my home.",
+          "grammar": "A 离 B + 远/近"
+        },
+        {
+          "id": "gf-008-2",
+          "prompt": "我们学校早上七点半__开始上课了。",
+          "answer": "就",
+          "accepted": [
+            "就"
+          ],
+          "answerPinyin": "jiù",
+          "fullSentence": "我们学校早上七点半就开始上课了。",
+          "english": "Classes at our school start as early as half past seven in the morning.",
+          "grammar": "time + 就 (early)"
+        },
+        {
+          "id": "gf-008-3",
+          "prompt": "老师__我们写一篇作文。",
+          "answer": "让",
+          "accepted": [
+            "让",
+            "叫",
+            "要",
+            "请"
+          ],
+          "answerPinyin": "ràng",
+          "fullSentence": "老师让我们写一篇作文。",
+          "english": "The teacher asked us to write an essay.",
+          "grammar": "让 + person + verb"
+        },
+        {
+          "id": "gf-008-4",
+          "prompt": "这个词是什么意思，你__告诉我吗？",
+          "answer": "能",
+          "accepted": [
+            "能",
+            "可以"
+          ],
+          "answerPinyin": "néng",
+          "fullSentence": "这个词是什么意思，你能告诉我吗？",
+          "english": "Can you tell me what this word means?",
+          "grammar": "能…吗"
+        },
+        {
+          "id": "gf-008-5",
+          "prompt": "我今天的作业还没写__。",
+          "answer": "完",
+          "accepted": [
+            "完",
+            "好"
+          ],
+          "answerPinyin": "wán",
+          "fullSentence": "我今天的作业还没写完。",
+          "english": "I have not finished today's homework yet.",
+          "grammar": "verb + 完"
+        }
+      ]
+    },
+    {
+      "id": "gf-009",
+      "subTheme": "1B",
+      "topicZh": "教育与就业",
+      "topicEn": "Education and work",
+      "setNumber": 2,
+      "difficulty": 1,
+      "items": [
+        {
+          "id": "gf-009-1",
+          "prompt": "他考试考__非常好。",
+          "answer": "得",
+          "accepted": [
+            "得"
+          ],
+          "answerPinyin": "de",
+          "fullSentence": "他考试考得非常好。",
+          "english": "He did very well in the exam.",
+          "grammar": "verb + 得 + complement"
+        },
+        {
+          "id": "gf-009-2",
+          "prompt": "我打算大学毕业以后__找工作。",
+          "answer": "再",
+          "accepted": [
+            "再"
+          ],
+          "answerPinyin": "zài",
+          "fullSentence": "我打算大学毕业以后再找工作。",
+          "english": "I plan to look for a job after I graduate from university.",
+          "grammar": "…以后再…"
+        },
+        {
+          "id": "gf-009-3",
+          "prompt": "我__六岁开始学习英语。",
+          "answer": "从",
+          "accepted": [
+            "从"
+          ],
+          "answerPinyin": "cóng",
+          "fullSentence": "我从六岁开始学习英语。",
+          "english": "I started learning English at the age of six.",
+          "grammar": "从…开始"
+        },
+        {
+          "id": "gf-009-4",
+          "prompt": "这__课本太旧了。",
+          "answer": "本",
+          "accepted": [
+            "本"
+          ],
+          "answerPinyin": "běn",
+          "fullSentence": "这本课本太旧了。",
+          "english": "This textbook is too old.",
+          "grammar": "measure word 本"
+        },
+        {
+          "id": "gf-009-5",
+          "prompt": "老师说得太快，我听不__。",
+          "answer": "懂",
+          "accepted": [
+            "懂",
+            "清",
+            "清楚",
+            "明白"
+          ],
+          "answerPinyin": "dǒng",
+          "fullSentence": "老师说得太快，我听不懂。",
+          "english": "The teacher speaks too fast; I cannot understand.",
+          "grammar": "verb + 不 + result"
+        }
+      ]
+    },
+    {
+      "id": "gf-010",
+      "subTheme": "1B",
+      "topicZh": "教育与就业",
+      "topicEn": "Education and work",
+      "setNumber": 3,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-010-1",
+          "prompt": "__考上好大学，他每天学习到很晚。",
+          "answer": "为了",
+          "accepted": [
+            "为了",
+            "为"
+          ],
+          "answerPinyin": "wèile",
+          "fullSentence": "为了考上好大学，他每天学习到很晚。",
+          "english": "In order to get into a good university, he studies until late every day.",
+          "grammar": "为了…，…"
+        },
+        {
+          "id": "gf-010-2",
+          "prompt": "现在找工作__以前难多了。",
+          "answer": "比",
+          "accepted": [
+            "比"
+          ],
+          "answerPinyin": "bǐ",
+          "fullSentence": "现在找工作比以前难多了。",
+          "english": "Finding a job now is much harder than before.",
+          "grammar": "A 比 B + adj + 多了"
+        },
+        {
+          "id": "gf-010-3",
+          "prompt": "学生们的压力越来越大，睡觉的时间__越来越少。",
+          "answer": "却",
+          "accepted": [
+            "却",
+            "也",
+            "则"
+          ],
+          "answerPinyin": "què",
+          "fullSentence": "学生们的压力越来越大，睡觉的时间却越来越少。",
+          "english": "Students' pressure keeps growing, yet their sleeping time keeps shrinking.",
+          "grammar": "…，却…"
+        },
+        {
+          "id": "gf-010-4",
+          "prompt": "他不是在图书馆，__在教室学习。",
+          "answer": "就是",
+          "accepted": [
+            "就是"
+          ],
+          "answerPinyin": "jiùshì",
+          "fullSentence": "他不是在图书馆，就是在教室学习。",
+          "english": "If he is not studying in the library, he is studying in the classroom.",
+          "grammar": "不是…就是…"
+        },
+        {
+          "id": "gf-010-5",
+          "prompt": "__竞争激烈，很多毕业生找不到理想的工作。",
+          "answer": "由于",
+          "accepted": [
+            "由于",
+            "因为"
+          ],
+          "answerPinyin": "yóuyú",
+          "fullSentence": "由于竞争激烈，很多毕业生找不到理想的工作。",
+          "english": "Because competition is fierce, many graduates cannot find an ideal job.",
+          "grammar": "由于…"
+        }
+      ]
+    },
+    {
+      "id": "gf-011",
+      "subTheme": "1B",
+      "topicZh": "教育与就业",
+      "topicEn": "Education and work",
+      "setNumber": 4,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-011-1",
+          "prompt": "请大家__老师的要求完成作业。",
+          "answer": "按照",
+          "accepted": [
+            "按照",
+            "按",
+            "照"
+          ],
+          "answerPinyin": "ànzhào",
+          "fullSentence": "请大家按照老师的要求完成作业。",
+          "english": "Please complete the homework according to the teacher's requirements.",
+          "grammar": "按照…"
+        },
+        {
+          "id": "gf-011-2",
+          "prompt": "他__自己的工作非常满意。",
+          "answer": "对",
+          "accepted": [
+            "对"
+          ],
+          "answerPinyin": "duì",
+          "fullSentence": "他对自己的工作非常满意。",
+          "english": "He is very satisfied with his job.",
+          "grammar": "对…满意"
+        },
+        {
+          "id": "gf-011-3",
+          "prompt": "学习中文要坚持__。",
+          "answer": "下去",
+          "accepted": [
+            "下去"
+          ],
+          "answerPinyin": "xiàqù",
+          "fullSentence": "学习中文要坚持下去。",
+          "english": "You have to keep going when learning Chinese.",
+          "grammar": "verb + 下去"
+        },
+        {
+          "id": "gf-011-4",
+          "prompt": "这个工作机会__我朋友介绍给我的。",
+          "answer": "是",
+          "accepted": [
+            "是"
+          ],
+          "answerPinyin": "shì",
+          "fullSentence": "这个工作机会是我朋友介绍给我的。",
+          "english": "It was my friend who told me about this job opportunity.",
+          "grammar": "是…的 emphasis"
+        },
+        {
+          "id": "gf-011-5",
+          "prompt": "高考__认为是改变命运的机会。",
+          "answer": "被",
+          "accepted": [
+            "被"
+          ],
+          "answerPinyin": "bèi",
+          "fullSentence": "高考被认为是改变命运的机会。",
+          "english": "The gaokao is seen as an opportunity to change one's fate.",
+          "grammar": "被认为是"
+        }
+      ]
+    },
+    {
+      "id": "gf-012",
+      "subTheme": "1B",
+      "topicZh": "教育与就业",
+      "topicEn": "Education and work",
+      "setNumber": 5,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-012-1",
+          "prompt": "我很想参加课外活动，__作业太多了。",
+          "answer": "可是",
+          "accepted": [
+            "可是",
+            "但是",
+            "但",
+            "可",
+            "不过"
+          ],
+          "answerPinyin": "kěshì",
+          "fullSentence": "我很想参加课外活动，可是作业太多了。",
+          "english": "I would really like to do extracurricular activities, but there is too much homework.",
+          "grammar": "…，可是…"
+        },
+        {
+          "id": "gf-012-2",
+          "prompt": "__认真准备，谁都能通过这次面试。",
+          "answer": "只要",
+          "accepted": [
+            "只要",
+            "如果",
+            "要是"
+          ],
+          "answerPinyin": "zhǐyào",
+          "fullSentence": "只要认真准备，谁都能通过这次面试。",
+          "english": "As long as they prepare seriously, anyone can pass this interview.",
+          "grammar": "只要…都/就…"
+        },
+        {
+          "id": "gf-012-3",
+          "prompt": "她在工作__取得了很大的成功。",
+          "answer": "上",
+          "accepted": [
+            "上",
+            "方面"
+          ],
+          "answerPinyin": "shàng",
+          "fullSentence": "她在工作上取得了很大的成功。",
+          "english": "She has achieved great success at work.",
+          "grammar": "在…上"
+        },
+        {
+          "id": "gf-012-4",
+          "prompt": "老师__进教室，学生们就安静下来了。",
+          "answer": "一",
+          "accepted": [
+            "一"
+          ],
+          "answerPinyin": "yī",
+          "fullSentence": "老师一进教室，学生们就安静下来了。",
+          "english": "As soon as the teacher entered the classroom, the students quietened down.",
+          "grammar": "一…就…"
+        },
+        {
+          "id": "gf-012-5",
+          "prompt": "他__上课以外，还要打工赚钱。",
+          "answer": "除了",
+          "accepted": [
+            "除了"
+          ],
+          "answerPinyin": "chúle",
+          "fullSentence": "他除了上课以外，还要打工赚钱。",
+          "english": "Besides going to class, he also has to work part-time to earn money.",
+          "grammar": "除了…以外，还…"
+        }
+      ]
+    },
+    {
+      "id": "gf-013",
+      "subTheme": "1B",
+      "topicZh": "教育与就业",
+      "topicEn": "Education and work",
+      "setNumber": 6,
+      "difficulty": 3,
+      "items": [
+        {
+          "id": "gf-013-1",
+          "prompt": "__整天抱怨，不如努力改变现状。",
+          "answer": "与其",
+          "accepted": [
+            "与其"
+          ],
+          "answerPinyin": "yǔqí",
+          "fullSentence": "与其整天抱怨，不如努力改变现状。",
+          "english": "Rather than complain all day, it is better to work hard to change the situation.",
+          "grammar": "与其…不如…"
+        },
+        {
+          "id": "gf-013-2",
+          "prompt": "工作再忙，__要注意身体。",
+          "answer": "也",
+          "accepted": [
+            "也"
+          ],
+          "answerPinyin": "yě",
+          "fullSentence": "工作再忙，也要注意身体。",
+          "english": "However busy work is, you must look after your health.",
+          "grammar": "再…也…"
+        },
+        {
+          "id": "gf-013-3",
+          "prompt": "很多公司要求员工加班，__周末也不能休息。",
+          "answer": "甚至",
+          "accepted": [
+            "甚至"
+          ],
+          "answerPinyin": "shènzhì",
+          "fullSentence": "很多公司要求员工加班，甚至周末也不能休息。",
+          "english": "Many companies make employees work overtime; they cannot even rest at weekends.",
+          "grammar": "…，甚至…"
+        },
+        {
+          "id": "gf-013-4",
+          "prompt": "成绩__不是评价学生的唯一标准。",
+          "answer": "并",
+          "accepted": [
+            "并",
+            "可"
+          ],
+          "answerPinyin": "bìng",
+          "fullSentence": "成绩并不是评价学生的唯一标准。",
+          "english": "Grades are by no means the only standard for judging students.",
+          "grammar": "并 + negative"
+        },
+        {
+          "id": "gf-013-5",
+          "prompt": "这份工作工资很高，__工作环境，我还不太了解。",
+          "answer": "至于",
+          "accepted": [
+            "至于"
+          ],
+          "answerPinyin": "zhìyú",
+          "fullSentence": "这份工作工资很高，至于工作环境，我还不太了解。",
+          "english": "The salary for this job is high; as for the working environment, I do not know much yet.",
+          "grammar": "至于…"
+        }
+      ]
+    },
+    {
+      "id": "gf-014",
+      "subTheme": "1B",
+      "topicZh": "教育与就业",
+      "topicEn": "Education and work",
+      "setNumber": 7,
+      "difficulty": 3,
+      "items": [
+        {
+          "id": "gf-014-1",
+          "prompt": "在老师的帮助__，他的成绩提高了很多。",
+          "answer": "下",
+          "accepted": [
+            "下"
+          ],
+          "answerPinyin": "xià",
+          "fullSentence": "在老师的帮助下，他的成绩提高了很多。",
+          "english": "With his teacher's help, his grades improved a lot.",
+          "grammar": "在…下"
+        },
+        {
+          "id": "gf-014-2",
+          "prompt": "政府减少作业，__让学生有更多时间休息。",
+          "answer": "以便",
+          "accepted": [
+            "以便",
+            "以",
+            "好"
+          ],
+          "answerPinyin": "yǐbiàn",
+          "fullSentence": "政府减少作业，以便让学生有更多时间休息。",
+          "english": "The government reduced homework so that students have more time to rest.",
+          "grammar": "…，以便…"
+        },
+        {
+          "id": "gf-014-3",
+          "prompt": "他__要准备考试，又要参加比赛，忙极了。",
+          "answer": "既",
+          "accepted": [
+            "既"
+          ],
+          "answerPinyin": "jì",
+          "fullSentence": "他既要准备考试，又要参加比赛，忙极了。",
+          "english": "He has to both prepare for exams and take part in a competition; he is extremely busy.",
+          "grammar": "既…又…"
+        },
+        {
+          "id": "gf-014-4",
+          "prompt": "难道只有考上大学才算成功__？",
+          "answer": "吗",
+          "accepted": [
+            "吗"
+          ],
+          "answerPinyin": "ma",
+          "fullSentence": "难道只有考上大学才算成功吗？",
+          "english": "Surely getting into university is not the only thing that counts as success?",
+          "grammar": "难道…吗"
+        },
+        {
+          "id": "gf-014-5",
+          "prompt": "无论__什么工作，都要有责任心。",
+          "answer": "做",
+          "accepted": [
+            "做",
+            "干",
+            "从事"
+          ],
+          "answerPinyin": "zuò",
+          "fullSentence": "无论做什么工作，都要有责任心。",
+          "english": "Whatever job you do, you must have a sense of responsibility.",
+          "grammar": "无论…都…"
+        }
+      ]
+    },
+    {
+      "id": "gf-015",
+      "subTheme": "2A",
+      "topicZh": "传统",
+      "topicEn": "Traditions",
+      "setNumber": 1,
+      "difficulty": 1,
+      "items": [
+        {
+          "id": "gf-015-1",
+          "prompt": "春节__中国最重要的传统节日。",
+          "answer": "是",
+          "accepted": [
+            "是"
+          ],
+          "answerPinyin": "shì",
+          "fullSentence": "春节是中国最重要的传统节日。",
+          "english": "Spring Festival is China's most important traditional festival.",
+          "grammar": "A 是 B"
+        },
+        {
+          "id": "gf-015-2",
+          "prompt": "春节的时候，孩子们会收__红包。",
+          "answer": "到",
+          "accepted": [
+            "到"
+          ],
+          "answerPinyin": "dào",
+          "fullSentence": "春节的时候，孩子们会收到红包。",
+          "english": "At Spring Festival, children receive red envelopes.",
+          "grammar": "verb + 到"
+        },
+        {
+          "id": "gf-015-3",
+          "prompt": "中秋节的晚上，一家人坐__一起吃月饼。",
+          "answer": "在",
+          "accepted": [
+            "在"
+          ],
+          "answerPinyin": "zài",
+          "fullSentence": "中秋节的晚上，一家人坐在一起吃月饼。",
+          "english": "On the evening of Mid-Autumn Festival, the whole family sits together eating mooncakes.",
+          "grammar": "verb + 在"
+        },
+        {
+          "id": "gf-015-4",
+          "prompt": "你吃__粽子吗？",
+          "answer": "过",
+          "accepted": [
+            "过"
+          ],
+          "answerPinyin": "guo",
+          "fullSentence": "你吃过粽子吗？",
+          "english": "Have you ever eaten zongzi?",
+          "grammar": "verb + 过"
+        },
+        {
+          "id": "gf-015-5",
+          "prompt": "爷爷__我们讲了一个关于月亮的故事。",
+          "answer": "给",
+          "accepted": [
+            "给",
+            "为",
+            "替"
+          ],
+          "answerPinyin": "gěi",
+          "fullSentence": "爷爷给我们讲了一个关于月亮的故事。",
+          "english": "Grandpa told us a story about the moon.",
+          "grammar": "给 + person + verb"
+        }
+      ]
+    },
+    {
+      "id": "gf-016",
+      "subTheme": "2A",
+      "topicZh": "传统",
+      "topicEn": "Traditions",
+      "setNumber": 2,
+      "difficulty": 1,
+      "items": [
+        {
+          "id": "gf-016-1",
+          "prompt": "春节以前，大家都要__家里打扫干净。",
+          "answer": "把",
+          "accepted": [
+            "把"
+          ],
+          "answerPinyin": "bǎ",
+          "fullSentence": "春节以前，大家都要把家里打扫干净。",
+          "english": "Before Spring Festival, everyone has to clean the house thoroughly.",
+          "grammar": "把 + object + verb + result"
+        },
+        {
+          "id": "gf-016-2",
+          "prompt": "门上贴__红色的春联。",
+          "answer": "着",
+          "accepted": [
+            "着",
+            "了",
+            "有"
+          ],
+          "answerPinyin": "zhe",
+          "fullSentence": "门上贴着红色的春联。",
+          "english": "Red Spring Festival couplets are pasted on the door.",
+          "grammar": "verb + 着 (state)"
+        },
+        {
+          "id": "gf-016-3",
+          "prompt": "妈妈穿了一__红裙子。",
+          "answer": "条",
+          "accepted": [
+            "条"
+          ],
+          "answerPinyin": "tiáo",
+          "fullSentence": "妈妈穿了一条红裙子。",
+          "english": "Mum wore a red skirt.",
+          "grammar": "measure word 条"
+        },
+        {
+          "id": "gf-016-4",
+          "prompt": "春节快__了，大家都在准备年货。",
+          "answer": "到",
+          "accepted": [
+            "到",
+            "来"
+          ],
+          "answerPinyin": "dào",
+          "fullSentence": "春节快到了，大家都在准备年货。",
+          "english": "Spring Festival is nearly here and everyone is getting ready for it.",
+          "grammar": "快…了"
+        },
+        {
+          "id": "gf-016-5",
+          "prompt": "红色在中国文化__代表好运。",
+          "answer": "中",
+          "accepted": [
+            "中",
+            "里",
+            "里面"
+          ],
+          "answerPinyin": "zhōng",
+          "fullSentence": "红色在中国文化中代表好运。",
+          "english": "In Chinese culture red represents good luck.",
+          "grammar": "在…中"
+        }
+      ]
+    },
+    {
+      "id": "gf-017",
+      "subTheme": "2A",
+      "topicZh": "传统",
+      "topicEn": "Traditions",
+      "setNumber": 3,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-017-1",
+          "prompt": "中国人吃年夜饭时，__吃，一边看春晚。",
+          "answer": "一边",
+          "accepted": [
+            "一边"
+          ],
+          "answerPinyin": "yìbiān",
+          "fullSentence": "中国人吃年夜饭时，一边吃，一边看春晚。",
+          "english": "When Chinese people have New Year's Eve dinner, they eat while watching the Spring Festival Gala.",
+          "grammar": "一边…一边…"
+        },
+        {
+          "id": "gf-017-2",
+          "prompt": "人们吃月饼，__月饼代表团圆。",
+          "answer": "是因为",
+          "accepted": [
+            "是因为",
+            "因为"
+          ],
+          "answerPinyin": "shì yīnwèi",
+          "fullSentence": "人们吃月饼，是因为月饼代表团圆。",
+          "english": "People eat mooncakes because mooncakes represent reunion.",
+          "grammar": "…，是因为…"
+        },
+        {
+          "id": "gf-017-3",
+          "prompt": "北方人过年吃饺子，__南方人常常吃年糕。",
+          "answer": "而",
+          "accepted": [
+            "而"
+          ],
+          "answerPinyin": "ér",
+          "fullSentence": "北方人过年吃饺子，而南方人常常吃年糕。",
+          "english": "Northerners eat dumplings at New Year, whereas southerners often eat rice cakes.",
+          "grammar": "…，而… (contrast)"
+        },
+        {
+          "id": "gf-017-4",
+          "prompt": "__买不到火车票，他就不能回家过年了。",
+          "answer": "如果",
+          "accepted": [
+            "如果",
+            "要是",
+            "假如",
+            "若"
+          ],
+          "answerPinyin": "rúguǒ",
+          "fullSentence": "如果买不到火车票，他就不能回家过年了。",
+          "english": "If he cannot get a train ticket, he will not be able to go home for New Year.",
+          "grammar": "如果…就…"
+        },
+        {
+          "id": "gf-017-5",
+          "prompt": "端午节__诗人屈原有关。",
+          "answer": "跟",
+          "accepted": [
+            "跟",
+            "和",
+            "与",
+            "同"
+          ],
+          "answerPinyin": "gēn",
+          "fullSentence": "端午节跟诗人屈原有关。",
+          "english": "The Dragon Boat Festival is connected with the poet Qu Yuan.",
+          "grammar": "跟…有关"
+        }
+      ]
+    },
+    {
+      "id": "gf-018",
+      "subTheme": "2A",
+      "topicZh": "传统",
+      "topicEn": "Traditions",
+      "setNumber": 4,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-018-1",
+          "prompt": "__端午节，有很多有意思的传说。",
+          "answer": "关于",
+          "accepted": [
+            "关于"
+          ],
+          "answerPinyin": "guānyú",
+          "fullSentence": "关于端午节，有很多有意思的传说。",
+          "english": "There are many interesting legends about the Dragon Boat Festival.",
+          "grammar": "关于…"
+        },
+        {
+          "id": "gf-018-2",
+          "prompt": "清明节的时候，人们去墓地扫墓，__祖先表示尊敬。",
+          "answer": "向",
+          "accepted": [
+            "向",
+            "对"
+          ],
+          "answerPinyin": "xiàng",
+          "fullSentence": "清明节的时候，人们去墓地扫墓，向祖先表示尊敬。",
+          "english": "At Qingming Festival people go to sweep graves, showing respect to their ancestors.",
+          "grammar": "向…表示"
+        },
+        {
+          "id": "gf-018-3",
+          "prompt": "这个传统是__古代传下来的。",
+          "answer": "从",
+          "accepted": [
+            "从"
+          ],
+          "answerPinyin": "cóng",
+          "fullSentence": "这个传统是从古代传下来的。",
+          "english": "This tradition has been passed down from ancient times.",
+          "grammar": "从…传下来"
+        },
+        {
+          "id": "gf-018-4",
+          "prompt": "很多年轻人认为传统节日没__意思。",
+          "answer": "有",
+          "accepted": [
+            "有"
+          ],
+          "answerPinyin": "yǒu",
+          "fullSentence": "很多年轻人认为传统节日没有意思。",
+          "english": "Many young people think traditional festivals are boring.",
+          "grammar": "没有意思"
+        },
+        {
+          "id": "gf-018-5",
+          "prompt": "传统文化应该__重视。",
+          "answer": "受到",
+          "accepted": [
+            "受到",
+            "得到",
+            "被"
+          ],
+          "answerPinyin": "shòudào",
+          "fullSentence": "传统文化应该受到重视。",
+          "english": "Traditional culture should be valued.",
+          "grammar": "受到 + noun"
+        }
+      ]
+    },
+    {
+      "id": "gf-019",
+      "subTheme": "2A",
+      "topicZh": "传统",
+      "topicEn": "Traditions",
+      "setNumber": 5,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-019-1",
+          "prompt": "__离家多远，人们都想回家过年。",
+          "answer": "不管",
+          "accepted": [
+            "不管",
+            "无论",
+            "不论"
+          ],
+          "answerPinyin": "bùguǎn",
+          "fullSentence": "不管离家多远，人们都想回家过年。",
+          "english": "However far they are from home, people want to go home for New Year.",
+          "grammar": "不管…都…"
+        },
+        {
+          "id": "gf-019-2",
+          "prompt": "__时代变了，但是春节的意义没有变。",
+          "answer": "虽然",
+          "accepted": [
+            "虽然",
+            "尽管",
+            "虽说"
+          ],
+          "answerPinyin": "suīrán",
+          "fullSentence": "虽然时代变了，但是春节的意义没有变。",
+          "english": "Although times have changed, the meaning of Spring Festival has not.",
+          "grammar": "虽然…但是…"
+        },
+        {
+          "id": "gf-019-3",
+          "prompt": "放鞭炮__污染空气，而且很危险。",
+          "answer": "不仅",
+          "accepted": [
+            "不仅",
+            "不但",
+            "不光",
+            "不只"
+          ],
+          "answerPinyin": "bùjǐn",
+          "fullSentence": "放鞭炮不仅污染空气，而且很危险。",
+          "english": "Setting off firecrackers not only pollutes the air but is also dangerous.",
+          "grammar": "不仅…而且…"
+        },
+        {
+          "id": "gf-019-4",
+          "prompt": "过年时不能说不吉利的话，__老人会不高兴。",
+          "answer": "否则",
+          "accepted": [
+            "否则",
+            "不然",
+            "要不然",
+            "要不"
+          ],
+          "answerPinyin": "fǒuzé",
+          "fullSentence": "过年时不能说不吉利的话，否则老人会不高兴。",
+          "english": "You must not say unlucky things at New Year, otherwise older people will be upset.",
+          "grammar": "…，否则…"
+        },
+        {
+          "id": "gf-019-5",
+          "prompt": "人们通过送礼物__表达感情。",
+          "answer": "来",
+          "accepted": [
+            "来"
+          ],
+          "answerPinyin": "lái",
+          "fullSentence": "人们通过送礼物来表达感情。",
+          "english": "People express their feelings by giving gifts.",
+          "grammar": "通过…来…"
+        }
+      ]
+    },
+    {
+      "id": "gf-020",
+      "subTheme": "2A",
+      "topicZh": "传统",
+      "topicEn": "Traditions",
+      "setNumber": 6,
+      "difficulty": 3,
+      "items": [
+        {
+          "id": "gf-020-1",
+          "prompt": "现在__外国人也开始庆祝春节了。",
+          "answer": "连",
+          "accepted": [
+            "连"
+          ],
+          "answerPinyin": "lián",
+          "fullSentence": "现在连外国人也开始庆祝春节了。",
+          "english": "Now even foreigners have started to celebrate Spring Festival.",
+          "grammar": "连…也…"
+        },
+        {
+          "id": "gf-020-2",
+          "prompt": "春节之所以重要，__它是家人团圆的日子。",
+          "answer": "是因为",
+          "accepted": [
+            "是因为",
+            "因为"
+          ],
+          "answerPinyin": "shì yīnwèi",
+          "fullSentence": "春节之所以重要，是因为它是家人团圆的日子。",
+          "english": "The reason Spring Festival matters is that it is the day when families reunite.",
+          "grammar": "之所以…是因为…"
+        },
+        {
+          "id": "gf-020-3",
+          "prompt": "保护传统__不等于拒绝变化。",
+          "answer": "并",
+          "accepted": [
+            "并",
+            "可"
+          ],
+          "answerPinyin": "bìng",
+          "fullSentence": "保护传统并不等于拒绝变化。",
+          "english": "Protecting tradition does not mean refusing change.",
+          "grammar": "并 + negative"
+        },
+        {
+          "id": "gf-020-4",
+          "prompt": "城市__的年味儿似乎越来越淡了。",
+          "answer": "里",
+          "accepted": [
+            "里",
+            "中"
+          ],
+          "answerPinyin": "lǐ",
+          "fullSentence": "城市里的年味儿似乎越来越淡了。",
+          "english": "The New Year atmosphere in cities seems to be getting weaker and weaker.",
+          "grammar": "noun + 里"
+        },
+        {
+          "id": "gf-020-5",
+          "prompt": "__让年轻人了解传统，传统才能保留下去。",
+          "answer": "只有",
+          "accepted": [
+            "只有"
+          ],
+          "answerPinyin": "zhǐyǒu",
+          "fullSentence": "只有让年轻人了解传统，传统才能保留下去。",
+          "english": "Only by letting young people understand traditions can traditions be preserved.",
+          "grammar": "只有…才…"
+        }
+      ]
+    },
+    {
+      "id": "gf-021",
+      "subTheme": "2A",
+      "topicZh": "传统",
+      "topicEn": "Traditions",
+      "setNumber": 7,
+      "difficulty": 3,
+      "items": [
+        {
+          "id": "gf-021-1",
+          "prompt": "对很多人__，回家过年是一年中最重要的事。",
+          "answer": "来说",
+          "accepted": [
+            "来说",
+            "而言"
+          ],
+          "answerPinyin": "láishuō",
+          "fullSentence": "对很多人来说，回家过年是一年中最重要的事。",
+          "english": "For many people, going home for New Year is the most important thing of the year.",
+          "grammar": "对…来说"
+        },
+        {
+          "id": "gf-021-2",
+          "prompt": "__生活水平的提高，过年的方式也发生了变化。",
+          "answer": "随着",
+          "accepted": [
+            "随着"
+          ],
+          "answerPinyin": "suízhe",
+          "fullSentence": "随着生活水平的提高，过年的方式也发生了变化。",
+          "english": "As living standards have risen, ways of celebrating New Year have changed too.",
+          "grammar": "随着…"
+        },
+        {
+          "id": "gf-021-3",
+          "prompt": "有些习俗已经消失了，__手写春联。",
+          "answer": "例如",
+          "accepted": [
+            "例如",
+            "比如",
+            "譬如",
+            "像"
+          ],
+          "answerPinyin": "lìrú",
+          "fullSentence": "有些习俗已经消失了，例如手写春联。",
+          "english": "Some customs have already disappeared, for example handwriting Spring Festival couplets.",
+          "grammar": "…，例如…"
+        },
+        {
+          "id": "gf-021-4",
+          "prompt": "年轻人宁可出去旅游，也__想参加家庭聚会。",
+          "answer": "不",
+          "accepted": [
+            "不"
+          ],
+          "answerPinyin": "bù",
+          "fullSentence": "年轻人宁可出去旅游，也不想参加家庭聚会。",
+          "english": "Young people would rather go travelling than attend family gatherings.",
+          "grammar": "宁可…也不…"
+        },
+        {
+          "id": "gf-021-5",
+          "prompt": "过节的重点不在于花多少钱，而__跟谁在一起。",
+          "answer": "在于",
+          "accepted": [
+            "在于"
+          ],
+          "answerPinyin": "zàiyú",
+          "fullSentence": "过节的重点不在于花多少钱，而在于跟谁在一起。",
+          "english": "What matters at festivals is not how much money you spend but whom you are with.",
+          "grammar": "不在于…而在于…"
+        }
+      ]
+    },
+    {
+      "id": "gf-022",
+      "subTheme": "2B",
+      "topicZh": "文化活动",
+      "topicEn": "Cultural activities",
+      "setNumber": 1,
+      "difficulty": 1,
+      "items": [
+        {
+          "id": "gf-022-1",
+          "prompt": "我最喜欢的爱好是看电影__听音乐。",
+          "answer": "和",
+          "accepted": [
+            "和",
+            "跟",
+            "与"
+          ],
+          "answerPinyin": "hé",
+          "fullSentence": "我最喜欢的爱好是看电影和听音乐。",
+          "english": "My favourite hobbies are watching films and listening to music.",
+          "grammar": "A 和 B"
+        },
+        {
+          "id": "gf-022-2",
+          "prompt": "昨天我看了一__很有意思的电影。",
+          "answer": "部",
+          "accepted": [
+            "部",
+            "个",
+            "场"
+          ],
+          "answerPinyin": "bù",
+          "fullSentence": "昨天我看了一部很有意思的电影。",
+          "english": "Yesterday I watched a very interesting film.",
+          "grammar": "measure word 部"
+        },
+        {
+          "id": "gf-022-3",
+          "prompt": "他__弹钢琴，也会唱歌。",
+          "answer": "会",
+          "accepted": [
+            "会",
+            "能"
+          ],
+          "answerPinyin": "huì",
+          "fullSentence": "他会弹钢琴，也会唱歌。",
+          "english": "He can play the piano and can also sing.",
+          "grammar": "会 + skill"
+        },
+        {
+          "id": "gf-022-4",
+          "prompt": "这首歌我听__很多次了。",
+          "answer": "过",
+          "accepted": [
+            "过",
+            "了"
+          ],
+          "answerPinyin": "guo",
+          "fullSentence": "这首歌我听过很多次了。",
+          "english": "I have listened to this song many times.",
+          "grammar": "verb + 过"
+        },
+        {
+          "id": "gf-022-5",
+          "prompt": "我对中国电影很感__。",
+          "answer": "兴趣",
+          "accepted": [
+            "兴趣"
+          ],
+          "answerPinyin": "xìngqù",
+          "fullSentence": "我对中国电影很感兴趣。",
+          "english": "I am very interested in Chinese films.",
+          "grammar": "对…感兴趣"
+        }
+      ]
+    },
+    {
+      "id": "gf-023",
+      "subTheme": "2B",
+      "topicZh": "文化活动",
+      "topicEn": "Cultural activities",
+      "setNumber": 2,
+      "difficulty": 1,
+      "items": [
+        {
+          "id": "gf-023-1",
+          "prompt": "这个演员演__真好。",
+          "answer": "得",
+          "accepted": [
+            "得"
+          ],
+          "answerPinyin": "de",
+          "fullSentence": "这个演员演得真好。",
+          "english": "This actor performs really well.",
+          "grammar": "verb + 得 + complement"
+        },
+        {
+          "id": "gf-023-2",
+          "prompt": "我正在看一__中文小说。",
+          "answer": "本",
+          "accepted": [
+            "本",
+            "部"
+          ],
+          "answerPinyin": "běn",
+          "fullSentence": "我正在看一本中文小说。",
+          "english": "I am reading a Chinese novel.",
+          "grammar": "measure word 本"
+        },
+        {
+          "id": "gf-023-3",
+          "prompt": "电影已经开始__，快进去吧！",
+          "answer": "了",
+          "accepted": [
+            "了"
+          ],
+          "answerPinyin": "le",
+          "fullSentence": "电影已经开始了，快进去吧！",
+          "english": "The film has already started; hurry in!",
+          "grammar": "已经…了"
+        },
+        {
+          "id": "gf-023-4",
+          "prompt": "她喜欢躺__听音乐。",
+          "answer": "着",
+          "accepted": [
+            "着",
+            "在床上"
+          ],
+          "answerPinyin": "zhe",
+          "fullSentence": "她喜欢躺着听音乐。",
+          "english": "She likes listening to music lying down.",
+          "grammar": "verb + 着 + verb"
+        },
+        {
+          "id": "gf-023-5",
+          "prompt": "我觉得看书比看电视__有意思。",
+          "answer": "更",
+          "accepted": [
+            "更",
+            "还",
+            "还要"
+          ],
+          "answerPinyin": "gèng",
+          "fullSentence": "我觉得看书比看电视更有意思。",
+          "english": "I think reading is more interesting than watching television.",
+          "grammar": "A 比 B 更 + adj"
+        }
+      ]
+    },
+    {
+      "id": "gf-024",
+      "subTheme": "2B",
+      "topicZh": "文化活动",
+      "topicEn": "Cultural activities",
+      "setNumber": 3,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-024-1",
+          "prompt": "这部电影是__一本小说改编的。",
+          "answer": "根据",
+          "accepted": [
+            "根据"
+          ],
+          "answerPinyin": "gēnjù",
+          "fullSentence": "这部电影是根据一本小说改编的。",
+          "english": "This film is adapted from a novel.",
+          "grammar": "根据…改编"
+        },
+        {
+          "id": "gf-024-2",
+          "prompt": "这部电视剧__很长，但是一点儿也不无聊。",
+          "answer": "虽然",
+          "accepted": [
+            "虽然",
+            "尽管",
+            "虽说"
+          ],
+          "answerPinyin": "suīrán",
+          "fullSentence": "这部电视剧虽然很长，但是一点儿也不无聊。",
+          "english": "Although this TV series is long, it is not boring at all.",
+          "grammar": "虽然…但是…"
+        },
+        {
+          "id": "gf-024-3",
+          "prompt": "这首歌很受年轻人__欢迎。",
+          "answer": "的",
+          "accepted": [
+            "的"
+          ],
+          "answerPinyin": "de",
+          "fullSentence": "这首歌很受年轻人的欢迎。",
+          "english": "This song is very popular with young people.",
+          "grammar": "受…的欢迎"
+        },
+        {
+          "id": "gf-024-4",
+          "prompt": "他越听__喜欢中国的传统音乐。",
+          "answer": "越",
+          "accepted": [
+            "越"
+          ],
+          "answerPinyin": "yuè",
+          "fullSentence": "他越听越喜欢中国的传统音乐。",
+          "english": "The more he listens, the more he likes traditional Chinese music.",
+          "grammar": "越…越…"
+        },
+        {
+          "id": "gf-024-5",
+          "prompt": "我__听到这首歌，就想起了小时候。",
+          "answer": "一",
+          "accepted": [
+            "一"
+          ],
+          "answerPinyin": "yī",
+          "fullSentence": "我一听到这首歌，就想起了小时候。",
+          "english": "As soon as I hear this song, I think of my childhood.",
+          "grammar": "一…就…"
+        }
+      ]
+    },
+    {
+      "id": "gf-025",
+      "subTheme": "2B",
+      "topicZh": "文化活动",
+      "topicEn": "Cultural activities",
+      "setNumber": 4,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-025-1",
+          "prompt": "这部电影让我哭__。",
+          "answer": "了",
+          "accepted": [
+            "了"
+          ],
+          "answerPinyin": "le",
+          "fullSentence": "这部电影让我哭了。",
+          "english": "This film made me cry.",
+          "grammar": "让 + person + verb"
+        },
+        {
+          "id": "gf-025-2",
+          "prompt": "导演想__这部电影反映社会问题。",
+          "answer": "通过",
+          "accepted": [
+            "通过",
+            "用",
+            "借"
+          ],
+          "answerPinyin": "tōngguò",
+          "fullSentence": "导演想通过这部电影反映社会问题。",
+          "english": "The director wants to reflect social problems through this film.",
+          "grammar": "通过…"
+        },
+        {
+          "id": "gf-025-3",
+          "prompt": "电影里的主角__找回自行车，受了很多苦。",
+          "answer": "为了",
+          "accepted": [
+            "为了",
+            "为"
+          ],
+          "answerPinyin": "wèile",
+          "fullSentence": "电影里的主角为了找回自行车，受了很多苦。",
+          "english": "The main character in the film suffered a lot in order to get his bicycle back.",
+          "grammar": "为了…"
+        },
+        {
+          "id": "gf-025-4",
+          "prompt": "看中文电影可以__我们的听力水平。",
+          "answer": "提高",
+          "accepted": [
+            "提高"
+          ],
+          "answerPinyin": "tígāo",
+          "fullSentence": "看中文电影可以提高我们的听力水平。",
+          "english": "Watching Chinese films can improve our listening level.",
+          "grammar": "提高…水平"
+        },
+        {
+          "id": "gf-025-5",
+          "prompt": "这个故事发生__八十年代的北京。",
+          "answer": "在",
+          "accepted": [
+            "在"
+          ],
+          "answerPinyin": "zài",
+          "fullSentence": "这个故事发生在八十年代的北京。",
+          "english": "This story takes place in Beijing in the 1980s.",
+          "grammar": "发生在…"
+        }
+      ]
+    },
+    {
+      "id": "gf-026",
+      "subTheme": "2B",
+      "topicZh": "文化活动",
+      "topicEn": "Cultural activities",
+      "setNumber": 5,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-026-1",
+          "prompt": "现在的年轻人__看短视频，就是玩儿游戏。",
+          "answer": "不是",
+          "accepted": [
+            "不是"
+          ],
+          "answerPinyin": "bú shì",
+          "fullSentence": "现在的年轻人不是看短视频，就是玩儿游戏。",
+          "english": "Young people today are either watching short videos or playing games.",
+          "grammar": "不是…就是…"
+        },
+        {
+          "id": "gf-026-2",
+          "prompt": "看电影既能放松，__能学习语言。",
+          "answer": "又",
+          "accepted": [
+            "又",
+            "也",
+            "还"
+          ],
+          "answerPinyin": "yòu",
+          "fullSentence": "看电影既能放松，又能学习语言。",
+          "english": "Watching films can both relax you and help you learn a language.",
+          "grammar": "既…又…"
+        },
+        {
+          "id": "gf-026-3",
+          "prompt": "除了流行音乐，他__喜欢古典音乐。",
+          "answer": "还",
+          "accepted": [
+            "还",
+            "也"
+          ],
+          "answerPinyin": "hái",
+          "fullSentence": "除了流行音乐，他还喜欢古典音乐。",
+          "english": "Besides pop music, he also likes classical music.",
+          "grammar": "除了…还…"
+        },
+        {
+          "id": "gf-026-4",
+          "prompt": "这部电影虽然没有名演员，__非常感人。",
+          "answer": "却",
+          "accepted": [
+            "却",
+            "但",
+            "但是",
+            "可是",
+            "可",
+            "不过",
+            "然而"
+          ],
+          "answerPinyin": "què",
+          "fullSentence": "这部电影虽然没有名演员，却非常感人。",
+          "english": "Although this film has no famous actors, it is very moving.",
+          "grammar": "虽然…却…"
+        },
+        {
+          "id": "gf-026-5",
+          "prompt": "听了这首歌__，我的心情好多了。",
+          "answer": "以后",
+          "accepted": [
+            "以后",
+            "之后",
+            "后"
+          ],
+          "answerPinyin": "yǐhòu",
+          "fullSentence": "听了这首歌以后，我的心情好多了。",
+          "english": "After listening to this song, I felt much better.",
+          "grammar": "…以后"
+        }
+      ]
+    },
+    {
+      "id": "gf-027",
+      "subTheme": "2B",
+      "topicZh": "文化活动",
+      "topicEn": "Cultural activities",
+      "setNumber": 6,
+      "difficulty": 3,
+      "items": [
+        {
+          "id": "gf-027-1",
+          "prompt": "与其在家看电视，__去电影院看一场电影。",
+          "answer": "不如",
+          "accepted": [
+            "不如"
+          ],
+          "answerPinyin": "bùrú",
+          "fullSentence": "与其在家看电视，不如去电影院看一场电影。",
+          "english": "Rather than watching television at home, it would be better to go and see a film at the cinema.",
+          "grammar": "与其…不如…"
+        },
+        {
+          "id": "gf-027-2",
+          "prompt": "__票价很贵，他也要去看这场音乐会。",
+          "answer": "哪怕",
+          "accepted": [
+            "哪怕",
+            "即使",
+            "就算",
+            "即便"
+          ],
+          "answerPinyin": "nǎpà",
+          "fullSentence": "哪怕票价很贵，他也要去看这场音乐会。",
+          "english": "Even if the tickets are expensive, he still wants to go to this concert.",
+          "grammar": "哪怕…也…"
+        },
+        {
+          "id": "gf-027-3",
+          "prompt": "京剧__称为中国的国粹。",
+          "answer": "被",
+          "accepted": [
+            "被"
+          ],
+          "answerPinyin": "bèi",
+          "fullSentence": "京剧被称为中国的国粹。",
+          "english": "Peking opera is known as a national treasure of China.",
+          "grammar": "被称为"
+        },
+        {
+          "id": "gf-027-4",
+          "prompt": "__是老人还是孩子，都喜欢这个节目。",
+          "answer": "不管",
+          "accepted": [
+            "不管",
+            "无论",
+            "不论"
+          ],
+          "answerPinyin": "bùguǎn",
+          "fullSentence": "不管是老人还是孩子，都喜欢这个节目。",
+          "english": "Whether old or young, everyone likes this programme.",
+          "grammar": "不管是…还是…都…"
+        },
+        {
+          "id": "gf-027-5",
+          "prompt": "阅读可以丰富我们的知识，__改变我们看世界的方式。",
+          "answer": "从而",
+          "accepted": [
+            "从而",
+            "进而"
+          ],
+          "answerPinyin": "cóng'ér",
+          "fullSentence": "阅读可以丰富我们的知识，从而改变我们看世界的方式。",
+          "english": "Reading can enrich our knowledge and so change the way we see the world.",
+          "grammar": "…，从而…"
+        }
+      ]
+    },
+    {
+      "id": "gf-028",
+      "subTheme": "2B",
+      "topicZh": "文化活动",
+      "topicEn": "Cultural activities",
+      "setNumber": 7,
+      "difficulty": 3,
+      "items": [
+        {
+          "id": "gf-028-1",
+          "prompt": "这本书的内容太难了，我看不__。",
+          "answer": "下去",
+          "accepted": [
+            "下去",
+            "懂",
+            "明白"
+          ],
+          "answerPinyin": "xiàqù",
+          "fullSentence": "这本书的内容太难了，我看不下去。",
+          "english": "The content of this book is too hard; I cannot go on reading.",
+          "grammar": "verb + 不 + 下去"
+        },
+        {
+          "id": "gf-028-2",
+          "prompt": "看纸质书的人越来越少，__听书的人越来越多。",
+          "answer": "而",
+          "accepted": [
+            "而"
+          ],
+          "answerPinyin": "ér",
+          "fullSentence": "看纸质书的人越来越少，而听书的人越来越多。",
+          "english": "Fewer and fewer people read paper books, while more and more listen to audiobooks.",
+          "grammar": "…，而… (contrast)"
+        },
+        {
+          "id": "gf-028-3",
+          "prompt": "在这部电影里，自行车__是交通工具，也是梦想的象征。",
+          "answer": "不仅",
+          "accepted": [
+            "不仅",
+            "不但",
+            "不只",
+            "不光"
+          ],
+          "answerPinyin": "bùjǐn",
+          "fullSentence": "在这部电影里，自行车不仅是交通工具，也是梦想的象征。",
+          "english": "In this film, the bicycle is not only a means of transport but also a symbol of a dream.",
+          "grammar": "不仅…也…"
+        },
+        {
+          "id": "gf-028-4",
+          "prompt": "他的小说深__读者喜爱。",
+          "answer": "受",
+          "accepted": [
+            "受"
+          ],
+          "answerPinyin": "shòu",
+          "fullSentence": "他的小说深受读者喜爱。",
+          "english": "His novels are deeply loved by readers.",
+          "grammar": "深受…喜爱"
+        },
+        {
+          "id": "gf-028-5",
+          "prompt": "__这个故事中，我们可以看出作者对家乡的感情。",
+          "answer": "从",
+          "accepted": [
+            "从"
+          ],
+          "answerPinyin": "cóng",
+          "fullSentence": "从这个故事中，我们可以看出作者对家乡的感情。",
+          "english": "From this story we can see the author's feelings for his hometown.",
+          "grammar": "从…中看出"
+        }
+      ]
+    },
+    {
+      "id": "gf-029",
+      "subTheme": "3A",
+      "topicZh": "通讯与科技",
+      "topicEn": "Communication and technology",
+      "setNumber": 1,
+      "difficulty": 1,
+      "items": [
+        {
+          "id": "gf-029-1",
+          "prompt": "我每天__手机看新闻。",
+          "answer": "用",
+          "accepted": [
+            "用",
+            "拿"
+          ],
+          "answerPinyin": "yòng",
+          "fullSentence": "我每天用手机看新闻。",
+          "english": "I read the news on my phone every day.",
+          "grammar": "用 + tool + verb"
+        },
+        {
+          "id": "gf-029-2",
+          "prompt": "请__我发一条微信。",
+          "answer": "给",
+          "accepted": [
+            "给"
+          ],
+          "answerPinyin": "gěi",
+          "fullSentence": "请给我发一条微信。",
+          "english": "Please send me a WeChat message.",
+          "grammar": "给 + person + verb"
+        },
+        {
+          "id": "gf-029-3",
+          "prompt": "我的手机不见__。",
+          "answer": "了",
+          "accepted": [
+            "了"
+          ],
+          "answerPinyin": "le",
+          "fullSentence": "我的手机不见了。",
+          "english": "My phone has gone missing.",
+          "grammar": "…了 (change)"
+        },
+        {
+          "id": "gf-029-4",
+          "prompt": "上网的时候，__告诉陌生人你的地址。",
+          "answer": "别",
+          "accepted": [
+            "别",
+            "不要",
+            "不能",
+            "不该"
+          ],
+          "answerPinyin": "bié",
+          "fullSentence": "上网的时候，别告诉陌生人你的地址。",
+          "english": "When you go online, do not tell strangers your address.",
+          "grammar": "别 + verb"
+        },
+        {
+          "id": "gf-029-5",
+          "prompt": "这__电脑太慢了。",
+          "answer": "台",
+          "accepted": [
+            "台",
+            "个",
+            "部"
+          ],
+          "answerPinyin": "tái",
+          "fullSentence": "这台电脑太慢了。",
+          "english": "This computer is too slow.",
+          "grammar": "measure word 台"
+        }
+      ]
+    },
+    {
+      "id": "gf-030",
+      "subTheme": "3A",
+      "topicZh": "通讯与科技",
+      "topicEn": "Communication and technology",
+      "setNumber": 2,
+      "difficulty": 1,
+      "items": [
+        {
+          "id": "gf-030-1",
+          "prompt": "他__照片发到了朋友圈。",
+          "answer": "把",
+          "accepted": [
+            "把"
+          ],
+          "answerPinyin": "bǎ",
+          "fullSentence": "他把照片发到了朋友圈。",
+          "english": "He posted the photo on WeChat Moments.",
+          "grammar": "把 + object + verb + 到"
+        },
+        {
+          "id": "gf-030-2",
+          "prompt": "我的密码__别人改了。",
+          "answer": "被",
+          "accepted": [
+            "被",
+            "让",
+            "叫"
+          ],
+          "answerPinyin": "bèi",
+          "fullSentence": "我的密码被别人改了。",
+          "english": "My password was changed by someone else.",
+          "grammar": "被 passive"
+        },
+        {
+          "id": "gf-030-3",
+          "prompt": "他__跟朋友视频聊天。",
+          "answer": "正在",
+          "accepted": [
+            "正在",
+            "在",
+            "正"
+          ],
+          "answerPinyin": "zhèngzài",
+          "fullSentence": "他正在跟朋友视频聊天。",
+          "english": "He is video chatting with a friend.",
+          "grammar": "正在 + verb"
+        },
+        {
+          "id": "gf-030-4",
+          "prompt": "现在买东西，用手机付钱__可以了。",
+          "answer": "就",
+          "accepted": [
+            "就"
+          ],
+          "answerPinyin": "jiù",
+          "fullSentence": "现在买东西，用手机付钱就可以了。",
+          "english": "When you buy things now, you can simply pay with your phone.",
+          "grammar": "…就可以了"
+        },
+        {
+          "id": "gf-030-5",
+          "prompt": "手机没电了，我打不__这个应用。",
+          "answer": "开",
+          "accepted": [
+            "开",
+            "了"
+          ],
+          "answerPinyin": "kāi",
+          "fullSentence": "手机没电了，我打不开这个应用。",
+          "english": "My phone is out of battery, so I cannot open this app.",
+          "grammar": "verb + 不 + 开"
+        }
+      ]
+    },
+    {
+      "id": "gf-031",
+      "subTheme": "3A",
+      "topicZh": "通讯与科技",
+      "topicEn": "Communication and technology",
+      "setNumber": 3,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-031-1",
+          "prompt": "网络__方便了生活，而且改变了人们的沟通方式。",
+          "answer": "不但",
+          "accepted": [
+            "不但",
+            "不仅",
+            "不光",
+            "不只"
+          ],
+          "answerPinyin": "búdàn",
+          "fullSentence": "网络不但方便了生活，而且改变了人们的沟通方式。",
+          "english": "The internet has not only made life easier but also changed how people communicate.",
+          "grammar": "不但…而且…"
+        },
+        {
+          "id": "gf-031-2",
+          "prompt": "__没有手机，很多人就不知道怎么办。",
+          "answer": "如果",
+          "accepted": [
+            "如果",
+            "要是",
+            "假如",
+            "若"
+          ],
+          "answerPinyin": "rúguǒ",
+          "fullSentence": "如果没有手机，很多人就不知道怎么办。",
+          "english": "Without their phones, many people would not know what to do.",
+          "grammar": "如果…就…"
+        },
+        {
+          "id": "gf-031-3",
+          "prompt": "__社交媒体，我们可以认识世界各地的朋友。",
+          "answer": "通过",
+          "accepted": [
+            "通过"
+          ],
+          "answerPinyin": "tōngguò",
+          "fullSentence": "通过社交媒体，我们可以认识世界各地的朋友。",
+          "english": "Through social media we can make friends from all over the world.",
+          "grammar": "通过…"
+        },
+        {
+          "id": "gf-031-4",
+          "prompt": "他玩儿手机玩儿__半夜两点。",
+          "answer": "到",
+          "accepted": [
+            "到"
+          ],
+          "answerPinyin": "dào",
+          "fullSentence": "他玩儿手机玩儿到半夜两点。",
+          "english": "He played on his phone until two in the morning.",
+          "grammar": "verb + 到 + time"
+        },
+        {
+          "id": "gf-031-5",
+          "prompt": "长时间看手机对眼睛没__好处。",
+          "answer": "有",
+          "accepted": [
+            "有"
+          ],
+          "answerPinyin": "yǒu",
+          "fullSentence": "长时间看手机对眼睛没有好处。",
+          "english": "Looking at a phone for a long time does your eyes no good.",
+          "grammar": "对…有好处"
+        }
+      ]
+    },
+    {
+      "id": "gf-032",
+      "subTheme": "3A",
+      "topicZh": "通讯与科技",
+      "topicEn": "Communication and technology",
+      "setNumber": 4,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-032-1",
+          "prompt": "年轻人__离不开手机了。",
+          "answer": "越来越",
+          "accepted": [
+            "越来越"
+          ],
+          "answerPinyin": "yuèláiyuè",
+          "fullSentence": "年轻人越来越离不开手机了。",
+          "english": "Young people are less and less able to do without their phones.",
+          "grammar": "越来越…"
+        },
+        {
+          "id": "gf-032-2",
+          "prompt": "父母应该控制孩子上网__时间。",
+          "answer": "的",
+          "accepted": [
+            "的"
+          ],
+          "answerPinyin": "de",
+          "fullSentence": "父母应该控制孩子上网的时间。",
+          "english": "Parents should control how much time their children spend online.",
+          "grammar": "attributive 的"
+        },
+        {
+          "id": "gf-032-3",
+          "prompt": "网上的信息__都是真的。",
+          "answer": "不一定",
+          "accepted": [
+            "不一定",
+            "未必"
+          ],
+          "answerPinyin": "bù yídìng",
+          "fullSentence": "网上的信息不一定都是真的。",
+          "english": "Information online is not necessarily all true.",
+          "grammar": "不一定"
+        },
+        {
+          "id": "gf-032-4",
+          "prompt": "__面对面聊天相比，发短信更方便。",
+          "answer": "跟",
+          "accepted": [
+            "跟",
+            "和",
+            "与",
+            "同"
+          ],
+          "answerPinyin": "gēn",
+          "fullSentence": "跟面对面聊天相比，发短信更方便。",
+          "english": "Compared with chatting face to face, texting is more convenient.",
+          "grammar": "跟…相比"
+        },
+        {
+          "id": "gf-032-5",
+          "prompt": "老人学会了__使用智能手机。",
+          "answer": "怎么",
+          "accepted": [
+            "怎么",
+            "如何",
+            "怎样"
+          ],
+          "answerPinyin": "zěnme",
+          "fullSentence": "老人学会了怎么使用智能手机。",
+          "english": "The elderly have learnt how to use smartphones.",
+          "grammar": "怎么 + verb"
+        }
+      ]
+    },
+    {
+      "id": "gf-033",
+      "subTheme": "3A",
+      "topicZh": "通讯与科技",
+      "topicEn": "Communication and technology",
+      "setNumber": 5,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-033-1",
+          "prompt": "他一有空__看手机。",
+          "answer": "就",
+          "accepted": [
+            "就"
+          ],
+          "answerPinyin": "jiù",
+          "fullSentence": "他一有空就看手机。",
+          "english": "He looks at his phone whenever he has a free moment.",
+          "grammar": "一…就…"
+        },
+        {
+          "id": "gf-033-2",
+          "prompt": "网上购物很方便，__有时候质量不好。",
+          "answer": "但是",
+          "accepted": [
+            "但是",
+            "可是",
+            "但",
+            "可",
+            "不过",
+            "然而"
+          ],
+          "answerPinyin": "dànshì",
+          "fullSentence": "网上购物很方便，但是有时候质量不好。",
+          "english": "Online shopping is convenient, but sometimes the quality is poor.",
+          "grammar": "…，但是…"
+        },
+        {
+          "id": "gf-033-3",
+          "prompt": "__保护好个人信息，才能安全上网。",
+          "answer": "只有",
+          "accepted": [
+            "只有"
+          ],
+          "answerPinyin": "zhǐyǒu",
+          "fullSentence": "只有保护好个人信息，才能安全上网。",
+          "english": "Only by protecting your personal information can you go online safely.",
+          "grammar": "只有…才…"
+        },
+        {
+          "id": "gf-033-4",
+          "prompt": "__疫情，很多学生只能在家上网课。",
+          "answer": "因为",
+          "accepted": [
+            "因为",
+            "由于"
+          ],
+          "answerPinyin": "yīnwèi",
+          "fullSentence": "因为疫情，很多学生只能在家上网课。",
+          "english": "Because of the pandemic, many students could only take online classes at home.",
+          "grammar": "因为…"
+        },
+        {
+          "id": "gf-033-5",
+          "prompt": "我们应该学会利用网络，而不__依赖网络。",
+          "answer": "是",
+          "accepted": [
+            "是"
+          ],
+          "answerPinyin": "shì",
+          "fullSentence": "我们应该学会利用网络，而不是依赖网络。",
+          "english": "We should learn to make use of the internet rather than depend on it.",
+          "grammar": "而不是…"
+        }
+      ]
+    },
+    {
+      "id": "gf-034",
+      "subTheme": "3A",
+      "topicZh": "通讯与科技",
+      "topicEn": "Communication and technology",
+      "setNumber": 6,
+      "difficulty": 3,
+      "items": [
+        {
+          "id": "gf-034-1",
+          "prompt": "__科技带来了很多好处，但也产生了不少问题。",
+          "answer": "尽管",
+          "accepted": [
+            "尽管",
+            "虽然",
+            "虽说"
+          ],
+          "answerPinyin": "jǐnguǎn",
+          "fullSentence": "尽管科技带来了很多好处，但也产生了不少问题。",
+          "english": "Although technology has brought many benefits, it has also created quite a few problems.",
+          "grammar": "尽管…但…"
+        },
+        {
+          "id": "gf-034-2",
+          "prompt": "技术本身没有好坏，关键__人们怎么使用它。",
+          "answer": "在于",
+          "accepted": [
+            "在于",
+            "是",
+            "在"
+          ],
+          "answerPinyin": "zàiyú",
+          "fullSentence": "技术本身没有好坏，关键在于人们怎么使用它。",
+          "english": "Technology itself is neither good nor bad; the key lies in how people use it.",
+          "grammar": "关键在于…"
+        },
+        {
+          "id": "gf-034-3",
+          "prompt": "有些年轻人沉迷网络，__影响了学习。",
+          "answer": "以至于",
+          "accepted": [
+            "以至于",
+            "甚至"
+          ],
+          "answerPinyin": "yǐzhìyú",
+          "fullSentence": "有些年轻人沉迷网络，以至于影响了学习。",
+          "english": "Some young people are so addicted to the internet that it has affected their studies.",
+          "grammar": "…，以至于…"
+        },
+        {
+          "id": "gf-034-4",
+          "prompt": "__你喜不喜欢，人工智能都会改变我们的生活。",
+          "answer": "不管",
+          "accepted": [
+            "不管",
+            "无论",
+            "不论"
+          ],
+          "answerPinyin": "bùguǎn",
+          "fullSentence": "不管你喜不喜欢，人工智能都会改变我们的生活。",
+          "english": "Whether you like it or not, artificial intelligence will change our lives.",
+          "grammar": "不管…都…"
+        },
+        {
+          "id": "gf-034-5",
+          "prompt": "短视频占__了人们大量的时间。",
+          "answer": "用",
+          "accepted": [
+            "用",
+            "去",
+            "据"
+          ],
+          "answerPinyin": "yòng",
+          "fullSentence": "短视频占用了人们大量的时间。",
+          "english": "Short videos take up a great deal of people's time.",
+          "grammar": "占用"
+        }
+      ]
+    },
+    {
+      "id": "gf-035",
+      "subTheme": "3A",
+      "topicZh": "通讯与科技",
+      "topicEn": "Communication and technology",
+      "setNumber": 7,
+      "difficulty": 3,
+      "items": [
+        {
+          "id": "gf-035-1",
+          "prompt": "有人认为网络使人们的关系更近，__有人认为正好相反。",
+          "answer": "也",
+          "accepted": [
+            "也",
+            "还"
+          ],
+          "answerPinyin": "yě",
+          "fullSentence": "有人认为网络使人们的关系更近，也有人认为正好相反。",
+          "english": "Some think the internet brings people closer, while others think exactly the opposite.",
+          "grammar": "有人…，也有人…"
+        },
+        {
+          "id": "gf-035-2",
+          "prompt": "政府应该__网络诈骗采取更严格的措施。",
+          "answer": "对",
+          "accepted": [
+            "对"
+          ],
+          "answerPinyin": "duì",
+          "fullSentence": "政府应该对网络诈骗采取更严格的措施。",
+          "english": "The government should take stricter measures against online fraud.",
+          "grammar": "对…采取措施"
+        },
+        {
+          "id": "gf-035-3",
+          "prompt": "如今，几乎__的年轻人都有微信。",
+          "answer": "所有",
+          "accepted": [
+            "所有"
+          ],
+          "answerPinyin": "suǒyǒu",
+          "fullSentence": "如今，几乎所有的年轻人都有微信。",
+          "english": "Nowadays almost all young people have WeChat.",
+          "grammar": "几乎所有…都"
+        },
+        {
+          "id": "gf-035-4",
+          "prompt": "__整天刷手机，不如出去跟朋友见面。",
+          "answer": "与其",
+          "accepted": [
+            "与其"
+          ],
+          "answerPinyin": "yǔqí",
+          "fullSentence": "与其整天刷手机，不如出去跟朋友见面。",
+          "english": "Rather than scroll on your phone all day, it is better to go out and see friends.",
+          "grammar": "与其…不如…"
+        },
+        {
+          "id": "gf-035-5",
+          "prompt": "科技的发展__我们的生活更加方便。",
+          "answer": "使",
+          "accepted": [
+            "使",
+            "让",
+            "令"
+          ],
+          "answerPinyin": "shǐ",
+          "fullSentence": "科技的发展使我们的生活更加方便。",
+          "english": "The development of technology has made our lives more convenient.",
+          "grammar": "使 + object + adj"
+        }
+      ]
+    },
+    {
+      "id": "gf-036",
+      "subTheme": "3B",
+      "topicZh": "经济与环境",
+      "topicEn": "Economy and environment",
+      "setNumber": 1,
+      "difficulty": 1,
+      "items": [
+        {
+          "id": "gf-036-1",
+          "prompt": "我们应该少开车，__坐公共汽车。",
+          "answer": "多",
+          "accepted": [
+            "多"
+          ],
+          "answerPinyin": "duō",
+          "fullSentence": "我们应该少开车，多坐公共汽车。",
+          "english": "We should drive less and take the bus more.",
+          "grammar": "少…多… + verb"
+        },
+        {
+          "id": "gf-036-2",
+          "prompt": "这座城市的空气没有以前__好。",
+          "answer": "那么",
+          "accepted": [
+            "那么",
+            "那样"
+          ],
+          "answerPinyin": "nàme",
+          "fullSentence": "这座城市的空气没有以前那么好。",
+          "english": "The air in this city is not as good as it used to be.",
+          "grammar": "A 没有 B 那么 + adj"
+        },
+        {
+          "id": "gf-036-3",
+          "prompt": "请不要__垃圾扔在地上。",
+          "answer": "把",
+          "accepted": [
+            "把"
+          ],
+          "answerPinyin": "bǎ",
+          "fullSentence": "请不要把垃圾扔在地上。",
+          "english": "Please do not throw rubbish on the ground.",
+          "grammar": "把 + object + verb + 在"
+        },
+        {
+          "id": "gf-036-4",
+          "prompt": "这__河的水很脏。",
+          "answer": "条",
+          "accepted": [
+            "条",
+            "段"
+          ],
+          "answerPinyin": "tiáo",
+          "fullSentence": "这条河的水很脏。",
+          "english": "The water in this river is very dirty.",
+          "grammar": "measure word 条"
+        },
+        {
+          "id": "gf-036-5",
+          "prompt": "天气__热了。",
+          "answer": "越来越",
+          "accepted": [
+            "越来越"
+          ],
+          "answerPinyin": "yuèláiyuè",
+          "fullSentence": "天气越来越热了。",
+          "english": "The weather is getting hotter and hotter.",
+          "grammar": "越来越 + adj"
+        }
+      ]
+    },
+    {
+      "id": "gf-037",
+      "subTheme": "3B",
+      "topicZh": "经济与环境",
+      "topicEn": "Economy and environment",
+      "setNumber": 2,
+      "difficulty": 1,
+      "items": [
+        {
+          "id": "gf-037-1",
+          "prompt": "出门__别忘了关灯。",
+          "answer": "以前",
+          "accepted": [
+            "以前",
+            "之前",
+            "前"
+          ],
+          "answerPinyin": "yǐqián",
+          "fullSentence": "出门以前别忘了关灯。",
+          "english": "Do not forget to turn off the lights before going out.",
+          "grammar": "…以前"
+        },
+        {
+          "id": "gf-037-2",
+          "prompt": "很多树__人砍掉了。",
+          "answer": "被",
+          "accepted": [
+            "被",
+            "给",
+            "让"
+          ],
+          "answerPinyin": "bèi",
+          "fullSentence": "很多树被人砍掉了。",
+          "english": "Many trees have been cut down.",
+          "grammar": "被 passive"
+        },
+        {
+          "id": "gf-037-3",
+          "prompt": "骑自行车对环境__好处。",
+          "answer": "有",
+          "accepted": [
+            "有"
+          ],
+          "answerPinyin": "yǒu",
+          "fullSentence": "骑自行车对环境有好处。",
+          "english": "Cycling is good for the environment.",
+          "grammar": "对…有好处"
+        },
+        {
+          "id": "gf-037-4",
+          "prompt": "我们学校种__一百棵树。",
+          "answer": "了",
+          "accepted": [
+            "了"
+          ],
+          "answerPinyin": "le",
+          "fullSentence": "我们学校种了一百棵树。",
+          "english": "Our school planted a hundred trees.",
+          "grammar": "verb + 了 + quantity"
+        },
+        {
+          "id": "gf-037-5",
+          "prompt": "用过的瓶子可以__利用。",
+          "answer": "再",
+          "accepted": [
+            "再",
+            "再次",
+            "重新"
+          ],
+          "answerPinyin": "zài",
+          "fullSentence": "用过的瓶子可以再利用。",
+          "english": "Used bottles can be reused.",
+          "grammar": "再 (again)"
+        }
+      ]
+    },
+    {
+      "id": "gf-038",
+      "subTheme": "3B",
+      "topicZh": "经济与环境",
+      "topicEn": "Economy and environment",
+      "setNumber": 3,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-038-1",
+          "prompt": "__减少污染，很多人选择坐地铁。",
+          "answer": "为了",
+          "accepted": [
+            "为了",
+            "为"
+          ],
+          "answerPinyin": "wèile",
+          "fullSentence": "为了减少污染，很多人选择坐地铁。",
+          "english": "To reduce pollution, many people choose to take the underground.",
+          "grammar": "为了…，…"
+        },
+        {
+          "id": "gf-038-2",
+          "prompt": "经济发展很快，__环境污染也很严重。",
+          "answer": "但是",
+          "accepted": [
+            "但是",
+            "可是",
+            "但",
+            "可",
+            "不过",
+            "然而",
+            "而"
+          ],
+          "answerPinyin": "dànshì",
+          "fullSentence": "经济发展很快，但是环境污染也很严重。",
+          "english": "The economy is developing quickly, but pollution is also serious.",
+          "grammar": "…，但是…"
+        },
+        {
+          "id": "gf-038-3",
+          "prompt": "__我们现在不行动，将来就太晚了。",
+          "answer": "如果",
+          "accepted": [
+            "如果",
+            "要是",
+            "假如",
+            "若"
+          ],
+          "answerPinyin": "rúguǒ",
+          "fullSentence": "如果我们现在不行动，将来就太晚了。",
+          "english": "If we do not act now, it will be too late in the future.",
+          "grammar": "如果…就…"
+        },
+        {
+          "id": "gf-038-4",
+          "prompt": "电动汽车__普通汽车更环保。",
+          "answer": "比",
+          "accepted": [
+            "比"
+          ],
+          "answerPinyin": "bǐ",
+          "fullSentence": "电动汽车比普通汽车更环保。",
+          "english": "Electric cars are more environmentally friendly than ordinary cars.",
+          "grammar": "A 比 B 更 + adj"
+        },
+        {
+          "id": "gf-038-5",
+          "prompt": "__空气不好，所以大家都戴口罩。",
+          "answer": "因为",
+          "accepted": [
+            "因为",
+            "由于"
+          ],
+          "answerPinyin": "yīnwèi",
+          "fullSentence": "因为空气不好，所以大家都戴口罩。",
+          "english": "Because the air is bad, everyone wears a mask.",
+          "grammar": "因为…所以…"
+        }
+      ]
+    },
+    {
+      "id": "gf-039",
+      "subTheme": "3B",
+      "topicZh": "经济与环境",
+      "topicEn": "Economy and environment",
+      "setNumber": 4,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-039-1",
+          "prompt": "环境问题受__了人们的关注。",
+          "answer": "到",
+          "accepted": [
+            "到"
+          ],
+          "answerPinyin": "dào",
+          "fullSentence": "环境问题受到了人们的关注。",
+          "english": "Environmental problems have attracted people's attention.",
+          "grammar": "受到 + noun"
+        },
+        {
+          "id": "gf-039-2",
+          "prompt": "保护环境应该__小事做起。",
+          "answer": "从",
+          "accepted": [
+            "从"
+          ],
+          "answerPinyin": "cóng",
+          "fullSentence": "保护环境应该从小事做起。",
+          "english": "Protecting the environment should start with small things.",
+          "grammar": "从…做起"
+        },
+        {
+          "id": "gf-039-3",
+          "prompt": "政府__工厂提出了更高的要求。",
+          "answer": "对",
+          "accepted": [
+            "对",
+            "给"
+          ],
+          "answerPinyin": "duì",
+          "fullSentence": "政府对工厂提出了更高的要求。",
+          "english": "The government has set higher requirements for factories.",
+          "grammar": "对…提出要求"
+        },
+        {
+          "id": "gf-039-4",
+          "prompt": "__经济的发展，人们的生活水平提高了。",
+          "answer": "随着",
+          "accepted": [
+            "随着"
+          ],
+          "answerPinyin": "suízhe",
+          "fullSentence": "随着经济的发展，人们的生活水平提高了。",
+          "english": "As the economy has developed, people's living standards have risen.",
+          "grammar": "随着…"
+        },
+        {
+          "id": "gf-039-5",
+          "prompt": "中国已经成__世界第二大经济体。",
+          "answer": "为",
+          "accepted": [
+            "为",
+            "了"
+          ],
+          "answerPinyin": "wéi",
+          "fullSentence": "中国已经成为世界第二大经济体。",
+          "english": "China has become the world's second-largest economy.",
+          "grammar": "成为"
+        }
+      ]
+    },
+    {
+      "id": "gf-040",
+      "subTheme": "3B",
+      "topicZh": "经济与环境",
+      "topicEn": "Economy and environment",
+      "setNumber": 5,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-040-1",
+          "prompt": "发展经济的同__，也要保护环境。",
+          "answer": "时",
+          "accepted": [
+            "时"
+          ],
+          "answerPinyin": "shí",
+          "fullSentence": "发展经济的同时，也要保护环境。",
+          "english": "While developing the economy, we must also protect the environment.",
+          "grammar": "…的同时"
+        },
+        {
+          "id": "gf-040-2",
+          "prompt": "__每个人都节约用水，情况就会好起来。",
+          "answer": "只要",
+          "accepted": [
+            "只要",
+            "如果",
+            "要是"
+          ],
+          "answerPinyin": "zhǐyào",
+          "fullSentence": "只要每个人都节约用水，情况就会好起来。",
+          "english": "As long as everyone saves water, things will get better.",
+          "grammar": "只要…就…"
+        },
+        {
+          "id": "gf-040-3",
+          "prompt": "塑料袋虽然方便，__会污染环境。",
+          "answer": "却",
+          "accepted": [
+            "却",
+            "但",
+            "但是",
+            "可是",
+            "可",
+            "不过",
+            "然而"
+          ],
+          "answerPinyin": "què",
+          "fullSentence": "塑料袋虽然方便，却会污染环境。",
+          "english": "Although plastic bags are convenient, they pollute the environment.",
+          "grammar": "虽然…却…"
+        },
+        {
+          "id": "gf-040-4",
+          "prompt": "__工厂以外，汽车也会造成空气污染。",
+          "answer": "除了",
+          "accepted": [
+            "除了"
+          ],
+          "answerPinyin": "chúle",
+          "fullSentence": "除了工厂以外，汽车也会造成空气污染。",
+          "english": "Besides factories, cars also cause air pollution.",
+          "grammar": "除了…以外，也…"
+        },
+        {
+          "id": "gf-040-5",
+          "prompt": "我们不能__考虑经济，不考虑环境。",
+          "answer": "只",
+          "accepted": [
+            "只",
+            "光",
+            "仅"
+          ],
+          "answerPinyin": "zhǐ",
+          "fullSentence": "我们不能只考虑经济，不考虑环境。",
+          "english": "We cannot consider only the economy and not the environment.",
+          "grammar": "只"
+        }
+      ]
+    },
+    {
+      "id": "gf-041",
+      "subTheme": "3B",
+      "topicZh": "经济与环境",
+      "topicEn": "Economy and environment",
+      "setNumber": 6,
+      "difficulty": 3,
+      "items": [
+        {
+          "id": "gf-041-1",
+          "prompt": "__先污染后治理，不如一开始就保护环境。",
+          "answer": "与其",
+          "accepted": [
+            "与其"
+          ],
+          "answerPinyin": "yǔqí",
+          "fullSentence": "与其先污染后治理，不如一开始就保护环境。",
+          "english": "Rather than pollute first and clean up later, it is better to protect the environment from the start.",
+          "grammar": "与其…不如…"
+        },
+        {
+          "id": "gf-041-2",
+          "prompt": "环保不只是政府的责任，__是每个人的责任。",
+          "answer": "也",
+          "accepted": [
+            "也",
+            "还",
+            "更"
+          ],
+          "answerPinyin": "yě",
+          "fullSentence": "环保不只是政府的责任，也是每个人的责任。",
+          "english": "Environmental protection is not only the government's responsibility but everyone's.",
+          "grammar": "不只是…也是…"
+        },
+        {
+          "id": "gf-041-3",
+          "prompt": "如果不控制污染，后果将__非常严重。",
+          "answer": "会",
+          "accepted": [
+            "会"
+          ],
+          "answerPinyin": "huì",
+          "fullSentence": "如果不控制污染，后果将会非常严重。",
+          "english": "If pollution is not controlled, the consequences will be very serious.",
+          "grammar": "将会"
+        },
+        {
+          "id": "gf-041-4",
+          "prompt": "__多花一些钱，也应该使用清洁能源。",
+          "answer": "即使",
+          "accepted": [
+            "即使",
+            "就算",
+            "哪怕",
+            "即便"
+          ],
+          "answerPinyin": "jíshǐ",
+          "fullSentence": "即使多花一些钱，也应该使用清洁能源。",
+          "english": "Even if it costs a little more, we should use clean energy.",
+          "grammar": "即使…也…"
+        },
+        {
+          "id": "gf-041-5",
+          "prompt": "有些工厂为了赚钱，__环境和人们的健康。",
+          "answer": "不顾",
+          "accepted": [
+            "不顾"
+          ],
+          "answerPinyin": "búgù",
+          "fullSentence": "有些工厂为了赚钱，不顾环境和人们的健康。",
+          "english": "To make money, some factories disregard the environment and people's health.",
+          "grammar": "不顾 + noun"
+        }
+      ]
+    },
+    {
+      "id": "gf-042",
+      "subTheme": "3B",
+      "topicZh": "经济与环境",
+      "topicEn": "Economy and environment",
+      "setNumber": 7,
+      "difficulty": 3,
+      "items": [
+        {
+          "id": "gf-042-1",
+          "prompt": "在环保__，政府已经做了很多努力。",
+          "answer": "方面",
+          "accepted": [
+            "方面"
+          ],
+          "answerPinyin": "fāngmiàn",
+          "fullSentence": "在环保方面，政府已经做了很多努力。",
+          "english": "The government has already made many efforts in environmental protection.",
+          "grammar": "在…方面"
+        },
+        {
+          "id": "gf-042-2",
+          "prompt": "经济发展不能以牺牲环境__代价。",
+          "answer": "为",
+          "accepted": [
+            "为"
+          ],
+          "answerPinyin": "wèi",
+          "fullSentence": "经济发展不能以牺牲环境为代价。",
+          "english": "Economic development must not come at the cost of the environment.",
+          "grammar": "以…为…"
+        },
+        {
+          "id": "gf-042-3",
+          "prompt": "__长期污染，这条河里的鱼几乎都死了。",
+          "answer": "由于",
+          "accepted": [
+            "由于",
+            "因为"
+          ],
+          "answerPinyin": "yóuyú",
+          "fullSentence": "由于长期污染，这条河里的鱼几乎都死了。",
+          "english": "Because of long-term pollution, almost all the fish in this river have died.",
+          "grammar": "由于…"
+        },
+        {
+          "id": "gf-042-4",
+          "prompt": "垃圾分类看起来简单，__并不容易。",
+          "answer": "其实",
+          "accepted": [
+            "其实",
+            "实际上",
+            "实际"
+          ],
+          "answerPinyin": "qíshí",
+          "fullSentence": "垃圾分类看起来简单，其实并不容易。",
+          "english": "Sorting rubbish looks simple, but actually it is not easy.",
+          "grammar": "…，其实…"
+        },
+        {
+          "id": "gf-042-5",
+          "prompt": "环境问题__一个国家的问题，而是全世界的问题。",
+          "answer": "不是",
+          "accepted": [
+            "不是"
+          ],
+          "answerPinyin": "bú shì",
+          "fullSentence": "环境问题不是一个国家的问题，而是全世界的问题。",
+          "english": "Environmental problems are not one country's problem but the whole world's.",
+          "grammar": "不是…而是…"
+        }
+      ]
+    },
+    {
+      "id": "gf-043",
+      "subTheme": "4A",
+      "topicZh": "变迁",
+      "topicEn": "Changes since reform and opening up",
+      "setNumber": 1,
+      "difficulty": 1,
+      "items": [
+        {
+          "id": "gf-043-1",
+          "prompt": "现在的生活__以前好多了。",
+          "answer": "比",
+          "accepted": [
+            "比"
+          ],
+          "answerPinyin": "bǐ",
+          "fullSentence": "现在的生活比以前好多了。",
+          "english": "Life now is much better than before.",
+          "grammar": "A 比 B + adj + 多了"
+        },
+        {
+          "id": "gf-043-2",
+          "prompt": "他__农村来到城市工作。",
+          "answer": "从",
+          "accepted": [
+            "从"
+          ],
+          "answerPinyin": "cóng",
+          "fullSentence": "他从农村来到城市工作。",
+          "english": "He came from the countryside to the city to work.",
+          "grammar": "从…来到…"
+        },
+        {
+          "id": "gf-043-3",
+          "prompt": "三十年前，这里__这么多高楼。",
+          "answer": "没有",
+          "accepted": [
+            "没有",
+            "没"
+          ],
+          "answerPinyin": "méiyǒu",
+          "fullSentence": "三十年前，这里没有这么多高楼。",
+          "english": "Thirty years ago there were not so many tall buildings here.",
+          "grammar": "没有 + noun"
+        },
+        {
+          "id": "gf-043-4",
+          "prompt": "这几年，我的家乡变化很__。",
+          "answer": "大",
+          "accepted": [
+            "大",
+            "快",
+            "多"
+          ],
+          "answerPinyin": "dà",
+          "fullSentence": "这几年，我的家乡变化很大。",
+          "english": "My hometown has changed a lot in recent years.",
+          "grammar": "很 + adj"
+        },
+        {
+          "id": "gf-043-5",
+          "prompt": "以前这里是一个小村子，现在变__了大城市。",
+          "answer": "成",
+          "accepted": [
+            "成",
+            "为"
+          ],
+          "answerPinyin": "chéng",
+          "fullSentence": "以前这里是一个小村子，现在变成了大城市。",
+          "english": "This used to be a small village; now it has become a big city.",
+          "grammar": "变成"
+        }
+      ]
+    },
+    {
+      "id": "gf-044",
+      "subTheme": "4A",
+      "topicZh": "变迁",
+      "topicEn": "Changes since reform and opening up",
+      "setNumber": 2,
+      "difficulty": 1,
+      "items": [
+        {
+          "id": "gf-044-1",
+          "prompt": "他已经在上海工作__五年了。",
+          "answer": "了",
+          "accepted": [
+            "了"
+          ],
+          "answerPinyin": "le",
+          "fullSentence": "他已经在上海工作了五年了。",
+          "english": "He has been working in Shanghai for five years.",
+          "grammar": "verb + 了 + duration + 了"
+        },
+        {
+          "id": "gf-044-2",
+          "prompt": "城市里到处都__高楼。",
+          "answer": "是",
+          "accepted": [
+            "是",
+            "有"
+          ],
+          "answerPinyin": "shì",
+          "fullSentence": "城市里到处都是高楼。",
+          "english": "There are tall buildings everywhere in the city.",
+          "grammar": "到处都是"
+        },
+        {
+          "id": "gf-044-3",
+          "prompt": "他每个月都__父母寄钱。",
+          "answer": "给",
+          "accepted": [
+            "给"
+          ],
+          "answerPinyin": "gěi",
+          "fullSentence": "他每个月都给父母寄钱。",
+          "english": "He sends money to his parents every month.",
+          "grammar": "给 + person + verb"
+        },
+        {
+          "id": "gf-044-4",
+          "prompt": "农民工的孩子不能跟父母住__一起。",
+          "answer": "在",
+          "accepted": [
+            "在"
+          ],
+          "answerPinyin": "zài",
+          "fullSentence": "农民工的孩子不能跟父母住在一起。",
+          "english": "Migrant workers' children cannot live together with their parents.",
+          "grammar": "verb + 在"
+        },
+        {
+          "id": "gf-044-5",
+          "prompt": "我家乡的路修__了。",
+          "answer": "好",
+          "accepted": [
+            "好",
+            "完"
+          ],
+          "answerPinyin": "hǎo",
+          "fullSentence": "我家乡的路修好了。",
+          "english": "The road in my hometown has been finished.",
+          "grammar": "verb + 好"
+        }
+      ]
+    },
+    {
+      "id": "gf-045",
+      "subTheme": "4A",
+      "topicZh": "变迁",
+      "topicEn": "Changes since reform and opening up",
+      "setNumber": 3,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-045-1",
+          "prompt": "__改革开放以来，中国发生了巨大的变化。",
+          "answer": "自从",
+          "accepted": [
+            "自从",
+            "从",
+            "自"
+          ],
+          "answerPinyin": "zìcóng",
+          "fullSentence": "自从改革开放以来，中国发生了巨大的变化。",
+          "english": "Since reform and opening up, China has changed enormously.",
+          "grammar": "自从…以来"
+        },
+        {
+          "id": "gf-045-2",
+          "prompt": "很多农民离开家乡，__大城市打工。",
+          "answer": "到",
+          "accepted": [
+            "到",
+            "去",
+            "来"
+          ],
+          "answerPinyin": "dào",
+          "fullSentence": "很多农民离开家乡，到大城市打工。",
+          "english": "Many farmers leave home and go to big cities to work.",
+          "grammar": "到 + place + verb"
+        },
+        {
+          "id": "gf-045-3",
+          "prompt": "大城市工作机会多，__房租很贵。",
+          "answer": "不过",
+          "accepted": [
+            "不过",
+            "但是",
+            "可是",
+            "但",
+            "可",
+            "然而"
+          ],
+          "answerPinyin": "búguò",
+          "fullSentence": "大城市工作机会多，不过房租很贵。",
+          "english": "Big cities have many job opportunities, but rent is expensive.",
+          "grammar": "…，不过…"
+        },
+        {
+          "id": "gf-045-4",
+          "prompt": "__父母在外地工作，所以他跟奶奶一起住。",
+          "answer": "因为",
+          "accepted": [
+            "因为",
+            "由于"
+          ],
+          "answerPinyin": "yīnwèi",
+          "fullSentence": "因为父母在外地工作，所以他跟奶奶一起住。",
+          "english": "Because his parents work away from home, he lives with his grandma.",
+          "grammar": "因为…所以…"
+        },
+        {
+          "id": "gf-045-5",
+          "prompt": "农村__城市的差距还很大。",
+          "answer": "和",
+          "accepted": [
+            "和",
+            "跟",
+            "与",
+            "同"
+          ],
+          "answerPinyin": "hé",
+          "fullSentence": "农村和城市的差距还很大。",
+          "english": "The gap between the countryside and cities is still large.",
+          "grammar": "A 和 B 的差距"
+        }
+      ]
+    },
+    {
+      "id": "gf-046",
+      "subTheme": "4A",
+      "topicZh": "变迁",
+      "topicEn": "Changes since reform and opening up",
+      "setNumber": 4,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-046-1",
+          "prompt": "改革开放__很多人富了起来。",
+          "answer": "使",
+          "accepted": [
+            "使",
+            "让",
+            "令"
+          ],
+          "answerPinyin": "shǐ",
+          "fullSentence": "改革开放使很多人富了起来。",
+          "english": "Reform and opening up made many people rich.",
+          "grammar": "使 / adj + 起来"
+        },
+        {
+          "id": "gf-046-2",
+          "prompt": "农民工__城市的发展做出了很大的贡献。",
+          "answer": "为",
+          "accepted": [
+            "为",
+            "给",
+            "对"
+          ],
+          "answerPinyin": "wèi",
+          "fullSentence": "农民工为城市的发展做出了很大的贡献。",
+          "english": "Migrant workers have made a great contribution to the development of cities.",
+          "grammar": "为…做出贡献"
+        },
+        {
+          "id": "gf-046-3",
+          "prompt": "高铁__全国的大城市连在了一起。",
+          "answer": "把",
+          "accepted": [
+            "把"
+          ],
+          "answerPinyin": "bǎ",
+          "fullSentence": "高铁把全国的大城市连在了一起。",
+          "english": "High-speed rail has linked the big cities across the country.",
+          "grammar": "把 + object + verb + 在一起"
+        },
+        {
+          "id": "gf-046-4",
+          "prompt": "人们的想法也在__改变。",
+          "answer": "慢慢",
+          "accepted": [
+            "慢慢",
+            "逐渐",
+            "渐渐",
+            "慢慢地",
+            "逐步",
+            "不断"
+          ],
+          "answerPinyin": "mànmàn",
+          "fullSentence": "人们的想法也在慢慢改变。",
+          "english": "People's ideas are slowly changing too.",
+          "grammar": "慢慢 + verb"
+        },
+        {
+          "id": "gf-046-5",
+          "prompt": "他靠__的努力买了房子。",
+          "answer": "自己",
+          "accepted": [
+            "自己"
+          ],
+          "answerPinyin": "zìjǐ",
+          "fullSentence": "他靠自己的努力买了房子。",
+          "english": "He bought a home through his own efforts.",
+          "grammar": "靠自己的…"
+        }
+      ]
+    },
+    {
+      "id": "gf-047",
+      "subTheme": "4A",
+      "topicZh": "变迁",
+      "topicEn": "Changes since reform and opening up",
+      "setNumber": 5,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-047-1",
+          "prompt": "__城市生活很方便，但是压力也很大。",
+          "answer": "虽然",
+          "accepted": [
+            "虽然",
+            "尽管",
+            "虽说"
+          ],
+          "answerPinyin": "suīrán",
+          "fullSentence": "虽然城市生活很方便，但是压力也很大。",
+          "english": "Although city life is convenient, it is also stressful.",
+          "grammar": "虽然…但是…"
+        },
+        {
+          "id": "gf-047-2",
+          "prompt": "农村的年轻人越来越少，老人__越来越多。",
+          "answer": "却",
+          "accepted": [
+            "却",
+            "则",
+            "也"
+          ],
+          "answerPinyin": "què",
+          "fullSentence": "农村的年轻人越来越少，老人却越来越多。",
+          "english": "There are fewer and fewer young people in the countryside, yet more and more elderly people.",
+          "grammar": "…，却…"
+        },
+        {
+          "id": "gf-047-3",
+          "prompt": "他来城市__为了玩儿，而是为了赚钱。",
+          "answer": "不是",
+          "accepted": [
+            "不是"
+          ],
+          "answerPinyin": "bú shì",
+          "fullSentence": "他来城市不是为了玩儿，而是为了赚钱。",
+          "english": "He came to the city not for fun but to earn money.",
+          "grammar": "不是…而是…"
+        },
+        {
+          "id": "gf-047-4",
+          "prompt": "__生活多么困难，他都没有放弃。",
+          "answer": "不管",
+          "accepted": [
+            "不管",
+            "无论",
+            "不论"
+          ],
+          "answerPinyin": "bùguǎn",
+          "fullSentence": "不管生活多么困难，他都没有放弃。",
+          "english": "However hard life was, he did not give up.",
+          "grammar": "不管…都…"
+        },
+        {
+          "id": "gf-047-5",
+          "prompt": "__城市的房价这么高，他就决定回老家发展。",
+          "answer": "既然",
+          "accepted": [
+            "既然"
+          ],
+          "answerPinyin": "jìrán",
+          "fullSentence": "既然城市的房价这么高，他就决定回老家发展。",
+          "english": "Since house prices in the city are so high, he decided to go back home to make a living.",
+          "grammar": "既然…就…"
+        }
+      ]
+    },
+    {
+      "id": "gf-048",
+      "subTheme": "4A",
+      "topicZh": "变迁",
+      "topicEn": "Changes since reform and opening up",
+      "setNumber": 6,
+      "difficulty": 3,
+      "items": [
+        {
+          "id": "gf-048-1",
+          "prompt": "改革开放始__1978年。",
+          "answer": "于",
+          "accepted": [
+            "于"
+          ],
+          "answerPinyin": "yú",
+          "fullSentence": "改革开放始于1978年。",
+          "english": "Reform and opening up began in 1978.",
+          "grammar": "始于 + time"
+        },
+        {
+          "id": "gf-048-2",
+          "prompt": "贫富差距__由多种原因造成的。",
+          "answer": "是",
+          "accepted": [
+            "是"
+          ],
+          "answerPinyin": "shì",
+          "fullSentence": "贫富差距是由多种原因造成的。",
+          "english": "The wealth gap is caused by many factors.",
+          "grammar": "是由…造成的"
+        },
+        {
+          "id": "gf-048-3",
+          "prompt": "政府采取了很多措施__解决贫困问题。",
+          "answer": "来",
+          "accepted": [
+            "来",
+            "以",
+            "去"
+          ],
+          "answerPinyin": "lái",
+          "fullSentence": "政府采取了很多措施来解决贫困问题。",
+          "english": "The government has taken many measures to solve the problem of poverty.",
+          "grammar": "措施 + 来 + verb"
+        },
+        {
+          "id": "gf-048-4",
+          "prompt": "__他在城市住了十年，却仍然觉得自己是外地人。",
+          "answer": "尽管",
+          "accepted": [
+            "尽管",
+            "虽然",
+            "虽说"
+          ],
+          "answerPinyin": "jǐnguǎn",
+          "fullSentence": "尽管他在城市住了十年，却仍然觉得自己是外地人。",
+          "english": "Although he has lived in the city for ten years, he still feels like an outsider.",
+          "grammar": "尽管…却…"
+        },
+        {
+          "id": "gf-048-5",
+          "prompt": "经济特区吸引了大量__外国投资。",
+          "answer": "的",
+          "accepted": [
+            "的"
+          ],
+          "answerPinyin": "de",
+          "fullSentence": "经济特区吸引了大量的外国投资。",
+          "english": "The special economic zones attracted a great deal of foreign investment.",
+          "grammar": "大量的 + noun"
+        }
+      ]
+    },
+    {
+      "id": "gf-049",
+      "subTheme": "4A",
+      "topicZh": "变迁",
+      "topicEn": "Changes since reform and opening up",
+      "setNumber": 7,
+      "difficulty": 3,
+      "items": [
+        {
+          "id": "gf-049-1",
+          "prompt": "__没有改革开放，就没有今天的深圳。",
+          "answer": "要是",
+          "accepted": [
+            "要是",
+            "如果",
+            "假如",
+            "若"
+          ],
+          "answerPinyin": "yàoshì",
+          "fullSentence": "要是没有改革开放，就没有今天的深圳。",
+          "english": "Without reform and opening up, there would be no Shenzhen as it is today.",
+          "grammar": "要是…就…"
+        },
+        {
+          "id": "gf-049-2",
+          "prompt": "有的人越来越富，__有的人仍然很穷。",
+          "answer": "而",
+          "accepted": [
+            "而"
+          ],
+          "answerPinyin": "ér",
+          "fullSentence": "有的人越来越富，而有的人仍然很穷。",
+          "english": "Some people are getting richer and richer, while others are still poor.",
+          "grammar": "…，而… (contrast)"
+        },
+        {
+          "id": "gf-049-3",
+          "prompt": "留守儿童最需要的__不是钱，而是父母的关心。",
+          "answer": "并",
+          "accepted": [
+            "并",
+            "可"
+          ],
+          "answerPinyin": "bìng",
+          "fullSentence": "留守儿童最需要的并不是钱，而是父母的关心。",
+          "english": "What left-behind children need most is not money but their parents' care.",
+          "grammar": "并不是…而是…"
+        },
+        {
+          "id": "gf-049-4",
+          "prompt": "城市化__促进了经济发展，另一方面带来了很多问题。",
+          "answer": "一方面",
+          "accepted": [
+            "一方面"
+          ],
+          "answerPinyin": "yì fāngmiàn",
+          "fullSentence": "城市化一方面促进了经济发展，另一方面带来了很多问题。",
+          "english": "Urbanisation has boosted economic development on the one hand and brought many problems on the other.",
+          "grammar": "一方面…另一方面…"
+        },
+        {
+          "id": "gf-049-5",
+          "prompt": "只有缩小城乡差距，社会__能更加公平。",
+          "answer": "才",
+          "accepted": [
+            "才"
+          ],
+          "answerPinyin": "cái",
+          "fullSentence": "只有缩小城乡差距，社会才能更加公平。",
+          "english": "Only by narrowing the urban-rural gap can society become fairer.",
+          "grammar": "只有…才…"
+        }
+      ]
+    },
+    {
+      "id": "gf-050",
+      "subTheme": "4B",
+      "topicZh": "中国与英国",
+      "topicEn": "China and Britain",
+      "setNumber": 1,
+      "difficulty": 1,
+      "items": [
+        {
+          "id": "gf-050-1",
+          "prompt": "英国__很多中国留学生。",
+          "answer": "有",
+          "accepted": [
+            "有"
+          ],
+          "answerPinyin": "yǒu",
+          "fullSentence": "英国有很多中国留学生。",
+          "english": "There are many Chinese students in Britain.",
+          "grammar": "place + 有"
+        },
+        {
+          "id": "gf-050-2",
+          "prompt": "我__中国文化很感兴趣。",
+          "answer": "对",
+          "accepted": [
+            "对"
+          ],
+          "answerPinyin": "duì",
+          "fullSentence": "我对中国文化很感兴趣。",
+          "english": "I am very interested in Chinese culture.",
+          "grammar": "对…感兴趣"
+        },
+        {
+          "id": "gf-050-3",
+          "prompt": "从伦敦__北京要坐十个小时左右的飞机。",
+          "answer": "到",
+          "accepted": [
+            "到",
+            "飞",
+            "去"
+          ],
+          "answerPinyin": "dào",
+          "fullSentence": "从伦敦到北京要坐十个小时左右的飞机。",
+          "english": "It takes a flight of about ten hours to get from London to Beijing.",
+          "grammar": "从…到…"
+        },
+        {
+          "id": "gf-050-4",
+          "prompt": "你去__中国吗？",
+          "answer": "过",
+          "accepted": [
+            "过"
+          ],
+          "answerPinyin": "guo",
+          "fullSentence": "你去过中国吗？",
+          "english": "Have you ever been to China?",
+          "grammar": "verb + 过"
+        },
+        {
+          "id": "gf-050-5",
+          "prompt": "英国人喜欢喝茶，中国人__喜欢喝茶。",
+          "answer": "也",
+          "accepted": [
+            "也"
+          ],
+          "answerPinyin": "yě",
+          "fullSentence": "英国人喜欢喝茶，中国人也喜欢喝茶。",
+          "english": "British people like drinking tea, and Chinese people do too.",
+          "grammar": "也"
+        }
+      ]
+    },
+    {
+      "id": "gf-051",
+      "subTheme": "4B",
+      "topicZh": "中国与英国",
+      "topicEn": "China and Britain",
+      "setNumber": 2,
+      "difficulty": 1,
+      "items": [
+        {
+          "id": "gf-051-1",
+          "prompt": "我想去中国，因为我想__了解中国文化。",
+          "answer": "多",
+          "accepted": [
+            "多"
+          ],
+          "answerPinyin": "duō",
+          "fullSentence": "我想去中国，因为我想多了解中国文化。",
+          "english": "I want to go to China because I want to understand Chinese culture better.",
+          "grammar": "多 + verb"
+        },
+        {
+          "id": "gf-051-2",
+          "prompt": "在中国留学的时候，他交__很多新朋友。",
+          "answer": "了",
+          "accepted": [
+            "了",
+            "到"
+          ],
+          "answerPinyin": "le",
+          "fullSentence": "在中国留学的时候，他交了很多新朋友。",
+          "english": "While studying in China, he made many new friends.",
+          "grammar": "verb + 了"
+        },
+        {
+          "id": "gf-051-3",
+          "prompt": "中国菜跟英国菜很不一__。",
+          "answer": "样",
+          "accepted": [
+            "样"
+          ],
+          "answerPinyin": "yàng",
+          "fullSentence": "中国菜跟英国菜很不一样。",
+          "english": "Chinese food is very different from British food.",
+          "grammar": "跟…不一样"
+        },
+        {
+          "id": "gf-051-4",
+          "prompt": "我是去年九月来英国__。",
+          "answer": "的",
+          "accepted": [
+            "的"
+          ],
+          "answerPinyin": "de",
+          "fullSentence": "我是去年九月来英国的。",
+          "english": "It was last September that I came to Britain.",
+          "grammar": "是…的"
+        },
+        {
+          "id": "gf-051-5",
+          "prompt": "她的中文说得跟中国人一样__。",
+          "answer": "好",
+          "accepted": [
+            "好",
+            "流利",
+            "标准",
+            "地道"
+          ],
+          "answerPinyin": "hǎo",
+          "fullSentence": "她的中文说得跟中国人一样好。",
+          "english": "She speaks Chinese as well as a Chinese person.",
+          "grammar": "跟…一样 + adj"
+        }
+      ]
+    },
+    {
+      "id": "gf-052",
+      "subTheme": "4B",
+      "topicZh": "中国与英国",
+      "topicEn": "China and Britain",
+      "setNumber": 3,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-052-1",
+          "prompt": "很多中国学生__去英国读大学。",
+          "answer": "选择",
+          "accepted": [
+            "选择",
+            "决定",
+            "打算",
+            "希望",
+            "想"
+          ],
+          "answerPinyin": "xuǎnzé",
+          "fullSentence": "很多中国学生选择去英国读大学。",
+          "english": "Many Chinese students choose to go to university in Britain.",
+          "grammar": "选择 + verb"
+        },
+        {
+          "id": "gf-052-2",
+          "prompt": "他刚到英国的时候，__听不懂英语，所以很少跟别人说话。",
+          "answer": "因为",
+          "accepted": [
+            "因为",
+            "由于"
+          ],
+          "answerPinyin": "yīnwèi",
+          "fullSentence": "他刚到英国的时候，因为听不懂英语，所以很少跟别人说话。",
+          "english": "When he first came to Britain, he rarely spoke to others because he could not understand English.",
+          "grammar": "因为…所以…"
+        },
+        {
+          "id": "gf-052-3",
+          "prompt": "留学__能学好语言，还能了解不同的文化。",
+          "answer": "不但",
+          "accepted": [
+            "不但",
+            "不仅",
+            "不光",
+            "不只"
+          ],
+          "answerPinyin": "búdàn",
+          "fullSentence": "留学不但能学好语言，还能了解不同的文化。",
+          "english": "Studying abroad not only lets you learn the language well but also lets you understand different cultures.",
+          "grammar": "不但…还…"
+        },
+        {
+          "id": "gf-052-4",
+          "prompt": "__你想学好中文，就应该多跟中国人聊天。",
+          "answer": "如果",
+          "accepted": [
+            "如果",
+            "要是",
+            "假如",
+            "若"
+          ],
+          "answerPinyin": "rúguǒ",
+          "fullSentence": "如果你想学好中文，就应该多跟中国人聊天。",
+          "english": "If you want to learn Chinese well, you should chat more with Chinese people.",
+          "grammar": "如果…就…"
+        },
+        {
+          "id": "gf-052-5",
+          "prompt": "越来越多__英国学校开始教中文。",
+          "answer": "的",
+          "accepted": [
+            "的"
+          ],
+          "answerPinyin": "de",
+          "fullSentence": "越来越多的英国学校开始教中文。",
+          "english": "More and more British schools are starting to teach Chinese.",
+          "grammar": "越来越多的 + noun"
+        }
+      ]
+    },
+    {
+      "id": "gf-053",
+      "subTheme": "4B",
+      "topicZh": "中国与英国",
+      "topicEn": "China and Britain",
+      "setNumber": 4,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-053-1",
+          "prompt": "中英两国在教育方面的合作__多。",
+          "answer": "越来越",
+          "accepted": [
+            "越来越"
+          ],
+          "answerPinyin": "yuèláiyuè",
+          "fullSentence": "中英两国在教育方面的合作越来越多。",
+          "english": "Cooperation between China and Britain in education is increasing.",
+          "grammar": "越来越 + adj"
+        },
+        {
+          "id": "gf-053-2",
+          "prompt": "英国从中国进口很多商品，__手机和衣服。",
+          "answer": "例如",
+          "accepted": [
+            "例如",
+            "比如",
+            "譬如",
+            "像"
+          ],
+          "answerPinyin": "lìrú",
+          "fullSentence": "英国从中国进口很多商品，例如手机和衣服。",
+          "english": "Britain imports many goods from China, for example phones and clothes.",
+          "grammar": "…，例如…"
+        },
+        {
+          "id": "gf-053-3",
+          "prompt": "他慢慢习惯__英国的生活。",
+          "answer": "了",
+          "accepted": [
+            "了"
+          ],
+          "answerPinyin": "le",
+          "fullSentence": "他慢慢习惯了英国的生活。",
+          "english": "He gradually got used to life in Britain.",
+          "grammar": "习惯了"
+        },
+        {
+          "id": "gf-053-4",
+          "prompt": "两国应该__互相尊重的基础上合作。",
+          "answer": "在",
+          "accepted": [
+            "在"
+          ],
+          "answerPinyin": "zài",
+          "fullSentence": "两国应该在互相尊重的基础上合作。",
+          "english": "The two countries should cooperate on the basis of mutual respect.",
+          "grammar": "在…基础上"
+        },
+        {
+          "id": "gf-053-5",
+          "prompt": "学习外语可以帮助我们__了解别的国家。",
+          "answer": "更",
+          "accepted": [
+            "更",
+            "更加",
+            "更好地"
+          ],
+          "answerPinyin": "gèng",
+          "fullSentence": "学习外语可以帮助我们更了解别的国家。",
+          "english": "Learning foreign languages can help us understand other countries better.",
+          "grammar": "更 + verb"
+        }
+      ]
+    },
+    {
+      "id": "gf-054",
+      "subTheme": "4B",
+      "topicZh": "中国与英国",
+      "topicEn": "China and Britain",
+      "setNumber": 5,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-054-1",
+          "prompt": "__两国的文化不同，但是人们可以互相学习。",
+          "answer": "虽然",
+          "accepted": [
+            "虽然",
+            "尽管",
+            "虽说"
+          ],
+          "answerPinyin": "suīrán",
+          "fullSentence": "虽然两国的文化不同，但是人们可以互相学习。",
+          "english": "Although the two countries' cultures differ, people can learn from each other.",
+          "grammar": "虽然…但是…"
+        },
+        {
+          "id": "gf-054-2",
+          "prompt": "他刚来英国时__都不习惯。",
+          "answer": "什么",
+          "accepted": [
+            "什么",
+            "啥"
+          ],
+          "answerPinyin": "shénme",
+          "fullSentence": "他刚来英国时什么都不习惯。",
+          "english": "When he first came to Britain, he was not used to anything.",
+          "grammar": "什么都不…"
+        },
+        {
+          "id": "gf-054-3",
+          "prompt": "留学生除了学习，__要自己做饭、洗衣服。",
+          "answer": "还",
+          "accepted": [
+            "还",
+            "也"
+          ],
+          "answerPinyin": "hái",
+          "fullSentence": "留学生除了学习，还要自己做饭、洗衣服。",
+          "english": "Besides studying, overseas students also have to cook and do laundry for themselves.",
+          "grammar": "除了…还…"
+        },
+        {
+          "id": "gf-054-4",
+          "prompt": "他在英国住得越久，__想念家乡的菜。",
+          "answer": "就越",
+          "accepted": [
+            "就越",
+            "越"
+          ],
+          "answerPinyin": "jiù yuè",
+          "fullSentence": "他在英国住得越久，就越想念家乡的菜。",
+          "english": "The longer he lives in Britain, the more he misses the food of his hometown.",
+          "grammar": "越…越…"
+        },
+        {
+          "id": "gf-054-5",
+          "prompt": "我__毕业就去中国工作。",
+          "answer": "一",
+          "accepted": [
+            "一"
+          ],
+          "answerPinyin": "yī",
+          "fullSentence": "我一毕业就去中国工作。",
+          "english": "I will go to work in China as soon as I graduate.",
+          "grammar": "一…就…"
+        }
+      ]
+    },
+    {
+      "id": "gf-055",
+      "subTheme": "4B",
+      "topicZh": "中国与英国",
+      "topicEn": "China and Britain",
+      "setNumber": 6,
+      "difficulty": 3,
+      "items": [
+        {
+          "id": "gf-055-1",
+          "prompt": "__文化交流，两国人民加深了对彼此的了解。",
+          "answer": "通过",
+          "accepted": [
+            "通过"
+          ],
+          "answerPinyin": "tōngguò",
+          "fullSentence": "通过文化交流，两国人民加深了对彼此的了解。",
+          "english": "Through cultural exchange, the people of the two countries have deepened their understanding of each other.",
+          "grammar": "通过…"
+        },
+        {
+          "id": "gf-055-2",
+          "prompt": "中英贸易__两国的经济都有好处。",
+          "answer": "对",
+          "accepted": [
+            "对"
+          ],
+          "answerPinyin": "duì",
+          "fullSentence": "中英贸易对两国的经济都有好处。",
+          "english": "Trade between China and Britain benefits both countries' economies.",
+          "grammar": "对…有好处"
+        },
+        {
+          "id": "gf-055-3",
+          "prompt": "__语言不通，他们也能成为好朋友。",
+          "answer": "即使",
+          "accepted": [
+            "即使",
+            "就算",
+            "哪怕",
+            "即便"
+          ],
+          "answerPinyin": "jíshǐ",
+          "fullSentence": "即使语言不通，他们也能成为好朋友。",
+          "english": "Even without a common language, they can become good friends.",
+          "grammar": "即使…也…"
+        },
+        {
+          "id": "gf-055-4",
+          "prompt": "学习中文__没有大家想象的那么难。",
+          "answer": "并",
+          "accepted": [
+            "并",
+            "可"
+          ],
+          "answerPinyin": "bìng",
+          "fullSentence": "学习中文并没有大家想象的那么难。",
+          "english": "Learning Chinese is not as hard as people imagine.",
+          "grammar": "并没有…那么…"
+        },
+        {
+          "id": "gf-055-5",
+          "prompt": "中国的大熊猫来到爱丁堡以后，受到了英国人__热烈欢迎。",
+          "answer": "的",
+          "accepted": [
+            "的"
+          ],
+          "answerPinyin": "de",
+          "fullSentence": "中国的大熊猫来到爱丁堡以后，受到了英国人的热烈欢迎。",
+          "english": "After China's giant pandas arrived in Edinburgh, they received a warm welcome from the British.",
+          "grammar": "受到…的欢迎"
+        }
+      ]
+    },
+    {
+      "id": "gf-056",
+      "subTheme": "4B",
+      "topicZh": "中国与英国",
+      "topicEn": "China and Britain",
+      "setNumber": 7,
+      "difficulty": 3,
+      "items": [
+        {
+          "id": "gf-056-1",
+          "prompt": "两国之间的关系__影响经济，也影响普通人的生活。",
+          "answer": "不仅",
+          "accepted": [
+            "不仅",
+            "不但",
+            "不只",
+            "不光"
+          ],
+          "answerPinyin": "bùjǐn",
+          "fullSentence": "两国之间的关系不仅影响经济，也影响普通人的生活。",
+          "english": "Relations between the two countries affect not only the economy but also ordinary people's lives.",
+          "grammar": "不仅…也…"
+        },
+        {
+          "id": "gf-056-2",
+          "prompt": "__一名留学生，他常常向英国朋友介绍中国文化。",
+          "answer": "作为",
+          "accepted": [
+            "作为"
+          ],
+          "answerPinyin": "zuòwéi",
+          "fullSentence": "作为一名留学生，他常常向英国朋友介绍中国文化。",
+          "english": "As an overseas student, he often introduces Chinese culture to his British friends.",
+          "grammar": "作为 + role"
+        },
+        {
+          "id": "gf-056-3",
+          "prompt": "文化不同容易引__误会。",
+          "answer": "起",
+          "accepted": [
+            "起",
+            "发"
+          ],
+          "answerPinyin": "qǐ",
+          "fullSentence": "文化不同容易引起误会。",
+          "english": "Cultural differences easily cause misunderstandings.",
+          "grammar": "引起 + noun"
+        },
+        {
+          "id": "gf-056-4",
+          "prompt": "与其担心说错，__大胆地开口说中文。",
+          "answer": "不如",
+          "accepted": [
+            "不如"
+          ],
+          "answerPinyin": "bùrú",
+          "fullSentence": "与其担心说错，不如大胆地开口说中文。",
+          "english": "Rather than worry about making mistakes, it is better to speak up boldly in Chinese.",
+          "grammar": "与其…不如…"
+        },
+        {
+          "id": "gf-056-5",
+          "prompt": "__想了解中国的人来说，去中国旅游是个好办法。",
+          "answer": "对于",
+          "accepted": [
+            "对于",
+            "对"
+          ],
+          "answerPinyin": "duìyú",
+          "fullSentence": "对于想了解中国的人来说，去中国旅游是个好办法。",
+          "english": "For people who want to understand China, travelling there is a good way.",
+          "grammar": "对于…来说"
+        }
+      ]
+    },
+    {
+      "id": "gf-057",
+      "subTheme": null,
+      "topicZh": "综合",
+      "topicEn": "Mixed grammar",
+      "setNumber": 1,
+      "difficulty": 1,
+      "items": [
+        {
+          "id": "gf-057-1",
+          "prompt": "外面下__雨，你带把伞吧。",
+          "answer": "着",
+          "accepted": [
+            "着",
+            "起"
+          ],
+          "answerPinyin": "zhe",
+          "fullSentence": "外面下着雨，你带把伞吧。",
+          "english": "It is raining outside; take an umbrella.",
+          "grammar": "verb + 着 (ongoing)"
+        },
+        {
+          "id": "gf-057-2",
+          "prompt": "他走__教室，坐了下来。",
+          "answer": "进",
+          "accepted": [
+            "进",
+            "出"
+          ],
+          "answerPinyin": "jìn",
+          "fullSentence": "他走进教室，坐了下来。",
+          "english": "He walked into the classroom and sat down.",
+          "grammar": "verb + direction"
+        },
+        {
+          "id": "gf-057-3",
+          "prompt": "你想喝茶__喝咖啡？",
+          "answer": "还是",
+          "accepted": [
+            "还是"
+          ],
+          "answerPinyin": "háishi",
+          "fullSentence": "你想喝茶还是喝咖啡？",
+          "english": "Would you like tea or coffee?",
+          "grammar": "A 还是 B？"
+        },
+        {
+          "id": "gf-057-4",
+          "prompt": "我昨天晚上十一点__睡觉。",
+          "answer": "才",
+          "accepted": [
+            "才"
+          ],
+          "answerPinyin": "cái",
+          "fullSentence": "我昨天晚上十一点才睡觉。",
+          "english": "I did not go to bed until eleven last night.",
+          "grammar": "time + 才"
+        },
+        {
+          "id": "gf-057-5",
+          "prompt": "这件衣服太贵了，有没有便宜__的？",
+          "answer": "一点儿",
+          "accepted": [
+            "一点儿",
+            "点儿",
+            "一点",
+            "点",
+            "一些",
+            "些"
+          ],
+          "answerPinyin": "yìdiǎnr",
+          "fullSentence": "这件衣服太贵了，有没有便宜一点儿的？",
+          "english": "This item of clothing is too expensive; is there a cheaper one?",
+          "grammar": "adj + 一点儿"
+        }
+      ]
+    },
+    {
+      "id": "gf-058",
+      "subTheme": null,
+      "topicZh": "综合",
+      "topicEn": "Mixed grammar",
+      "setNumber": 2,
+      "difficulty": 1,
+      "items": [
+        {
+          "id": "gf-058-1",
+          "prompt": "我的钱包__小偷偷走了。",
+          "answer": "被",
+          "accepted": [
+            "被",
+            "让",
+            "叫",
+            "给"
+          ],
+          "answerPinyin": "bèi",
+          "fullSentence": "我的钱包被小偷偷走了。",
+          "english": "My wallet was stolen by a thief.",
+          "grammar": "被 passive"
+        },
+        {
+          "id": "gf-058-2",
+          "prompt": "请__窗户打开。",
+          "answer": "把",
+          "accepted": [
+            "把"
+          ],
+          "answerPinyin": "bǎ",
+          "fullSentence": "请把窗户打开。",
+          "english": "Please open the window.",
+          "grammar": "把 + object + verb"
+        },
+        {
+          "id": "gf-058-3",
+          "prompt": "他__自己的名字都不会写。",
+          "answer": "连",
+          "accepted": [
+            "连"
+          ],
+          "answerPinyin": "lián",
+          "fullSentence": "他连自己的名字都不会写。",
+          "english": "He cannot even write his own name.",
+          "grammar": "连…都…"
+        },
+        {
+          "id": "gf-058-4",
+          "prompt": "你写的字太小了，我看不__。",
+          "answer": "清楚",
+          "accepted": [
+            "清楚",
+            "见",
+            "清"
+          ],
+          "answerPinyin": "qīngchu",
+          "fullSentence": "你写的字太小了，我看不清楚。",
+          "english": "Your writing is too small; I cannot see it clearly.",
+          "grammar": "verb + 不 + result"
+        },
+        {
+          "id": "gf-058-5",
+          "prompt": "他说着说着就笑__。",
+          "answer": "起来",
+          "accepted": [
+            "起来",
+            "了"
+          ],
+          "answerPinyin": "qǐlái",
+          "fullSentence": "他说着说着就笑起来。",
+          "english": "As he was talking, he started to laugh.",
+          "grammar": "verb + 起来"
+        }
+      ]
+    },
+    {
+      "id": "gf-059",
+      "subTheme": null,
+      "topicZh": "综合",
+      "topicEn": "Mixed grammar",
+      "setNumber": 3,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-059-1",
+          "prompt": "我本来想去，__后来生病了。",
+          "answer": "但是",
+          "accepted": [
+            "但是",
+            "可是",
+            "但",
+            "可",
+            "不过",
+            "然而"
+          ],
+          "answerPinyin": "dànshì",
+          "fullSentence": "我本来想去，但是后来生病了。",
+          "english": "I was going to go, but then I fell ill.",
+          "grammar": "本来…，但是…"
+        },
+        {
+          "id": "gf-059-2",
+          "prompt": "你先做作业，__看电视。",
+          "answer": "然后",
+          "accepted": [
+            "然后",
+            "再"
+          ],
+          "answerPinyin": "ránhòu",
+          "fullSentence": "你先做作业，然后看电视。",
+          "english": "Do your homework first, then watch television.",
+          "grammar": "先…然后…"
+        },
+        {
+          "id": "gf-059-3",
+          "prompt": "我们班__一个人去过那里。",
+          "answer": "没有",
+          "accepted": [
+            "没有",
+            "没"
+          ],
+          "answerPinyin": "méiyǒu",
+          "fullSentence": "我们班没有一个人去过那里。",
+          "english": "Not one person in our class has been there.",
+          "grammar": "没有一个人"
+        },
+        {
+          "id": "gf-059-4",
+          "prompt": "他不但没生气，__笑了。",
+          "answer": "反而",
+          "accepted": [
+            "反而",
+            "反倒"
+          ],
+          "answerPinyin": "fǎn'ér",
+          "fullSentence": "他不但没生气，反而笑了。",
+          "english": "Not only did he not get angry, he actually laughed.",
+          "grammar": "不但没…反而…"
+        },
+        {
+          "id": "gf-059-5",
+          "prompt": "别着急，时间还来得__。",
+          "answer": "及",
+          "accepted": [
+            "及"
+          ],
+          "answerPinyin": "jí",
+          "fullSentence": "别着急，时间还来得及。",
+          "english": "Do not worry, there is still time.",
+          "grammar": "来得及"
+        }
+      ]
+    },
+    {
+      "id": "gf-060",
+      "subTheme": null,
+      "topicZh": "综合",
+      "topicEn": "Mixed grammar",
+      "setNumber": 4,
+      "difficulty": 2,
+      "items": [
+        {
+          "id": "gf-060-1",
+          "prompt": "__明天下大雨，比赛怎么办？",
+          "answer": "万一",
+          "accepted": [
+            "万一"
+          ],
+          "answerPinyin": "wànyī",
+          "fullSentence": "万一明天下大雨，比赛怎么办？",
+          "english": "What if it rains heavily tomorrow? What will happen to the match?",
+          "grammar": "万一…"
+        },
+        {
+          "id": "gf-060-2",
+          "prompt": "他太累了，__决定休息一天。",
+          "answer": "于是",
+          "accepted": [
+            "于是",
+            "所以",
+            "因此",
+            "就"
+          ],
+          "answerPinyin": "yúshì",
+          "fullSentence": "他太累了，于是决定休息一天。",
+          "english": "He was too tired, so he decided to rest for a day.",
+          "grammar": "…，于是…"
+        },
+        {
+          "id": "gf-060-3",
+          "prompt": "__你亲自去请他，否则他不会来。",
+          "answer": "除非",
+          "accepted": [
+            "除非"
+          ],
+          "answerPinyin": "chúfēi",
+          "fullSentence": "除非你亲自去请他，否则他不会来。",
+          "english": "Unless you go and invite him in person, he will not come.",
+          "grammar": "除非…否则…"
+        },
+        {
+          "id": "gf-060-4",
+          "prompt": "大家__认为这个办法最好。",
+          "answer": "一致",
+          "accepted": [
+            "一致",
+            "都"
+          ],
+          "answerPinyin": "yízhì",
+          "fullSentence": "大家一致认为这个办法最好。",
+          "english": "Everyone agrees that this method is the best.",
+          "grammar": "一致认为"
+        },
+        {
+          "id": "gf-060-5",
+          "prompt": "问题__出在哪儿？",
+          "answer": "到底",
+          "accepted": [
+            "到底",
+            "究竟"
+          ],
+          "answerPinyin": "dàodǐ",
+          "fullSentence": "问题到底出在哪儿？",
+          "english": "Where exactly does the problem lie?",
+          "grammar": "到底 + question"
+        }
+      ]
+    }
+  ],
+  "reorderings": [
+    {
+      "id": "so-001",
+      "subTheme": "1A",
+      "topicZh": "家庭",
+      "topicEn": "Family",
+      "chunks": [
+        "下棋。",
+        "我",
+        "一起",
+        "常常",
+        "跟爷爷"
+      ],
+      "answer": [
+        "我",
+        "常常",
+        "跟爷爷",
+        "一起",
+        "下棋。"
+      ],
+      "accepted": [
+        [
+          "我",
+          "常常",
+          "跟爷爷",
+          "一起",
+          "下棋。"
+        ],
+        [
+          "我",
+          "跟爷爷",
+          "常常",
+          "一起",
+          "下棋。"
+        ]
+      ],
+      "fullSentence": "我常常跟爷爷一起下棋。",
+      "english": "I often play chess with Grandpa.",
+      "grammar": "跟…一起"
+    },
+    {
+      "id": "so-002",
+      "subTheme": "1A",
+      "topicZh": "家庭",
+      "topicEn": "Family",
+      "chunks": [
+        "比我",
+        "五岁。",
+        "大",
+        "我姐姐"
+      ],
+      "answer": [
+        "我姐姐",
+        "比我",
+        "大",
+        "五岁。"
+      ],
+      "accepted": [
+        [
+          "我姐姐",
+          "比我",
+          "大",
+          "五岁。"
+        ]
+      ],
+      "fullSentence": "我姐姐比我大五岁。",
+      "english": "My older sister is five years older than me.",
+      "grammar": "A 比 B"
+    },
+    {
+      "id": "so-003",
+      "subTheme": "1A",
+      "topicZh": "家庭",
+      "topicEn": "Family",
+      "chunks": [
+        "让弟弟",
+        "妈妈",
+        "再看电视。",
+        "先做完作业"
+      ],
+      "answer": [
+        "妈妈",
+        "让弟弟",
+        "先做完作业",
+        "再看电视。"
+      ],
+      "accepted": [
+        [
+          "妈妈",
+          "让弟弟",
+          "先做完作业",
+          "再看电视。"
+        ]
+      ],
+      "fullSentence": "妈妈让弟弟先做完作业再看电视。",
+      "english": "Mum makes my younger brother finish his homework before watching television.",
+      "grammar": "让 / 先…再…"
+    },
+    {
+      "id": "so-004",
+      "subTheme": "1A",
+      "topicZh": "家庭",
+      "topicEn": "Family",
+      "chunks": [
+        "桌子上了。",
+        "放在",
+        "爸爸",
+        "把车钥匙"
+      ],
+      "answer": [
+        "爸爸",
+        "把车钥匙",
+        "放在",
+        "桌子上了。"
+      ],
+      "accepted": [
+        [
+          "爸爸",
+          "把车钥匙",
+          "放在",
+          "桌子上了。"
+        ]
+      ],
+      "fullSentence": "爸爸把车钥匙放在桌子上了。",
+      "english": "Dad put the car keys on the table.",
+      "grammar": "把 + 在"
+    },
+    {
+      "id": "so-005",
+      "subTheme": "1A",
+      "topicZh": "家庭",
+      "topicEn": "Family",
+      "chunks": [
+        "由祖父母",
+        "带大的。",
+        "很多孩子",
+        "是"
+      ],
+      "answer": [
+        "很多孩子",
+        "是",
+        "由祖父母",
+        "带大的。"
+      ],
+      "accepted": [
+        [
+          "很多孩子",
+          "是",
+          "由祖父母",
+          "带大的。"
+        ]
+      ],
+      "fullSentence": "很多孩子是由祖父母带大的。",
+      "english": "Many children are brought up by their grandparents.",
+      "grammar": "是由…的"
+    },
+    {
+      "id": "so-006",
+      "subTheme": "1A",
+      "topicZh": "家庭",
+      "topicEn": "Family",
+      "chunks": [
+        "父母很忙，",
+        "他们很关心我。",
+        "但是",
+        "虽然"
+      ],
+      "answer": [
+        "虽然",
+        "父母很忙，",
+        "但是",
+        "他们很关心我。"
+      ],
+      "accepted": [
+        [
+          "虽然",
+          "父母很忙，",
+          "但是",
+          "他们很关心我。"
+        ]
+      ],
+      "fullSentence": "虽然父母很忙，但是他们很关心我。",
+      "english": "Although my parents are busy, they care about me a lot.",
+      "grammar": "虽然…但是…"
+    },
+    {
+      "id": "so-007",
+      "subTheme": "1A",
+      "topicZh": "家庭",
+      "topicEn": "Family",
+      "chunks": [
+        "家人的",
+        "关心。",
+        "是",
+        "老人",
+        "最需要的"
+      ],
+      "answer": [
+        "老人",
+        "最需要的",
+        "是",
+        "家人的",
+        "关心。"
+      ],
+      "accepted": [
+        [
+          "老人",
+          "最需要的",
+          "是",
+          "家人的",
+          "关心。"
+        ]
+      ],
+      "fullSentence": "老人最需要的是家人的关心。",
+      "english": "What the elderly need most is the care of their family.",
+      "grammar": "relative clause + 是"
+    },
+    {
+      "id": "so-008",
+      "subTheme": "1A",
+      "topicZh": "家庭",
+      "topicEn": "Family",
+      "chunks": [
+        "减少",
+        "才能",
+        "家庭矛盾。",
+        "互相理解，",
+        "只有"
+      ],
+      "answer": [
+        "只有",
+        "互相理解，",
+        "才能",
+        "减少",
+        "家庭矛盾。"
+      ],
+      "accepted": [
+        [
+          "只有",
+          "互相理解，",
+          "才能",
+          "减少",
+          "家庭矛盾。"
+        ]
+      ],
+      "fullSentence": "只有互相理解，才能减少家庭矛盾。",
+      "english": "Only through mutual understanding can family conflicts be reduced.",
+      "grammar": "只有…才…"
+    },
+    {
+      "id": "so-009",
+      "subTheme": "1A",
+      "topicZh": "家庭",
+      "topicEn": "Family",
+      "chunks": [
+        "不应该",
+        "压力。",
+        "父母",
+        "太大的",
+        "给孩子"
+      ],
+      "answer": [
+        "父母",
+        "不应该",
+        "给孩子",
+        "太大的",
+        "压力。"
+      ],
+      "accepted": [
+        [
+          "父母",
+          "不应该",
+          "给孩子",
+          "太大的",
+          "压力。"
+        ]
+      ],
+      "fullSentence": "父母不应该给孩子太大的压力。",
+      "english": "Parents should not put too much pressure on their children.",
+      "grammar": "给 + person + noun"
+    },
+    {
+      "id": "so-010",
+      "subTheme": "1A",
+      "topicZh": "家庭",
+      "topicEn": "Family",
+      "chunks": [
+        "年龄问题，",
+        "沟通问题。",
+        "而是",
+        "不是",
+        "代沟"
+      ],
+      "answer": [
+        "代沟",
+        "不是",
+        "年龄问题，",
+        "而是",
+        "沟通问题。"
+      ],
+      "accepted": [
+        [
+          "代沟",
+          "不是",
+          "年龄问题，",
+          "而是",
+          "沟通问题。"
+        ]
+      ],
+      "fullSentence": "代沟不是年龄问题，而是沟通问题。",
+      "english": "The generation gap is not an age problem but a communication problem.",
+      "grammar": "不是…而是…"
+    },
+    {
+      "id": "so-011",
+      "subTheme": "1A",
+      "topicZh": "家庭",
+      "topicEn": "Family",
+      "chunks": [
+        "来说，",
+        "比钱",
+        "对老人",
+        "更重要。",
+        "健康"
+      ],
+      "answer": [
+        "对老人",
+        "来说，",
+        "健康",
+        "比钱",
+        "更重要。"
+      ],
+      "accepted": [
+        [
+          "对老人",
+          "来说，",
+          "健康",
+          "比钱",
+          "更重要。"
+        ]
+      ],
+      "fullSentence": "对老人来说，健康比钱更重要。",
+      "english": "For the elderly, health is more important than money.",
+      "grammar": "对…来说 / 比"
+    },
+    {
+      "id": "so-012",
+      "subTheme": "1A",
+      "topicZh": "家庭",
+      "topicEn": "Family",
+      "chunks": [
+        "给父母打电话。",
+        "工作",
+        "他",
+        "无论",
+        "都会",
+        "多忙，"
+      ],
+      "answer": [
+        "无论",
+        "工作",
+        "多忙，",
+        "他",
+        "都会",
+        "给父母打电话。"
+      ],
+      "accepted": [
+        [
+          "无论",
+          "工作",
+          "多忙，",
+          "他",
+          "都会",
+          "给父母打电话。"
+        ],
+        [
+          "工作",
+          "无论",
+          "多忙，",
+          "他",
+          "都会",
+          "给父母打电话。"
+        ]
+      ],
+      "fullSentence": "无论工作多忙，他都会给父母打电话。",
+      "english": "However busy work is, he always phones his parents.",
+      "grammar": "无论…都…"
+    },
+    {
+      "id": "so-013",
+      "subTheme": "1B",
+      "topicZh": "教育与就业",
+      "topicEn": "Education and work",
+      "chunks": [
+        "开始",
+        "上课。",
+        "我们",
+        "八点半",
+        "每天早上"
+      ],
+      "answer": [
+        "我们",
+        "每天早上",
+        "八点半",
+        "开始",
+        "上课。"
+      ],
+      "accepted": [
+        [
+          "我们",
+          "每天早上",
+          "八点半",
+          "开始",
+          "上课。"
+        ],
+        [
+          "每天早上",
+          "我们",
+          "八点半",
+          "开始",
+          "上课。"
+        ]
+      ],
+      "fullSentence": "我们每天早上八点半开始上课。",
+      "english": "We start lessons at half past eight every morning.",
+      "grammar": "time before verb"
+    },
+    {
+      "id": "so-014",
+      "subTheme": "1B",
+      "topicZh": "教育与就业",
+      "topicEn": "Education and work",
+      "chunks": [
+        "说得",
+        "多了。",
+        "比我",
+        "他的中文",
+        "流利"
+      ],
+      "answer": [
+        "他的中文",
+        "说得",
+        "比我",
+        "流利",
+        "多了。"
+      ],
+      "accepted": [
+        [
+          "他的中文",
+          "说得",
+          "比我",
+          "流利",
+          "多了。"
+        ],
+        [
+          "他的中文",
+          "比我",
+          "说得",
+          "流利",
+          "多了。"
+        ]
+      ],
+      "fullSentence": "他的中文说得比我流利多了。",
+      "english": "He speaks Chinese much more fluently than me.",
+      "grammar": "得 + 比"
+    },
+    {
+      "id": "so-015",
+      "subTheme": "1B",
+      "topicZh": "教育与就业",
+      "topicEn": "Education and work",
+      "chunks": [
+        "背",
+        "把课文",
+        "要求学生",
+        "下来。",
+        "老师"
+      ],
+      "answer": [
+        "老师",
+        "要求学生",
+        "把课文",
+        "背",
+        "下来。"
+      ],
+      "accepted": [
+        [
+          "老师",
+          "要求学生",
+          "把课文",
+          "背",
+          "下来。"
+        ]
+      ],
+      "fullSentence": "老师要求学生把课文背下来。",
+      "english": "The teacher asks the students to learn the text by heart.",
+      "grammar": "把 + 下来"
+    },
+    {
+      "id": "so-016",
+      "subTheme": "1B",
+      "topicZh": "教育与就业",
+      "topicEn": "Education and work",
+      "chunks": [
+        "大学",
+        "还没",
+        "决定",
+        "学什么专业。",
+        "我"
+      ],
+      "answer": [
+        "我",
+        "还没",
+        "决定",
+        "大学",
+        "学什么专业。"
+      ],
+      "accepted": [
+        [
+          "我",
+          "还没",
+          "决定",
+          "大学",
+          "学什么专业。"
+        ]
+      ],
+      "fullSentence": "我还没决定大学学什么专业。",
+      "english": "I have not yet decided what subject to study at university.",
+      "grammar": "还没 + verb"
+    },
+    {
+      "id": "so-017",
+      "subTheme": "1B",
+      "topicZh": "教育与就业",
+      "topicEn": "Education and work",
+      "chunks": [
+        "放弃了",
+        "很多爱好。",
+        "考上大学，",
+        "为了",
+        "他"
+      ],
+      "answer": [
+        "为了",
+        "考上大学，",
+        "他",
+        "放弃了",
+        "很多爱好。"
+      ],
+      "accepted": [
+        [
+          "为了",
+          "考上大学，",
+          "他",
+          "放弃了",
+          "很多爱好。"
+        ],
+        [
+          "他",
+          "为了",
+          "考上大学，",
+          "放弃了",
+          "很多爱好。"
+        ]
+      ],
+      "fullSentence": "为了考上大学，他放弃了很多爱好。",
+      "english": "To get into university, he gave up many hobbies.",
+      "grammar": "为了…"
+    },
+    {
+      "id": "so-018",
+      "subTheme": "1B",
+      "topicZh": "教育与就业",
+      "topicEn": "Education and work",
+      "chunks": [
+        "上课以外，",
+        "还要",
+        "参加补习班。",
+        "学生们",
+        "除了"
+      ],
+      "answer": [
+        "学生们",
+        "除了",
+        "上课以外，",
+        "还要",
+        "参加补习班。"
+      ],
+      "accepted": [
+        [
+          "学生们",
+          "除了",
+          "上课以外，",
+          "还要",
+          "参加补习班。"
+        ],
+        [
+          "除了",
+          "上课以外，",
+          "学生们",
+          "还要",
+          "参加补习班。"
+        ]
+      ],
+      "fullSentence": "学生们除了上课以外，还要参加补习班。",
+      "english": "Besides going to class, students also have to attend cram school.",
+      "grammar": "除了…还…"
+    },
+    {
+      "id": "so-019",
+      "subTheme": "1B",
+      "topicZh": "教育与就业",
+      "topicEn": "Education and work",
+      "chunks": [
+        "容易。",
+        "并不",
+        "找到",
+        "理想的工作",
+        "一份"
+      ],
+      "answer": [
+        "找到",
+        "一份",
+        "理想的工作",
+        "并不",
+        "容易。"
+      ],
+      "accepted": [
+        [
+          "找到",
+          "一份",
+          "理想的工作",
+          "并不",
+          "容易。"
+        ]
+      ],
+      "fullSentence": "找到一份理想的工作并不容易。",
+      "english": "Finding an ideal job is not easy.",
+      "grammar": "verb phrase as subject"
+    },
+    {
+      "id": "so-020",
+      "subTheme": "1B",
+      "topicZh": "教育与就业",
+      "topicEn": "Education and work",
+      "chunks": [
+        "就",
+        "他",
+        "一毕业",
+        "工作。",
+        "找到了"
+      ],
+      "answer": [
+        "他",
+        "一毕业",
+        "就",
+        "找到了",
+        "工作。"
+      ],
+      "accepted": [
+        [
+          "他",
+          "一毕业",
+          "就",
+          "找到了",
+          "工作。"
+        ]
+      ],
+      "fullSentence": "他一毕业就找到了工作。",
+      "english": "He found a job as soon as he graduated.",
+      "grammar": "一…就…"
+    },
+    {
+      "id": "so-021",
+      "subTheme": "1B",
+      "topicZh": "教育与就业",
+      "topicEn": "Education and work",
+      "chunks": [
+        "注意",
+        "也要",
+        "工作",
+        "身体。",
+        "再忙"
+      ],
+      "answer": [
+        "工作",
+        "再忙",
+        "也要",
+        "注意",
+        "身体。"
+      ],
+      "accepted": [
+        [
+          "工作",
+          "再忙",
+          "也要",
+          "注意",
+          "身体。"
+        ]
+      ],
+      "fullSentence": "工作再忙也要注意身体。",
+      "english": "However busy work is, you must look after your health.",
+      "grammar": "再…也…"
+    },
+    {
+      "id": "so-022",
+      "subTheme": "1B",
+      "topicZh": "教育与就业",
+      "topicEn": "Education and work",
+      "chunks": [
+        "而",
+        "年轻人",
+        "只为了钱",
+        "工作。",
+        "不应该"
+      ],
+      "answer": [
+        "年轻人",
+        "不应该",
+        "只为了钱",
+        "而",
+        "工作。"
+      ],
+      "accepted": [
+        [
+          "年轻人",
+          "不应该",
+          "只为了钱",
+          "而",
+          "工作。"
+        ]
+      ],
+      "fullSentence": "年轻人不应该只为了钱而工作。",
+      "english": "Young people should not work only for money.",
+      "grammar": "为了…而…"
+    },
+    {
+      "id": "so-023",
+      "subTheme": "1B",
+      "topicZh": "教育与就业",
+      "topicEn": "Education and work",
+      "chunks": [
+        "给学生",
+        "压力。",
+        "带来了",
+        "很大的",
+        "高考"
+      ],
+      "answer": [
+        "高考",
+        "给学生",
+        "带来了",
+        "很大的",
+        "压力。"
+      ],
+      "accepted": [
+        [
+          "高考",
+          "给学生",
+          "带来了",
+          "很大的",
+          "压力。"
+        ]
+      ],
+      "fullSentence": "高考给学生带来了很大的压力。",
+      "english": "The gaokao brings students a great deal of pressure.",
+      "grammar": "给…带来"
+    },
+    {
+      "id": "so-024",
+      "subTheme": "1B",
+      "topicZh": "教育与就业",
+      "topicEn": "Education and work",
+      "chunks": [
+        "帮助下，",
+        "有了",
+        "在老师的",
+        "很大的进步。",
+        "他的成绩"
+      ],
+      "answer": [
+        "在老师的",
+        "帮助下，",
+        "他的成绩",
+        "有了",
+        "很大的进步。"
+      ],
+      "accepted": [
+        [
+          "在老师的",
+          "帮助下，",
+          "他的成绩",
+          "有了",
+          "很大的进步。"
+        ],
+        [
+          "他的成绩",
+          "在老师的",
+          "帮助下，",
+          "有了",
+          "很大的进步。"
+        ]
+      ],
+      "fullSentence": "在老师的帮助下，他的成绩有了很大的进步。",
+      "english": "With the teacher's help, his grades improved greatly.",
+      "grammar": "在…下"
+    },
+    {
+      "id": "so-025",
+      "subTheme": "2A",
+      "topicZh": "传统",
+      "topicEn": "Traditions",
+      "chunks": [
+        "最重要的",
+        "中国",
+        "节日。",
+        "春节",
+        "是"
+      ],
+      "answer": [
+        "春节",
+        "是",
+        "中国",
+        "最重要的",
+        "节日。"
+      ],
+      "accepted": [
+        [
+          "春节",
+          "是",
+          "中国",
+          "最重要的",
+          "节日。"
+        ]
+      ],
+      "fullSentence": "春节是中国最重要的节日。",
+      "english": "Spring Festival is China's most important festival.",
+      "grammar": "A 是 B"
+    },
+    {
+      "id": "so-026",
+      "subTheme": "2A",
+      "topicZh": "传统",
+      "topicEn": "Traditions",
+      "chunks": [
+        "爷爷奶奶",
+        "孩子们",
+        "收到了",
+        "红包。",
+        "给的"
+      ],
+      "answer": [
+        "孩子们",
+        "收到了",
+        "爷爷奶奶",
+        "给的",
+        "红包。"
+      ],
+      "accepted": [
+        [
+          "孩子们",
+          "收到了",
+          "爷爷奶奶",
+          "给的",
+          "红包。"
+        ]
+      ],
+      "fullSentence": "孩子们收到了爷爷奶奶给的红包。",
+      "english": "The children received the red envelopes their grandparents gave them.",
+      "grammar": "relative clause + 的"
+    },
+    {
+      "id": "so-027",
+      "subTheme": "2A",
+      "topicZh": "传统",
+      "topicEn": "Traditions",
+      "chunks": [
+        "贴着",
+        "一副",
+        "门上",
+        "春联。",
+        "红色的"
+      ],
+      "answer": [
+        "门上",
+        "贴着",
+        "一副",
+        "红色的",
+        "春联。"
+      ],
+      "accepted": [
+        [
+          "门上",
+          "贴着",
+          "一副",
+          "红色的",
+          "春联。"
+        ]
+      ],
+      "fullSentence": "门上贴着一副红色的春联。",
+      "english": "A pair of red Spring Festival couplets is pasted on the door.",
+      "grammar": "place + verb + 着"
+    },
+    {
+      "id": "so-028",
+      "subTheme": "2A",
+      "topicZh": "传统",
+      "topicEn": "Traditions",
+      "chunks": [
+        "一起",
+        "年夜饭。",
+        "吃",
+        "坐在",
+        "一家人"
+      ],
+      "answer": [
+        "一家人",
+        "坐在",
+        "一起",
+        "吃",
+        "年夜饭。"
+      ],
+      "accepted": [
+        [
+          "一家人",
+          "坐在",
+          "一起",
+          "吃",
+          "年夜饭。"
+        ]
+      ],
+      "fullSentence": "一家人坐在一起吃年夜饭。",
+      "english": "The whole family sits together eating New Year's Eve dinner.",
+      "grammar": "坐在一起"
+    },
+    {
+      "id": "so-029",
+      "subTheme": "2A",
+      "topicZh": "传统",
+      "topicEn": "Traditions",
+      "chunks": [
+        "知道",
+        "吃粽子吗？",
+        "为什么",
+        "端午节",
+        "你"
+      ],
+      "answer": [
+        "你",
+        "知道",
+        "端午节",
+        "为什么",
+        "吃粽子吗？"
+      ],
+      "accepted": [
+        [
+          "你",
+          "知道",
+          "端午节",
+          "为什么",
+          "吃粽子吗？"
+        ],
+        [
+          "你",
+          "知道",
+          "为什么",
+          "端午节",
+          "吃粽子吗？"
+        ]
+      ],
+      "fullSentence": "你知道端午节为什么吃粽子吗？",
+      "english": "Do you know why people eat zongzi at the Dragon Boat Festival?",
+      "grammar": "embedded question"
+    },
+    {
+      "id": "so-030",
+      "subTheme": "2A",
+      "topicZh": "传统",
+      "topicEn": "Traditions",
+      "chunks": [
+        "把房子",
+        "打扫得",
+        "干干净净。",
+        "妈妈"
+      ],
+      "answer": [
+        "妈妈",
+        "把房子",
+        "打扫得",
+        "干干净净。"
+      ],
+      "accepted": [
+        [
+          "妈妈",
+          "把房子",
+          "打扫得",
+          "干干净净。"
+        ]
+      ],
+      "fullSentence": "妈妈把房子打扫得干干净净。",
+      "english": "Mum cleaned the house until it was spotless.",
+      "grammar": "把 + 得"
+    },
+    {
+      "id": "so-031",
+      "subTheme": "2A",
+      "topicZh": "传统",
+      "topicEn": "Traditions",
+      "chunks": [
+        "离家",
+        "回家过年。",
+        "他",
+        "多远，",
+        "不管",
+        "都要"
+      ],
+      "answer": [
+        "不管",
+        "离家",
+        "多远，",
+        "他",
+        "都要",
+        "回家过年。"
+      ],
+      "accepted": [
+        [
+          "不管",
+          "离家",
+          "多远，",
+          "他",
+          "都要",
+          "回家过年。"
+        ],
+        [
+          "他",
+          "不管",
+          "离家",
+          "多远，",
+          "都要",
+          "回家过年。"
+        ]
+      ],
+      "fullSentence": "不管离家多远，他都要回家过年。",
+      "english": "However far from home he is, he always goes home for New Year.",
+      "grammar": "不管…都…"
+    },
+    {
+      "id": "so-032",
+      "subTheme": "2A",
+      "topicZh": "传统",
+      "topicEn": "Traditions",
+      "chunks": [
+        "了。",
+        "不感兴趣",
+        "越来越",
+        "对传统节日",
+        "年轻人"
+      ],
+      "answer": [
+        "年轻人",
+        "对传统节日",
+        "越来越",
+        "不感兴趣",
+        "了。"
+      ],
+      "accepted": [
+        [
+          "年轻人",
+          "对传统节日",
+          "越来越",
+          "不感兴趣",
+          "了。"
+        ]
+      ],
+      "fullSentence": "年轻人对传统节日越来越不感兴趣了。",
+      "english": "Young people are less and less interested in traditional festivals.",
+      "grammar": "对…感兴趣"
+    },
+    {
+      "id": "so-033",
+      "subTheme": "2A",
+      "topicZh": "传统",
+      "topicEn": "Traditions",
+      "chunks": [
+        "过年的方式",
+        "社会的发展，",
+        "改变了。",
+        "随着",
+        "也"
+      ],
+      "answer": [
+        "随着",
+        "社会的发展，",
+        "过年的方式",
+        "也",
+        "改变了。"
+      ],
+      "accepted": [
+        [
+          "随着",
+          "社会的发展，",
+          "过年的方式",
+          "也",
+          "改变了。"
+        ],
+        [
+          "过年的方式",
+          "随着",
+          "社会的发展，",
+          "也",
+          "改变了。"
+        ]
+      ],
+      "fullSentence": "随着社会的发展，过年的方式也改变了。",
+      "english": "As society has developed, ways of celebrating New Year have changed too.",
+      "grammar": "随着…"
+    },
+    {
+      "id": "so-034",
+      "subTheme": "2A",
+      "topicZh": "传统",
+      "topicEn": "Traditions",
+      "chunks": [
+        "把传统文化",
+        "传给",
+        "下一代。",
+        "应该",
+        "我们"
+      ],
+      "answer": [
+        "我们",
+        "应该",
+        "把传统文化",
+        "传给",
+        "下一代。"
+      ],
+      "accepted": [
+        [
+          "我们",
+          "应该",
+          "把传统文化",
+          "传给",
+          "下一代。"
+        ]
+      ],
+      "fullSentence": "我们应该把传统文化传给下一代。",
+      "english": "We should pass traditional culture on to the next generation.",
+      "grammar": "把 + 给"
+    },
+    {
+      "id": "so-035",
+      "subTheme": "2A",
+      "topicZh": "传统",
+      "topicEn": "Traditions",
+      "chunks": [
+        "外国朋友",
+        "连",
+        "中国的春节。",
+        "喜欢",
+        "都"
+      ],
+      "answer": [
+        "连",
+        "外国朋友",
+        "都",
+        "喜欢",
+        "中国的春节。"
+      ],
+      "accepted": [
+        [
+          "连",
+          "外国朋友",
+          "都",
+          "喜欢",
+          "中国的春节。"
+        ]
+      ],
+      "fullSentence": "连外国朋友都喜欢中国的春节。",
+      "english": "Even foreign friends like China's Spring Festival.",
+      "grammar": "连…都…"
+    },
+    {
+      "id": "so-036",
+      "subTheme": "2A",
+      "topicZh": "传统",
+      "topicEn": "Traditions",
+      "chunks": [
+        "代表",
+        "好运。",
+        "红色",
+        "中国人",
+        "认为"
+      ],
+      "answer": [
+        "中国人",
+        "认为",
+        "红色",
+        "代表",
+        "好运。"
+      ],
+      "accepted": [
+        [
+          "中国人",
+          "认为",
+          "红色",
+          "代表",
+          "好运。"
+        ]
+      ],
+      "fullSentence": "中国人认为红色代表好运。",
+      "english": "Chinese people believe that red represents good luck.",
+      "grammar": "认为 + clause"
+    },
+    {
+      "id": "so-037",
+      "subTheme": "2B",
+      "topicZh": "文化活动",
+      "topicEn": "Cultural activities",
+      "chunks": [
+        "感兴趣。",
+        "对",
+        "非常",
+        "中国电影",
+        "我"
+      ],
+      "answer": [
+        "我",
+        "对",
+        "中国电影",
+        "非常",
+        "感兴趣。"
+      ],
+      "accepted": [
+        [
+          "我",
+          "对",
+          "中国电影",
+          "非常",
+          "感兴趣。"
+        ]
+      ],
+      "fullSentence": "我对中国电影非常感兴趣。",
+      "english": "I am very interested in Chinese films.",
+      "grammar": "对…感兴趣"
+    },
+    {
+      "id": "so-038",
+      "subTheme": "2B",
+      "topicZh": "文化活动",
+      "topicEn": "Cultural activities",
+      "chunks": [
+        "看过的",
+        "最好的电影。",
+        "这",
+        "我",
+        "是"
+      ],
+      "answer": [
+        "这",
+        "是",
+        "我",
+        "看过的",
+        "最好的电影。"
+      ],
+      "accepted": [
+        [
+          "这",
+          "是",
+          "我",
+          "看过的",
+          "最好的电影。"
+        ]
+      ],
+      "fullSentence": "这是我看过的最好的电影。",
+      "english": "This is the best film I have ever seen.",
+      "grammar": "relative clause + 的"
+    },
+    {
+      "id": "so-039",
+      "subTheme": "2B",
+      "topicZh": "文化活动",
+      "topicEn": "Cultural activities",
+      "chunks": [
+        "弹得",
+        "非常",
+        "她",
+        "好听。",
+        "弹钢琴"
+      ],
+      "answer": [
+        "她",
+        "弹钢琴",
+        "弹得",
+        "非常",
+        "好听。"
+      ],
+      "accepted": [
+        [
+          "她",
+          "弹钢琴",
+          "弹得",
+          "非常",
+          "好听。"
+        ]
+      ],
+      "fullSentence": "她弹钢琴弹得非常好听。",
+      "english": "She plays the piano beautifully.",
+      "grammar": "verb + object + verb + 得"
+    },
+    {
+      "id": "so-040",
+      "subTheme": "2B",
+      "topicZh": "文化活动",
+      "topicEn": "Cultural activities",
+      "chunks": [
+        "听音乐，",
+        "看书。",
+        "喜欢",
+        "一边",
+        "我",
+        "一边"
+      ],
+      "answer": [
+        "我",
+        "喜欢",
+        "一边",
+        "听音乐，",
+        "一边",
+        "看书。"
+      ],
+      "accepted": [
+        [
+          "我",
+          "喜欢",
+          "一边",
+          "听音乐，",
+          "一边",
+          "看书。"
+        ]
+      ],
+      "fullSentence": "我喜欢一边听音乐，一边看书。",
+      "english": "I like listening to music while reading.",
+      "grammar": "一边…一边…"
+    },
+    {
+      "id": "so-041",
+      "subTheme": "2B",
+      "topicZh": "文化活动",
+      "topicEn": "Cultural activities",
+      "chunks": [
+        "改编的。",
+        "这部电视剧",
+        "是",
+        "根据",
+        "真实的故事"
+      ],
+      "answer": [
+        "这部电视剧",
+        "是",
+        "根据",
+        "真实的故事",
+        "改编的。"
+      ],
+      "accepted": [
+        [
+          "这部电视剧",
+          "是",
+          "根据",
+          "真实的故事",
+          "改编的。"
+        ]
+      ],
+      "fullSentence": "这部电视剧是根据真实的故事改编的。",
+      "english": "This TV series is based on a true story.",
+      "grammar": "是…的 / 根据"
+    },
+    {
+      "id": "so-042",
+      "subTheme": "2B",
+      "topicZh": "文化活动",
+      "topicEn": "Cultural activities",
+      "chunks": [
+        "没有",
+        "那么",
+        "流行音乐",
+        "受欢迎。",
+        "京剧",
+        "在年轻人中"
+      ],
+      "answer": [
+        "京剧",
+        "在年轻人中",
+        "没有",
+        "流行音乐",
+        "那么",
+        "受欢迎。"
+      ],
+      "accepted": [
+        [
+          "京剧",
+          "在年轻人中",
+          "没有",
+          "流行音乐",
+          "那么",
+          "受欢迎。"
+        ],
+        [
+          "在年轻人中",
+          "京剧",
+          "没有",
+          "流行音乐",
+          "那么",
+          "受欢迎。"
+        ]
+      ],
+      "fullSentence": "京剧在年轻人中没有流行音乐那么受欢迎。",
+      "english": "Peking opera is not as popular with young people as pop music.",
+      "grammar": "A 没有 B 那么"
+    },
+    {
+      "id": "so-043",
+      "subTheme": "2B",
+      "topicZh": "文化活动",
+      "topicEn": "Cultural activities",
+      "chunks": [
+        "哭了。",
+        "看完",
+        "我",
+        "这部电影",
+        "以后，"
+      ],
+      "answer": [
+        "看完",
+        "这部电影",
+        "以后，",
+        "我",
+        "哭了。"
+      ],
+      "accepted": [
+        [
+          "看完",
+          "这部电影",
+          "以后，",
+          "我",
+          "哭了。"
+        ],
+        [
+          "我",
+          "看完",
+          "这部电影",
+          "以后，",
+          "哭了。"
+        ]
+      ],
+      "fullSentence": "看完这部电影以后，我哭了。",
+      "english": "After watching this film, I cried.",
+      "grammar": "…以后"
+    },
+    {
+      "id": "so-044",
+      "subTheme": "2B",
+      "topicZh": "文化活动",
+      "topicEn": "Cultural activities",
+      "chunks": [
+        "让我",
+        "这首歌",
+        "家乡。",
+        "想起了",
+        "我的"
+      ],
+      "answer": [
+        "这首歌",
+        "让我",
+        "想起了",
+        "我的",
+        "家乡。"
+      ],
+      "accepted": [
+        [
+          "这首歌",
+          "让我",
+          "想起了",
+          "我的",
+          "家乡。"
+        ]
+      ],
+      "fullSentence": "这首歌让我想起了我的家乡。",
+      "english": "This song reminded me of my hometown.",
+      "grammar": "让 + person + verb"
+    },
+    {
+      "id": "so-045",
+      "subTheme": "2B",
+      "topicZh": "文化活动",
+      "topicEn": "Cultural activities",
+      "chunks": [
+        "看电视，",
+        "几本书。",
+        "不如",
+        "多看",
+        "与其"
+      ],
+      "answer": [
+        "与其",
+        "看电视，",
+        "不如",
+        "多看",
+        "几本书。"
+      ],
+      "accepted": [
+        [
+          "与其",
+          "看电视，",
+          "不如",
+          "多看",
+          "几本书。"
+        ]
+      ],
+      "fullSentence": "与其看电视，不如多看几本书。",
+      "english": "Rather than watch television, it is better to read a few more books.",
+      "grammar": "与其…不如…"
+    },
+    {
+      "id": "so-046",
+      "subTheme": "2B",
+      "topicZh": "文化活动",
+      "topicEn": "Cultural activities",
+      "chunks": [
+        "喜爱。",
+        "深受",
+        "小说",
+        "读者",
+        "这位作家的"
+      ],
+      "answer": [
+        "这位作家的",
+        "小说",
+        "深受",
+        "读者",
+        "喜爱。"
+      ],
+      "accepted": [
+        [
+          "这位作家的",
+          "小说",
+          "深受",
+          "读者",
+          "喜爱。"
+        ]
+      ],
+      "fullSentence": "这位作家的小说深受读者喜爱。",
+      "english": "This writer's novels are deeply loved by readers.",
+      "grammar": "深受…喜爱"
+    },
+    {
+      "id": "so-047",
+      "subTheme": "2B",
+      "topicZh": "文化活动",
+      "topicEn": "Cultural activities",
+      "chunks": [
+        "而且",
+        "能放松，",
+        "能学习语言。",
+        "不但",
+        "看电影"
+      ],
+      "answer": [
+        "看电影",
+        "不但",
+        "能放松，",
+        "而且",
+        "能学习语言。"
+      ],
+      "accepted": [
+        [
+          "看电影",
+          "不但",
+          "能放松，",
+          "而且",
+          "能学习语言。"
+        ]
+      ],
+      "fullSentence": "看电影不但能放松，而且能学习语言。",
+      "english": "Watching films not only relaxes you but also helps you learn a language.",
+      "grammar": "不但…而且…"
+    },
+    {
+      "id": "so-048",
+      "subTheme": "2B",
+      "topicZh": "文化活动",
+      "topicEn": "Cultural activities",
+      "chunks": [
+        "北京。",
+        "九十年代的",
+        "二十世纪",
+        "发生在",
+        "这个故事"
+      ],
+      "answer": [
+        "这个故事",
+        "发生在",
+        "二十世纪",
+        "九十年代的",
+        "北京。"
+      ],
+      "accepted": [
+        [
+          "这个故事",
+          "发生在",
+          "二十世纪",
+          "九十年代的",
+          "北京。"
+        ]
+      ],
+      "fullSentence": "这个故事发生在二十世纪九十年代的北京。",
+      "english": "This story takes place in Beijing in the 1990s.",
+      "grammar": "发生在…"
+    },
+    {
+      "id": "so-049",
+      "subTheme": "3A",
+      "topicZh": "通讯与科技",
+      "topicEn": "Communication and technology",
+      "chunks": [
+        "三个小时",
+        "花",
+        "他",
+        "玩手机。",
+        "每天"
+      ],
+      "answer": [
+        "他",
+        "每天",
+        "花",
+        "三个小时",
+        "玩手机。"
+      ],
+      "accepted": [
+        [
+          "他",
+          "每天",
+          "花",
+          "三个小时",
+          "玩手机。"
+        ],
+        [
+          "每天",
+          "他",
+          "花",
+          "三个小时",
+          "玩手机。"
+        ]
+      ],
+      "fullSentence": "他每天花三个小时玩手机。",
+      "english": "He spends three hours on his phone every day.",
+      "grammar": "花 + time + verb"
+    },
+    {
+      "id": "so-050",
+      "subTheme": "3A",
+      "topicZh": "通讯与科技",
+      "topicEn": "Communication and technology",
+      "chunks": [
+        "忘了",
+        "带来。",
+        "把手机",
+        "今天",
+        "我"
+      ],
+      "answer": [
+        "我",
+        "今天",
+        "忘了",
+        "把手机",
+        "带来。"
+      ],
+      "accepted": [
+        [
+          "我",
+          "今天",
+          "忘了",
+          "把手机",
+          "带来。"
+        ],
+        [
+          "今天",
+          "我",
+          "忘了",
+          "把手机",
+          "带来。"
+        ]
+      ],
+      "fullSentence": "我今天忘了把手机带来。",
+      "english": "I forgot to bring my phone today.",
+      "grammar": "把 + direction"
+    },
+    {
+      "id": "so-051",
+      "subTheme": "3A",
+      "topicZh": "通讯与科技",
+      "topicEn": "Communication and technology",
+      "chunks": [
+        "把照片",
+        "发到了",
+        "朋友圈。",
+        "他",
+        "昨天"
+      ],
+      "answer": [
+        "他",
+        "昨天",
+        "把照片",
+        "发到了",
+        "朋友圈。"
+      ],
+      "accepted": [
+        [
+          "他",
+          "昨天",
+          "把照片",
+          "发到了",
+          "朋友圈。"
+        ],
+        [
+          "昨天",
+          "他",
+          "把照片",
+          "发到了",
+          "朋友圈。"
+        ]
+      ],
+      "fullSentence": "他昨天把照片发到了朋友圈。",
+      "english": "He posted the photos on WeChat Moments yesterday.",
+      "grammar": "把 + 到"
+    },
+    {
+      "id": "so-052",
+      "subTheme": "3A",
+      "topicZh": "通讯与科技",
+      "topicEn": "Communication and technology",
+      "chunks": [
+        "觉得",
+        "麻烦。",
+        "老人",
+        "有点儿",
+        "用手机付款"
+      ],
+      "answer": [
+        "老人",
+        "觉得",
+        "用手机付款",
+        "有点儿",
+        "麻烦。"
+      ],
+      "accepted": [
+        [
+          "老人",
+          "觉得",
+          "用手机付款",
+          "有点儿",
+          "麻烦。"
+        ]
+      ],
+      "fullSentence": "老人觉得用手机付款有点儿麻烦。",
+      "english": "Older people find paying by phone a bit troublesome.",
+      "grammar": "有点儿 + adj"
+    },
+    {
+      "id": "so-053",
+      "subTheme": "3A",
+      "topicZh": "通讯与科技",
+      "topicEn": "Communication and technology",
+      "chunks": [
+        "了。",
+        "很多人",
+        "离不开",
+        "手机",
+        "已经"
+      ],
+      "answer": [
+        "很多人",
+        "已经",
+        "离不开",
+        "手机",
+        "了。"
+      ],
+      "accepted": [
+        [
+          "很多人",
+          "已经",
+          "离不开",
+          "手机",
+          "了。"
+        ]
+      ],
+      "fullSentence": "很多人已经离不开手机了。",
+      "english": "Many people can no longer do without their phones.",
+      "grammar": "已经…了 / 离不开"
+    },
+    {
+      "id": "so-054",
+      "subTheme": "3A",
+      "topicZh": "通讯与科技",
+      "topicEn": "Communication and technology",
+      "chunks": [
+        "朋友",
+        "不一定",
+        "都",
+        "可靠。",
+        "网上的"
+      ],
+      "answer": [
+        "网上的",
+        "朋友",
+        "不一定",
+        "都",
+        "可靠。"
+      ],
+      "accepted": [
+        [
+          "网上的",
+          "朋友",
+          "不一定",
+          "都",
+          "可靠。"
+        ]
+      ],
+      "fullSentence": "网上的朋友不一定都可靠。",
+      "english": "Friends you make online are not necessarily all reliable.",
+      "grammar": "不一定"
+    },
+    {
+      "id": "so-055",
+      "subTheme": "3A",
+      "topicZh": "通讯与科技",
+      "topicEn": "Communication and technology",
+      "chunks": [
+        "安全上网。",
+        "应该",
+        "怎么",
+        "学校",
+        "教学生"
+      ],
+      "answer": [
+        "学校",
+        "应该",
+        "教学生",
+        "怎么",
+        "安全上网。"
+      ],
+      "accepted": [
+        [
+          "学校",
+          "应该",
+          "教学生",
+          "怎么",
+          "安全上网。"
+        ]
+      ],
+      "fullSentence": "学校应该教学生怎么安全上网。",
+      "english": "Schools should teach students how to use the internet safely.",
+      "grammar": "教 + person + 怎么 + verb"
+    },
+    {
+      "id": "so-056",
+      "subTheme": "3A",
+      "topicZh": "通讯与科技",
+      "topicEn": "Communication and technology",
+      "chunks": [
+        "通过",
+        "我",
+        "社交媒体",
+        "很多朋友。",
+        "认识了"
+      ],
+      "answer": [
+        "我",
+        "通过",
+        "社交媒体",
+        "认识了",
+        "很多朋友。"
+      ],
+      "accepted": [
+        [
+          "我",
+          "通过",
+          "社交媒体",
+          "认识了",
+          "很多朋友。"
+        ],
+        [
+          "通过",
+          "社交媒体",
+          "我",
+          "认识了",
+          "很多朋友。"
+        ]
+      ],
+      "fullSentence": "我通过社交媒体认识了很多朋友。",
+      "english": "I have met many friends through social media.",
+      "grammar": "通过…"
+    },
+    {
+      "id": "so-057",
+      "subTheme": "3A",
+      "topicZh": "通讯与科技",
+      "topicEn": "Communication and technology",
+      "chunks": [
+        "我们的生活",
+        "如果",
+        "很不方便。",
+        "没有网络，",
+        "就会"
+      ],
+      "answer": [
+        "如果",
+        "没有网络，",
+        "我们的生活",
+        "就会",
+        "很不方便。"
+      ],
+      "accepted": [
+        [
+          "如果",
+          "没有网络，",
+          "我们的生活",
+          "就会",
+          "很不方便。"
+        ]
+      ],
+      "fullSentence": "如果没有网络，我们的生活就会很不方便。",
+      "english": "Without the internet, our lives would be very inconvenient.",
+      "grammar": "如果…就…"
+    },
+    {
+      "id": "so-058",
+      "subTheme": "3A",
+      "topicZh": "通讯与科技",
+      "topicEn": "Communication and technology",
+      "chunks": [
+        "人们的",
+        "科技的发展",
+        "改变了",
+        "方式。",
+        "沟通"
+      ],
+      "answer": [
+        "科技的发展",
+        "改变了",
+        "人们的",
+        "沟通",
+        "方式。"
+      ],
+      "accepted": [
+        [
+          "科技的发展",
+          "改变了",
+          "人们的",
+          "沟通",
+          "方式。"
+        ]
+      ],
+      "fullSentence": "科技的发展改变了人们的沟通方式。",
+      "english": "The development of technology has changed how people communicate.",
+      "grammar": "noun phrase order"
+    },
+    {
+      "id": "so-059",
+      "subTheme": "3A",
+      "topicZh": "通讯与科技",
+      "topicEn": "Communication and technology",
+      "chunks": [
+        "偷走了。",
+        "被",
+        "他的",
+        "别人",
+        "个人信息"
+      ],
+      "answer": [
+        "他的",
+        "个人信息",
+        "被",
+        "别人",
+        "偷走了。"
+      ],
+      "accepted": [
+        [
+          "他的",
+          "个人信息",
+          "被",
+          "别人",
+          "偷走了。"
+        ]
+      ],
+      "fullSentence": "他的个人信息被别人偷走了。",
+      "english": "His personal information was stolen by someone.",
+      "grammar": "被 passive"
+    },
+    {
+      "id": "so-060",
+      "subTheme": "3A",
+      "topicZh": "通讯与科技",
+      "topicEn": "Communication and technology",
+      "chunks": [
+        "出去见朋友。",
+        "宁可",
+        "也不",
+        "他",
+        "在家玩手机，"
+      ],
+      "answer": [
+        "他",
+        "宁可",
+        "在家玩手机，",
+        "也不",
+        "出去见朋友。"
+      ],
+      "accepted": [
+        [
+          "他",
+          "宁可",
+          "在家玩手机，",
+          "也不",
+          "出去见朋友。"
+        ]
+      ],
+      "fullSentence": "他宁可在家玩手机，也不出去见朋友。",
+      "english": "He would rather stay at home on his phone than go out to see friends.",
+      "grammar": "宁可…也不…"
+    },
+    {
+      "id": "so-061",
+      "subTheme": "3B",
+      "topicZh": "经济与环境",
+      "topicEn": "Economy and environment",
+      "chunks": [
+        "放进",
+        "垃圾桶里。",
+        "请",
+        "空瓶子",
+        "把"
+      ],
+      "answer": [
+        "请",
+        "把",
+        "空瓶子",
+        "放进",
+        "垃圾桶里。"
+      ],
+      "accepted": [
+        [
+          "请",
+          "把",
+          "空瓶子",
+          "放进",
+          "垃圾桶里。"
+        ]
+      ],
+      "fullSentence": "请把空瓶子放进垃圾桶里。",
+      "english": "Please put the empty bottles in the bin.",
+      "grammar": "把 + direction"
+    },
+    {
+      "id": "so-062",
+      "subTheme": "3B",
+      "topicZh": "经济与环境",
+      "topicEn": "Economy and environment",
+      "chunks": [
+        "干净",
+        "以前",
+        "多了。",
+        "这里的空气",
+        "比"
+      ],
+      "answer": [
+        "这里的空气",
+        "比",
+        "以前",
+        "干净",
+        "多了。"
+      ],
+      "accepted": [
+        [
+          "这里的空气",
+          "比",
+          "以前",
+          "干净",
+          "多了。"
+        ]
+      ],
+      "fullSentence": "这里的空气比以前干净多了。",
+      "english": "The air here is much cleaner than before.",
+      "grammar": "A 比 B + adj + 多了"
+    },
+    {
+      "id": "so-063",
+      "subTheme": "3B",
+      "topicZh": "经济与环境",
+      "topicEn": "Economy and environment",
+      "chunks": [
+        "每个人",
+        "的",
+        "保护环境",
+        "责任。",
+        "是"
+      ],
+      "answer": [
+        "保护环境",
+        "是",
+        "每个人",
+        "的",
+        "责任。"
+      ],
+      "accepted": [
+        [
+          "保护环境",
+          "是",
+          "每个人",
+          "的",
+          "责任。"
+        ]
+      ],
+      "fullSentence": "保护环境是每个人的责任。",
+      "english": "Protecting the environment is everyone's responsibility.",
+      "grammar": "verb phrase as subject"
+    },
+    {
+      "id": "so-064",
+      "subTheme": "3B",
+      "topicZh": "经济与环境",
+      "topicEn": "Economy and environment",
+      "chunks": [
+        "去",
+        "越来越多的人",
+        "上班。",
+        "坐地铁",
+        "选择"
+      ],
+      "answer": [
+        "越来越多的人",
+        "选择",
+        "坐地铁",
+        "去",
+        "上班。"
+      ],
+      "accepted": [
+        [
+          "越来越多的人",
+          "选择",
+          "坐地铁",
+          "去",
+          "上班。"
+        ]
+      ],
+      "fullSentence": "越来越多的人选择坐地铁去上班。",
+      "english": "More and more people choose to take the underground to work.",
+      "grammar": "越来越多的…"
+    },
+    {
+      "id": "so-065",
+      "subTheme": "3B",
+      "topicZh": "经济与环境",
+      "topicEn": "Economy and environment",
+      "chunks": [
+        "污染",
+        "了。",
+        "被",
+        "这条河",
+        "附近的工厂"
+      ],
+      "answer": [
+        "这条河",
+        "被",
+        "附近的工厂",
+        "污染",
+        "了。"
+      ],
+      "accepted": [
+        [
+          "这条河",
+          "被",
+          "附近的工厂",
+          "污染",
+          "了。"
+        ]
+      ],
+      "fullSentence": "这条河被附近的工厂污染了。",
+      "english": "This river has been polluted by nearby factories.",
+      "grammar": "被 passive"
+    },
+    {
+      "id": "so-066",
+      "subTheme": "3B",
+      "topicZh": "经济与环境",
+      "topicEn": "Economy and environment",
+      "chunks": [
+        "保护环境。",
+        "从小事",
+        "应该",
+        "我们",
+        "做起，"
+      ],
+      "answer": [
+        "我们",
+        "应该",
+        "从小事",
+        "做起，",
+        "保护环境。"
+      ],
+      "accepted": [
+        [
+          "我们",
+          "应该",
+          "从小事",
+          "做起，",
+          "保护环境。"
+        ]
+      ],
+      "fullSentence": "我们应该从小事做起，保护环境。",
+      "english": "We should start with small things to protect the environment.",
+      "grammar": "从…做起"
+    },
+    {
+      "id": "so-067",
+      "subTheme": "3B",
+      "topicZh": "经济与环境",
+      "topicEn": "Economy and environment",
+      "chunks": [
+        "采取了",
+        "政府",
+        "很多措施。",
+        "减少污染，",
+        "为了"
+      ],
+      "answer": [
+        "为了",
+        "减少污染，",
+        "政府",
+        "采取了",
+        "很多措施。"
+      ],
+      "accepted": [
+        [
+          "为了",
+          "减少污染，",
+          "政府",
+          "采取了",
+          "很多措施。"
+        ],
+        [
+          "政府",
+          "为了",
+          "减少污染，",
+          "采取了",
+          "很多措施。"
+        ]
+      ],
+      "fullSentence": "为了减少污染，政府采取了很多措施。",
+      "english": "To reduce pollution, the government has taken many measures.",
+      "grammar": "为了…"
+    },
+    {
+      "id": "so-068",
+      "subTheme": "3B",
+      "topicZh": "经济与环境",
+      "topicEn": "Economy and environment",
+      "chunks": [
+        "发展了，",
+        "环境问题",
+        "经济",
+        "越来越严重。",
+        "可是"
+      ],
+      "answer": [
+        "经济",
+        "发展了，",
+        "可是",
+        "环境问题",
+        "越来越严重。"
+      ],
+      "accepted": [
+        [
+          "经济",
+          "发展了，",
+          "可是",
+          "环境问题",
+          "越来越严重。"
+        ]
+      ],
+      "fullSentence": "经济发展了，可是环境问题越来越严重。",
+      "english": "The economy has developed, but environmental problems are more and more serious.",
+      "grammar": "…，可是…"
+    },
+    {
+      "id": "so-069",
+      "subTheme": "3B",
+      "topicZh": "经济与环境",
+      "topicEn": "Economy and environment",
+      "chunks": [
+        "越来越好。",
+        "就会",
+        "大家一起努力，",
+        "只要",
+        "环境"
+      ],
+      "answer": [
+        "只要",
+        "大家一起努力，",
+        "环境",
+        "就会",
+        "越来越好。"
+      ],
+      "accepted": [
+        [
+          "只要",
+          "大家一起努力，",
+          "环境",
+          "就会",
+          "越来越好。"
+        ]
+      ],
+      "fullSentence": "只要大家一起努力，环境就会越来越好。",
+      "english": "As long as everyone works together, the environment will get better and better.",
+      "grammar": "只要…就…"
+    },
+    {
+      "id": "so-070",
+      "subTheme": "3B",
+      "topicZh": "经济与环境",
+      "topicEn": "Economy and environment",
+      "chunks": [
+        "环境",
+        "很大的影响。",
+        "塑料袋",
+        "造成了",
+        "对"
+      ],
+      "answer": [
+        "塑料袋",
+        "对",
+        "环境",
+        "造成了",
+        "很大的影响。"
+      ],
+      "accepted": [
+        [
+          "塑料袋",
+          "对",
+          "环境",
+          "造成了",
+          "很大的影响。"
+        ]
+      ],
+      "fullSentence": "塑料袋对环境造成了很大的影响。",
+      "english": "Plastic bags have had a great impact on the environment.",
+      "grammar": "对…造成影响"
+    },
+    {
+      "id": "so-071",
+      "subTheme": "3B",
+      "topicZh": "经济与环境",
+      "topicEn": "Economy and environment",
+      "chunks": [
+        "人们",
+        "多使用",
+        "鼓励",
+        "公共交通工具。",
+        "政府"
+      ],
+      "answer": [
+        "政府",
+        "鼓励",
+        "人们",
+        "多使用",
+        "公共交通工具。"
+      ],
+      "accepted": [
+        [
+          "政府",
+          "鼓励",
+          "人们",
+          "多使用",
+          "公共交通工具。"
+        ]
+      ],
+      "fullSentence": "政府鼓励人们多使用公共交通工具。",
+      "english": "The government encourages people to use public transport more.",
+      "grammar": "鼓励 + person + verb"
+    },
+    {
+      "id": "so-072",
+      "subTheme": "3B",
+      "topicZh": "经济与环境",
+      "topicEn": "Economy and environment",
+      "chunks": [
+        "以",
+        "不能",
+        "为代价。",
+        "牺牲环境",
+        "发展经济"
+      ],
+      "answer": [
+        "发展经济",
+        "不能",
+        "以",
+        "牺牲环境",
+        "为代价。"
+      ],
+      "accepted": [
+        [
+          "发展经济",
+          "不能",
+          "以",
+          "牺牲环境",
+          "为代价。"
+        ]
+      ],
+      "fullSentence": "发展经济不能以牺牲环境为代价。",
+      "english": "Developing the economy must not come at the cost of the environment.",
+      "grammar": "以…为…"
+    },
+    {
+      "id": "so-073",
+      "subTheme": "4A",
+      "topicZh": "变迁",
+      "topicEn": "Changes since reform and opening up",
+      "chunks": [
+        "漂亮",
+        "越来越",
+        "了。",
+        "变得",
+        "我的家乡"
+      ],
+      "answer": [
+        "我的家乡",
+        "变得",
+        "越来越",
+        "漂亮",
+        "了。"
+      ],
+      "accepted": [
+        [
+          "我的家乡",
+          "变得",
+          "越来越",
+          "漂亮",
+          "了。"
+        ]
+      ],
+      "fullSentence": "我的家乡变得越来越漂亮了。",
+      "english": "My hometown has become more and more beautiful.",
+      "grammar": "变得 + adj"
+    },
+    {
+      "id": "so-074",
+      "subTheme": "4A",
+      "topicZh": "变迁",
+      "topicEn": "Changes since reform and opening up",
+      "chunks": [
+        "三年前",
+        "城市。",
+        "来到了",
+        "他",
+        "从农村"
+      ],
+      "answer": [
+        "他",
+        "三年前",
+        "从农村",
+        "来到了",
+        "城市。"
+      ],
+      "accepted": [
+        [
+          "他",
+          "三年前",
+          "从农村",
+          "来到了",
+          "城市。"
+        ],
+        [
+          "三年前",
+          "他",
+          "从农村",
+          "来到了",
+          "城市。"
+        ]
+      ],
+      "fullSentence": "他三年前从农村来到了城市。",
+      "english": "He came to the city from the countryside three years ago.",
+      "grammar": "time + 从…来到"
+    },
+    {
+      "id": "so-075",
+      "subTheme": "4A",
+      "topicZh": "变迁",
+      "topicEn": "Changes since reform and opening up",
+      "chunks": [
+        "每年春节",
+        "农民工",
+        "坐火车",
+        "回家。",
+        "都"
+      ],
+      "answer": [
+        "农民工",
+        "每年春节",
+        "都",
+        "坐火车",
+        "回家。"
+      ],
+      "accepted": [
+        [
+          "农民工",
+          "每年春节",
+          "都",
+          "坐火车",
+          "回家。"
+        ],
+        [
+          "每年春节",
+          "农民工",
+          "都",
+          "坐火车",
+          "回家。"
+        ]
+      ],
+      "fullSentence": "农民工每年春节都坐火车回家。",
+      "english": "Migrant workers go home by train every Spring Festival.",
+      "grammar": "每…都"
+    },
+    {
+      "id": "so-076",
+      "subTheme": "4A",
+      "topicZh": "变迁",
+      "topicEn": "Changes since reform and opening up",
+      "chunks": [
+        "很多。",
+        "人们的",
+        "生活水平",
+        "提高了"
+      ],
+      "answer": [
+        "人们的",
+        "生活水平",
+        "提高了",
+        "很多。"
+      ],
+      "accepted": [
+        [
+          "人们的",
+          "生活水平",
+          "提高了",
+          "很多。"
+        ]
+      ],
+      "fullSentence": "人们的生活水平提高了很多。",
+      "english": "People's living standards have risen a lot.",
+      "grammar": "subject + verb + degree"
+    },
+    {
+      "id": "so-077",
+      "subTheme": "4A",
+      "topicZh": "变迁",
+      "topicEn": "Changes since reform and opening up",
+      "chunks": [
+        "多",
+        "工作机会",
+        "城市里的",
+        "得多。",
+        "比农村"
+      ],
+      "answer": [
+        "城市里的",
+        "工作机会",
+        "比农村",
+        "多",
+        "得多。"
+      ],
+      "accepted": [
+        [
+          "城市里的",
+          "工作机会",
+          "比农村",
+          "多",
+          "得多。"
+        ]
+      ],
+      "fullSentence": "城市里的工作机会比农村多得多。",
+      "english": "There are far more job opportunities in cities than in the countryside.",
+      "grammar": "比 + adj + 得多"
+    },
+    {
+      "id": "so-078",
+      "subTheme": "4A",
+      "topicZh": "变迁",
+      "topicEn": "Changes since reform and opening up",
+      "chunks": [
+        "在北京",
+        "工作了",
+        "十年",
+        "了。",
+        "他"
+      ],
+      "answer": [
+        "他",
+        "在北京",
+        "工作了",
+        "十年",
+        "了。"
+      ],
+      "accepted": [
+        [
+          "他",
+          "在北京",
+          "工作了",
+          "十年",
+          "了。"
+        ]
+      ],
+      "fullSentence": "他在北京工作了十年了。",
+      "english": "He has been working in Beijing for ten years.",
+      "grammar": "verb + 了 + duration + 了"
+    },
+    {
+      "id": "so-079",
+      "subTheme": "4A",
+      "topicZh": "变迁",
+      "topicEn": "Changes since reform and opening up",
+      "chunks": [
+        "更丰富了。",
+        "人们的",
+        "生活",
+        "变得",
+        "改革开放以后，"
+      ],
+      "answer": [
+        "改革开放以后，",
+        "人们的",
+        "生活",
+        "变得",
+        "更丰富了。"
+      ],
+      "accepted": [
+        [
+          "改革开放以后，",
+          "人们的",
+          "生活",
+          "变得",
+          "更丰富了。"
+        ]
+      ],
+      "fullSentence": "改革开放以后，人们的生活变得更丰富了。",
+      "english": "After reform and opening up, people's lives became richer and more varied.",
+      "grammar": "…以后"
+    },
+    {
+      "id": "so-080",
+      "subTheme": "4A",
+      "topicZh": "变迁",
+      "topicEn": "Changes since reform and opening up",
+      "chunks": [
+        "起了",
+        "外国投资",
+        "很重要的",
+        "作用。",
+        "对经济发展"
+      ],
+      "answer": [
+        "外国投资",
+        "对经济发展",
+        "起了",
+        "很重要的",
+        "作用。"
+      ],
+      "accepted": [
+        [
+          "外国投资",
+          "对经济发展",
+          "起了",
+          "很重要的",
+          "作用。"
+        ]
+      ],
+      "fullSentence": "外国投资对经济发展起了很重要的作用。",
+      "english": "Foreign investment has played an important role in economic development.",
+      "grammar": "对…起作用"
+    },
+    {
+      "id": "so-081",
+      "subTheme": "4A",
+      "topicZh": "变迁",
+      "topicEn": "Changes since reform and opening up",
+      "chunks": [
+        "小地方",
+        "深圳",
+        "国际大城市。",
+        "变成了",
+        "从一个"
+      ],
+      "answer": [
+        "深圳",
+        "从一个",
+        "小地方",
+        "变成了",
+        "国际大城市。"
+      ],
+      "accepted": [
+        [
+          "深圳",
+          "从一个",
+          "小地方",
+          "变成了",
+          "国际大城市。"
+        ]
+      ],
+      "fullSentence": "深圳从一个小地方变成了国际大城市。",
+      "english": "Shenzhen has turned from a small place into a major international city.",
+      "grammar": "从…变成…"
+    },
+    {
+      "id": "so-082",
+      "subTheme": "4A",
+      "topicZh": "变迁",
+      "topicEn": "Changes since reform and opening up",
+      "chunks": [
+        "高得",
+        "买不起房。",
+        "让年轻人",
+        "城市的",
+        "房价"
+      ],
+      "answer": [
+        "城市的",
+        "房价",
+        "高得",
+        "让年轻人",
+        "买不起房。"
+      ],
+      "accepted": [
+        [
+          "城市的",
+          "房价",
+          "高得",
+          "让年轻人",
+          "买不起房。"
+        ]
+      ],
+      "fullSentence": "城市的房价高得让年轻人买不起房。",
+      "english": "City house prices are so high that young people cannot afford a home.",
+      "grammar": "adj + 得 + clause"
+    },
+    {
+      "id": "so-083",
+      "subTheme": "4A",
+      "topicZh": "变迁",
+      "topicEn": "Changes since reform and opening up",
+      "chunks": [
+        "贫富差距。",
+        "努力",
+        "政府",
+        "正在",
+        "缩小"
+      ],
+      "answer": [
+        "政府",
+        "正在",
+        "努力",
+        "缩小",
+        "贫富差距。"
+      ],
+      "accepted": [
+        [
+          "政府",
+          "正在",
+          "努力",
+          "缩小",
+          "贫富差距。"
+        ]
+      ],
+      "fullSentence": "政府正在努力缩小贫富差距。",
+      "english": "The government is working to narrow the wealth gap.",
+      "grammar": "正在 + verb"
+    },
+    {
+      "id": "so-084",
+      "subTheme": "4A",
+      "topicZh": "变迁",
+      "topicEn": "Changes since reform and opening up",
+      "chunks": [
+        "一年",
+        "很多孩子",
+        "一次。",
+        "只能",
+        "见父母"
+      ],
+      "answer": [
+        "很多孩子",
+        "一年",
+        "只能",
+        "见父母",
+        "一次。"
+      ],
+      "accepted": [
+        [
+          "很多孩子",
+          "一年",
+          "只能",
+          "见父母",
+          "一次。"
+        ]
+      ],
+      "fullSentence": "很多孩子一年只能见父母一次。",
+      "english": "Many children can see their parents only once a year.",
+      "grammar": "frequency after object"
+    },
+    {
+      "id": "so-085",
+      "subTheme": "4B",
+      "topicZh": "中国与英国",
+      "topicEn": "China and Britain",
+      "chunks": [
+        "学习中文。",
+        "去中国",
+        "打算",
+        "我",
+        "明年夏天"
+      ],
+      "answer": [
+        "我",
+        "打算",
+        "明年夏天",
+        "去中国",
+        "学习中文。"
+      ],
+      "accepted": [
+        [
+          "我",
+          "打算",
+          "明年夏天",
+          "去中国",
+          "学习中文。"
+        ],
+        [
+          "明年夏天",
+          "我",
+          "打算",
+          "去中国",
+          "学习中文。"
+        ],
+        [
+          "我",
+          "明年夏天",
+          "打算",
+          "去中国",
+          "学习中文。"
+        ]
+      ],
+      "fullSentence": "我打算明年夏天去中国学习中文。",
+      "english": "I plan to go to China next summer to study Chinese.",
+      "grammar": "time + place + verb"
+    },
+    {
+      "id": "so-086",
+      "subTheme": "4B",
+      "topicZh": "中国与英国",
+      "topicEn": "China and Britain",
+      "chunks": [
+        "来",
+        "他",
+        "英国的。",
+        "坐飞机",
+        "是"
+      ],
+      "answer": [
+        "他",
+        "是",
+        "坐飞机",
+        "来",
+        "英国的。"
+      ],
+      "accepted": [
+        [
+          "他",
+          "是",
+          "坐飞机",
+          "来",
+          "英国的。"
+        ]
+      ],
+      "fullSentence": "他是坐飞机来英国的。",
+      "english": "It was by plane that he came to Britain.",
+      "grammar": "是…的"
+    },
+    {
+      "id": "so-087",
+      "subTheme": "4B",
+      "topicZh": "中国与英国",
+      "topicEn": "China and Britain",
+      "chunks": [
+        "什么时候",
+        "来",
+        "英国的？",
+        "你",
+        "是"
+      ],
+      "answer": [
+        "你",
+        "是",
+        "什么时候",
+        "来",
+        "英国的？"
+      ],
+      "accepted": [
+        [
+          "你",
+          "是",
+          "什么时候",
+          "来",
+          "英国的？"
+        ]
+      ],
+      "fullSentence": "你是什么时候来英国的？",
+      "english": "When did you come to Britain?",
+      "grammar": "是…的 question"
+    },
+    {
+      "id": "so-088",
+      "subTheme": "4B",
+      "topicZh": "中国与英国",
+      "topicEn": "China and Britain",
+      "chunks": [
+        "欢迎。",
+        "受",
+        "中国菜",
+        "在英国",
+        "非常"
+      ],
+      "answer": [
+        "中国菜",
+        "在英国",
+        "非常",
+        "受",
+        "欢迎。"
+      ],
+      "accepted": [
+        [
+          "中国菜",
+          "在英国",
+          "非常",
+          "受",
+          "欢迎。"
+        ],
+        [
+          "在英国",
+          "中国菜",
+          "非常",
+          "受",
+          "欢迎。"
+        ]
+      ],
+      "fullSentence": "中国菜在英国非常受欢迎。",
+      "english": "Chinese food is very popular in Britain.",
+      "grammar": "受欢迎"
+    },
+    {
+      "id": "so-089",
+      "subTheme": "4B",
+      "topicZh": "中国与英国",
+      "topicEn": "China and Britain",
+      "chunks": [
+        "写。",
+        "汉字",
+        "觉得",
+        "英国学生",
+        "很难"
+      ],
+      "answer": [
+        "英国学生",
+        "觉得",
+        "汉字",
+        "很难",
+        "写。"
+      ],
+      "accepted": [
+        [
+          "英国学生",
+          "觉得",
+          "汉字",
+          "很难",
+          "写。"
+        ]
+      ],
+      "fullSentence": "英国学生觉得汉字很难写。",
+      "english": "British students find Chinese characters hard to write.",
+      "grammar": "很难 + verb"
+    },
+    {
+      "id": "so-090",
+      "subTheme": "4B",
+      "topicZh": "中国与英国",
+      "topicEn": "China and Britain",
+      "chunks": [
+        "中国学生",
+        "去英国",
+        "留学。",
+        "选择",
+        "越来越多的"
+      ],
+      "answer": [
+        "越来越多的",
+        "中国学生",
+        "选择",
+        "去英国",
+        "留学。"
+      ],
+      "accepted": [
+        [
+          "越来越多的",
+          "中国学生",
+          "选择",
+          "去英国",
+          "留学。"
+        ]
+      ],
+      "fullSentence": "越来越多的中国学生选择去英国留学。",
+      "english": "More and more Chinese students are choosing to study in Britain.",
+      "grammar": "越来越多的…"
+    },
+    {
+      "id": "so-091",
+      "subTheme": "4B",
+      "topicZh": "中国与英国",
+      "topicEn": "China and Britain",
+      "chunks": [
+        "你",
+        "多练习口语。",
+        "想学好中文，",
+        "如果",
+        "就应该"
+      ],
+      "answer": [
+        "如果",
+        "想学好中文，",
+        "你",
+        "就应该",
+        "多练习口语。"
+      ],
+      "accepted": [
+        [
+          "如果",
+          "想学好中文，",
+          "你",
+          "就应该",
+          "多练习口语。"
+        ],
+        [
+          "你",
+          "如果",
+          "想学好中文，",
+          "就应该",
+          "多练习口语。"
+        ]
+      ],
+      "fullSentence": "如果想学好中文，你就应该多练习口语。",
+      "english": "If you want to learn Chinese well, you should practise speaking more.",
+      "grammar": "如果…就…"
+    },
+    {
+      "id": "so-092",
+      "subTheme": "4B",
+      "topicZh": "中国与英国",
+      "topicEn": "China and Britain",
+      "chunks": [
+        "已经",
+        "他",
+        "英国的",
+        "生活。",
+        "习惯了"
+      ],
+      "answer": [
+        "他",
+        "已经",
+        "习惯了",
+        "英国的",
+        "生活。"
+      ],
+      "accepted": [
+        [
+          "他",
+          "已经",
+          "习惯了",
+          "英国的",
+          "生活。"
+        ]
+      ],
+      "fullSentence": "他已经习惯了英国的生活。",
+      "english": "He has already got used to life in Britain.",
+      "grammar": "已经…了"
+    },
+    {
+      "id": "so-093",
+      "subTheme": "4B",
+      "topicZh": "中国与英国",
+      "topicEn": "China and Britain",
+      "chunks": [
+        "频繁。",
+        "越来越",
+        "变得",
+        "文化交流",
+        "两国的"
+      ],
+      "answer": [
+        "两国的",
+        "文化交流",
+        "变得",
+        "越来越",
+        "频繁。"
+      ],
+      "accepted": [
+        [
+          "两国的",
+          "文化交流",
+          "变得",
+          "越来越",
+          "频繁。"
+        ]
+      ],
+      "fullSentence": "两国的文化交流变得越来越频繁。",
+      "english": "Cultural exchange between the two countries is becoming more and more frequent.",
+      "grammar": "变得 + adj"
+    },
+    {
+      "id": "so-094",
+      "subTheme": "4B",
+      "topicZh": "中国与英国",
+      "topicEn": "China and Britain",
+      "chunks": [
+        "商品。",
+        "从中国",
+        "英国",
+        "大量的",
+        "进口"
+      ],
+      "answer": [
+        "英国",
+        "从中国",
+        "进口",
+        "大量的",
+        "商品。"
+      ],
+      "accepted": [
+        [
+          "英国",
+          "从中国",
+          "进口",
+          "大量的",
+          "商品。"
+        ]
+      ],
+      "fullSentence": "英国从中国进口大量的商品。",
+      "english": "Britain imports a large quantity of goods from China.",
+      "grammar": "从…进口"
+    },
+    {
+      "id": "so-095",
+      "subTheme": "4B",
+      "topicZh": "中国与英国",
+      "topicEn": "China and Britain",
+      "chunks": [
+        "互相理解。",
+        "也能",
+        "我们",
+        "文化不同，",
+        "即使"
+      ],
+      "answer": [
+        "即使",
+        "文化不同，",
+        "我们",
+        "也能",
+        "互相理解。"
+      ],
+      "accepted": [
+        [
+          "即使",
+          "文化不同，",
+          "我们",
+          "也能",
+          "互相理解。"
+        ],
+        [
+          "我们",
+          "即使",
+          "文化不同，",
+          "也能",
+          "互相理解。"
+        ]
+      ],
+      "fullSentence": "即使文化不同，我们也能互相理解。",
+      "english": "Even if our cultures differ, we can still understand each other.",
+      "grammar": "即使…也…"
+    },
+    {
+      "id": "so-096",
+      "subTheme": "4B",
+      "topicZh": "中国与英国",
+      "topicEn": "China and Britain",
+      "chunks": [
+        "变得",
+        "独立。",
+        "使他",
+        "更加",
+        "留学生活"
+      ],
+      "answer": [
+        "留学生活",
+        "使他",
+        "变得",
+        "更加",
+        "独立。"
+      ],
+      "accepted": [
+        [
+          "留学生活",
+          "使他",
+          "变得",
+          "更加",
+          "独立。"
+        ]
+      ],
+      "fullSentence": "留学生活使他变得更加独立。",
+      "english": "Life studying abroad has made him more independent.",
+      "grammar": "使 + object + verb"
+    },
+    {
+      "id": "so-097",
+      "subTheme": null,
+      "topicZh": "综合",
+      "topicEn": "Mixed grammar",
+      "chunks": [
+        "家里了。",
+        "作业",
+        "忘在",
+        "把",
+        "我"
+      ],
+      "answer": [
+        "我",
+        "把",
+        "作业",
+        "忘在",
+        "家里了。"
+      ],
+      "accepted": [
+        [
+          "我",
+          "把",
+          "作业",
+          "忘在",
+          "家里了。"
+        ]
+      ],
+      "fullSentence": "我把作业忘在家里了。",
+      "english": "I left my homework at home.",
+      "grammar": "把 + 在"
+    },
+    {
+      "id": "so-098",
+      "subTheme": null,
+      "topicZh": "综合",
+      "topicEn": "Mixed grammar",
+      "chunks": [
+        "高兴得",
+        "连话",
+        "说不出来了。",
+        "都",
+        "他"
+      ],
+      "answer": [
+        "他",
+        "高兴得",
+        "连话",
+        "都",
+        "说不出来了。"
+      ],
+      "accepted": [
+        [
+          "他",
+          "高兴得",
+          "连话",
+          "都",
+          "说不出来了。"
+        ]
+      ],
+      "fullSentence": "他高兴得连话都说不出来了。",
+      "english": "He was so happy that he could not even speak.",
+      "grammar": "得 / 连…都…"
+    },
+    {
+      "id": "so-099",
+      "subTheme": null,
+      "topicZh": "综合",
+      "topicEn": "Mixed grammar",
+      "chunks": [
+        "回家休息吧。",
+        "早点儿",
+        "你不舒服，",
+        "既然",
+        "就"
+      ],
+      "answer": [
+        "既然",
+        "你不舒服，",
+        "就",
+        "早点儿",
+        "回家休息吧。"
+      ],
+      "accepted": [
+        [
+          "既然",
+          "你不舒服，",
+          "就",
+          "早点儿",
+          "回家休息吧。"
+        ]
+      ],
+      "fullSentence": "既然你不舒服，就早点儿回家休息吧。",
+      "english": "Since you are not feeling well, go home early and rest.",
+      "grammar": "既然…就…"
+    },
+    {
+      "id": "so-100",
+      "subTheme": null,
+      "topicZh": "综合",
+      "topicEn": "Mixed grammar",
+      "chunks": [
+        "从来",
+        "他",
+        "这件事",
+        "跟我说过。",
+        "没"
+      ],
+      "answer": [
+        "这件事",
+        "他",
+        "从来",
+        "没",
+        "跟我说过。"
+      ],
+      "accepted": [
+        [
+          "这件事",
+          "他",
+          "从来",
+          "没",
+          "跟我说过。"
+        ],
+        [
+          "他",
+          "这件事",
+          "从来",
+          "没",
+          "跟我说过。"
+        ]
+      ],
+      "fullSentence": "这件事他从来没跟我说过。",
+      "english": "He has never told me about this.",
+      "grammar": "topic + 从来没…过"
+    }
+  ]
+}

@@ -62,3 +62,12 @@
 - Reference is now inside Practice: Reading Comprehension and Reference first, then In Development (muted, dashed cards with a tag). `#reference` and `#words` redirect to `#practice`. Theme Vocabulary was removed from the UI; `CORE` data stays because it drives the Edexcel theme-word tags in the dictionary popup.
 - Grammar and Idioms pages read `content/grammar.json` and `content/idioms.json` (see `docs/GRAMMAR_NOTES.md`). Level colours: HSK 1 mint, 2 sky, 3 apricot, 4 orchid (kept apart from the four theme colours and gold).
 - Listening: Normal (speech rate .85, as before) and Slow (.64, 0.75x of normal) toggle on every task; stored as setting `s:slow` and synced. Audio is device text-to-speech, so pitch is natural.
+
+## Phase 7: exercises, gold favicon, slow listening (17 Dec 2026)
+- `content/exercises.json` (60 gap-fill sets x 5, 100 reorderings) is injected as `D.ex`. Practice has Gap Fill and Sentence Ordering cards; `#exercises[/gap|order][/t1|1A|mixed]` lists sets with theme, sub-theme and difficulty filters, Random Mix (10) and Retry Mistakes; `#exercise/<kind>/<setId|mix|retry>` runs a set. The old built-in grammar exercises (`GAPS`, `ORDER`) were removed.
+- Reorderings have no sets or difficulty in the source, so they are grouped into sets of 6 per sub-theme, sorted by sentence length; difficulty 1-3 is the length tercile.
+- Gap fill compares NFKC-normalised, whitespace-stripped text against `accepted[]`. Ordering compares the joined chunks against each joined `accepted[]` array. Chunks work by tap everywhere; drag and drop also works on desktop.
+- Grammar tags link to `#grammar/<id>` by fuzzy matching against the Grammar Patterns card patterns (about 60% match; unmatched tags are shown as plain text). Story pages and Speaking theme pages link to "Practise This Theme / Sub-Theme".
+- Sync: set results are `x:<setId>` and mistakes `y:<questionId>` records (server key regex now `[vnmprtscwxy]`). Signed-out users keep them in localStorage.
+- Header shows the A icon only (links home); favicons, Apple icon and manifest icons are cut from the gold tile.
+- Slow listening: Chrome's network Chinese voices ignore `rate`, so say() now prefers an on-device zh voice, uses rate 0.5 (against 0.85), and speaks Slow clause by clause.
