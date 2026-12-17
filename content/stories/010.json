@@ -1,0 +1,132 @@
+{
+ "id": 10,
+ "title": "城市推出绿色交通计划",
+ "type": "广播新闻稿",
+ "theme": "环境保护、科技、城市生活",
+ "level": "HSK 3–4",
+ "mins": "10–12 min",
+ "body": [
+  [
+   "p",
+   "各位听众，早上好。这里是城市新闻。"
+  ],
+  [
+   "p",
+   "今天我们关注一项新的绿色交通计划。"
+  ],
+  [
+   "p",
+   "市政府昨天宣布，从下个月开始，将在市中心增加公交专用车道，并扩大公共自行车服务范围。"
+  ],
+  [
+   "p",
+   "根据计划，部分主要道路还会设置更安全的自行车道，方便居民骑车上班和上学。"
+  ],
+  [
+   "p",
+   "交通部门表示，近年来城市人口不断增加，私家车数量也持续上升。"
+  ],
+  [
+   "p",
+   "上下班时间的交通拥堵不仅浪费时间，还会增加空气污染。"
+  ],
+  [
+   "p",
+   "政府希望通过改善公共交通，鼓励更多市民减少开车次数。"
+  ],
+  [
+   "p",
+   "这项计划得到了不少环保组织的支持。"
+  ],
+  [
+   "p",
+   "一位环境专家指出，交通是城市碳排放的重要来源之一。"
+  ],
+  [
+   "p",
+   "如果公交车更加准时，车站更加方便，居民就更愿意选择公共交通。"
+  ],
+  [
+   "p",
+   "不过，也有人担心施工期间会影响商店经营。"
+  ],
+  [
+   "p",
+   "住在市中心的商户表示，如果道路长期封闭，顾客可能不愿意前来购物。"
+  ],
+  [
+   "p",
+   "对此，市政府承诺会提前公布施工安排，并为受影响的商户提供信息和必要的支持。"
+  ],
+  [
+   "p",
+   "学生代表也提出了自己的建议。"
+  ],
+  [
+   "p",
+   "他们希望学校附近增加自行车停车位，并改善夜间照明，让骑车上学更加安全。"
+  ],
+  [
+   "p",
+   "除此以外，一些居民建议政府降低公共交通的费用。"
+  ],
+  [
+   "p",
+   "他们认为，如果公交车票价太高，很多人仍然会选择开车。"
+  ],
+  [
+   "p",
+   "政府回应说，未来会研究不同的收费方式，并考虑为学生和老年人提供更多优惠。"
+  ],
+  [
+   "p",
+   "政府强调，绿色交通不能只依靠宣传，还需要长期投资和居民参与。"
+  ],
+  [
+   "p",
+   "未来三个月，交通部门将收集市民意见，并公布第一阶段的实施结果。"
+  ],
+  [
+   "p",
+   "以上就是今天的新闻。"
+  ],
+  [
+   "p",
+   "绿色交通能否真正改变城市生活，还需要时间来检验。"
+  ]
+ ],
+ "en": "City Launches a Green Transport Plan",
+ "typeEn": "Radio news script",
+ "themeEn": [
+  "Environment",
+  "Technology",
+  "City life"
+ ],
+ "edx": 3,
+ "qa": [
+  [
+   "What will the city add?",
+   "Bus lanes, a wider public bike service and safer cycle lanes."
+  ],
+  [
+   "What concerns are raised?",
+   "Shops fear building work will hurt business; some residents want cheaper public transport."
+  ],
+  [
+   "What does the government say?",
+   "It will announce works early, support affected shops and study fares and discounts; it needs long-term investment and public participation."
+  ]
+ ],
+ "source": "user-supplied",
+ "glossary": [
+  [
+   "交通拥堵",
+   "traffic congestion"
+  ],
+  [
+   "商户",
+   "shopkeeper; business owner"
+  ]
+ ],
+ "sub": "3B"
+}

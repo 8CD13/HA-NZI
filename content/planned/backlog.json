@@ -1,0 +1,382 @@
+[
+ {
+  "slot": "B01",
+  "sub": "1B",
+  "zh": "实习第一天",
+  "en": "First Day of an Internship",
+  "type": "日记",
+  "level": "HSK 4",
+  "brief": "A nervous intern learns office manners and meets a kind mentor; work-life balance in miniature.",
+  "status": "planned"
+ },
+ {
+  "slot": "B02",
+  "sub": "1B",
+  "zh": "简历上的空白",
+  "en": "The Gap on the CV",
+  "type": "短篇小说",
+  "level": "HSK 4–5",
+  "brief": "A graduate cannot find a job for eight months; family pressure, small wins, a surprising offer.",
+  "status": "planned"
+ },
+ {
+  "slot": "B03",
+  "sub": "1B",
+  "zh": "周五下午四点",
+  "en": "Friday at Four O'Clock",
+  "type": "对话与讨论",
+  "level": "HSK 4",
+  "brief": "Employee asks the boss about flexible hours; arguments for and against a shorter week.",
+  "status": "planned"
+ },
+ {
+  "slot": "B04",
+  "sub": "1B",
+  "zh": "补习班的星期六",
+  "en": "Saturday at Cram School",
+  "type": "新闻报道",
+  "level": "HSK 4–5",
+  "brief": "Tutoring-centre culture and parents' anxiety. Check current national policy before writing; do not state numbers from memory.",
+  "status": "planned"
+ },
+ {
+  "slot": "B05",
+  "sub": "1B",
+  "zh": "校服与自由",
+  "en": "School Uniforms and Freedom",
+  "type": "评论文章",
+  "level": "HSK 4–5",
+  "brief": "Two students debate uniforms: identity, equality, cost.",
+  "status": "planned"
+ },
+ {
+  "slot": "B06",
+  "sub": "1B",
+  "zh": "三十岁转行",
+  "en": "Changing Careers at Thirty",
+  "type": "人物专访",
+  "level": "HSK 4–5",
+  "brief": "Fictional interview with an accountant turned baker; job security vs passion.",
+  "status": "planned"
+ },
+ {
+  "slot": "B07",
+  "sub": "1B",
+  "zh": "高三的最后一百天",
+  "en": "The Last Hundred Days",
+  "type": "短篇小说",
+  "level": "HSK 4",
+  "brief": "Gaokao countdown from a student, a teacher and a mother; ends on exam morning.",
+  "status": "planned"
+ },
+ {
+  "slot": "B08",
+  "sub": "2B",
+  "zh": "一部老电影",
+  "en": "An Old Film",
+  "type": "评论文章",
+  "level": "HSK 4–5",
+  "brief": "Film review of a fictional classic shown at a community cinema; why old films still matter.",
+  "status": "planned"
+ },
+ {
+  "slot": "B09",
+  "sub": "2B",
+  "zh": "追剧一族",
+  "en": "The Binge-Watchers",
+  "type": "调查报告",
+  "level": "HSK 4–5",
+  "brief": "Fictional survey on TV-series habits (state clearly that data is invented).",
+  "status": "planned"
+ },
+ {
+  "slot": "B10",
+  "sub": "2B",
+  "zh": "演唱会的门票",
+  "en": "The Concert Ticket",
+  "type": "短篇小说",
+  "level": "HSK 3–4",
+  "brief": "Fan queues for tickets; friendship and idol culture.",
+  "status": "planned"
+ },
+ {
+  "slot": "B11",
+  "sub": "2B",
+  "zh": "一本书的旅行",
+  "en": "The Journey of a Book",
+  "type": "短篇小说",
+  "level": "HSK 4",
+  "brief": "A second-hand novel passes through five readers; reading culture.",
+  "status": "planned"
+ },
+ {
+  "slot": "B12",
+  "sub": "2B",
+  "zh": "读书会",
+  "en": "The Book Club",
+  "type": "对话与讨论",
+  "level": "HSK 4",
+  "brief": "Four friends disagree about a novel; paper books vs e-books.",
+  "status": "planned"
+ },
+ {
+  "slot": "B13",
+  "sub": "2B",
+  "zh": "民乐遇上摇滚",
+  "en": "Folk Music Meets Rock",
+  "type": "人物专访",
+  "level": "HSK 4–5",
+  "brief": "Fictional musician mixes erhu with a rock band; tradition and innovation.",
+  "status": "planned"
+ },
+ {
+  "slot": "B14",
+  "sub": "2B",
+  "zh": "春晚的变化",
+  "en": "How the Spring Festival Gala Has Changed",
+  "type": "评论文章",
+  "level": "HSK 4–5",
+  "brief": "Family viewing habits over the decades; TV vs phones. Avoid specific audience figures.",
+  "status": "planned"
+ },
+ {
+  "slot": "B15",
+  "sub": "4B",
+  "zh": "中国商品在英国",
+  "en": "Made in China, Sold in Britain",
+  "type": "新闻报道",
+  "level": "HSK 4–5",
+  "brief": "A Manchester shop owner on trade and prices (fictional); China–UK trade.",
+  "status": "planned"
+ },
+ {
+  "slot": "B16",
+  "sub": "4B",
+  "zh": "一堂中文课",
+  "en": "A Chinese Lesson in a British School",
+  "type": "日记",
+  "level": "HSK 3–4",
+  "brief": "Teacher's diary: why pupils choose Chinese, first tones, first friendship penpals.",
+  "status": "planned"
+ },
+ {
+  "slot": "B17",
+  "sub": "4B",
+  "zh": "寄宿家庭",
+  "en": "The Host Family",
+  "type": "短篇小说",
+  "level": "HSK 4",
+  "brief": "A Chinese exchange student stays with a family in Leeds; food, rain and manners.",
+  "status": "planned"
+ },
+ {
+  "slot": "B18",
+  "sub": "4B",
+  "zh": "伦敦唐人街的春节",
+  "en": "Chinese New Year in Chinatown",
+  "type": "新闻报道",
+  "level": "HSK 4",
+  "brief": "Lion dance, crowds, small restaurant owners; cultural exchange.",
+  "status": "planned"
+ },
+ {
+  "slot": "B19",
+  "sub": "4B",
+  "zh": "为什么学中文",
+  "en": "Why Learn Chinese?",
+  "type": "访谈实录",
+  "level": "HSK 4–5",
+  "brief": "Three British students explain their reasons; careers, travel, curiosity.",
+  "status": "planned"
+ },
+ {
+  "slot": "B20",
+  "sub": "4B",
+  "zh": "两所学校的一天",
+  "en": "Two Schools, One Day",
+  "type": "日记",
+  "level": "HSK 4",
+  "brief": "Parallel diary entries of a pupil in Shanghai and one in Bristol.",
+  "status": "planned"
+ },
+ {
+  "slot": "B21",
+  "sub": "4B",
+  "zh": "一杯茶，两种习惯",
+  "en": "One Cup of Tea, Two Habits",
+  "type": "个人博客",
+  "level": "HSK 4",
+  "brief": "Tea with milk vs tea leaves in a flask; small cultural differences.",
+  "status": "planned"
+ },
+ {
+  "slot": "B22",
+  "sub": "4A",
+  "zh": "高楼下的老街",
+  "en": "The Old Street Below the Towers",
+  "type": "短篇小说",
+  "level": "HSK 4–5",
+  "brief": "Redevelopment of an old lane in a megacity; grandfather's shop.",
+  "status": "planned"
+ },
+ {
+  "slot": "B23",
+  "sub": "4A",
+  "zh": "早高峰",
+  "en": "Rush Hour on the Subway",
+  "type": "新闻报道",
+  "level": "HSK 4",
+  "brief": "Morning commute in a megacity; population pressure and solutions.",
+  "status": "planned"
+ },
+ {
+  "slot": "B24",
+  "sub": "4A",
+  "zh": "一条街上的贫富",
+  "en": "Rich and Poor on One Street",
+  "type": "调查报告",
+  "level": "HSK 4–5",
+  "brief": "Fictional survey; wealth gap seen through one street (state data is invented).",
+  "status": "planned"
+ },
+ {
+  "slot": "B25",
+  "sub": "4A",
+  "zh": "村里的快递站",
+  "en": "The Parcel Station in the Village",
+  "type": "人物故事",
+  "level": "HSK 4",
+  "brief": "E-commerce reaches the countryside; a returning migrant runs the station.",
+  "status": "planned"
+ },
+ {
+  "slot": "B26",
+  "sub": "1A",
+  "zh": "三代同堂",
+  "en": "Three Generations Under One Roof",
+  "type": "短篇小说",
+  "level": "HSK 4",
+  "brief": "Grandparents, parents and child in one flat: conflict about food, noise and screens.",
+  "status": "planned"
+ },
+ {
+  "slot": "B27",
+  "sub": "1A",
+  "zh": "独生子女",
+  "en": "The Only Child",
+  "type": "日记",
+  "level": "HSK 4–5",
+  "brief": "Loneliness and pressure on an only child with six adults who love her.",
+  "status": "planned"
+ },
+ {
+  "slot": "B28",
+  "sub": "1A",
+  "zh": "有两个孩子的家",
+  "en": "Life with Two Children",
+  "type": "访谈实录",
+  "level": "HSK 4–5",
+  "brief": "Fictional parents on costs and joy after family-planning policy changes. Check current policy wording first.",
+  "status": "planned"
+ },
+ {
+  "slot": "B29",
+  "sub": "3A",
+  "zh": "网络上的陌生人",
+  "en": "A Stranger Online",
+  "type": "短篇小说",
+  "level": "HSK 4",
+  "brief": "A teenager chats with a stranger; online safety lesson.",
+  "status": "planned"
+ },
+ {
+  "slot": "B30",
+  "sub": "3A",
+  "zh": "没有手机的一天",
+  "en": "A Day Without a Phone",
+  "type": "个人博客",
+  "level": "HSK 3–4",
+  "brief": "Blogger tries 24 hours offline and notices the real world.",
+  "status": "planned"
+ },
+ {
+  "slot": "B31",
+  "sub": "3A",
+  "zh": "虚假消息",
+  "en": "Fake News",
+  "type": "科普文章",
+  "level": "HSK 4–5",
+  "brief": "How to check a news story; a rumour that spread in one school.",
+  "status": "planned"
+ },
+ {
+  "slot": "B32",
+  "sub": "3B",
+  "zh": "电动汽车来了",
+  "en": "Electric Cars Arrive",
+  "type": "新闻报道",
+  "level": "HSK 4–5",
+  "brief": "Charging points in a residential estate; cost, noise, pollution. No unverified statistics.",
+  "status": "planned"
+ },
+ {
+  "slot": "B33",
+  "sub": "3B",
+  "zh": "蓝天回来了",
+  "en": "Blue Skies Return",
+  "type": "科普文章",
+  "level": "HSK 4–5",
+  "brief": "How a city cut smog; what individuals can do.",
+  "status": "planned"
+ },
+ {
+  "slot": "B34",
+  "sub": "3B",
+  "zh": "包装太多了",
+  "en": "Too Much Packaging",
+  "type": "评论文章",
+  "level": "HSK 4",
+  "brief": "Online shopping and parcel waste; practical suggestions.",
+  "status": "planned"
+ },
+ {
+  "slot": "B35",
+  "sub": "2A",
+  "zh": "端午节的粽子",
+  "en": "Dragon Boat Festival and Zongzi",
+  "type": "短篇小说",
+  "level": "HSK 3–4",
+  "brief": "Grandmother teaches wrapping zongzi; the Qu Yuan legend told briefly in own words.",
+  "status": "planned"
+ },
+ {
+  "slot": "B36",
+  "sub": "2A",
+  "zh": "清明节回乡",
+  "en": "Returning Home for Qingming",
+  "type": "日记",
+  "level": "HSK 4",
+  "brief": "Family visit to a grandfather's grave; remembering and spring outing.",
+  "status": "planned"
+ },
+ {
+  "slot": "B37",
+  "sub": "2A",
+  "zh": "赛龙舟",
+  "en": "The Dragon Boat Race",
+  "type": "新闻报道",
+  "level": "HSK 4",
+  "brief": "A river town's race; teamwork and tradition for young people.",
+  "status": "planned"
+ },
+ {
+  "slot": "B38",
+  "sub": "2A",
+  "zh": "电子红包",
+  "en": "Red Envelopes Go Digital",
+  "type": "评论文章",
+  "level": "HSK 4–5",
+  "brief": "Is the tradition changing or just moving onto phones?",
+  "status": "planned"
+ }
+]

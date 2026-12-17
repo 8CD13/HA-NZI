@@ -1,0 +1,353 @@
+{
+ "updated": "2026-12-17",
+ "note": "status: verified = URL appeared in a Pearson/web search result or was opened on the date above; listed = recommended by a third-party page, not opened; unverified = well-known site, link not tested. Re-check before publishing.",
+ "sections": [
+  {
+   "id": "official",
+   "title": "Official specification and updates",
+   "intro": "Start here. These are Pearson's own documents for Edexcel A level Chinese (9CN0).",
+   "items": [
+    {
+     "title": "Pearson A level Chinese (9CN0) home page",
+     "url": "https://qualifications.pearson.com/en/qualifications/edexcel-a-levels/chinese-2017.html",
+     "what": "Course page with the Teaching and learning materials and Exam materials tabs.",
+     "status": "verified",
+     "tags": [
+      "official"
+     ]
+    },
+    {
+     "title": "Specification (GCE A level Chinese)",
+     "url": "https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chinese/2017/specification-and-sample-assessments/Specification_GCE_A_level_L3_in_Chinese.pdf",
+     "what": "Themes, sub-themes, grammar list, assessment objectives, set-works appendix. Issue 5 adds the two new set works.",
+     "status": "verified",
+     "tags": [
+      "official",
+      "grammar",
+      "themes"
+     ]
+    },
+    {
+     "title": "Sample assessment materials (SAMs)",
+     "url": "https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chinese/2017/specification-and-sample-assessments/sams-gce-a-level-in-chinese.pdf",
+     "what": "Sample papers in the current format, with mark schemes.",
+     "status": "verified",
+     "tags": [
+      "official",
+      "papers"
+     ]
+    },
+    {
+     "title": "Comparison document: changes from 2026 exams",
+     "url": "https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chinese/2017/specification-and-sample-assessments/comparison-doc-for-chinese-a-level-changes.pdf",
+     "what": "Paper 2 choice rises from 6 to 8 set works; two questions per work; questions in Chinese and English.",
+     "status": "verified",
+     "tags": [
+      "official",
+      "changes"
+     ]
+    },
+    {
+     "title": "Pearson update: Chinese and Japanese amendment",
+     "url": "https://qualifications.pearson.com/en/news-policy/subject-updates/languages/gce-a-level-chinese-and-japanese-amendment.html",
+     "what": "Listening and reading questions/responses in English (unless writing is assessed); set-work questions bilingual. First teaching Sept 2024, first assessment summer 2026.",
+     "status": "verified",
+     "tags": [
+      "official",
+      "changes"
+     ]
+    },
+    {
+     "title": "Pearson update: Paper 2 amendment (new set works)",
+     "url": "https://qualifications.pearson.com/en/news-policy/subject-updates/languages/gce-a-level-chinese-paper-2-amendment.html",
+     "what": "One new literary work and one new film; option (b) for each set-work question. The page gives both 'summer 2026' and 'summer 2027' - confirm with your teacher.",
+     "status": "verified",
+     "tags": [
+      "official",
+      "changes",
+      "set works"
+     ]
+    },
+    {
+     "title": "Pearson March 2026 languages update",
+     "url": "https://qualifications.pearson.com/en/news-policy/subject-updates/languages/march-2026-languages-update.html",
+     "what": "Updated Getting Started guide, summary of 2026 SAM changes, teacher presentations on the set works, Paper 2 and 3 exemplars.",
+     "status": "verified",
+     "tags": [
+      "official",
+      "changes"
+     ]
+    },
+    {
+     "title": "Scheme of work (A level)",
+     "url": "https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chinese/2017/teaching-and-learning-materials/GCE-Chinese-2017-Scheme-of-Work-A-level.docx",
+     "what": "Pearson's suggested teaching order by theme.",
+     "status": "listed",
+     "tags": [
+      "official"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "papers",
+   "title": "Past papers, mark schemes and examiner feedback",
+   "intro": "Papers 2024-25 and examiner feedback. Note the format changed for summer 2026 (English-language questions in Paper 1) so older papers are only a guide.",
+   "items": [
+    {
+     "title": "Paper 1 question paper, May 2024",
+     "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Chinese/2017/Exam-materials/9cn0-01-que-20240522.pdf",
+     "what": "Listening, reading and translation into Chinese.",
+     "status": "verified",
+     "tags": [
+      "paper 1"
+     ]
+    },
+    {
+     "title": "Paper 1 mark scheme, 2024",
+     "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Chinese/2017/Exam-materials/9cn0-01-rms-20240815.pdf",
+     "what": "Answers and marking guidance.",
+     "status": "verified",
+     "tags": [
+      "paper 1"
+     ]
+    },
+    {
+     "title": "Paper 1 examiner feedback, 2025",
+     "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Chinese/2017/Exam-materials/9cn0-01-pef-20250814.pdf",
+     "what": "What candidates did well and badly.",
+     "status": "verified",
+     "tags": [
+      "paper 1"
+     ]
+    },
+    {
+     "title": "Paper 2 question paper, June 2025",
+     "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Chinese/2017/Exam-materials/9cn0-02-que-20250604.pdf",
+     "what": "Written response to set works and translation.",
+     "status": "verified",
+     "tags": [
+      "paper 2"
+     ]
+    },
+    {
+     "title": "Paper 2 mark scheme, 2024",
+     "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Chinese/2017/Exam-materials/9cn0-02-rms-20240815.pdf",
+     "what": "Marking guidance for essays and translation.",
+     "status": "verified",
+     "tags": [
+      "paper 2"
+     ]
+    },
+    {
+     "title": "Paper 2 mark scheme, 2025",
+     "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Chinese/2017/Exam-materials/9cn0-02-rms-20250814.pdf",
+     "what": "Marking guidance for essays and translation.",
+     "status": "verified",
+     "tags": [
+      "paper 2"
+     ]
+    },
+    {
+     "title": "Paper 2 examiner feedback, 2025",
+     "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Chinese/2017/Exam-materials/9cn0-02-pef-20250814.pdf",
+     "what": "Essay and translation feedback.",
+     "status": "verified",
+     "tags": [
+      "paper 2"
+     ]
+    },
+    {
+     "title": "Paper 3 (speaking) mark scheme, 2024",
+     "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Chinese/2017/Exam-materials/9cn0-03-rms-20240815.pdf",
+     "what": "How speaking is marked.",
+     "status": "verified",
+     "tags": [
+      "paper 3"
+     ]
+    },
+    {
+     "title": "Paper 3 (speaking) mark scheme, 2025",
+     "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Chinese/2017/Exam-materials/9cn0-03-rms-20250814.pdf",
+     "what": "How speaking is marked.",
+     "status": "verified",
+     "tags": [
+      "paper 3"
+     ]
+    },
+    {
+     "title": "Paper 3 (speaking) examiner feedback, 2025",
+     "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Chinese/2017/Exam-materials/9cn0-03-pef-20250814.pdf",
+     "what": "Speaking feedback.",
+     "status": "verified",
+     "tags": [
+      "paper 3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vocab",
+   "title": "Vocabulary and grammar",
+   "intro": "Pearson publishes no standalone A level vocabulary list that I could find: the grammar list is inside the specification. Check with your teacher for the vocabulary guidance they use.",
+   "items": [
+    {
+     "title": "Pearson comparison document (A level vs Pre-U) with vocabulary notes",
+     "url": "https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chinese/2017/teaching-and-learning-materials/a-level-and-pre-u-comparison-doc-v4.pdf",
+     "what": "Notes on vocabulary lists and content coverage.",
+     "status": "verified",
+     "tags": [
+      "vocab"
+     ]
+    },
+    {
+     "title": "International GCSE Chinese vocabulary list (traditional and simplified)",
+     "url": "https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Chinese/2017/Teaching%20and%20Learning%20Materials/Chinese-Traditional-and-Simplified-Vocabulary-List%20(1).pdf",
+     "what": "Foundation words you are expected to know already. Not an A level list.",
+     "status": "verified",
+     "tags": [
+      "vocab",
+      "foundation"
+     ]
+    },
+    {
+     "title": "complete-hsk-vocabulary (data used for this site's HSK levels)",
+     "url": "https://github.com/drkameleon/complete-hsk-vocabulary",
+     "what": "Open HSK 2.0 and 3.0 word lists with pinyin and meanings. Check its licence and the licence of its definitions before redistributing.",
+     "status": "verified",
+     "tags": [
+      "data",
+      "hsk"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Extra reading and listening (external)",
+   "intro": "Free or partly free graded reading, useful for the infinite reading mode and for HSK 4-6 vocabulary.",
+   "items": [
+    {
+     "title": "Mandarin Bean",
+     "url": "https://mandarinbean.com/category/beginner/",
+     "what": "100+ free texts with audio, toggleable pinyin and a pop-up dictionary.",
+     "status": "listed",
+     "tags": [
+      "reading"
+     ]
+    },
+    {
+     "title": "HSK Reading",
+     "url": "https://hskreading.com/",
+     "what": "About 100 short texts with hover pinyin and comprehension questions.",
+     "status": "listed",
+     "tags": [
+      "reading",
+      "hsk"
+     ]
+    },
+    {
+     "title": "Chinese Graded Reader",
+     "url": "https://chinesegradedreader.com/",
+     "what": "Nearly 100 free stories limited to HSK 1-3 vocabulary.",
+     "status": "listed",
+     "tags": [
+      "reading"
+     ]
+    },
+    {
+     "title": "Du Chinese",
+     "url": "https://www.duchinese.net/",
+     "what": "Graded app and site; new content free, full archive by subscription.",
+     "status": "listed",
+     "tags": [
+      "reading",
+      "app"
+     ]
+    },
+    {
+     "title": "The Chairman's Bao",
+     "url": "https://www.thechairmansbao.com/",
+     "what": "Graded news articles by HSK level (subscription, with some free content).",
+     "status": "verified",
+     "tags": [
+      "reading",
+      "news"
+     ]
+    },
+    {
+     "title": "Slow Chinese",
+     "url": "https://newsletter.slowchinese.net/",
+     "what": "Weekly readings and vocabulary for upper-intermediate learners.",
+     "status": "listed",
+     "tags": [
+      "reading",
+      "advanced"
+     ]
+    },
+    {
+     "title": "BBC 中文 (simplified)",
+     "url": "https://www.bbc.com/zhongwen/simp",
+     "what": "News in Chinese. Translated from English so slightly less natural, but good for exam topics.",
+     "status": "listed",
+     "tags": [
+      "news"
+     ]
+    },
+    {
+     "title": "NYT 中文",
+     "url": "https://cn.nytimes.com/",
+     "what": "News and features in simplified Chinese.",
+     "status": "listed",
+     "tags": [
+      "news"
+     ]
+    },
+    {
+     "title": "10why.net (科普中国 十万个为什么)",
+     "url": "https://10why.net/",
+     "what": "Popular-science 'why' questions in advanced Chinese.",
+     "status": "listed",
+     "tags": [
+      "advanced"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tools",
+   "title": "Dictionaries and study tools",
+   "intro": "Well-known tools; links not tested.",
+   "items": [
+    {
+     "title": "MDBG Chinese dictionary",
+     "url": "https://www.mdbg.net/chinese/dictionary",
+     "what": "Free online dictionary with pinyin and example words.",
+     "status": "unverified",
+     "tags": [
+      "dictionary"
+     ]
+    },
+    {
+     "title": "Pleco",
+     "url": "https://www.pleco.com/",
+     "what": "Mobile dictionary with handwriting and flashcards.",
+     "status": "unverified",
+     "tags": [
+      "dictionary",
+      "app"
+     ]
+    },
+    {
+     "title": "Anki",
+     "url": "https://apps.ankiweb.net/",
+     "what": "Flashcards. Import the CSV exported from this site's vocabulary bank.",
+     "status": "unverified",
+     "tags": [
+      "srs"
+     ]
+    }
+   ]
+  }
+ ]
+}

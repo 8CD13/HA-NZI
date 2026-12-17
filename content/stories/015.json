@@ -1,0 +1,148 @@
+{
+ "id": 15,
+ "title": "一位回乡创业的年轻人",
+ "type": "人物专访",
+ "theme": "就业、城乡发展、经济变化",
+ "level": "HSK 3–4",
+ "mins": "10–12 min",
+ "body": [
+  [
+   "h",
+   "“我不想让家乡只剩下老人和孩子”"
+  ],
+  [
+   "p",
+   "受访者：周明，三十岁，农村电商企业创办人。"
+  ],
+  [
+   "p",
+   "采访地点：四川省一个小镇。"
+  ],
+  [
+   "p",
+   "记者： 你大学毕业后为什么没有留在大城市工作？"
+  ],
+  [
+   "p",
+   "周明： 我在成都工作了四年，收入还可以，生活也很方便。但是每次春节回家，我都发现镇上的年轻人越来越少。很多老房子没人住，学校的学生也减少了。我开始想，如果所有年轻人都离开，家乡以后会变成什么样？"
+  ],
+  [
+   "p",
+   "记者： 是什么让你决定回来创业？"
+  ],
+  [
+   "p",
+   "周明： 我母亲一直种茶。以前家里的茶叶主要卖给附近的商店，价格不高。后来我发现，城市里有不少消费者愿意购买质量好的本地产品，只是他们不知道这些产品从哪里来。我觉得可以利用互联网建立联系。"
+  ],
+  [
+   "p",
+   "记者： 创业的过程顺利吗？"
+  ],
+  [
+   "p",
+   "周明： 一点也不顺利。刚开始的时候，我对农业了解不多，也不懂如何管理仓库。第一批茶叶包装得不好，运输过程中有些产品受潮，顾客给了差评。那段时间我压力很大，甚至怀疑自己是不是做错了决定。"
+  ],
+  [
+   "p",
+   "记者： 后来你怎样解决这些问题？"
+  ],
+  [
+   "p",
+   "周明： 我请教了当地有经验的农民，也参加了政府组织的创业培训。我们重新设计包装，改善保存条件，还拍摄短视频介绍茶叶的生产过程。慢慢地，订单增加了。最重要的是，我们不再只卖茶叶，也开始销售蜂蜜、干果和其他农产品。"
+  ],
+  [
+   "p",
+   "记者： 这项事业给当地带来了什么变化？"
+  ],
+  [
+   "p",
+   "周明： 现在我们有十二名长期员工，其中大部分是附近村民。以前一些妇女只能在家照顾孩子，现在她们可以负责包装、客服和产品检查。我们也和几位年轻农民合作，帮助他们学习新的种植方法。"
+  ],
+  [
+   "p",
+   "记者： 你认为农村发展最大的困难是什么？"
+  ],
+  [
+   "p",
+   "周明： 我认为不是缺少资源，而是缺少机会。很多农村有漂亮的自然环境、独特的食品和丰富的文化，但是交通、教育和信息方面仍然存在差距。如果年轻人看不到发展的可能，就很难留下来。"
+  ],
+  [
+   "p",
+   "记者： 你对未来有什么计划？"
+  ],
+  [
+   "p",
+   "周明： 我想建立一个小型体验中心，让游客了解茶叶从种植到制作的过程。我们也希望和学校合作，让学生来参加自然教育活动。当然，旅游不能破坏当地环境。发展经济和保护传统必须同时考虑。"
+  ],
+  [
+   "p",
+   "记者： 最后，你会建议其他年轻人回乡创业吗？"
+  ],
+  [
+   "p",
+   "周明： 我不会简单地说每个人都应该回来。每个人都有自己的选择。不过，我希望大家不要认为农村一定落后，也不要认为只有大城市才能实现梦想。重要的是找到真正适合自己的道路。"
+  ],
+  [
+   "p",
+   "采访结束时，周明带记者参观了附近的茶园。"
+  ],
+  [
+   "p",
+   "他说，自己最大的愿望不是建立一家特别大的企业，而是让更多年轻人看到家乡发展的可能性。"
+  ]
+ ],
+ "en": "The Young Entrepreneur Who Went Home",
+ "typeEn": "Interview",
+ "themeEn": [
+  "Employment",
+  "Rural–urban development",
+  "Economic change"
+ ],
+ "edx": 4,
+ "qa": [
+  [
+   "Why didn't Zhou Ming stay in Chengdu?",
+   "Each Spring Festival he saw fewer young people, empty houses and shrinking school numbers, and worried about his hometown."
+  ],
+  [
+   "What went wrong at first and how was it fixed?",
+   "Poor packaging and damp tea led to bad reviews; he asked experienced farmers, took government training and redesigned packaging and filmed videos."
+  ],
+  [
+   "What does he say rural areas lack?",
+   "Opportunities rather than resources, with gaps in transport, education and information."
+  ]
+ ],
+ "source": "user-supplied",
+ "glossary": [
+  [
+   "村民",
+   "villager"
+  ],
+  [
+   "受访者",
+   "interviewee"
+  ],
+  [
+   "周明",
+   "Zhou Ming (name)"
+  ],
+  [
+   "四川省",
+   "Sichuan Province"
+  ],
+  [
+   "客服",
+   "customer service"
+  ],
+  [
+   "干果",
+   "dried fruit and nuts"
+  ],
+  [
+   "电商",
+   "e-commerce"
+  ]
+ ],
+ "sub": "4A"
+}

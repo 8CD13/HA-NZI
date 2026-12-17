@@ -1,0 +1,128 @@
+{
+ "id": 25,
+ "title": "考研日记",
+ "type": "日记",
+ "theme": "考试压力、教育、就业",
+ "level": "HSK 4–5",
+ "mins": "6 min",
+ "body": [
+  [
+   "h",
+   "十二月十五日"
+  ],
+  [
+   "p",
+   "离考研只剩一个星期了。今天我在图书馆坐了整整十二个小时，眼睛又干又疼，可是还有很多内容没有复习完。旁边的同学一直在小声背书，听着他的声音，我越来越紧张。有时候我真想把书合上，什么都不管了。"
+  ],
+  [
+   "h",
+   "十二月十八日"
+  ],
+  [
+   "p",
+   "昨晚我给妈妈打了电话。我本来想告诉她，我觉得自己可能考不上。可是妈妈一开口就说：“别紧张，不管结果怎么样，你都是我们的骄傲。身体最重要，要按时吃饭，早点睡觉。”听到这些话，我的眼泪一下子流了出来。"
+  ],
+  [
+   "p",
+   "其实我也问过自己：为什么一定要考研呢？现在很多公司要求硕士学历，只有本科文凭，找工作越来越难。可是我也知道，有些同学没有读研，直接工作了，现在过得也很好。每个人的路都不一样。"
+  ],
+  [
+   "p",
+   "我的朋友小周已经决定放弃考研了。他说他不想再浪费时间，打算先找一份工作。我很羡慕他的轻松，也有一点担心：如果我放弃了，以后会不会后悔？"
+  ],
+  [
+   "h",
+   "十二月二十三日"
+  ],
+  [
+   "p",
+   "考试结束了！走出考场的时候，天已经黑了，街上特别冷，但是我的心情很轻松。我给朋友们发了一条消息：“终于考完了，我要睡三天三夜。”很快，大家都回复了，有人说想去吃火锅，有人说想去旅行。"
+  ],
+  [
+   "p",
+   "考试的第一天，数学题比我想象的难，我做到一半，手都在发抖。幸好我深呼吸了几次，告诉自己：“能做多少做多少。”后来我慢慢平静了下来。"
+  ],
+  [
+   "p",
+   "成绩要到明年二月才公布。不管结果好不好，我都觉得这几个月让我成长了很多。我学会了坚持，也学会了照顾自己。更重要的是，我明白了：压力是一种动力，但是不能让它把我们完全压垮。"
+  ],
+  [
+   "p",
+   "今晚，我要好好睡一觉。"
+  ]
+ ],
+ "en": "Diary of a Master's Entrance Exam",
+ "typeEn": "Diary",
+ "themeEn": [
+  "Exam pressure",
+  "Education",
+  "Employment"
+ ],
+ "edx": 1,
+ "qa": [
+  [
+   "Why does the writer feel more and more nervous in the library?",
+   "There is a lot left to revise and the classmate next to them is quietly reciting from memory all the time."
+  ],
+  [
+   "Why do many students sit the master's entrance exam, according to the diary?",
+   "Many companies ask for a master's degree, so finding a job with only a bachelor's degree is becoming harder."
+  ],
+  [
+   "What has the writer learned by the end?",
+   "To persevere and look after themselves, and that pressure can motivate you but must not be allowed to crush you."
+  ]
+ ],
+ "source": "claude-original",
+ "glossary": [
+  [
+   "考研",
+   "postgraduate entrance exam"
+  ],
+  [
+   "硕士",
+   "master's degree"
+  ],
+  [
+   "学历",
+   "educational background; qualifications"
+  ],
+  [
+   "文凭",
+   "diploma"
+  ],
+  [
+   "背书",
+   "to recite from memory"
+  ],
+  [
+   "骄傲",
+   "pride; proud"
+  ],
+  [
+   "坚持",
+   "to persevere"
+  ],
+  [
+   "动力",
+   "motivation; driving force"
+  ],
+  [
+   "压垮",
+   "to crush; to overwhelm"
+  ],
+  [
+   "今晚",
+   "tonight"
+  ],
+  [
+   "昨晚",
+   "last night"
+  ],
+  [
+   "读研",
+   "to study for a master's degree"
+  ]
+ ],
+ "sub": "1B"
+}

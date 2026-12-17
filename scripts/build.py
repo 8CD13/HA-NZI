@@ -1,0 +1,133 @@
+#!/usr/bin/env python3
+"""Build dist/index.html (one self-contained file) from src/ and content/.
+
+    python3 scripts/build.py            # build
+    python3 scripts/build.py --quiet
+
+Pipeline: content/stories/*.json + content/speaking.json + dictionary + swaps
+          -> one JSON blob -> injected into src/index.template.html together with
+             src/style.css, src/content.js, src/app.js and the logo data URIs.
+Needs: pip install -r requirements.txt   (jieba, pypinyin)
+"""
+import json, re, sys, subprocess
+from pathlib import Path
+import jieba
+from pypinyin import lazy_pinyin, Style
+
+ROOT = Path(__file__).resolve().parent.parent
+rd = lambda p: (ROOT / p).read_text(encoding='utf-8')
+js = lambda p: json.loads(rd(p))
+ZH = re.compile(r'[\u4e00-\u9fff]')
+ONLY_ZH = re.compile(r'[\u4e00-\u9fff]+')
+PINYIN_FIX = {'内卷': 'nèijuǎn', '综艺': 'zōngyì', '户口': 'hùkǒu', '雾霾': 'wùmái', '春运': 'chūnyùn', '铁饭碗': 'tiěfànwǎn',
+              '养老': 'yǎnglǎo', '养老院': 'yǎnglǎoyuàn', '低头族': 'dītóuzú', '躺平': 'tǎngpíng'}  # pypinyin gets these wrong
+
+
+def py(t):
+    """Space-separated pinyin with tone marks, jieba-tokenised, sane punctuation spacing."""
+    if t in PINYIN_FIX:
+        return PINYIN_FIX[t]
+    out = [''.join(lazy_pinyin(tok, style=Style.TONE)) if ZH.search(tok) else tok for tok in jieba.cut(t)]
+    r = ' '.join(x for x in out if x.strip())
+    r = re.sub(r' ([，。？！、；：”’）》?!,.;:)])', r'\1', r)
+    return re.sub(r'([“‘（《(]) ', r'\1', r)
+
+
+def name_py(w):
+    """Person/place names: 'Lín Hào', 'Chén Guóqiáng' (surname + given name, capitalised)."""
+    syl = lazy_pinyin(w, style=Style.TONE)
+    return ' '.join([syl[0].capitalize()] + ([''.join(syl[1:]).capitalize()] if len(syl) > 1 else []))
+
+
+def load_stories():
+    out = []
+    for f in sorted((ROOT / 'content/stories').glob('*.json')):
+        s = json.loads(f.read_text(encoding='utf-8'))
+        s.setdefault('glossary', [])
+        out.append(s)
+    ids = [s['id'] for s in out]
+    assert len(ids) == len(set(ids)), 'duplicate story ids'
+    return sorted(out, key=lambda s: s['id'])
+
+
+def seg(t, D, maxlen=7):
+    """Greedy longest-match segmentation - MUST mirror seg() in src/app.js."""
+    out, i = [], 0
+    while i < len(t):
+        hit = next((t[i:i + n] for n in range(min(maxlen, len(t) - i), 0, -1) if t[i:i + n] in D), None)
+        out.append(hit or t[i]); i += len(hit or t[i])
+    return out
+
+
+def story_tokens(stories, spk):
+    need = set()
+    for s in stories:
+        for _, x in s['body']:
+            need.update(w for w in jieba.cut(x) if ONLY_ZH.fullmatch(w))
+    for q in spk['qs']:
+        need.update(w for w in jieba.cut(q['zh']) if ONLY_ZH.fullmatch(w))
+    return need
+
+
+def build_dict(stories, spk):
+    """Dictionary rules (important - the popup segments text using ONLY these keys):
+    - every HSK word (content/hsk_base.json) is a key, level 1-6, 7 = HSK 7-9
+    - a non-HSK word becomes a key ONLY if it has an English gloss (story "glossary" or speaking gloss).
+      Un-glossed compounds are deliberately NOT keys, so the popup splits them into known parts
+      (先进设备 -> 先进 + 设备) instead of showing an empty meaning.
+    - any character left uncovered gets a pinyin-only single-character entry."""
+    H = js('content/hsk_base.json')            # {word: [pinyin, english, hskLevel]}  level 0 = not in HSK, 7 = HSK 7-9
+    D = dict(H)
+    D.update({w: v for w, v in js('content/dict_extra.json').items() if v[1]})   # older glossed non-HSK words
+    for s in stories:                            # story glossary: [word, english] or [word, english, pinyin]
+        for g in s['glossary']:
+            is_name = bool(re.search(r'\((name|surname)\)', g[1]))
+            D[g[0]] = [g[2] if len(g) > 2 else (name_py(g[0]) if is_name else py(g[0])), g[1], H.get(g[0], [0, 0, 0])[2]]
+    for t, (p, e) in spk['gloss'].items():       # speaking key terms: curated pinyin + English
+        D[t] = [p, e, H.get(t, [0, 0, 0])[2]]
+    for w in sorted(story_tokens(stories, spk)):
+        for u in seg(w, D):
+            if u not in D:
+                D[u] = [py(u), '', 0]            # single character with no data: pinyin only
+    return D
+
+
+def build_swaps():
+    sw = {}
+    for l in rd('content/swaps.txt').strip().split('\n'):
+        if not l.strip() or l.startswith('#'):
+            continue
+        w, a, n = l.split('|')
+        sw[w] = [a.split(';'), n]
+    return sw
+
+
+def main():
+    quiet = '--quiet' in sys.argv
+    stories = load_stories()
+    spk = js('content/speaking.json')
+    D = build_dict(stories, spk)
+    slim = [{k: v for k, v in s.items() if k not in ('glossary', 'source', 'notes')} for s in stories]
+    blob = json.dumps(dict(dict=D, swaps=build_swaps(), spk=spk, stories=slim), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    app = rd('src/app.js')
+    icons = re.search(r"const ICON=\{(.*?)\};", app).group(1)
+    ICON = dict(re.findall(r"(\w+):'([^']+)'", icons))
+    svg = lambda k: f'<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="{ICON[k]}"/></svg>'
+    ic, wd = rd('assets/logo-icon.b64').strip(), rd('assets/logo-wordmark.b64').strip()
+    tabs = ''.join(f'<a href="#{k}" aria-label="{k.title()}">__{k}__</a>' for k in ['home', 'speaking', 'reading', 'writing'])
+    html = rd('src/index.template.html')
+    for k, v in {'{{LOGO_ICON}}': ic, '{{LOGO_WORDMARK}}': wd, '{{STYLE}}': rd('src/style.css'), '{{TABS}}': tabs,
+                 '{{DATA}}': blob, '{{CONTENT_JS}}': rd('src/content.js'), '{{APP_JS}}': app}.items():
+        html = html.replace(k, v)
+    for k in ICON:
+        html = html.replace(f'__{k}__', svg(k))
+    out = ROOT / 'dist/index.html'
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(html, encoding='utf-8')
+    if not quiet:
+        words = sum(len(''.join(t for _, t in s['body'])) for s in stories)
+        print(f'dist/index.html  {len(html)//1024} KB | {len(stories)} stories ({words} chars) | {len(spk["qs"])} questions | {len(D)} dict entries')
+
+
+if __name__ == '__main__':
+    main()

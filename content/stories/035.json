@@ -1,0 +1,120 @@
+{
+ "id": 35,
+ "title": "深圳的故事",
+ "type": "科普文章",
+ "theme": "改革开放、经济特区、城市发展",
+ "level": "HSK 4–5",
+ "mins": "5 min",
+ "body": [
+  [
+   "p",
+   "四十多年前，深圳还是一个只有几万人的小城镇，很多人靠打鱼和种地生活。今天，它已经成为拥有一千七百多万人口的大城市，也被人们称为“中国的硅谷”。"
+  ],
+  [
+   "p",
+   "这一切要从1978年说起。那一年，中国开始实行改革开放政策，目标是发展经济，让人民的生活变得更好。1980年，深圳成为第一批经济特区之一。政府为这里提供了特殊的政策，欢迎外国公司来投资，也让市场发挥更大的作用。"
+  ],
+  [
+   "p",
+   "在最初的几年，深圳吸引了大量的工人，其中很多人来自农村。他们在工厂里生产玩具、衣服和电子产品，这些产品被卖到世界各地。当时有一座大楼，三天就能盖好一层，人们把这种速度叫做“深圳速度”。"
+  ],
+  [
+   "p",
+   "进入二十一世纪以后，深圳不再只靠工厂，而是逐渐发展高科技。华为、腾讯、大疆等著名的科技公司都在这里。越来越多的年轻人为了找到好的工作、实现自己的理想来到深圳，这里被认为是一个“有梦想就有机会”的城市。"
+  ],
+  [
+   "p",
+   "然而，快速的发展也带来了新的问题。深圳的房价非常高，很多年轻人说，即使工资不低，也很难买得起房子。同时，许多外来工人常常只能住在拥挤的地方，生活压力不小。此外，交通和环境也面临很大的压力。"
+  ],
+  [
+   "p",
+   "深圳的故事是中国改革开放的一个缩影。它告诉我们，改革可以带来机会和财富，但是也需要认真解决发展过程中出现的不平等问题。只有让更多的人分享发展的成果，一个城市才能真正走向成功。"
+  ]
+ ],
+ "en": "The Story of Shenzhen",
+ "typeEn": "Explainer",
+ "themeEn": [
+  "Reform and opening up",
+  "Special Economic Zones",
+  "Urban development"
+ ],
+ "edx": 4,
+ "qa": [
+  [
+   "What was Shenzhen like forty years ago?",
+   "A small town of a few tens of thousands of people, where many lived by fishing and farming."
+  ],
+  [
+   "Why did Shenzhen grow so fast after 1980?",
+   "As a Special Economic Zone it had special policies that welcomed foreign investment and gave the market a bigger role, attracting many workers."
+  ],
+  [
+   "What new problems has rapid growth brought?",
+   "Very high house prices, crowded housing for migrant workers, and pressure on transport and the environment."
+  ]
+ ],
+ "source": "claude-original",
+ "glossary": [
+  [
+   "硅谷",
+   "Silicon Valley"
+  ],
+  [
+   "改革开放",
+   "reform and opening up"
+  ],
+  [
+   "经济特区",
+   "Special Economic Zone"
+  ],
+  [
+   "政策",
+   "policy"
+  ],
+  [
+   "投资",
+   "to invest; investment"
+  ],
+  [
+   "逐渐",
+   "gradually"
+  ],
+  [
+   "高科技",
+   "high technology"
+  ],
+  [
+   "拥挤",
+   "crowded"
+  ],
+  [
+   "缩影",
+   "epitome; microcosm"
+  ],
+  [
+   "分享",
+   "to share"
+  ],
+  [
+   "成果",
+   "results; achievements"
+  ],
+  [
+   "深圳",
+   "Shenzhen"
+  ],
+  [
+   "华为",
+   "Huawei"
+  ],
+  [
+   "大疆",
+   "DJI (drone maker)"
+  ],
+  [
+   "腾讯",
+   "Tencent"
+  ]
+ ],
+ "sub": "4A"
+}

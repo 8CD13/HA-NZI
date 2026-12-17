@@ -1,0 +1,133 @@
+{
+ "id": 28,
+ "title": "京剧课",
+ "type": "个人博客",
+ "theme": "传统艺术、京剧、文化传承",
+ "level": "HSK 4–5",
+ "mins": "6 min",
+ "body": [
+  [
+   "h",
+   "我的第一节京剧课"
+  ],
+  [
+   "p",
+   "上个周末，我去参加了社区组织的京剧体验课。说实话，我以前对京剧没有什么兴趣，觉得它又慢又吵，年轻人根本听不懂。但是朋友说“去试试吧，不要太早下结论”，于是我就去了。"
+  ],
+  [
+   "p",
+   "老师姓赵，今年六十八岁，年轻的时候在剧团工作过。她先给我们讲了京剧里的四种角色：生、旦、净、丑。“生”是男角色，“旦”是女角色，“净”的脸上画着很夸张的颜色，“丑”则常常负责逗大家笑。"
+  ],
+  [
+   "p",
+   "京剧的音乐也很特别。乐队里有京胡、锣和鼓，声音一响，整个教室都安静了下来。赵老师说，京剧里没有太多的布景，演员常常只用动作告诉观众他在骑马、开门或者上楼。这种“用动作说话”的方式，让我觉得很神奇。"
+  ],
+  [
+   "p",
+   "我最喜欢的是脸谱。赵老师说，脸谱的颜色是有意思的：红色的脸一般表示忠诚、勇敢，白色的脸常常代表聪明但是不太诚实的人，黑色的脸则表示正直、性格直爽。我们每个人还拿到了一张白纸，试着设计自己的脸谱。我画了一张蓝色的，因为我觉得蓝色代表我现在很平静。"
+  ],
+  [
+   "p",
+   "后来，赵老师教我们唱了一句简单的唱词。我的声音又小又不稳，大家都笑了，我自己也觉得很不好意思。可是老师鼓励我说：“京剧要练一辈子，你已经有了一个好的开始。”"
+  ],
+  [
+   "p",
+   "现在很多人担心，京剧会慢慢消失。确实，来看戏的年轻人不多，剧团也面临很多困难。不过，我今天看到教室里坐着十几个年轻人，有的甚至是第一次接触京剧。这让我对未来有了一点信心。"
+  ],
+  [
+   "p",
+   "我已经报名参加了下个月的第二节课。如果你也对传统文化有一点好奇，不妨也来试一试。"
+  ]
+ ],
+ "en": "A Peking Opera Lesson",
+ "typeEn": "Personal blog",
+ "themeEn": [
+  "Traditional arts",
+  "Peking opera",
+  "Cultural heritage"
+ ],
+ "edx": 2,
+ "qa": [
+  [
+   "Why was the blogger not interested in Peking opera before?",
+   "They thought it was slow and noisy and that young people could not understand it."
+  ],
+  [
+   "What do the colours of face paint mean in the lesson?",
+   "Red suggests loyalty and bravery, white a clever but not very honest person, black uprightness and a straightforward character."
+  ],
+  [
+   "What gives the blogger hope for Peking opera's future?",
+   "Seeing a dozen or so young people in class, some of them trying it for the first time."
+  ]
+ ],
+ "source": "claude-original",
+ "glossary": [
+  [
+   "京剧",
+   "Peking opera"
+  ],
+  [
+   "剧团",
+   "theatre troupe"
+  ],
+  [
+   "角色",
+   "role; character"
+  ],
+  [
+   "夸张",
+   "exaggerated"
+  ],
+  [
+   "脸谱",
+   "facial make-up (in opera)"
+  ],
+  [
+   "忠诚",
+   "loyal"
+  ],
+  [
+   "正直",
+   "upright; honest"
+  ],
+  [
+   "直爽",
+   "straightforward"
+  ],
+  [
+   "唱词",
+   "lyrics (of an opera song)"
+  ],
+  [
+   "消失",
+   "to disappear"
+  ],
+  [
+   "面临",
+   "to face (a problem)"
+  ],
+  [
+   "赵",
+   "Zhao (surname)"
+  ],
+  [
+   "京胡",
+   "jinghu (Peking opera fiddle)"
+  ],
+  [
+   "旦",
+   "dan (female role in Peking opera)"
+  ],
+  [
+   "锣",
+   "gong"
+  ],
+  [
+   "赵老师",
+   "Teacher Zhao (name)",
+   "Zhào lǎoshī"
+  ]
+ ],
+ "sub": "2B"
+}

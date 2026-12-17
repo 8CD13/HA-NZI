@@ -1,0 +1,100 @@
+{
+ "id": 21,
+ "title": "奶奶的智能手机",
+ "type": "短篇小说",
+ "theme": "家庭、老龄化、科技",
+ "level": "HSK 3–4",
+ "mins": "7 min",
+ "body": [
+  [
+   "p",
+   "奶奶今年七十二岁，一个人住在老家的小县城。去年冬天，爸爸给她买了一部智能手机，希望以后可以经常和她视频聊天。可是奶奶不太愿意用，她说：“这么小的字，我看不清；这么多图标，我也不会按。”"
+  ],
+  [
+   "p",
+   "今年暑假，我回老家住了两个星期。刚到的第一天，我就发现那部手机还放在抽屉里，连包装都没有拆开。我对奶奶说：“从今天开始，我来教您，好不好？”奶奶笑着摇摇头：“你们年轻人都很忙，我不想麻烦你。”"
+  ],
+  [
+   "p",
+   "我先把手机上的字调得很大，又把最常用的功能放在屏幕最前面。第一天，奶奶只学会了接电话。第二天，她学会了发语音。她第一次听到自己的声音从手机里传出来，高兴得像个孩子，一直问我：“这真的是我说的话吗？”"
+  ],
+  [
+   "p",
+   "学习的路并不顺利。第三天，奶奶不小心按错了键，竟然给一个陌生人打了电话。她吓得马上挂断，然后很不好意思地说：“我就知道我学不会。”我对她说：“没关系，我刚学用手机的时候，也犯过很多错误。”听了这句话，奶奶才放松下来，又拿起了手机。"
+  ],
+  [
+   "p",
+   "第五天，我开始教她用手机付钱。奶奶有些害怕，她说：“万一钱被骗走了怎么办？”我告诉她，不要点陌生人发来的链接，也不要把密码告诉任何人。她认真地点点头，还让我把这些话写在一张纸上，贴在墙上。"
+  ],
+  [
+   "p",
+   "离开的前一天，奶奶用手机给邻居拍了一张照片，发到了家人群里。不一会儿，爸爸回复说：“妈，您太厉害了！”奶奶看着屏幕，眼睛有点红。她轻轻地说：“原来我也可以跟上这个时代。”"
+  ],
+  [
+   "p",
+   "那天晚上，奶奶睡得很晚。她一个人坐在灯下，一遍又一遍地看着家人群里的消息，好像在读一封很长很长的信。"
+  ],
+  [
+   "p",
+   "回到城市以后，每个周末我们都会和奶奶视频。她会给我们看院子里新开的花，也会问我们吃饭了没有。我这才明白，技术并不只是年轻人的东西。只要有人愿意耐心地教，老人也能用它拉近和家人的距离。"
+  ]
+ ],
+ "en": "Grandma's Smartphone",
+ "typeEn": "Short story",
+ "themeEn": [
+  "Family",
+  "Ageing society",
+  "Technology"
+ ],
+ "edx": 1,
+ "qa": [
+  [
+   "Why did Grandma not use the phone at first?",
+   "The text was too small, there were too many icons, and she did not want to trouble busy young people."
+  ],
+  [
+   "What was she afraid of when learning to pay with her phone?",
+   "Being cheated out of her money. The narrator told her not to click strangers' links or share her password."
+  ],
+  [
+   "What does the narrator conclude?",
+   "Technology is not just for the young: with patient teaching, older people can use it to feel closer to their families."
+  ]
+ ],
+ "source": "claude-original",
+ "glossary": [
+  [
+   "智能手机",
+   "smartphone"
+  ],
+  [
+   "视频聊天",
+   "video chat"
+  ],
+  [
+   "图标",
+   "icon (on a screen)"
+  ],
+  [
+   "拆开",
+   "to unwrap; to take apart"
+  ],
+  [
+   "语音",
+   "voice message; speech"
+  ],
+  [
+   "陌生人",
+   "stranger"
+  ],
+  [
+   "链接",
+   "link (URL)"
+  ],
+  [
+   "跟上",
+   "to keep up with"
+  ]
+ ],
+ "sub": "1A"
+}

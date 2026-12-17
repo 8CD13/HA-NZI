@@ -1,0 +1,113 @@
+{
+ "id": 32,
+ "title": "垃圾分类",
+ "type": "新闻报道",
+ "theme": "环境保护、城市生活、社区",
+ "level": "HSK 4–5",
+ "mins": "5 min",
+ "body": [
+  [
+   "p",
+   "上海从2019年7月1日起开始实行生活垃圾分类的新规定。市民需要把垃圾分成四类：可回收物、有害垃圾、湿垃圾和干垃圾。刚开始的时候，很多人觉得很麻烦，甚至有人说：“我连什么是湿垃圾都不知道。”"
+  ],
+  [
+   "p",
+   "在一个居民小区里，记者见到了六十多岁的志愿者刘阿姨。每天早上七点，她就站在垃圾桶旁边，一边提醒居民，一边帮他们检查。“一开始，有些老人分不清楚。比如，茶叶渣是湿垃圾，但是用过的纸巾是干垃圾。我就一遍一遍地教。”刘阿姨说。"
+  ],
+  [
+   "p",
+   "为了方便居民，小区里安装了新的垃圾桶，还规定了固定的扔垃圾时间。如果不按规定分类，个人和公司都有可能被罚款。一些居民一开始不太习惯，因为以前随时都可以扔垃圾，现在要等到规定的时间。"
+  ],
+  [
+   "p",
+   "经过几年的努力，情况有了很大的变化。据报道，上海的可回收物比以前多了很多，不少居民已经养成了分类的习惯。年轻人还发明了一些有趣的软件，只要对着垃圾拍一张照片，手机就会告诉你它属于哪一类。"
+  ],
+  [
+   "p",
+   "当然，问题也还存在。有的居民嫌麻烦，有的人只是在有人看着的时候才认真分类。专家认为，要让垃圾分类真正成功，不能只靠罚款，更要靠教育和习惯。比如，学校可以从小教孩子，社区可以多举办活动。"
+  ],
+  [
+   "p",
+   "现在，垃圾分类已经在全国很多城市推广。刘阿姨笑着说：“以前扔垃圾是顺手的事，现在是一个小小的责任。但是为了我们的环境，值得。”"
+  ]
+ ],
+ "en": "Sorting the Rubbish",
+ "typeEn": "News report",
+ "themeEn": [
+  "Environment",
+  "City life",
+  "Community"
+ ],
+ "edx": 3,
+ "qa": [
+  [
+   "What are the four categories of rubbish in Shanghai?",
+   "Recyclables, hazardous waste, wet (food) waste and dry (residual) waste."
+  ],
+  [
+   "What does volunteer Aunt Liu do each morning, and why?",
+   "She stands by the bins at seven, reminding and checking residents, because older people found it hard to tell the categories apart."
+  ],
+  [
+   "According to experts, what is needed besides fines?",
+   "Education and habit: schools should teach children early and communities should hold more activities."
+  ]
+ ],
+ "source": "claude-original",
+ "glossary": [
+  [
+   "垃圾分类",
+   "rubbish sorting"
+  ],
+  [
+   "可回收物",
+   "recyclable waste"
+  ],
+  [
+   "有害垃圾",
+   "hazardous waste"
+  ],
+  [
+   "湿垃圾",
+   "wet (food) waste"
+  ],
+  [
+   "干垃圾",
+   "dry (residual) waste"
+  ],
+  [
+   "茶叶渣",
+   "used tea leaves"
+  ],
+  [
+   "纸巾",
+   "paper tissue"
+  ],
+  [
+   "罚款",
+   "to fine; a fine"
+  ],
+  [
+   "推广",
+   "to promote; to roll out"
+  ],
+  [
+   "顺手",
+   "convenient; in passing"
+  ],
+  [
+   "刘",
+   "Liu (surname)"
+  ],
+  [
+   "刘阿姨",
+   "Auntie Liu (name)",
+   "Liú āyí"
+  ],
+  [
+   "物",
+   "thing; object"
+  ]
+ ],
+ "sub": "3B"
+}

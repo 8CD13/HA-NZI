@@ -1,0 +1,148 @@
+{
+ "id": 30,
+ "title": "外卖骑手的一天",
+ "type": "人物专访",
+ "theme": "零工经济、网购与外卖、城市生活",
+ "level": "HSK 3–4",
+ "mins": "5 min",
+ "body": [
+  [
+   "p",
+   "（说明：下面的人物和采访是虚构的，仅供阅读练习。）"
+  ],
+  [
+   "p",
+   "记者：周师傅，您做外卖骑手多久了？"
+  ],
+  [
+   "p",
+   "老周：快五年了。以前我在老家的工厂上班，后来工厂关门了，我就来了城里。朋友告诉我，送外卖不需要太多经验，只要有一辆电动车和一部手机就可以开始。"
+  ],
+  [
+   "p",
+   "记者：您每天几点开始工作？"
+  ],
+  [
+   "p",
+   "老周：早上九点出门。中午十一点到一点最忙，一个小时要送五六单。下午两点到五点比较闲，我就在路边休息一下。晚上五点以后又开始忙了，一直到十点多才回家。"
+  ],
+  [
+   "p",
+   "记者：这份工作最大的压力是什么？"
+  ],
+  [
+   "p",
+   "老周：时间。每一单都有规定的时间，晚了就会被扣钱，还可能被客人给差评。有时候遇到下雨、堵车，我心里特别着急，只好骑得很快，所以也有一点危险。"
+  ],
+  [
+   "p",
+   "记者：收入怎么样？"
+  ],
+  [
+   "p",
+   "老周：天气好、订单多的时候，一个月大概能挣六七千块。下雨天或者过节的时候，反而挣得更多，因为很多人不想出门。不过，我们没有固定的工资，保障也不多，生病的时候就不能休息。"
+  ],
+  [
+   "p",
+   "记者：做这份工作，有没有让您难忘的事情？"
+  ],
+  [
+   "p",
+   "老周：有一次下大雨，我把外卖送到一位老奶奶家里。她看到我全身都湿了，马上递给我一条干毛巾，还倒了一杯热水。那一杯水，我到现在都记得。"
+  ],
+  [
+   "p",
+   "记者：平台对骑手有什么保护吗？"
+  ],
+  [
+   "p",
+   "老周：这几年好一些了。平台开始给我们买保险，有的地方还建了“骑手之家”，累了可以进去休息、充电。不过，我觉得还可以做得更好，比如把送餐的时间定得更合理一些。"
+  ],
+  [
+   "p",
+   "记者：您对未来有什么打算？"
+  ],
+  [
+   "p",
+   "老周：我女儿今年上高中，成绩不错，我希望她能考上大学，以后找一份更稳定的工作。我自己嘛，再干几年，攒够了钱，就回老家开一个小店。"
+  ],
+  [
+   "p",
+   "记者：您想对顾客说什么？"
+  ],
+  [
+   "p",
+   "老周：其实很简单：如果我晚了几分钟，请不要生气，我们也是在努力地工作。要是你能说一声“谢谢”，我们会很开心。"
+  ]
+ ],
+ "en": "A Delivery Rider's Day",
+ "typeEn": "Interview",
+ "themeEn": [
+  "Gig economy",
+  "Delivery services",
+  "City life"
+ ],
+ "edx": 3,
+ "qa": [
+  [
+   "Why did Old Zhou become a delivery rider?",
+   "His factory back home closed, and a friend said you only need an electric bike and a phone to start."
+  ],
+  [
+   "What is the biggest pressure of the job?",
+   "Time limits: late orders mean deductions and bad reviews, so he rides fast in rain and traffic, which is risky."
+  ],
+  [
+   "What are his hopes for the future?",
+   "That his daughter gets into university and a more stable job, and that he can save enough to open a small shop back home."
+  ]
+ ],
+ "source": "claude-original",
+ "glossary": [
+  [
+   "外卖",
+   "takeaway (delivery food)"
+  ],
+  [
+   "骑手",
+   "rider; courier"
+  ],
+  [
+   "订单",
+   "order"
+  ],
+  [
+   "单",
+   "order; delivery (measure word)"
+  ],
+  [
+   "扣钱",
+   "to deduct money"
+  ],
+  [
+   "差评",
+   "bad review"
+  ],
+  [
+   "保障",
+   "protection; security (e.g. insurance)"
+  ],
+  [
+   "固定",
+   "fixed"
+  ],
+  [
+   "稳定",
+   "stable"
+  ],
+  [
+   "攒",
+   "to save up"
+  ],
+  [
+   "师傅",
+   "master; term of address for a skilled worker"
+  ]
+ ],
+ "sub": "3B"
+}

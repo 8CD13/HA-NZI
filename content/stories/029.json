@@ -1,0 +1,112 @@
+{
+ "id": 29,
+ "title": "向网红学习，可靠吗？",
+ "type": "评论文章",
+ "theme": "网络、教育、社交媒体",
+ "level": "HSK 4–5",
+ "mins": "6 min",
+ "body": [
+  [
+   "h",
+   "向网红学习，可靠吗？"
+  ],
+  [
+   "p",
+   "现在，越来越多的年轻人喜欢在网上跟着“网红”学习。有的人教英语，有的人教化妆，还有的人教做菜、理财。只要打开手机，几分钟以后，你就可以学到一个新的技能，而且常常是免费的。"
+  ],
+  [
+   "p",
+   "网红老师的好处很明显。第一，他们的内容通常很有意思，讲课的方式也很轻松，学生不容易觉得无聊。第二，学习的时间和地点都很自由，人们可以在地铁上、午休的时候，甚至睡觉以前学习。对于那些没有机会上好学校、请不起老师的人来说，这是一个难得的机会。"
+  ],
+  [
+   "p",
+   "但是，问题也不少。首先，网络上的信息真假难分。有些人为了吸引更多的粉丝，故意说一些夸张的话，比如“三天学会一门外语”“一个月赚一百万”。其次，网红老师往往更关心点击率和广告收入，而不是学生到底学会了什么。还有一些人没有任何专业资格，却在网上教别人投资、教别人看病，这样做是非常危险的。"
+  ],
+  [
+   "p",
+   "我的一个朋友就有这样的经历。去年，他相信了一位“理财专家”，把大部分存款投到了他推荐的产品里，结果亏了不少钱。后来他才发现，那个人根本不是专业人士。"
+  ],
+  [
+   "p",
+   "那么，我们应该怎么办呢？我认为，首先，我们要学会判断，不能别人说什么就信什么。选择老师的时候，应该先看看他的背景和别人的评价。其次，网络学习不能完全代替学校教育。老师可以检查我们的错误，同学可以互相讨论，这些都是屏幕无法给我们的。最后，平台也有责任，应该认真检查教学内容，不能只看数据，不管质量。"
+  ],
+  [
+   "p",
+   "总的来说，网红老师是一种很好的补充，但不是唯一的答案。只有学会聪明地使用网络，我们才能真正从中受益。"
+  ]
+ ],
+ "en": "Learning from Influencers: Can We Rely on It?",
+ "typeEn": "Opinion piece",
+ "themeEn": [
+  "Social media",
+  "Online education",
+  "Influencers"
+ ],
+ "edx": 3,
+ "qa": [
+  [
+   "What are two advantages of learning from influencers?",
+   "Their content is fun and relaxed, and you can learn anywhere at any time, which helps people who cannot afford good schools or teachers."
+  ],
+  [
+   "What went wrong for the writer's friend?",
+   "He trusted a fake \"financial expert\", put most of his savings into the recommended product and lost a lot of money."
+  ],
+  [
+   "What does the writer recommend?",
+   "Check teachers' backgrounds and reviews, do not replace school completely, and expect platforms to check the quality of what they host."
+  ]
+ ],
+ "source": "claude-original",
+ "glossary": [
+  [
+   "网红",
+   "online influencer"
+  ],
+  [
+   "理财",
+   "to manage money/finances"
+  ],
+  [
+   "点击率",
+   "click-through rate"
+  ],
+  [
+   "粉丝",
+   "fan; follower"
+  ],
+  [
+   "夸张",
+   "exaggerated"
+  ],
+  [
+   "专业资格",
+   "professional qualification"
+  ],
+  [
+   "投资",
+   "to invest"
+  ],
+  [
+   "亏",
+   "to lose money"
+  ],
+  [
+   "平台",
+   "platform"
+  ],
+  [
+   "受益",
+   "to benefit"
+  ],
+  [
+   "英",
+   "Britain; English (short form)"
+  ],
+  [
+   "午休",
+   "lunch break"
+  ]
+ ],
+ "sub": "3A"
+}
