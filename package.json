@@ -6,7 +6,7 @@
     "build": "python3 scripts/build.py && node scripts/check_syntax.js",
     "dict": "python3 scripts/build_cedict.py",
     "validate": "python3 scripts/validate.py",
-    "test": "node tests/smoke.js",
+    "test": "node tests/smoke.js && node tests/api.test.mjs",
     "all": "npm run validate && npm run build && npm test",
     "serve": "python3 -m http.server 8080 -d dist"
   },

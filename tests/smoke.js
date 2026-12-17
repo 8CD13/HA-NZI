@@ -82,6 +82,12 @@ const ok = (c, m) => { if (!c) { fails.push(m); console.log('FAIL', m); } else c
   const acct = await p.innerText('#main');
   ok(acct.includes('not configured') || acct.includes('Checking'), 'account page shows guest / not configured state');
 
+  // 6b. sync merge: newer item wins, older ignored, tombstone removes
+  const mg = await p.evaluate(() => { const t = Date.now() + 1e6; S.vocab = []; S.ts = {}; S.del = {};
+    applyRec({ k: 'v:甲', d: { c: '甲', e: 'a' }, u: t }); applyRec({ k: 'v:甲', d: { c: '甲', e: 'old' }, u: t - 5 });
+    const first = S.vocab.map(v => v.e).join(); applyRec({ k: 'v:甲', d: null, u: t + 5, x: 1 }); return [first, S.vocab.length, !!S.del['v:甲']]; });
+  ok(mg[0] === 'a' && mg[1] === 0 && mg[2], 'client merge: newer wins, older ignored, tombstone deletes (' + mg.join('|') + ')');
+
   // 7. mobile: no horizontal overflow
   const m = await mk({ width: 390, height: 800 }, { isMobile: true, hasTouch: true, deviceScaleFactor: 2 });
   for (const h of ['home', 'speaking/2/2.1a', 'stories', 'account/bank', 'practice', 'account']) {
