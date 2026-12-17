@@ -108,17 +108,16 @@ def main():
     spk = js('content/speaking.json')
     D = build_dict(stories, spk)
     slim = [{k: v for k, v in s.items() if k not in ('glossary', 'source', 'notes')} for s in stories]
-    blob = json.dumps(dict(dict=D, swaps=build_swaps(), spk=spk, stories=slim), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    blob = json.dumps(dict(dict=D, swaps=build_swaps(), spk=spk, stories=slim, struct=js('content/answer-structures.json')), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     app = rd('src/app.js')
     icons = re.search(r"const ICON=\{(.*?)\};", app).group(1)
     ICON = dict(re.findall(r"(\w+):'([^']+)'", icons))
     svg = lambda k: f'<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="{ICON[k]}"/></svg>'
     ic, wd = rd('assets/logo-icon.b64').strip(), rd('assets/logo-wordmark.b64').strip()
-    NAV = [('home', 'Home'), ('speaking', 'Speaking'), ('setworks', 'Set works'), ('stories', 'Stories'), ('practice', 'Practice'), ('reference', 'Reference')]
-    tabs = ''.join(f'<a href="#{k}" aria-label="{l}">__{k}__</a>' for k, l in NAV)
-    dnav = ''.join(f'<a href="#{k}">{l}</a>' for k, l in NAV)
+    NAV = [('speaking', 'Speaking'), ('setworks', 'Set Works'), ('stories', 'Articles'), ('practice', 'Practice'), ('reference', 'Reference')]
+    menu = ''.join(f'<a href="#{k}" data-nav="{k}">__{k}__<span>{l}</span></a>' for k, l in NAV)
     html = rd('src/index.template.html')
-    for k, v in {'{{LOGO_ICON}}': ic, '{{LOGO_WORDMARK}}': wd, '{{STYLE}}': rd('src/style.css'), '{{TABS}}': tabs, '{{DNAV}}': dnav,
+    for k, v in {'{{LOGO_ICON}}': ic, '{{LOGO_WORDMARK}}': wd, '{{STYLE}}': rd('src/style.css'), '{{MENU}}': menu,
                  '{{DATA}}': blob, '{{CONTENT_JS}}': rd('src/content.js'), '{{APP_JS}}': app}.items():
         html = html.replace(k, v)
     for k in ICON:

@@ -1,0 +1,119 @@
+// Feature tests against a local server with an in-memory fake API (two browser contexts = two devices).
+const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path');
+const HTML = fs.readFileSync(path.resolve('dist/index.html'));
+const fails = []; const ok = (c, m) => { if (!c) { fails.push(m); console.log('FAIL', m); } else console.log('ok  ', m); };
+const items = new Map();   // the fake D1 "items" table for one user: k -> {d,u,x,rev}
+const server = http.createServer((q, r) => {
+  const url = new URL(q.url, 'http://x'), cookie = q.headers.cookie || '', me = /sid=1/.test(cookie);
+  const J = (o, h = {}) => { r.writeHead(200, { 'content-type': 'application/json', ...h }); r.end(JSON.stringify(o)); };
+  if (url.pathname === '/') { r.writeHead(200, { 'content-type': 'text/html' }); return r.end(HTML); }
+  if (url.pathname === '/api/config') return J({ configured: true, clientId: 'test' });
+  if (url.pathname === '/api/me') return J({ me: me ? { username: 'tester', name: 'Test User', avatar: null, usernameNext: 0, avatarNext: 0 } : null });
+  if (url.pathname === '/api/auth/google') return J({ me: {} }, { 'set-cookie': 'sid=1; Path=/' });
+  if (url.pathname === '/nope.png') { r.writeHead(404); return r.end(); }
+  if (url.pathname === '/api/sync') { let b = ''; q.on('data', c => b += c); q.on('end', () => { const body = JSON.parse(b), now = Date.now();
+    for (const it of body.items) { const o = items.get(it.k); if (!o || it.u > o.u) items.set(it.k, { d: it.d, u: it.u, x: it.x ? 1 : 0, rev: now }); }
+    J({ now, items: [...items].filter(([, v]) => v.rev >= (body.since || 0)).map(([k, v]) => ({ k, d: v.d, u: v.u, x: v.x })) }); }); return; }
+  r.writeHead(404); r.end();
+});
+(async () => {
+  await new Promise(r => server.listen(0, r)); const URL_ = 'http://localhost:' + server.address().port + '/';
+  const b = await chromium.launch();
+  const mk = async (vp, o = {}) => { const c = await b.newContext({ viewport: vp, ...o }); const p = await c.newPage(); p.on('pageerror', e => fails.push('PAGEERROR ' + e.message)); await p.route('**/fonts.googleapis.com/**', r => r.abort()); await p.route('**/accounts.google.com/**', r => r.abort()); return [p, c]; };
+  const go = async (p, h = '') => { await p.goto(URL_ + (h ? '#' + h : '')); await p.waitForTimeout(500); };
+
+  // --- guest, desktop
+  const [p] = await mk({ width: 1280, height: 900 }); await go(p, 'home');
+  ok(!(await p.evaluate(() => document.body.innerText.includes('Continue where you left off'))), 'home: no "continue" section');
+  ok(await p.evaluate(() => [...document.querySelectorAll('.top .ib')].length === 2 && !document.querySelector('.dnav')), 'top bar: only home and menu icons');
+  ok(await p.evaluate(() => getComputedStyle(document.querySelector('#menu')).display === 'none'), 'menu starts closed');
+  await p.click('#mb'); ok(await p.isVisible('#menu'), 'hamburger opens the menu');
+  ok(JSON.stringify(await p.$$eval('#menu a', a => a.map(x => x.textContent.trim()))) === JSON.stringify(['Speaking', 'Set Works', 'Articles', 'Practice', 'Reference']), 'menu items and order');
+  await p.mouse.click(600, 600); ok(!(await p.isVisible('#menu')), 'outside click closes menu');
+  await p.click('#mb'); await p.keyboard.press('Escape'); ok(!(await p.isVisible('#menu')), 'Esc closes menu');
+  await p.click('#mb'); await p.click('#menu a[href="#stories"]'); await p.waitForTimeout(200);
+  ok(!(await p.isVisible('#menu')) && (await p.textContent('main h1')).trim() === 'Article Library', 'menu link navigates and closes; page is "Article Library"');
+  ok(!(await p.evaluate(() => /\bstor(y|ies)\b/i.test([...document.querySelectorAll('main h1,main p,main label,main .btn')].map(x => x.innerText).join(' ')))), 'articles page has no "story/stories" wording in headings, text or buttons');
+  // Infinite Reading button sits straight under the sub-heading, bigger than normal buttons
+  ok(await p.evaluate(() => { const b = document.querySelector('a.btn.big'), h = document.querySelector('main h1'); return b && b.getBoundingClientRect().height > 40 && b.getBoundingClientRect().top - h.getBoundingClientRect().bottom < 120; }), 'Infinite Reading button is large and under the sub-heading');
+  // sort
+  const order = async v => { await p.selectOption('#sortsel', v); await p.waitForTimeout(150); return p.$$eval('.cards .card', a => a.map(x => x.getAttribute('href'))); };
+  const ids = a => a.map(h => +h.split('/')[1]);
+  ok(ids(await order('new')).every((v, i, a) => !i || a[i - 1] > v), 'sort: newest first');
+  ok(ids(await order('old')).every((v, i, a) => !i || a[i - 1] < v), 'sort: oldest first');
+  const short = await order('short'), mins = await p.evaluate(h => h.map(x => parseInt(ST.find(s => s.id == x.split('/')[1]).mins)), short);
+  ok(mins.every((v, i) => !i || mins[i - 1] <= v), 'sort: shortest first');
+  await p.click('[data-fth="2"]'); await p.waitForTimeout(150);
+  ok(await p.evaluate(() => [...document.querySelectorAll('.cards .card')].every(c => ST.find(s => s.id == c.getAttribute('href').split('/')[1]).edx === 2) && document.querySelector('#sortsel').value === 'short'), 'sort works together with the theme filter');
+  // title case
+  await go(p, 'home');
+  const heads = await p.$$eval('main h1,main h2', a => a.map(x => x.textContent.trim()));
+  ok(heads.includes('Your Progress') && heads.includes('The Four Themes') && heads.includes('Set Works'), 'title case on home headings: ' + heads.join(' | '));
+  await go(p, 'speaking');
+  ok(await p.evaluate(() => [...document.querySelectorAll('main .card b')].every(b => /^[A-Z]/.test(b.textContent)) && document.querySelector('.card b').textContent === 'Changes in Contemporary Chinese Society'), 'title case on data-driven theme names');
+  // answer structures
+  ok(await p.evaluate(() => { const d = document.querySelector('details.as'); return d && !d.open && d.querySelector('summary').textContent === 'Answer Structures' && d.querySelectorAll('tbody tr').length === 10 && d.previousElementSibling.classList.contains('cards'); }), 'speaking: closed "Answer Structures" dropdown, 10 rows, under the theme boxes');
+  await p.click('details.as summary'); ok(await p.evaluate(() => document.querySelector('details.as td.zh').textContent.includes('关于这个问题，我个人认为……')), 'structures show the Chinese exactly, with blanks');
+  // set works
+  await go(p, 'setworks');
+  ok(await p.evaluate(() => document.querySelectorAll('.cards.two .card').length === 2 && document.querySelectorAll('details.q').length >= 2 && document.querySelector('.cards.two').nextElementSibling.tagName === 'H2'), 'set works: 2 boxes then essay plans');
+  ok(!(await p.evaluate(() => document.body.innerText.includes('Essay plans') && document.querySelector('a[href="#essays"]'))), 'no link to the old essay plans page');
+  await p.evaluate(() => (location.hash = 'essays')); await p.waitForTimeout(300); ok(await p.evaluate(() => location.hash === '#setworks'), '#essays redirects to Set Works');
+  // swap for easier: replaces, gold, undo, persists
+  await go(p, 'stories/1');
+  const pick = await p.evaluate(() => { for (const w of Object.keys(SW)) { const el = [...document.querySelectorAll('.read p')].find(x => x.firstChild && x.firstChild.data.includes(w)); if (el) { const t = el.firstChild, i = t.data.indexOf(w), r = document.createRange(); r.setStart(t, i); r.setEnd(t, i + w.length); const s = getSelection(); s.removeAllRanges(); s.addRange(r); return el.dataset.sp; } } });
+  ok(!!pick, 'found a swappable word in story 1');
+  await p.waitForTimeout(900); await p.click('[data-p="sw"]'); await p.waitForTimeout(300);
+  const before = await p.evaluate(K => document.querySelector('[data-sp="' + K + '"]').textContent, pick);
+  await p.click('[data-rep]'); await p.waitForTimeout(200);
+  ok(await p.evaluate(() => { const e = document.querySelector('.swp'); return e && getComputedStyle(e).color === 'rgb(218, 165, 32)'; }), 'swap: replacement is shown in gold');
+  ok((await p.evaluate(K => document.querySelector('[data-sp="' + K + '"]').textContent, pick)) !== before, 'swap: text on the page changed');
+  await p.reload(); await p.waitForTimeout(500); ok((await p.$$('.swp')).length === 1, 'swap: persists after reload');
+  await p.click('.swp'); await p.waitForTimeout(200);
+  ok((await p.$$('.swp')).length === 0 && (await p.evaluate(K => document.querySelector('[data-sp="' + K + '"]').textContent, pick)) === before, 'swap: clicking the gold word restores the original');
+
+  // --- username lock + sign-in row (signed in via fake API)
+  const [A, ca] = await mk({ width: 1280, height: 900 });
+  await go(A, 'home'); await A.evaluate(() => fetch('/api/auth/google', { method: 'POST', body: '{}' })); await A.reload(); await A.waitForTimeout(600); await go(A, 'account');
+  ok(await A.evaluate(() => !!document.querySelector('.acct .pl') && document.querySelector('.acct .pl').textContent === 'T'), 'profile icon: first letter when signed in without a picture');
+  await A.evaluate(() => { S.gpic = location.origin + '/nope.png'; renderAcct(); }); await A.waitForTimeout(400);
+  ok(await A.evaluate(() => !document.querySelector('.acct img') && !!document.querySelector('.acct svg')), 'profile icon: generic icon if the picture fails to load');
+  await A.evaluate(() => { S.gpic = 'data:image/gif;base64,R0lGODlhAQABAIAAAAUEBAAAACwAAAAAAQABAAACAkQBADs='; renderAcct(); });
+  ok(await A.evaluate(() => { const i = document.querySelector('.acct img.pf'); const a = document.querySelector('.acct').getBoundingClientRect(); return i && Math.abs(i.getBoundingClientRect().width - a.width) < 4 && getComputedStyle(i).borderRadius.includes('50%'); }), 'profile icon: round Google picture at icon size');
+
+  // --- sync to a second device: vocab, swaps, flashcards, bookmarks, notes, progress
+  await A.evaluate(() => { addWord('学习', 'xuéxí', 'to study', '', 'test'); addWord('朋友', 'péngyou', 'friend', '', 'test'); S.marks.push('q:1.1a'); touch('m:q:1.1a'); S.read.push(5); touch('r:5'); S.notes['w:pigeon'] = 'my note'; touch('n:w:pigeon'); S.swaps['1:1'] = [[0, '我', '你']]; touch('w:1:1'); save(); });
+  await go(A, 'account/cards');
+  ok((await A.textContent('main')).includes('2 new today'), 'flashcards: new cards come from the bank');
+  await A.click('[data-f="flip"]'); await A.click('[data-rate="3"]');
+  ok(await A.evaluate(() => Object.keys(S.srs).length === 1 && S.srs[Object.keys(S.srs)[0]].i === 1), 'flashcards: rating schedules the card (1 day)');
+  await A.evaluate(() => doSync()); await A.waitForTimeout(300);
+  ok(items.size >= 6, 'sync: items reached the database (' + items.size + ')');
+  const [B] = await mk({ width: 1280, height: 900 }); await B.context().addCookies([{ name: 'sid', value: '1', url: URL_ }]); await go(B, 'home'); await B.waitForTimeout(1200);
+  const got = await B.evaluate(() => ({ v: S.vocab.map(v => v.c).sort().join(), m: S.marks.join(), r: S.read.join(), n: S.notes['w:pigeon'], w: JSON.stringify(S.swaps['1:1']), c: Object.keys(S.srs).length }));
+  ok(got.v === '学习,朋友' && got.m === 'q:1.1a' && got.r === '5' && got.n === 'my note' && got.w === '[[0,"我","你"]]' && got.c === 1, 'second device receives vocab, bookmarks, progress, notes, swaps and flashcards: ' + JSON.stringify(got));
+  await go(B, 'account/overview'); // signed-out guests still work
+  const [G] = await mk({ width: 1280, height: 900 }); await go(G, 'account/bank');
+  ok(await G.evaluate(() => { addWord('你好', 'nǐhǎo', 'hello', '', 'x'); return JSON.parse(localStorage.getItem('hanzi3')).vocab.length === 1; }), 'signed-out: data still saved locally');
+
+  // --- Anki push (fake AnkiConnect)
+  await A.route('http://127.0.0.1:8765/**', r => { const a = JSON.parse(r.request().postData()).action, res = { version: 6, modelNames: [], createModel: {}, createDeck: 1, addNotes: [11, null] }[a]; r.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ result: res, error: null }) }); });
+  await go(A, 'account/anki'); await A.click('[data-act="ankipush"]'); await A.waitForTimeout(500);
+  ok((await A.textContent('#ankimsg')).startsWith('1 new word sent to Anki, 1 already there'), 'anki: push reports added and skipped: ' + await A.textContent('#ankimsg'));
+  await A.unroute('http://127.0.0.1:8765/**'); await A.route('http://127.0.0.1:8765/**', r => r.abort()); await A.click('[data-act="ankitest"]'); await A.waitForTimeout(500);
+  ok((await A.textContent('#ankimsg')).includes('Could not reach Anki'), 'anki: clear message when Anki is not reachable');
+  // locked username
+  await A.evaluate(() => { ME.usernameNext = Date.now() + 36e5; }); await go(A, 'account'); await A.evaluate(() => { ME = { ...ME, usernameNext: Date.now() + 36e5 }; route(); });
+  ok(await A.evaluate(() => !!document.querySelector('.lock[data-tip]') && !document.querySelector('[data-act="saveun"]')), 'username: lock icon replaces Save while locked');
+  await A.evaluate(() => { ME = { ...ME, usernameNext: 0 }; route(); }); ok(await A.evaluate(() => !!document.querySelector('[data-act="saveun"]') && !document.querySelector('.lock')), 'username: Save returns when allowed');
+
+  // --- mobile
+  const [M] = await mk({ width: 390, height: 800 }, { isMobile: true, hasTouch: true, deviceScaleFactor: 2 }); await go(M, 'home');
+  await M.tap('#mb2'); ok(await M.evaluate(() => { const m = document.querySelector('#menu').getBoundingClientRect(), t = document.querySelector('.tab').getBoundingClientRect(); return m.bottom <= t.top && m.left >= 0 && m.right <= innerWidth; }), 'mobile: menu opens above the bottom bar and fits the screen');
+  await M.tap('main h1'); ok(!(await M.isVisible('#menu')), 'mobile: tap outside closes menu');
+  await go(M, 'speaking'); await M.click('details.as summary');
+  ok(await M.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'mobile: answer structures do not overflow');
+  await M.screenshot({ path: process.env.SHOTS ? process.env.SHOTS + '/m-structures.png' : undefined });
+  await b.close(); server.close();
+  if (fails.length) { console.log('\nFAILED:\n' + fails.join('\n')); process.exit(1); } console.log('\nALL PASSED');
+})();

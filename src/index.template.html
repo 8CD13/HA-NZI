@@ -3,10 +3,11 @@
 <style>{{STYLE}}[hidden]{display:none!important}</style></head><body>
 <header class="top"><a class="logo" href="#home" aria-label="HA*NZI home"><img class="ic" src="{{LOGO_ICON}}" alt=""><img class="wd" src="{{LOGO_WORDMARK}}" alt="HA*NZI"></a>
 <label class="find">__search__<input id="q" type="search" placeholder="Search" aria-label="Search" autocomplete="off"></label>
-<nav class="dnav" aria-label="Main">{{DNAV}}</nav><a class="acct" href="#account" aria-label="Account">__account__</a></header>
+<a class="ib" href="#home" aria-label="Home" data-nav="home">__home__</a><button class="ib" id="mb" aria-haspopup="true" aria-expanded="false" aria-controls="menu" aria-label="Menu">__menu__</button><a class="acct" href="#account" aria-label="Account">__account__</a></header>
+<nav class="menu" id="menu" aria-label="Menu" hidden>{{MENU}}</nav>
 <main id="main"></main>
-<footer><a href="#resources">Resources and credits</a><a href="#account">Account</a><br><small>© HA*NZI 2026</small></footer>
-<nav class="tab" aria-label="Main">{{TABS}}<button id="sb" aria-label="Search">__search__</button><a href="#account" aria-label="Account">__account__</a></nav>
+<footer><a href="#resources">Resources and Credits</a><a href="#account">Account</a><br><small>© HA*NZI 2026</small></footer>
+<nav class="tab" aria-label="Main"><a href="#home" aria-label="Home" data-nav="home">__home__</a><button id="mb2" class="ib" aria-haspopup="true" aria-expanded="false" aria-controls="menu" aria-label="Menu">__menu__</button><button id="sb" aria-label="Search">__search__</button><a class="acct" href="#account" aria-label="Account">__account__</a></nav>
 <div class="mfind" hidden><input id="mq" type="search" placeholder="Search" aria-label="Search"></div>
 <script id="data" type="application/json">{{DATA}}</script>
 <script>

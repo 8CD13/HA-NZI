@@ -1,0 +1,92 @@
+[
+ {
+  "n": 1,
+  "zh_title": "正反观点",
+  "en_title": "Both Sides of the Argument",
+  "zh": "关于这个问题，我个人认为……。一方面，……。另一方面，……。总的来说，我认为……。",
+  "py": "guānyú zhège wèntí, wǒ gèrén rènwéi … yì fāngmiàn, … lìng yì fāngmiàn, … zǒng de lái shuō, wǒ rènwéi …",
+  "en": "On this issue, I personally think … On the one hand, … On the other hand, … All in all, I think …",
+  "use": "For any open question where you want to show balance before giving your own view."
+ },
+ {
+  "n": 2,
+  "zh_title": "表达赞成与保留意见",
+  "en_title": "Agreeing with Reservations",
+  "zh": "我比较赞成这个观点，因为……。当然，我们也不能忽视……。根据最近的调查，……。因此，我认为……。",
+  "py": "wǒ bǐjiào zànchéng zhège guāndiǎn, yīnwèi … dāngrán, wǒmen yě bùnéng hūshì … gēnjù zuìjìn de diàochá, … yīncǐ, wǒ rènwéi …",
+  "en": "I rather agree with this view, because … Of course, we cannot ignore … According to recent surveys, … Therefore, I think …",
+  "use": "When you mostly agree but want to admit a weakness or risk. Add your own real source in the survey slot."
+ },
+ {
+  "n": 3,
+  "zh_title": "表达反对意见",
+  "en_title": "Disagreeing Politely",
+  "zh": "虽然有些人认为……，但我不完全同意。首先，……。除此之外，……。所以，我觉得……。",
+  "py": "suīrán yǒuxiē rén rènwéi …, dàn wǒ bù wánquán tóngyì. shǒuxiān, … chúcǐ zhīwài, … suǒyǐ, wǒ juéde …",
+  "en": "Although some people think …, I do not entirely agree. Firstly, … Besides that, … So, I feel that …",
+  "use": "When the question states a view and you want to push back without sounding rude."
+ },
+ {
+  "n": 4,
+  "zh_title": "分析原因与结果",
+  "en_title": "Causes and Consequences",
+  "zh": "我认为造成这个问题的主要原因是……。除此之外，……也是一个重要原因。结果就是……。长远来看，……。",
+  "py": "wǒ rènwéi zàochéng zhège wèntí de zhǔyào yuányīn shì … chúcǐ zhīwài, … yě shì yí gè zhòngyào yuányīn. jiéguǒ jiùshì … chángyuǎn láikàn, …",
+  "en": "I think the main reason for this problem is … Besides that, … is also an important cause. The result is … In the long run, …",
+  "use": "For “Why has … happened?” and “What are the effects of …?” questions."
+ },
+ {
+  "n": 5,
+  "zh_title": "数据与例子",
+  "en_title": "Evidence and Examples",
+  "zh": "根据最近的调查数据，……。这说明……。以……为例，……。由此可见，……。",
+  "py": "gēnjù zuìjìn de diàochá shùjù, … zhè shuōmíng … yǐ … wéilì, … yóucǐ kějiàn, …",
+  "en": "According to recent survey data, … This shows that … Take … as an example: … From this we can see that …",
+  "use": "To back up a point with evidence. Only quote figures you are sure are real, or say “about”."
+ },
+ {
+  "n": 6,
+  "zh_title": "社会影响",
+  "en_title": "Impact on Society",
+  "zh": "在我看来，……对社会有很大的影响。对于个人来说，……。对于整个社会来说，……。因此，我们应该重视这个问题。",
+  "py": "zài wǒ kànlái, … duì shèhuì yǒu hěndà de yǐngxiǎng. duìyú gèrén láishuō, … duìyú zhěnggè shèhuì láishuō, … yīncǐ, wǒmen yīnggāi zhòngshì zhège wèntí.",
+  "en": "In my view, … has a big impact on society. For individuals, … For society as a whole, … Therefore, we should take this problem seriously.",
+  "use": "For questions about the effect of technology, reform, migration or media on people and communities."
+ },
+ {
+  "n": 7,
+  "zh_title": "提出解决方法",
+  "en_title": "Proposing Solutions",
+  "zh": "为了改善这种情况，我认为我们应该……。首先，政府应该……。此外，个人也可以……。只有这样，我们才能……。",
+  "py": "wèile gǎishàn zhèzhǒng qíngkuàng, wǒ rènwéi wǒmen yīnggāi … shǒuxiān, zhèngfǔ yīnggāi … cǐwài, gèrén yě kěyǐ … zhǐyǒu zhèyàng, wǒmen cáinéng …",
+  "en": "To improve this situation, I think we should … Firstly, the government should … In addition, individuals can also … Only in this way can we …",
+  "use": "When asked “What should be done?” Works well for environment, education and ageing questions."
+ },
+ {
+  "n": 8,
+  "zh_title": "比较过去与现在",
+  "en_title": "Past and Present",
+  "zh": "与过去相比，现在的……有很大的不同。过去，人们……。然而，现在……。我认为这是一个积极／消极的变化，因为……。",
+  "py": "yǔ guòqù xiāngbǐ, xiànzài de … yǒu hěndà de bùtóng. guòqù, rénmen … ránér, xiànzài … wǒ rènwéi zhè shì yí gè jījí / xiāojí de biànhuà, yīnwèi …",
+  "en": "Compared with the past, … is very different now. In the past, people … However, now … I think this is a positive / negative change, because …",
+  "use": "For change over time: family life, cities, communication, traditions. Choose positive or negative before you speak."
+ },
+ {
+  "n": 9,
+  "zh_title": "讨论未来",
+  "en_title": "Looking to the Future",
+  "zh": "我认为未来的……会有很大的变化。一方面，……。另一方面，我们也可能面对……。从长远来看，我希望……。",
+  "py": "wǒ rènwéi wèilái de … huì yǒu hěndà de biànhuà. yì fāngmiàn, … lìng yì fāngmiàn, wǒmen yě kěnéng miànduì … cóng chángyuǎn láikàn, wǒ xīwàng …",
+  "en": "I think … will change a great deal in the future. On the one hand, … On the other hand, we may also face … In the long term, I hope that …",
+  "use": "For prediction questions about technology, work, the environment or China–UK relations."
+ },
+ {
+  "n": 10,
+  "zh_title": "平衡总结",
+  "en_title": "Balanced Conclusion",
+  "zh": "总的来说，这个问题有好处也有坏处。虽然……，但是……。关键不在于……，而在于……。归根结底，我认为……。",
+  "py": "zǒng de lái shuō, zhège wèntí yǒu hǎochù yě yǒu huàichù. suīrán …, dànshì … guānjiàn bù zàiyú …, ér zàiyú … guīgēn jiédǐ, wǒ rènwéi …",
+  "en": "Overall, this issue has both advantages and disadvantages. Although …, yet … The key is not …, but … At bottom, I think …",
+  "use": "To close any answer, or to answer “Is … good or bad?” without sitting on the fence."
+ }
+]
