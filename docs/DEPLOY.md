@@ -1,8 +1,8 @@
 # Deploying to Cloudflare Pages
 
-## Simplest (what the user does today): commit `dist/`
-- Pages project > Build command empty, output directory `dist`, no framework preset.
-- Always run `npm run build` and commit `dist/index.html` before pushing.
+## Simplest (what the user does today): commit the built file
+- learnhanzi.uk's Pages project serves the repo root (build command empty, no framework preset). `scripts/build.py` writes the site to both `dist/index.html` and the root `index.html`, so either output directory works.
+- Always run `npm run build` and commit both files before pushing.
 
 ## Optional: let Cloudflare build it
 - Build command: `pip install -r requirements.txt && python3 scripts/build.py`

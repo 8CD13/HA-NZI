@@ -19,7 +19,7 @@ npm test             # headless smoke test of dist/index.html (desktop + 390px m
 npm run all          # all three
 npm run serve        # http://localhost:8080
 ```
-`dist/index.html` is committed on purpose (Cloudflare serves `dist/`). Rebuild and commit it with every content or code change.
+`dist/index.html` is committed on purpose, and `build.py` also writes the same file to the repo-root `index.html` because learnhanzi.uk (Cloudflare Pages) serves the repo root. Rebuild and commit both with every content or code change. The old root `app.js`, `data.js` and `style.css` were deleted; do not recreate them.
 
 ## Layout
 ```

@@ -124,6 +124,8 @@ def main():
     out = ROOT / 'dist/index.html'
     out.parent.mkdir(exist_ok=True)
     out.write_text(html, encoding='utf-8')
+    # Cloudflare Pages for learnhanzi.uk serves the repo root, so mirror the build there too.
+    (ROOT / 'index.html').write_text(html, encoding='utf-8')
     if not quiet:
         words = sum(len(''.join(t for _, t in s['body'])) for s in stories)
         print(f'dist/index.html  {len(html)//1024} KB | {len(stories)} stories ({words} chars) | {len(spk["qs"])} questions | {len(D)} dict entries')
