@@ -32,6 +32,7 @@ content/stories/NNN.json  one reading text per file (schema in docs/CONTENT_GUID
 content/speaking.json     158 speaking questions, topics, glossary (pinyin + English)
 content/hsk_base.json     word -> [pinyin, english, hskLevel] (level 7 = HSK 7-9, 0 = not in HSK)
 content/dict_extra.json   extra glossed non-HSK words
+content/listenings.json (420 clips), translations.json (432 sentences)  Listening and Translation pages
 content/grammar.json, idioms.json, answer-structures.json   Reference and Speaking data (docs/GRAMMAR_NOTES.md)
 assets/brand/             logo pack, cut by scripts/make_brand.py (pillow, numpy)
 content/swaps.txt         "word|easier;alternatives|note" for the Swap button

@@ -1,0 +1,3517 @@
+{
+  "_note": {
+    "overview": "Translation practice for A-level Chinese (simplified characters). Two arrays, one per direction. Every item has the same fields, and 'prompt' is always what the student sees first.",
+    "structure": {
+      "topics": "Lookup table: topic slug -> English and Chinese display names. Use for filters and headings.",
+      "en_to_zh": "Items with an English prompt and a Chinese model answer.",
+      "zh_to_en": "Items with a Chinese prompt and an English model answer."
+    },
+    "item_fields": {
+      "id": "Unique, stable string. 'ec-' = English to Chinese, 'ce-' = Chinese to English.",
+      "topic": "Slug matching a key in 'topics'.",
+      "level": "1 = short/simple, 2 = one linked idea or key structure, 3 = complex or more formal.",
+      "prompt": "Sentence to translate.",
+      "answer": "Model answer. Other translations can be correct, so do not mark by exact string match.",
+      "focus": "Main Chinese structure or word tested; '…' marks a gap. On en_to_zh items it gives away part of the answer, so show it as a hint or after reveal."
+    },
+    "counts": {
+      "en_to_zh": 216,
+      "zh_to_en": 216,
+      "total": 432
+    }
+  },
+  "topics": {
+    "family": {
+      "en": "Family",
+      "zh": "家庭"
+    },
+    "education-work": {
+      "en": "Education and work",
+      "zh": "教育与工作"
+    },
+    "traditions": {
+      "en": "Traditions and festivals",
+      "zh": "传统与节日"
+    },
+    "culture": {
+      "en": "Cultural activities",
+      "zh": "文化活动"
+    },
+    "technology": {
+      "en": "Communication and technology",
+      "zh": "通讯与科技"
+    },
+    "economy-environment": {
+      "en": "Economy and environment",
+      "zh": "经济与环境"
+    },
+    "reform-migration": {
+      "en": "Reform, opening-up and migration",
+      "zh": "改革开放与人口流动"
+    },
+    "uk-china": {
+      "en": "UK–China relations",
+      "zh": "中英关系"
+    }
+  },
+  "en_to_zh": [
+    {
+      "id": "ec-001",
+      "topic": "family",
+      "level": 1,
+      "prompt": "My grandparents live with us.",
+      "answer": "我的爷爷奶奶跟我们一起住。",
+      "focus": "跟…一起"
+    },
+    {
+      "id": "ec-002",
+      "topic": "family",
+      "level": 1,
+      "prompt": "I have a very good relationship with my parents.",
+      "answer": "我和父母的关系很好。",
+      "focus": "和…的关系"
+    },
+    {
+      "id": "ec-003",
+      "topic": "family",
+      "level": 1,
+      "prompt": "My father is often so busy that he has no time to have dinner with us.",
+      "answer": "我爸爸常常忙得没有时间和我们一起吃晚饭。",
+      "focus": "得"
+    },
+    {
+      "id": "ec-004",
+      "topic": "family",
+      "level": 1,
+      "prompt": "Young people and their parents often have different opinions.",
+      "answer": "年轻人和父母常常有不同的看法。",
+      "focus": "和…有不同的看法"
+    },
+    {
+      "id": "ec-005",
+      "topic": "family",
+      "level": 1,
+      "prompt": "My younger sister is three years younger than me.",
+      "answer": "我妹妹比我小三岁。",
+      "focus": "比"
+    },
+    {
+      "id": "ec-006",
+      "topic": "family",
+      "level": 2,
+      "prompt": "The generation gap between parents and children is getting bigger and bigger.",
+      "answer": "父母和孩子之间的代沟越来越大。",
+      "focus": "越来越"
+    },
+    {
+      "id": "ec-007",
+      "topic": "family",
+      "level": 2,
+      "prompt": "Many young couples do not want to have children because the cost of living is too high.",
+      "answer": "因为生活费用太高，所以很多年轻夫妻不想生孩子。",
+      "focus": "因为…所以"
+    },
+    {
+      "id": "ec-008",
+      "topic": "family",
+      "level": 2,
+      "prompt": "China ended the one-child policy in 2016.",
+      "answer": "中国在2016年结束了独生子女政策。",
+      "focus": "在…了"
+    },
+    {
+      "id": "ec-009",
+      "topic": "family",
+      "level": 2,
+      "prompt": "Besides working, many women also have to look after the elderly at home.",
+      "answer": "除了工作以外，很多女性还要照顾家里的老人。",
+      "focus": "除了…以外…还"
+    },
+    {
+      "id": "ec-010",
+      "topic": "family",
+      "level": 2,
+      "prompt": "Some grandparents spoil their grandchildren too much.",
+      "answer": "有些爷爷奶奶太溺爱孙子孙女了。",
+      "focus": "太…了"
+    },
+    {
+      "id": "ec-011",
+      "topic": "family",
+      "level": 3,
+      "prompt": "No matter how busy you are, you should spend more time with your parents.",
+      "answer": "无论多忙，你都应该多陪陪父母。",
+      "focus": "无论…都"
+    },
+    {
+      "id": "ec-012",
+      "topic": "family",
+      "level": 3,
+      "prompt": "As the population ages, the burden on young people is becoming heavier and heavier.",
+      "answer": "随着人口老龄化，年轻人的负担越来越重。",
+      "focus": "随着…越来越"
+    },
+    {
+      "id": "ec-013",
+      "topic": "family",
+      "level": 3,
+      "prompt": "The traditional idea of valuing sons over daughters has gradually changed.",
+      "answer": "重男轻女的传统观念已经逐渐改变了。",
+      "focus": "已经…了"
+    },
+    {
+      "id": "ec-014",
+      "topic": "family",
+      "level": 3,
+      "prompt": "Rather than arguing with your children, it is better to listen patiently to their ideas.",
+      "answer": "与其跟孩子吵架，不如耐心地听听他们的想法。",
+      "focus": "与其…不如"
+    },
+    {
+      "id": "ec-015",
+      "topic": "education-work",
+      "level": 1,
+      "prompt": "Chinese students have a lot of homework every day.",
+      "answer": "中国学生每天都有很多作业。",
+      "focus": "每天都"
+    },
+    {
+      "id": "ec-016",
+      "topic": "education-work",
+      "level": 1,
+      "prompt": "I want to find a job that I like.",
+      "answer": "我想找一份自己喜欢的工作。",
+      "focus": "的"
+    },
+    {
+      "id": "ec-017",
+      "topic": "education-work",
+      "level": 1,
+      "prompt": "He has been learning Chinese for five years.",
+      "answer": "他学中文学了五年了。",
+      "focus": "学…学了…了"
+    },
+    {
+      "id": "ec-018",
+      "topic": "education-work",
+      "level": 1,
+      "prompt": "The exam was harder than I had imagined.",
+      "answer": "考试比我想象的难。",
+      "focus": "比"
+    },
+    {
+      "id": "ec-019",
+      "topic": "education-work",
+      "level": 1,
+      "prompt": "After graduating, she plans to work in Shanghai.",
+      "answer": "毕业以后，她打算去上海工作。",
+      "focus": "以后…打算"
+    },
+    {
+      "id": "ec-020",
+      "topic": "education-work",
+      "level": 2,
+      "prompt": "In order to get into a good university, many students study until midnight.",
+      "answer": "为了考上好大学，很多学生学习到半夜。",
+      "focus": "为了…到"
+    },
+    {
+      "id": "ec-021",
+      "topic": "education-work",
+      "level": 2,
+      "prompt": "The college entrance examination puts students under great pressure.",
+      "answer": "高考给学生带来了很大的压力。",
+      "focus": "给…带来"
+    },
+    {
+      "id": "ec-022",
+      "topic": "education-work",
+      "level": 2,
+      "prompt": "As long as you work hard, you will make progress.",
+      "answer": "只要努力，你就会进步。",
+      "focus": "只要…就"
+    },
+    {
+      "id": "ec-023",
+      "topic": "education-work",
+      "level": 2,
+      "prompt": "Some parents send their children to extra classes at the weekend.",
+      "answer": "有些父母周末送孩子去上补习班。",
+      "focus": "送…去"
+    },
+    {
+      "id": "ec-024",
+      "topic": "education-work",
+      "level": 2,
+      "prompt": "It is becoming more and more difficult for university graduates to find work.",
+      "answer": "大学毕业生找工作越来越难。",
+      "focus": "越来越"
+    },
+    {
+      "id": "ec-025",
+      "topic": "education-work",
+      "level": 3,
+      "prompt": "Exam results are important, but they should not be the only standard for judging a student.",
+      "answer": "考试成绩虽然重要，但不应该是评价学生的唯一标准。",
+      "focus": "虽然…但"
+    },
+    {
+      "id": "ec-026",
+      "topic": "education-work",
+      "level": 3,
+      "prompt": "Schools should not only teach knowledge but also develop students' creativity.",
+      "answer": "学校不仅应该传授知识，而且应该培养学生的创造力。",
+      "focus": "不仅…而且"
+    },
+    {
+      "id": "ec-027",
+      "topic": "education-work",
+      "level": 3,
+      "prompt": "Many employees feel exhausted because they often have to work overtime.",
+      "answer": "很多员工由于经常要加班而感到疲惫不堪。",
+      "focus": "由于…而"
+    },
+    {
+      "id": "ec-028",
+      "topic": "education-work",
+      "level": 3,
+      "prompt": "Even if the salary is high, some young people are unwilling to sacrifice their free time.",
+      "answer": "即使工资很高，有些年轻人也不愿意牺牲自己的业余时间。",
+      "focus": "即使…也"
+    },
+    {
+      "id": "ec-029",
+      "topic": "traditions",
+      "level": 1,
+      "prompt": "Chinese people eat mooncakes at the Mid-Autumn Festival.",
+      "answer": "中国人中秋节吃月饼。",
+      "focus": "时间 + 动词"
+    },
+    {
+      "id": "ec-030",
+      "topic": "traditions",
+      "level": 1,
+      "prompt": "Children like receiving red envelopes at Chinese New Year.",
+      "answer": "孩子们喜欢在春节的时候收红包。",
+      "focus": "在…的时候"
+    },
+    {
+      "id": "ec-031",
+      "topic": "traditions",
+      "level": 1,
+      "prompt": "Before the Spring Festival, every family cleans the house.",
+      "answer": "春节以前，家家户户都打扫房子。",
+      "focus": "以前…都"
+    },
+    {
+      "id": "ec-032",
+      "topic": "traditions",
+      "level": 1,
+      "prompt": "I have never watched a dragon boat race.",
+      "answer": "我从来没看过龙舟比赛。",
+      "focus": "从来没…过"
+    },
+    {
+      "id": "ec-033",
+      "topic": "traditions",
+      "level": 1,
+      "prompt": "Red is a lucky colour in China.",
+      "answer": "红色在中国是吉祥的颜色。",
+      "focus": "是"
+    },
+    {
+      "id": "ec-034",
+      "topic": "traditions",
+      "level": 2,
+      "prompt": "At the Qingming Festival, people go to sweep the graves of their ancestors.",
+      "answer": "清明节的时候，人们去给祖先扫墓。",
+      "focus": "给…扫墓"
+    },
+    {
+      "id": "ec-035",
+      "topic": "traditions",
+      "level": 2,
+      "prompt": "Families sit together, eating dumplings while watching television.",
+      "answer": "一家人坐在一起，一边吃饺子一边看电视。",
+      "focus": "一边…一边"
+    },
+    {
+      "id": "ec-036",
+      "topic": "traditions",
+      "level": 2,
+      "prompt": "The Dragon Boat Festival has a history of more than two thousand years.",
+      "answer": "端午节有两千多年的历史。",
+      "focus": "多"
+    },
+    {
+      "id": "ec-037",
+      "topic": "traditions",
+      "level": 2,
+      "prompt": "In the north people eat dumplings at New Year, while in the south they eat rice cakes.",
+      "answer": "过年的时候，北方人吃饺子，而南方人吃年糕。",
+      "focus": "而"
+    },
+    {
+      "id": "ec-038",
+      "topic": "traditions",
+      "level": 2,
+      "prompt": "Chinese people do not like the number four because it sounds like the word for death.",
+      "answer": "中国人不喜欢数字四，因为它的发音跟“死”很像。",
+      "focus": "因为…跟…很像"
+    },
+    {
+      "id": "ec-039",
+      "topic": "traditions",
+      "level": 3,
+      "prompt": "Some young people think that traditional festivals are becoming more and more commercialised.",
+      "answer": "有些年轻人认为传统节日变得越来越商业化。",
+      "focus": "变得越来越"
+    },
+    {
+      "id": "ec-040",
+      "topic": "traditions",
+      "level": 3,
+      "prompt": "No matter where they work, people do their best to go home for New Year.",
+      "answer": "不管在哪里工作，人们都尽量回家过年。",
+      "focus": "不管…都"
+    },
+    {
+      "id": "ec-041",
+      "topic": "traditions",
+      "level": 3,
+      "prompt": "If we do not protect traditional customs, they may disappear.",
+      "answer": "如果我们不保护传统习俗，它们就可能会消失。",
+      "focus": "如果…就"
+    },
+    {
+      "id": "ec-042",
+      "topic": "traditions",
+      "level": 3,
+      "prompt": "Many cities have banned fireworks in order to reduce air pollution.",
+      "answer": "为了减少空气污染，很多城市禁止燃放烟花爆竹。",
+      "focus": "为了"
+    },
+    {
+      "id": "ec-043",
+      "topic": "culture",
+      "level": 1,
+      "prompt": "My favourite hobby is listening to music.",
+      "answer": "我最大的爱好是听音乐。",
+      "focus": "最"
+    },
+    {
+      "id": "ec-044",
+      "topic": "culture",
+      "level": 1,
+      "prompt": "This film is more interesting than that one.",
+      "answer": "这部电影比那部有意思。",
+      "focus": "比"
+    },
+    {
+      "id": "ec-045",
+      "topic": "culture",
+      "level": 1,
+      "prompt": "I have read this novel twice.",
+      "answer": "这本小说我看过两遍。",
+      "focus": "过…遍"
+    },
+    {
+      "id": "ec-046",
+      "topic": "culture",
+      "level": 1,
+      "prompt": "We went to the cinema together last weekend.",
+      "answer": "上个周末我们一起去看电影了。",
+      "focus": "一起…了"
+    },
+    {
+      "id": "ec-047",
+      "topic": "culture",
+      "level": 1,
+      "prompt": "She can sing and dance.",
+      "answer": "她又会唱歌又会跳舞。",
+      "focus": "又…又"
+    },
+    {
+      "id": "ec-048",
+      "topic": "culture",
+      "level": 2,
+      "prompt": "This film was directed by a famous Chinese director.",
+      "answer": "这部电影是由一位著名的中国导演执导的。",
+      "focus": "是由…的"
+    },
+    {
+      "id": "ec-049",
+      "topic": "culture",
+      "level": 2,
+      "prompt": "Although I do not understand all the words, I like Chinese songs very much.",
+      "answer": "虽然我听不懂所有的歌词，但是我非常喜欢中文歌。",
+      "focus": "虽然…但是"
+    },
+    {
+      "id": "ec-050",
+      "topic": "culture",
+      "level": 2,
+      "prompt": "More and more foreigners are interested in Chinese television dramas.",
+      "answer": "越来越多的外国人对中国电视剧感兴趣。",
+      "focus": "对…感兴趣"
+    },
+    {
+      "id": "ec-051",
+      "topic": "culture",
+      "level": 2,
+      "prompt": "Reading can not only widen our knowledge but also help us relax.",
+      "answer": "阅读不但能增长知识，而且能帮助我们放松。",
+      "focus": "不但…而且"
+    },
+    {
+      "id": "ec-052",
+      "topic": "culture",
+      "level": 2,
+      "prompt": "As soon as he gets home, he starts to practise the piano.",
+      "answer": "他一回家就开始练钢琴。",
+      "focus": "一…就"
+    },
+    {
+      "id": "ec-053",
+      "topic": "culture",
+      "level": 3,
+      "prompt": "The main character's experience made me understand the lives of ordinary people at that time.",
+      "answer": "主人公的经历让我了解了当时普通人的生活。",
+      "focus": "让"
+    },
+    {
+      "id": "ec-054",
+      "topic": "culture",
+      "level": 3,
+      "prompt": "What moved me most was the friendship between the two boys.",
+      "answer": "最让我感动的是两个男孩之间的友谊。",
+      "focus": "最让…的是"
+    },
+    {
+      "id": "ec-055",
+      "topic": "culture",
+      "level": 3,
+      "prompt": "The more I read this book, the more I admire the author.",
+      "answer": "这本书我越看越佩服作者。",
+      "focus": "越…越"
+    },
+    {
+      "id": "ec-056",
+      "topic": "culture",
+      "level": 3,
+      "prompt": "Peking Opera, as a traditional art, should be passed on to the next generation.",
+      "answer": "京剧作为一种传统艺术，应该传给下一代。",
+      "focus": "作为…传给"
+    },
+    {
+      "id": "ec-057",
+      "topic": "technology",
+      "level": 1,
+      "prompt": "I use my mobile phone to chat with friends every day.",
+      "answer": "我每天都用手机跟朋友聊天。",
+      "focus": "用…跟…聊天"
+    },
+    {
+      "id": "ec-058",
+      "topic": "technology",
+      "level": 1,
+      "prompt": "Buying things online is both cheap and convenient.",
+      "answer": "在网上买东西又便宜又方便。",
+      "focus": "又…又"
+    },
+    {
+      "id": "ec-059",
+      "topic": "technology",
+      "level": 1,
+      "prompt": "My grandmother does not know how to use a computer.",
+      "answer": "我奶奶不会用电脑。",
+      "focus": "会"
+    },
+    {
+      "id": "ec-060",
+      "topic": "technology",
+      "level": 1,
+      "prompt": "In China, many people use their phones to pay.",
+      "answer": "在中国，很多人用手机付钱。",
+      "focus": "用"
+    },
+    {
+      "id": "ec-061",
+      "topic": "technology",
+      "level": 1,
+      "prompt": "You should not spend too much time playing computer games.",
+      "answer": "你不应该花太多时间玩电脑游戏。",
+      "focus": "花…时间"
+    },
+    {
+      "id": "ec-062",
+      "topic": "technology",
+      "level": 2,
+      "prompt": "Social media makes it easier for people to keep in touch.",
+      "answer": "社交媒体让人们更容易保持联系。",
+      "focus": "让…更"
+    },
+    {
+      "id": "ec-063",
+      "topic": "technology",
+      "level": 2,
+      "prompt": "Not all the information on the internet is true.",
+      "answer": "网上的信息不都是真的。",
+      "focus": "不都"
+    },
+    {
+      "id": "ec-064",
+      "topic": "technology",
+      "level": 2,
+      "prompt": "Some teenagers are so addicted to the internet that they cannot sleep at night.",
+      "answer": "有些青少年沉迷网络，以至于晚上睡不着觉。",
+      "focus": "以至于…不着"
+    },
+    {
+      "id": "ec-065",
+      "topic": "technology",
+      "level": 2,
+      "prompt": "Without the internet, our lives would become very inconvenient.",
+      "answer": "如果没有互联网，我们的生活就会变得很不方便。",
+      "focus": "如果没有…就"
+    },
+    {
+      "id": "ec-066",
+      "topic": "technology",
+      "level": 2,
+      "prompt": "The teacher asked us to put our phones in our school bags.",
+      "answer": "老师让我们把手机放在书包里。",
+      "focus": "把…放在"
+    },
+    {
+      "id": "ec-067",
+      "topic": "technology",
+      "level": 3,
+      "prompt": "Artificial intelligence may replace some jobs, but it will also create new opportunities.",
+      "answer": "人工智能可能会取代一些工作，不过也会创造新的机会。",
+      "focus": "不过…也"
+    },
+    {
+      "id": "ec-068",
+      "topic": "technology",
+      "level": 3,
+      "prompt": "Parents should teach their children how to protect their personal information online.",
+      "answer": "父母应该教孩子怎样在网上保护个人信息。",
+      "focus": "教…怎样"
+    },
+    {
+      "id": "ec-069",
+      "topic": "technology",
+      "level": 3,
+      "prompt": "The development of technology has both advantages and disadvantages.",
+      "answer": "科技的发展既有好处，也有坏处。",
+      "focus": "既…也"
+    },
+    {
+      "id": "ec-070",
+      "topic": "technology",
+      "level": 3,
+      "prompt": "His personal details were leaked online, which made him very worried.",
+      "answer": "他的个人信息被泄露到网上，这使他非常担心。",
+      "focus": "被…使"
+    },
+    {
+      "id": "ec-071",
+      "topic": "economy-environment",
+      "level": 1,
+      "prompt": "The air in the countryside is fresher than in the city.",
+      "answer": "农村的空气比城市的新鲜。",
+      "focus": "比"
+    },
+    {
+      "id": "ec-072",
+      "topic": "economy-environment",
+      "level": 1,
+      "prompt": "We should use fewer plastic bags.",
+      "answer": "我们应该少用塑料袋。",
+      "focus": "少"
+    },
+    {
+      "id": "ec-073",
+      "topic": "economy-environment",
+      "level": 1,
+      "prompt": "I go to school by bicycle every day.",
+      "answer": "我每天骑自行车上学。",
+      "focus": "骑"
+    },
+    {
+      "id": "ec-074",
+      "topic": "economy-environment",
+      "level": 1,
+      "prompt": "Please do not throw rubbish everywhere.",
+      "answer": "请不要到处扔垃圾。",
+      "focus": "不要"
+    },
+    {
+      "id": "ec-075",
+      "topic": "economy-environment",
+      "level": 1,
+      "prompt": "There are too many cars in this city.",
+      "answer": "这个城市的汽车太多了。",
+      "focus": "太…了"
+    },
+    {
+      "id": "ec-076",
+      "topic": "economy-environment",
+      "level": 2,
+      "prompt": "China's economy has developed very quickly.",
+      "answer": "中国的经济发展得很快。",
+      "focus": "得"
+    },
+    {
+      "id": "ec-077",
+      "topic": "economy-environment",
+      "level": 2,
+      "prompt": "Factories pour dirty water into the river, causing serious pollution.",
+      "answer": "工厂把污水排进河里，造成了严重的污染。",
+      "focus": "把…进"
+    },
+    {
+      "id": "ec-078",
+      "topic": "economy-environment",
+      "level": 2,
+      "prompt": "If everyone saves a little water, the situation will improve.",
+      "answer": "如果每个人都节约一点儿水，情况就会好转。",
+      "focus": "如果…就"
+    },
+    {
+      "id": "ec-079",
+      "topic": "economy-environment",
+      "level": 2,
+      "prompt": "The government encourages people to buy electric cars.",
+      "answer": "政府鼓励人们购买电动汽车。",
+      "focus": "鼓励"
+    },
+    {
+      "id": "ec-080",
+      "topic": "economy-environment",
+      "level": 2,
+      "prompt": "Air quality in Beijing is better than it was before.",
+      "answer": "北京的空气质量比以前好多了。",
+      "focus": "比…多了"
+    },
+    {
+      "id": "ec-081",
+      "topic": "economy-environment",
+      "level": 3,
+      "prompt": "Economic development should not come at the expense of the environment.",
+      "answer": "经济发展不应该以牺牲环境为代价。",
+      "focus": "以…为代价"
+    },
+    {
+      "id": "ec-082",
+      "topic": "economy-environment",
+      "level": 3,
+      "prompt": "Climate change has already affected the lives of millions of people.",
+      "answer": "气候变化已经影响了数百万人的生活。",
+      "focus": "已经"
+    },
+    {
+      "id": "ec-083",
+      "topic": "economy-environment",
+      "level": 3,
+      "prompt": "Unless we act immediately, the consequences will be unimaginable.",
+      "answer": "除非我们立刻采取行动，否则后果将不堪设想。",
+      "focus": "除非…否则"
+    },
+    {
+      "id": "ec-084",
+      "topic": "economy-environment",
+      "level": 3,
+      "prompt": "Compared with coal, solar energy is cleaner and safer.",
+      "answer": "与煤炭相比，太阳能更清洁、更安全。",
+      "focus": "与…相比…更"
+    },
+    {
+      "id": "ec-085",
+      "topic": "reform-migration",
+      "level": 1,
+      "prompt": "This small town has changed a lot.",
+      "answer": "这个小镇变化很大。",
+      "focus": "变化很大"
+    },
+    {
+      "id": "ec-086",
+      "topic": "reform-migration",
+      "level": 1,
+      "prompt": "My parents' lives are better than my grandparents' lives.",
+      "answer": "我父母的生活比我爷爷奶奶的好。",
+      "focus": "比"
+    },
+    {
+      "id": "ec-087",
+      "topic": "reform-migration",
+      "level": 1,
+      "prompt": "Many farmers go to the city to look for work.",
+      "answer": "很多农民去城市找工作。",
+      "focus": "去…找工作"
+    },
+    {
+      "id": "ec-088",
+      "topic": "reform-migration",
+      "level": 1,
+      "prompt": "There was no high-speed train here in the past.",
+      "answer": "以前这里没有高铁。",
+      "focus": "以前"
+    },
+    {
+      "id": "ec-089",
+      "topic": "reform-migration",
+      "level": 1,
+      "prompt": "House prices in big cities are very expensive.",
+      "answer": "大城市的房价非常高。",
+      "focus": "非常"
+    },
+    {
+      "id": "ec-090",
+      "topic": "reform-migration",
+      "level": 2,
+      "prompt": "Since the reform and opening-up, people's standard of living has improved greatly.",
+      "answer": "改革开放以来，人们的生活水平大大提高了。",
+      "focus": "以来…大大"
+    },
+    {
+      "id": "ec-091",
+      "topic": "reform-migration",
+      "level": 2,
+      "prompt": "Migrant workers have made a great contribution to the development of cities.",
+      "answer": "农民工为城市的发展做出了很大的贡献。",
+      "focus": "为…做出…贡献"
+    },
+    {
+      "id": "ec-092",
+      "topic": "reform-migration",
+      "level": 2,
+      "prompt": "Shenzhen has changed from a small fishing village into a modern city.",
+      "answer": "深圳从一个小渔村变成了一座现代化城市。",
+      "focus": "从…变成"
+    },
+    {
+      "id": "ec-093",
+      "topic": "reform-migration",
+      "level": 2,
+      "prompt": "Some children stay in the countryside with their grandparents while their parents work in the city.",
+      "answer": "有些孩子和爷爷奶奶留在农村，而父母在城市打工。",
+      "focus": "而"
+    },
+    {
+      "id": "ec-094",
+      "topic": "reform-migration",
+      "level": 2,
+      "prompt": "The gap between rich and poor is still a serious problem.",
+      "answer": "贫富差距仍然是一个严重的问题。",
+      "focus": "仍然"
+    },
+    {
+      "id": "ec-095",
+      "topic": "reform-migration",
+      "level": 3,
+      "prompt": "Hundreds of millions of people have been lifted out of poverty in the past forty years or so.",
+      "answer": "在过去的四十多年里，数亿人摆脱了贫困。",
+      "focus": "在…里"
+    },
+    {
+      "id": "ec-096",
+      "topic": "reform-migration",
+      "level": 3,
+      "prompt": "Migrant workers' children often find it difficult to enter public schools in the city.",
+      "answer": "农民工的子女往往很难进入城市的公立学校。",
+      "focus": "往往"
+    },
+    {
+      "id": "ec-097",
+      "topic": "reform-migration",
+      "level": 3,
+      "prompt": "Only by creating more jobs in the countryside can we keep young people there.",
+      "answer": "只有在农村创造更多的就业机会，才能留住年轻人。",
+      "focus": "只有…才"
+    },
+    {
+      "id": "ec-098",
+      "topic": "reform-migration",
+      "level": 3,
+      "prompt": "Foreign companies were attracted by China's huge market.",
+      "answer": "外国公司被中国巨大的市场所吸引。",
+      "focus": "被…所"
+    },
+    {
+      "id": "ec-099",
+      "topic": "uk-china",
+      "level": 1,
+      "prompt": "There are many Chinese students in British universities.",
+      "answer": "英国的大学里有很多中国学生。",
+      "focus": "里有"
+    },
+    {
+      "id": "ec-100",
+      "topic": "uk-china",
+      "level": 1,
+      "prompt": "I hope to go travelling in China next year.",
+      "answer": "我希望明年能去中国旅游。",
+      "focus": "希望…能"
+    },
+    {
+      "id": "ec-101",
+      "topic": "uk-china",
+      "level": 1,
+      "prompt": "British people like drinking tea, and Chinese people do too.",
+      "answer": "英国人喜欢喝茶，中国人也喜欢。",
+      "focus": "也"
+    },
+    {
+      "id": "ec-102",
+      "topic": "uk-china",
+      "level": 1,
+      "prompt": "It takes about eleven hours to fly from London to Beijing.",
+      "answer": "从伦敦坐飞机到北京大约要十一个小时。",
+      "focus": "从…到"
+    },
+    {
+      "id": "ec-103",
+      "topic": "uk-china",
+      "level": 1,
+      "prompt": "Have you ever tried real Chinese food?",
+      "answer": "你吃过地道的中国菜吗？",
+      "focus": "过…吗"
+    },
+    {
+      "id": "ec-104",
+      "topic": "uk-china",
+      "level": 2,
+      "prompt": "China is one of Britain's important trading partners.",
+      "answer": "中国是英国重要的贸易伙伴之一。",
+      "focus": "之一"
+    },
+    {
+      "id": "ec-105",
+      "topic": "uk-china",
+      "level": 2,
+      "prompt": "Studying abroad can help young people become more independent.",
+      "answer": "出国留学能帮助年轻人变得更独立。",
+      "focus": "变得更"
+    },
+    {
+      "id": "ec-106",
+      "topic": "uk-china",
+      "level": 2,
+      "prompt": "Every year many Chinese tourists come to Britain to visit museums and castles.",
+      "answer": "每年都有很多中国游客来英国参观博物馆和城堡。",
+      "focus": "每年都"
+    },
+    {
+      "id": "ec-107",
+      "topic": "uk-china",
+      "level": 2,
+      "prompt": "Learning Chinese is not easy, but it is very useful.",
+      "answer": "学中文不容易，可是很有用。",
+      "focus": "可是"
+    },
+    {
+      "id": "ec-108",
+      "topic": "uk-china",
+      "level": 2,
+      "prompt": "Many British schools have already started offering Chinese lessons.",
+      "answer": "很多英国学校已经开始开设中文课。",
+      "focus": "已经"
+    },
+    {
+      "id": "ec-109",
+      "topic": "uk-china",
+      "level": 3,
+      "prompt": "Cultural exchange can deepen the understanding between the two countries.",
+      "answer": "文化交流能够加深两国之间的了解。",
+      "focus": "加深…了解"
+    },
+    {
+      "id": "ec-110",
+      "topic": "uk-china",
+      "level": 3,
+      "prompt": "Chinese students who have just arrived in Britain may not be used to the life here.",
+      "answer": "刚来英国的中国学生可能不习惯这里的生活。",
+      "focus": "刚"
+    },
+    {
+      "id": "ec-111",
+      "topic": "uk-china",
+      "level": 3,
+      "prompt": "If it had not been for this exchange trip, I would not have understood China so well.",
+      "answer": "要不是参加了这次交流活动，我就不会这么了解中国。",
+      "focus": "要不是…就"
+    },
+    {
+      "id": "ec-112",
+      "topic": "uk-china",
+      "level": 3,
+      "prompt": "Whether in trade or in education, the two countries have plenty of opportunities to cooperate.",
+      "answer": "无论是在贸易方面还是在教育方面，两国都有很多合作机会。",
+      "focus": "无论是…还是…都"
+    },
+    {
+      "id": "ec-113",
+      "topic": "family",
+      "level": 1,
+      "prompt": "My parents both work in a hospital.",
+      "answer": "我父母都在医院工作。",
+      "focus": "都在"
+    },
+    {
+      "id": "ec-114",
+      "topic": "family",
+      "level": 1,
+      "prompt": "I often help my mother cook at the weekend.",
+      "answer": "我周末常常帮妈妈做饭。",
+      "focus": "帮"
+    },
+    {
+      "id": "ec-115",
+      "topic": "family",
+      "level": 1,
+      "prompt": "My older brother got married last year.",
+      "answer": "我哥哥去年结婚了。",
+      "focus": "了"
+    },
+    {
+      "id": "ec-116",
+      "topic": "family",
+      "level": 1,
+      "prompt": "She calls her grandparents once a week.",
+      "answer": "她每个星期给爷爷奶奶打一次电话。",
+      "focus": "给…打"
+    },
+    {
+      "id": "ec-117",
+      "topic": "family",
+      "level": 2,
+      "prompt": "My parents always compare me with other people's children.",
+      "answer": "我父母总是把我和别人的孩子比较。",
+      "focus": "把…和…比较"
+    },
+    {
+      "id": "ec-118",
+      "topic": "family",
+      "level": 2,
+      "prompt": "In traditional families, the father usually made all the decisions.",
+      "answer": "在传统家庭里，所有的决定通常都由父亲来做。",
+      "focus": "由…来"
+    },
+    {
+      "id": "ec-119",
+      "topic": "family",
+      "level": 2,
+      "prompt": "Fewer and fewer families have three generations living together.",
+      "answer": "三代同堂的家庭越来越少。",
+      "focus": "越来越"
+    },
+    {
+      "id": "ec-120",
+      "topic": "family",
+      "level": 2,
+      "prompt": "My mother gave up her job after I was born.",
+      "answer": "我出生以后，妈妈就放弃了工作。",
+      "focus": "以后…就"
+    },
+    {
+      "id": "ec-121",
+      "topic": "family",
+      "level": 2,
+      "prompt": "Some young people would rather stay single than get married.",
+      "answer": "有些年轻人宁愿单身，也不想结婚。",
+      "focus": "宁愿…也不"
+    },
+    {
+      "id": "ec-122",
+      "topic": "family",
+      "level": 3,
+      "prompt": "Parents should respect their children's choices instead of making every decision for them.",
+      "answer": "父母应该尊重孩子的选择，而不是替他们做每一个决定。",
+      "focus": "而不是"
+    },
+    {
+      "id": "ec-123",
+      "topic": "family",
+      "level": 3,
+      "prompt": "Many only children feel pressure because all the family's hopes are placed on them.",
+      "answer": "很多独生子女感到有压力，因为全家的希望都寄托在他们身上。",
+      "focus": "寄托在…身上"
+    },
+    {
+      "id": "ec-124",
+      "topic": "family",
+      "level": 3,
+      "prompt": "With both parents out at work, many children are brought up by their grandparents.",
+      "answer": "由于父母都要上班，很多孩子是由祖父母带大的。",
+      "focus": "由于…是由…的"
+    },
+    {
+      "id": "ec-125",
+      "topic": "family",
+      "level": 3,
+      "prompt": "Providing for the elderly is not only a family matter but also a social problem.",
+      "answer": "养老不仅是家庭的事情，也是一个社会问题。",
+      "focus": "不仅…也"
+    },
+    {
+      "id": "ec-126",
+      "topic": "education-work",
+      "level": 1,
+      "prompt": "Our Chinese teacher comes from Beijing.",
+      "answer": "我们的中文老师是从北京来的。",
+      "focus": "是从…的"
+    },
+    {
+      "id": "ec-127",
+      "topic": "education-work",
+      "level": 1,
+      "prompt": "I am going to the library to revise this afternoon.",
+      "answer": "今天下午我要去图书馆复习。",
+      "focus": "要去"
+    },
+    {
+      "id": "ec-128",
+      "topic": "education-work",
+      "level": 1,
+      "prompt": "Maths is difficult, but I like it.",
+      "answer": "数学很难，但是我很喜欢。",
+      "focus": "但是"
+    },
+    {
+      "id": "ec-129",
+      "topic": "education-work",
+      "level": 1,
+      "prompt": "I finished my homework before dinner.",
+      "answer": "我在晚饭以前做完了作业。",
+      "focus": "完"
+    },
+    {
+      "id": "ec-130",
+      "topic": "education-work",
+      "level": 2,
+      "prompt": "He failed the exam because he had not prepared well.",
+      "answer": "他因为没有准备好，所以考试没及格。",
+      "focus": "因为…所以"
+    },
+    {
+      "id": "ec-131",
+      "topic": "education-work",
+      "level": 2,
+      "prompt": "Students in China spend more time at school than British students do.",
+      "answer": "中国学生在学校的时间比英国学生长。",
+      "focus": "比"
+    },
+    {
+      "id": "ec-132",
+      "topic": "education-work",
+      "level": 2,
+      "prompt": "The teacher praised her for writing so well.",
+      "answer": "老师表扬她写得这么好。",
+      "focus": "得"
+    },
+    {
+      "id": "ec-133",
+      "topic": "education-work",
+      "level": 2,
+      "prompt": "I do not know whether I should go to university or start working.",
+      "answer": "我不知道应该上大学还是开始工作。",
+      "focus": "还是"
+    },
+    {
+      "id": "ec-134",
+      "topic": "education-work",
+      "level": 2,
+      "prompt": "If I had enough money, I would study abroad for a year.",
+      "answer": "如果我有足够的钱，我就会去国外留学一年。",
+      "focus": "如果…就"
+    },
+    {
+      "id": "ec-135",
+      "topic": "education-work",
+      "level": 3,
+      "prompt": "Parents will spend any amount of money to let their children receive a better education.",
+      "answer": "为了让孩子受到更好的教育，父母花多少钱都愿意。",
+      "focus": "为了…多少…都"
+    },
+    {
+      "id": "ec-136",
+      "topic": "education-work",
+      "level": 3,
+      "prompt": "Work experience is sometimes more important than a university degree.",
+      "answer": "工作经验有时候比大学文凭更重要。",
+      "focus": "比…更"
+    },
+    {
+      "id": "ec-137",
+      "topic": "education-work",
+      "level": 3,
+      "prompt": "Competition is so fierce that hundreds of people apply for a single job.",
+      "answer": "竞争激烈得几百个人申请一份工作。",
+      "focus": "得"
+    },
+    {
+      "id": "ec-138",
+      "topic": "education-work",
+      "level": 3,
+      "prompt": "Women still face unfair treatment when looking for work.",
+      "answer": "女性在找工作时仍然面临不公平的待遇。",
+      "focus": "在…时仍然"
+    },
+    {
+      "id": "ec-139",
+      "topic": "traditions",
+      "level": 1,
+      "prompt": "We make dumplings together on New Year's Eve.",
+      "answer": "我们除夕一起包饺子。",
+      "focus": "一起"
+    },
+    {
+      "id": "ec-140",
+      "topic": "traditions",
+      "level": 1,
+      "prompt": "The Spring Festival is usually in January or February.",
+      "answer": "春节一般在一月或者二月。",
+      "focus": "或者"
+    },
+    {
+      "id": "ec-141",
+      "topic": "traditions",
+      "level": 1,
+      "prompt": "What do you do at the Mid-Autumn Festival?",
+      "answer": "你们中秋节做什么？",
+      "focus": "什么"
+    },
+    {
+      "id": "ec-142",
+      "topic": "traditions",
+      "level": 1,
+      "prompt": "My grandfather likes drinking tea with his friends.",
+      "answer": "我爷爷喜欢跟朋友一起喝茶。",
+      "focus": "跟…一起"
+    },
+    {
+      "id": "ec-143",
+      "topic": "traditions",
+      "level": 2,
+      "prompt": "When you go to a Chinese friend's home, you should bring a small present.",
+      "answer": "去中国朋友家做客的时候，应该带一份小礼物。",
+      "focus": "的时候"
+    },
+    {
+      "id": "ec-144",
+      "topic": "traditions",
+      "level": 2,
+      "prompt": "At New Year, people wish each other good health and good luck.",
+      "answer": "过年的时候，人们互相祝愿身体健康、万事如意。",
+      "focus": "互相"
+    },
+    {
+      "id": "ec-145",
+      "topic": "traditions",
+      "level": 2,
+      "prompt": "The colour white is often connected with funerals.",
+      "answer": "白色常常跟葬礼有关系。",
+      "focus": "跟…有关系"
+    },
+    {
+      "id": "ec-146",
+      "topic": "traditions",
+      "level": 2,
+      "prompt": "Children cannot wait to open their red envelopes.",
+      "answer": "孩子们迫不及待地打开红包。",
+      "focus": "地"
+    },
+    {
+      "id": "ec-147",
+      "topic": "traditions",
+      "level": 2,
+      "prompt": "It is said that the loud noise of firecrackers can frighten away evil spirits.",
+      "answer": "据说鞭炮的响声能把鬼怪吓跑。",
+      "focus": "据说…把…跑"
+    },
+    {
+      "id": "ec-148",
+      "topic": "traditions",
+      "level": 3,
+      "prompt": "Although Western festivals are popular with young people, they cannot replace traditional ones.",
+      "answer": "虽然西方节日很受年轻人欢迎，但是不能代替传统节日。",
+      "focus": "受…欢迎"
+    },
+    {
+      "id": "ec-149",
+      "topic": "traditions",
+      "level": 3,
+      "prompt": "Every place has its own customs, and visitors should respect them.",
+      "answer": "每个地方都有自己的风俗习惯，游客应该尊重。",
+      "focus": "每…都"
+    },
+    {
+      "id": "ec-150",
+      "topic": "traditions",
+      "level": 3,
+      "prompt": "What matters at the Spring Festival is not the food but being with one's family.",
+      "answer": "春节重要的不是吃什么，而是跟家人在一起。",
+      "focus": "不是…而是"
+    },
+    {
+      "id": "ec-151",
+      "topic": "traditions",
+      "level": 3,
+      "prompt": "Making these festivals public holidays has helped young people understand their own culture.",
+      "answer": "把这些节日定为公共假日有助于年轻人了解自己的文化。",
+      "focus": "把…定为…有助于"
+    },
+    {
+      "id": "ec-152",
+      "topic": "culture",
+      "level": 1,
+      "prompt": "What kind of music do you like?",
+      "answer": "你喜欢什么样的音乐？",
+      "focus": "什么样"
+    },
+    {
+      "id": "ec-153",
+      "topic": "culture",
+      "level": 1,
+      "prompt": "I do not like watching horror films.",
+      "answer": "我不喜欢看恐怖片。",
+      "focus": "不喜欢"
+    },
+    {
+      "id": "ec-154",
+      "topic": "culture",
+      "level": 1,
+      "prompt": "He plays basketball with his classmates every Saturday.",
+      "answer": "他每个星期六都跟同学打篮球。",
+      "focus": "每…都"
+    },
+    {
+      "id": "ec-155",
+      "topic": "culture",
+      "level": 1,
+      "prompt": "The cinema is next to the supermarket.",
+      "answer": "电影院在超市旁边。",
+      "focus": "在…旁边"
+    },
+    {
+      "id": "ec-156",
+      "topic": "culture",
+      "level": 2,
+      "prompt": "The story takes place in a small village in the north of China.",
+      "answer": "故事发生在中国北方的一个小村庄。",
+      "focus": "发生在"
+    },
+    {
+      "id": "ec-157",
+      "topic": "culture",
+      "level": 2,
+      "prompt": "This singer is famous all over China.",
+      "answer": "这位歌手在全中国都很有名。",
+      "focus": "在…都"
+    },
+    {
+      "id": "ec-158",
+      "topic": "culture",
+      "level": 2,
+      "prompt": "I prefer reading books to watching films.",
+      "answer": "比起看电影，我更喜欢看书。",
+      "focus": "比起…更"
+    },
+    {
+      "id": "ec-159",
+      "topic": "culture",
+      "level": 2,
+      "prompt": "The film was so boring that I nearly fell asleep.",
+      "answer": "这部电影无聊得我差点儿睡着了。",
+      "focus": "得…差点儿"
+    },
+    {
+      "id": "ec-160",
+      "topic": "culture",
+      "level": 2,
+      "prompt": "My teacher recommended a Chinese novel to me.",
+      "answer": "老师给我推荐了一本中文小说。",
+      "focus": "给…推荐"
+    },
+    {
+      "id": "ec-161",
+      "topic": "culture",
+      "level": 3,
+      "prompt": "The ending of the film is sad, yet it gives people hope.",
+      "answer": "电影的结局虽然悲伤，却给人带来希望。",
+      "focus": "虽然…却"
+    },
+    {
+      "id": "ec-162",
+      "topic": "culture",
+      "level": 3,
+      "prompt": "The director uses music to express the character's loneliness.",
+      "answer": "导演用音乐来表达人物的孤独。",
+      "focus": "用…来"
+    },
+    {
+      "id": "ec-163",
+      "topic": "culture",
+      "level": 3,
+      "prompt": "If I were the main character, I would make the same choice.",
+      "answer": "假如我是主人公，我也会做出同样的选择。",
+      "focus": "假如…也"
+    },
+    {
+      "id": "ec-164",
+      "topic": "culture",
+      "level": 3,
+      "prompt": "Watching foreign films is a good way to understand other cultures.",
+      "answer": "看外国电影是了解其他文化的好方法。",
+      "focus": "是…的好方法"
+    },
+    {
+      "id": "ec-165",
+      "topic": "technology",
+      "level": 1,
+      "prompt": "My phone has no battery left.",
+      "answer": "我的手机没电了。",
+      "focus": "没…了"
+    },
+    {
+      "id": "ec-166",
+      "topic": "technology",
+      "level": 1,
+      "prompt": "I sent her an email yesterday.",
+      "answer": "我昨天给她发了一封电子邮件。",
+      "focus": "给…发"
+    },
+    {
+      "id": "ec-167",
+      "topic": "technology",
+      "level": 1,
+      "prompt": "This computer is too expensive, so I will not buy it.",
+      "answer": "这台电脑太贵了，我不买。",
+      "focus": "太…了"
+    },
+    {
+      "id": "ec-168",
+      "topic": "technology",
+      "level": 1,
+      "prompt": "Can you teach me how to use this app?",
+      "answer": "你能教我怎么用这个软件吗？",
+      "focus": "怎么"
+    },
+    {
+      "id": "ec-169",
+      "topic": "technology",
+      "level": 2,
+      "prompt": "My parents only allow me to go online for one hour a day.",
+      "answer": "我父母只允许我每天上一个小时的网。",
+      "focus": "允许"
+    },
+    {
+      "id": "ec-170",
+      "topic": "technology",
+      "level": 2,
+      "prompt": "Many people read the news on their phones instead of buying newspapers.",
+      "answer": "很多人用手机看新闻，而不买报纸。",
+      "focus": "而不"
+    },
+    {
+      "id": "ec-171",
+      "topic": "technology",
+      "level": 2,
+      "prompt": "I have not used cash for a long time.",
+      "answer": "我很长时间没用现金了。",
+      "focus": "没…了"
+    },
+    {
+      "id": "ec-172",
+      "topic": "technology",
+      "level": 2,
+      "prompt": "Young people spend less and less time talking face to face.",
+      "answer": "年轻人面对面交流的时间越来越少。",
+      "focus": "面对面…越来越"
+    },
+    {
+      "id": "ec-173",
+      "topic": "technology",
+      "level": 2,
+      "prompt": "Before buying something online, I always look at other people's comments.",
+      "answer": "在网上买东西以前，我总是先看看别人的评论。",
+      "focus": "以前…先"
+    },
+    {
+      "id": "ec-174",
+      "topic": "technology",
+      "level": 3,
+      "prompt": "Online bullying can do serious harm to teenagers' mental health.",
+      "answer": "网络暴力会对青少年的心理健康造成严重的伤害。",
+      "focus": "对…造成"
+    },
+    {
+      "id": "ec-175",
+      "topic": "technology",
+      "level": 3,
+      "prompt": "The more advanced technology becomes, the more we depend on it.",
+      "answer": "科技越发达，我们就越依赖它。",
+      "focus": "越…越"
+    },
+    {
+      "id": "ec-176",
+      "topic": "technology",
+      "level": 3,
+      "prompt": "Some companies collect users' information without their permission.",
+      "answer": "有些公司没有经过用户的同意就收集他们的信息。",
+      "focus": "没有经过…就"
+    },
+    {
+      "id": "ec-177",
+      "topic": "technology",
+      "level": 3,
+      "prompt": "People who are always comparing themselves with others online easily become unhappy.",
+      "answer": "总是在网上跟别人比较的人容易变得不快乐。",
+      "focus": "跟…比较"
+    },
+    {
+      "id": "ec-178",
+      "topic": "economy-environment",
+      "level": 1,
+      "prompt": "It is very hot this summer.",
+      "answer": "今年夏天非常热。",
+      "focus": "非常"
+    },
+    {
+      "id": "ec-179",
+      "topic": "economy-environment",
+      "level": 1,
+      "prompt": "We can walk there; it is not far.",
+      "answer": "我们可以走路去，不远。",
+      "focus": "可以"
+    },
+    {
+      "id": "ec-180",
+      "topic": "economy-environment",
+      "level": 1,
+      "prompt": "The price of vegetables has gone up again.",
+      "answer": "蔬菜的价格又涨了。",
+      "focus": "又…了"
+    },
+    {
+      "id": "ec-181",
+      "topic": "economy-environment",
+      "level": 1,
+      "prompt": "There used to be many trees here.",
+      "answer": "这里以前有很多树。",
+      "focus": "以前"
+    },
+    {
+      "id": "ec-182",
+      "topic": "economy-environment",
+      "level": 2,
+      "prompt": "Sales of this product are ten per cent higher than last year.",
+      "answer": "这种产品的销量比去年高百分之十。",
+      "focus": "比…百分之"
+    },
+    {
+      "id": "ec-183",
+      "topic": "economy-environment",
+      "level": 2,
+      "prompt": "Many animals have lost their homes because forests have been cut down.",
+      "answer": "由于森林被砍伐，很多动物失去了家园。",
+      "focus": "由于…被"
+    },
+    {
+      "id": "ec-184",
+      "topic": "economy-environment",
+      "level": 2,
+      "prompt": "Driving less is one of the easiest ways to protect the environment.",
+      "answer": "少开车是保护环境最简单的方法之一。",
+      "focus": "最…之一"
+    },
+    {
+      "id": "ec-185",
+      "topic": "economy-environment",
+      "level": 2,
+      "prompt": "On days when the pollution is serious, people have to wear masks.",
+      "answer": "污染严重的时候，人们不得不戴口罩。",
+      "focus": "不得不"
+    },
+    {
+      "id": "ec-186",
+      "topic": "economy-environment",
+      "level": 2,
+      "prompt": "China exports a large number of products to other countries every year.",
+      "answer": "中国每年向其他国家出口大量产品。",
+      "focus": "向…出口"
+    },
+    {
+      "id": "ec-187",
+      "topic": "economy-environment",
+      "level": 3,
+      "prompt": "Consumers are willing to spend more money on products that are good for the environment.",
+      "answer": "消费者愿意为环保产品花更多的钱。",
+      "focus": "为…花"
+    },
+    {
+      "id": "ec-188",
+      "topic": "economy-environment",
+      "level": 3,
+      "prompt": "The government should punish the companies that pollute the environment severely.",
+      "answer": "政府应该严厉惩罚那些污染环境的公司。",
+      "focus": "那些…的"
+    },
+    {
+      "id": "ec-189",
+      "topic": "economy-environment",
+      "level": 3,
+      "prompt": "Developed countries should also take responsibility for climate change.",
+      "answer": "发达国家也应该为气候变化承担责任。",
+      "focus": "为…承担责任"
+    },
+    {
+      "id": "ec-190",
+      "topic": "economy-environment",
+      "level": 3,
+      "prompt": "It will take a long time to solve the problem of water shortages.",
+      "answer": "解决缺水问题需要很长时间。",
+      "focus": "需要"
+    },
+    {
+      "id": "ec-191",
+      "topic": "reform-migration",
+      "level": 1,
+      "prompt": "He moved to Guangzhou three years ago.",
+      "answer": "他三年前搬到了广州。",
+      "focus": "搬到"
+    },
+    {
+      "id": "ec-192",
+      "topic": "reform-migration",
+      "level": 1,
+      "prompt": "The roads in the village are wider now.",
+      "answer": "村里的路现在更宽了。",
+      "focus": "更…了"
+    },
+    {
+      "id": "ec-193",
+      "topic": "reform-migration",
+      "level": 1,
+      "prompt": "My uncle opened a small shop in the city.",
+      "answer": "我叔叔在城里开了一家小商店。",
+      "focus": "在…开了"
+    },
+    {
+      "id": "ec-194",
+      "topic": "reform-migration",
+      "level": 1,
+      "prompt": "In the past, not everyone could go to school.",
+      "answer": "以前，不是每个人都能上学。",
+      "focus": "不是…都"
+    },
+    {
+      "id": "ec-195",
+      "topic": "reform-migration",
+      "level": 2,
+      "prompt": "She sends money home to her parents every month.",
+      "answer": "她每个月都给父母寄钱。",
+      "focus": "给…寄"
+    },
+    {
+      "id": "ec-196",
+      "topic": "reform-migration",
+      "level": 2,
+      "prompt": "Life in the city is more colourful, but it is also more tiring.",
+      "answer": "城市生活更丰富多彩，但是也更累。",
+      "focus": "更…但是也更"
+    },
+    {
+      "id": "ec-197",
+      "topic": "reform-migration",
+      "level": 2,
+      "prompt": "This factory employs more than a thousand migrant workers.",
+      "answer": "这家工厂雇用了一千多个农民工。",
+      "focus": "多"
+    },
+    {
+      "id": "ec-198",
+      "topic": "reform-migration",
+      "level": 2,
+      "prompt": "At that time, most families could not afford a television.",
+      "answer": "那时候，大多数家庭买不起电视机。",
+      "focus": "不起"
+    },
+    {
+      "id": "ec-199",
+      "topic": "reform-migration",
+      "level": 2,
+      "prompt": "Many old houses have been pulled down to build tall buildings.",
+      "answer": "为了盖高楼，很多老房子被拆掉了。",
+      "focus": "为了…被"
+    },
+    {
+      "id": "ec-200",
+      "topic": "reform-migration",
+      "level": 3,
+      "prompt": "Young people moving to the cities has left many villages with only the old and the very young.",
+      "answer": "年轻人搬到城市，使很多农村只剩下老人和小孩。",
+      "focus": "使…只剩下"
+    },
+    {
+      "id": "ec-201",
+      "topic": "reform-migration",
+      "level": 3,
+      "prompt": "Building roads and railways has helped poor areas to develop.",
+      "answer": "修建公路和铁路促进了贫困地区的发展。",
+      "focus": "促进了…的发展"
+    },
+    {
+      "id": "ec-202",
+      "topic": "reform-migration",
+      "level": 3,
+      "prompt": "The government has taken a series of measures to reduce poverty.",
+      "answer": "政府采取了一系列措施来减少贫困。",
+      "focus": "采取…措施"
+    },
+    {
+      "id": "ec-203",
+      "topic": "reform-migration",
+      "level": 3,
+      "prompt": "Not everyone has benefited equally from economic growth.",
+      "answer": "并不是每个人都从经济增长中得到了同样的好处。",
+      "focus": "并不是…从…中"
+    },
+    {
+      "id": "ec-204",
+      "topic": "uk-china",
+      "level": 1,
+      "prompt": "My Chinese friend thinks British food is too plain.",
+      "answer": "我的中国朋友觉得英国菜太清淡了。",
+      "focus": "觉得…太…了"
+    },
+    {
+      "id": "ec-205",
+      "topic": "uk-china",
+      "level": 1,
+      "prompt": "We visited the Great Wall on the third day.",
+      "answer": "第三天我们参观了长城。",
+      "focus": "第"
+    },
+    {
+      "id": "ec-206",
+      "topic": "uk-china",
+      "level": 1,
+      "prompt": "London is smaller than Shanghai.",
+      "answer": "伦敦比上海小。",
+      "focus": "比"
+    },
+    {
+      "id": "ec-207",
+      "topic": "uk-china",
+      "level": 1,
+      "prompt": "How long have you lived in Britain?",
+      "answer": "你在英国住了多长时间了？",
+      "focus": "了多长时间了"
+    },
+    {
+      "id": "ec-208",
+      "topic": "uk-china",
+      "level": 2,
+      "prompt": "At first she could not understand what British people were saying.",
+      "answer": "刚开始的时候，她听不懂英国人说的话。",
+      "focus": "听不懂"
+    },
+    {
+      "id": "ec-209",
+      "topic": "uk-china",
+      "level": 2,
+      "prompt": "British universities are attractive to Chinese students because they have a good reputation.",
+      "answer": "英国大学因为名声好，所以对中国学生很有吸引力。",
+      "focus": "因为…所以对…有吸引力"
+    },
+    {
+      "id": "ec-210",
+      "topic": "uk-china",
+      "level": 2,
+      "prompt": "My school and a school in Nanjing organise an exchange every year.",
+      "answer": "我们学校和南京的一所学校每年都组织交流活动。",
+      "focus": "和…每年都"
+    },
+    {
+      "id": "ec-211",
+      "topic": "uk-china",
+      "level": 2,
+      "prompt": "Many things used in Britain are made in China.",
+      "answer": "英国人用的很多东西都是中国制造的。",
+      "focus": "是…的"
+    },
+    {
+      "id": "ec-212",
+      "topic": "uk-china",
+      "level": 2,
+      "prompt": "Besides London, Chinese tourists also like visiting Oxford and Cambridge.",
+      "answer": "除了伦敦以外，中国游客也喜欢参观牛津和剑桥。",
+      "focus": "除了…以外…也"
+    },
+    {
+      "id": "ec-213",
+      "topic": "uk-china",
+      "level": 3,
+      "prompt": "Understanding Chinese culture is very helpful for doing business in China.",
+      "answer": "了解中国文化对在中国做生意很有帮助。",
+      "focus": "对…有帮助"
+    },
+    {
+      "id": "ec-214",
+      "topic": "uk-china",
+      "level": 3,
+      "prompt": "Living in another country has taught me to look at problems from different angles.",
+      "answer": "在国外生活让我学会了从不同的角度看问题。",
+      "focus": "从…角度看"
+    },
+    {
+      "id": "ec-215",
+      "topic": "uk-china",
+      "level": 3,
+      "prompt": "Some people worry that Chinese students abroad only make friends with other Chinese students.",
+      "answer": "有些人担心中国留学生只跟中国人交朋友。",
+      "focus": "跟…交朋友"
+    },
+    {
+      "id": "ec-216",
+      "topic": "uk-china",
+      "level": 3,
+      "prompt": "Despite their different opinions, the two countries should keep talking to each other.",
+      "answer": "尽管看法不同，两国还是应该保持对话。",
+      "focus": "尽管…还是"
+    }
+  ],
+  "zh_to_en": [
+    {
+      "id": "ce-001",
+      "topic": "family",
+      "level": 1,
+      "prompt": "我家有四口人。",
+      "answer": "There are four people in my family.",
+      "focus": "口"
+    },
+    {
+      "id": "ce-002",
+      "topic": "family",
+      "level": 1,
+      "prompt": "我妈妈比我爸爸更严格。",
+      "answer": "My mother is stricter than my father.",
+      "focus": "比…更"
+    },
+    {
+      "id": "ce-003",
+      "topic": "family",
+      "level": 1,
+      "prompt": "他从小就跟奶奶一起生活。",
+      "answer": "He has lived with his grandmother since he was little.",
+      "focus": "从小…跟…一起"
+    },
+    {
+      "id": "ce-004",
+      "topic": "family",
+      "level": 1,
+      "prompt": "我有问题的时候，常常跟姐姐商量。",
+      "answer": "When I have a problem, I often talk it over with my older sister.",
+      "focus": "的时候…跟…商量"
+    },
+    {
+      "id": "ce-005",
+      "topic": "family",
+      "level": 1,
+      "prompt": "父母不同意我去国外工作。",
+      "answer": "My parents do not agree to me going abroad to work.",
+      "focus": "不同意"
+    },
+    {
+      "id": "ce-006",
+      "topic": "family",
+      "level": 2,
+      "prompt": "很多独生子女觉得很孤单。",
+      "answer": "Many only children feel very lonely.",
+      "focus": "觉得"
+    },
+    {
+      "id": "ce-007",
+      "topic": "family",
+      "level": 2,
+      "prompt": "现在的年轻人结婚越来越晚。",
+      "answer": "Young people nowadays are getting married later and later.",
+      "focus": "越来越"
+    },
+    {
+      "id": "ce-008",
+      "topic": "family",
+      "level": 2,
+      "prompt": "中国父母往往对孩子的期望很高。",
+      "answer": "Chinese parents often have very high expectations of their children.",
+      "focus": "对…期望"
+    },
+    {
+      "id": "ce-009",
+      "topic": "family",
+      "level": 2,
+      "prompt": "孝顺父母是中国人的传统美德。",
+      "answer": "Respecting and caring for one's parents is a traditional Chinese virtue.",
+      "focus": "是"
+    },
+    {
+      "id": "ce-010",
+      "topic": "family",
+      "level": 2,
+      "prompt": "离婚率上升的原因很多。",
+      "answer": "There are many reasons for the rise in the divorce rate.",
+      "focus": "的原因"
+    },
+    {
+      "id": "ce-011",
+      "topic": "family",
+      "level": 3,
+      "prompt": "有些老人宁可一个人住，也不愿意给子女添麻烦。",
+      "answer": "Some elderly people would rather live alone than be a burden to their children.",
+      "focus": "宁可…也不"
+    },
+    {
+      "id": "ce-012",
+      "topic": "family",
+      "level": 3,
+      "prompt": "虽然政府鼓励生育，但出生率仍然在下降。",
+      "answer": "Although the government encourages people to have children, the birth rate is still falling.",
+      "focus": "虽然…但…仍然"
+    },
+    {
+      "id": "ce-013",
+      "topic": "family",
+      "level": 3,
+      "prompt": "一对夫妻要照顾四位老人，压力可想而知。",
+      "answer": "One couple has to look after four elderly people, so you can imagine the pressure they are under.",
+      "focus": "可想而知"
+    },
+    {
+      "id": "ce-014",
+      "topic": "family",
+      "level": 3,
+      "prompt": "与上一代人相比，年轻人更重视个人的自由。",
+      "answer": "Compared with the previous generation, young people attach more importance to personal freedom.",
+      "focus": "与…相比…更"
+    },
+    {
+      "id": "ce-015",
+      "topic": "education-work",
+      "level": 1,
+      "prompt": "我们学校每天八点开始上课。",
+      "answer": "Lessons at our school start at eight o'clock every day.",
+      "focus": "开始"
+    },
+    {
+      "id": "ce-016",
+      "topic": "education-work",
+      "level": 1,
+      "prompt": "他的中文说得很流利。",
+      "answer": "He speaks Chinese very fluently.",
+      "focus": "得"
+    },
+    {
+      "id": "ce-017",
+      "topic": "education-work",
+      "level": 1,
+      "prompt": "我哥哥在一家银行工作。",
+      "answer": "My older brother works in a bank.",
+      "focus": "在"
+    },
+    {
+      "id": "ce-018",
+      "topic": "education-work",
+      "level": 1,
+      "prompt": "老师让我们多听多说。",
+      "answer": "The teacher tells us to listen and speak more.",
+      "focus": "让…多"
+    },
+    {
+      "id": "ce-019",
+      "topic": "education-work",
+      "level": 1,
+      "prompt": "我还没决定上哪所大学。",
+      "answer": "I have not yet decided which university to go to.",
+      "focus": "还没"
+    },
+    {
+      "id": "ce-020",
+      "topic": "education-work",
+      "level": 2,
+      "prompt": "中国学生的学习压力非常大。",
+      "answer": "Chinese students are under enormous pressure from their studies.",
+      "focus": "非常"
+    },
+    {
+      "id": "ce-021",
+      "topic": "education-work",
+      "level": 2,
+      "prompt": "这份工作虽然工资不高，但是很有意思。",
+      "answer": "Although the salary for this job is not high, it is very interesting.",
+      "focus": "虽然…但是"
+    },
+    {
+      "id": "ce-022",
+      "topic": "education-work",
+      "level": 2,
+      "prompt": "她每天除了上课，还要打工。",
+      "answer": "Every day, as well as going to lessons, she also has to do a part-time job.",
+      "focus": "除了…还"
+    },
+    {
+      "id": "ce-023",
+      "topic": "education-work",
+      "level": 2,
+      "prompt": "很多毕业生选择自己创业。",
+      "answer": "Many graduates choose to start their own business.",
+      "focus": "选择"
+    },
+    {
+      "id": "ce-024",
+      "topic": "education-work",
+      "level": 2,
+      "prompt": "我认为学校应该少留一些作业。",
+      "answer": "I think schools should set a bit less homework.",
+      "focus": "应该少"
+    },
+    {
+      "id": "ce-025",
+      "topic": "education-work",
+      "level": 3,
+      "prompt": "高考被认为是改变命运的机会。",
+      "answer": "The college entrance exam is seen as an opportunity to change one's destiny.",
+      "focus": "被认为是"
+    },
+    {
+      "id": "ce-026",
+      "topic": "education-work",
+      "level": 3,
+      "prompt": "长时间加班不但影响健康，而且会降低工作效率。",
+      "answer": "Working overtime for long hours not only affects people's health but also reduces their efficiency at work.",
+      "focus": "不但…而且"
+    },
+    {
+      "id": "ce-027",
+      "topic": "education-work",
+      "level": 3,
+      "prompt": "农村学校缺乏优秀的教师，这是教育不平等的原因之一。",
+      "answer": "Rural schools lack excellent teachers, which is one of the reasons for educational inequality.",
+      "focus": "之一"
+    },
+    {
+      "id": "ce-028",
+      "topic": "education-work",
+      "level": 3,
+      "prompt": "对许多年轻人来说，稳定的工作比高工资更有吸引力。",
+      "answer": "For many young people, a stable job is more attractive than a high salary.",
+      "focus": "对…来说…比…更"
+    },
+    {
+      "id": "ce-029",
+      "topic": "traditions",
+      "level": 1,
+      "prompt": "春节是中国最重要的节日。",
+      "answer": "The Spring Festival is China's most important festival.",
+      "focus": "最"
+    },
+    {
+      "id": "ce-030",
+      "topic": "traditions",
+      "level": 1,
+      "prompt": "过年的时候，我们都穿新衣服。",
+      "answer": "At New Year, we all wear new clothes.",
+      "focus": "的时候…都"
+    },
+    {
+      "id": "ce-031",
+      "topic": "traditions",
+      "level": 1,
+      "prompt": "我奶奶会包粽子。",
+      "answer": "My grandmother knows how to make zongzi (sticky rice dumplings).",
+      "focus": "会"
+    },
+    {
+      "id": "ce-032",
+      "topic": "traditions",
+      "level": 1,
+      "prompt": "元宵节晚上，人们出去看花灯。",
+      "answer": "On the evening of the Lantern Festival, people go out to look at the lanterns.",
+      "focus": "出去"
+    },
+    {
+      "id": "ce-033",
+      "topic": "traditions",
+      "level": 1,
+      "prompt": "中国人常说“年年有余”。",
+      "answer": "Chinese people often say 'may you have a surplus every year'.",
+      "focus": "常说"
+    },
+    {
+      "id": "ce-034",
+      "topic": "traditions",
+      "level": 2,
+      "prompt": "除夕晚上，全家人聚在一起吃年夜饭。",
+      "answer": "On New Year's Eve, the whole family gathers to eat the New Year's Eve dinner.",
+      "focus": "聚在一起"
+    },
+    {
+      "id": "ce-035",
+      "topic": "traditions",
+      "level": 2,
+      "prompt": "中秋节的月亮象征着团圆。",
+      "answer": "The moon at the Mid-Autumn Festival symbolises family reunion.",
+      "focus": "象征着"
+    },
+    {
+      "id": "ce-036",
+      "topic": "traditions",
+      "level": 2,
+      "prompt": "送礼物的时候，最好不要送钟。",
+      "answer": "When giving presents, it is best not to give a clock.",
+      "focus": "最好不要"
+    },
+    {
+      "id": "ce-037",
+      "topic": "traditions",
+      "level": 2,
+      "prompt": "人们把“福”字倒着贴在门上。",
+      "answer": "People stick the character for 'good fortune' upside down on their doors.",
+      "focus": "把…贴在"
+    },
+    {
+      "id": "ce-038",
+      "topic": "traditions",
+      "level": 2,
+      "prompt": "有些传统习俗在大城市里已经看不到了。",
+      "answer": "Some traditional customs can no longer be seen in big cities.",
+      "focus": "已经…不到了"
+    },
+    {
+      "id": "ce-039",
+      "topic": "traditions",
+      "level": 3,
+      "prompt": "端午节吃粽子是为了纪念诗人屈原。",
+      "answer": "People eat zongzi at the Dragon Boat Festival to commemorate the poet Qu Yuan.",
+      "focus": "是为了"
+    },
+    {
+      "id": "ce-040",
+      "topic": "traditions",
+      "level": 3,
+      "prompt": "对在外地工作的人来说，春节是难得的团聚机会。",
+      "answer": "For people who work away from home, the Spring Festival is a rare chance to be reunited with their families.",
+      "focus": "对…来说"
+    },
+    {
+      "id": "ce-041",
+      "topic": "traditions",
+      "level": 3,
+      "prompt": "传统节日不仅仅是放假，更是传承文化的方式。",
+      "answer": "Traditional festivals are not merely a holiday; more importantly, they are a way of passing on culture.",
+      "focus": "不仅仅是…更是"
+    },
+    {
+      "id": "ce-042",
+      "topic": "traditions",
+      "level": 3,
+      "prompt": "随着生活节奏加快，越来越多的家庭选择在饭店吃年夜饭。",
+      "answer": "As the pace of life quickens, more and more families are choosing to have their New Year's Eve dinner in a restaurant.",
+      "focus": "随着…越来越"
+    },
+    {
+      "id": "ce-043",
+      "topic": "culture",
+      "level": 1,
+      "prompt": "我对中国电影很感兴趣。",
+      "answer": "I am very interested in Chinese films.",
+      "focus": "对…感兴趣"
+    },
+    {
+      "id": "ce-044",
+      "topic": "culture",
+      "level": 1,
+      "prompt": "他一有空就看书。",
+      "answer": "He reads whenever he has free time.",
+      "focus": "一…就"
+    },
+    {
+      "id": "ce-045",
+      "topic": "culture",
+      "level": 1,
+      "prompt": "这首歌很好听，也很容易学。",
+      "answer": "This song sounds lovely and is easy to learn too.",
+      "focus": "也"
+    },
+    {
+      "id": "ce-046",
+      "topic": "culture",
+      "level": 1,
+      "prompt": "我弟弟画画儿画得很好。",
+      "answer": "My younger brother draws very well.",
+      "focus": "画…画得"
+    },
+    {
+      "id": "ce-047",
+      "topic": "culture",
+      "level": 1,
+      "prompt": "昨天的音乐会没有我想的那么好。",
+      "answer": "Yesterday's concert was not as good as I had expected.",
+      "focus": "没有…那么"
+    },
+    {
+      "id": "ce-048",
+      "topic": "culture",
+      "level": 2,
+      "prompt": "这部电影是根据一本小说改编的。",
+      "answer": "This film was adapted from a novel.",
+      "focus": "是根据…的"
+    },
+    {
+      "id": "ce-049",
+      "topic": "culture",
+      "level": 2,
+      "prompt": "广场舞在中老年人中很受欢迎。",
+      "answer": "Square dancing is very popular among middle-aged and elderly people.",
+      "focus": "在…中…受欢迎"
+    },
+    {
+      "id": "ce-050",
+      "topic": "culture",
+      "level": 2,
+      "prompt": "看完这部电影以后，我哭了很久。",
+      "answer": "After watching this film, I cried for a long time.",
+      "focus": "完…以后"
+    },
+    {
+      "id": "ce-051",
+      "topic": "culture",
+      "level": 2,
+      "prompt": "很多年轻人觉得京剧太慢，听不懂。",
+      "answer": "Many young people find Peking Opera too slow and cannot understand it.",
+      "focus": "不懂"
+    },
+    {
+      "id": "ce-052",
+      "topic": "culture",
+      "level": 2,
+      "prompt": "书法不但是一种艺术，也是一种放松的方法。",
+      "answer": "Calligraphy is not only an art but also a way of relaxing.",
+      "focus": "不但…也"
+    },
+    {
+      "id": "ce-053",
+      "topic": "culture",
+      "level": 3,
+      "prompt": "这本书反映了当时中国社会的真实情况。",
+      "answer": "This book reflects the real state of Chinese society at that time.",
+      "focus": "反映了"
+    },
+    {
+      "id": "ce-054",
+      "topic": "culture",
+      "level": 3,
+      "prompt": "导演通过孩子的眼睛展现了家庭的变化。",
+      "answer": "The director shows the changes in the family through a child's eyes.",
+      "focus": "通过"
+    },
+    {
+      "id": "ce-055",
+      "topic": "culture",
+      "level": 3,
+      "prompt": "与其在家看电视，不如去电影院感受气氛。",
+      "answer": "Rather than watching television at home, it is better to go to the cinema and enjoy the atmosphere.",
+      "focus": "与其…不如"
+    },
+    {
+      "id": "ce-056",
+      "topic": "culture",
+      "level": 3,
+      "prompt": "流行文化对青少年的影响不可忽视。",
+      "answer": "The influence of popular culture on teenagers cannot be ignored.",
+      "focus": "对…的影响…不可"
+    },
+    {
+      "id": "ce-057",
+      "topic": "technology",
+      "level": 1,
+      "prompt": "我的手机坏了，没法上网。",
+      "answer": "My phone is broken, so I cannot go online.",
+      "focus": "没法"
+    },
+    {
+      "id": "ce-058",
+      "topic": "technology",
+      "level": 1,
+      "prompt": "爷爷最近学会了发微信。",
+      "answer": "Grandpa has recently learned how to send WeChat messages.",
+      "focus": "学会了"
+    },
+    {
+      "id": "ce-059",
+      "topic": "technology",
+      "level": 1,
+      "prompt": "你可以在网上查一查这个词。",
+      "answer": "You can look this word up online.",
+      "focus": "查一查"
+    },
+    {
+      "id": "ce-060",
+      "topic": "technology",
+      "level": 1,
+      "prompt": "上课的时候不能玩手机。",
+      "answer": "You are not allowed to play on your phone during lessons.",
+      "focus": "不能"
+    },
+    {
+      "id": "ce-061",
+      "topic": "technology",
+      "level": 1,
+      "prompt": "我每天花两个小时看短视频。",
+      "answer": "I spend two hours a day watching short videos.",
+      "focus": "花"
+    },
+    {
+      "id": "ce-062",
+      "topic": "technology",
+      "level": 2,
+      "prompt": "出门不带钱包也没关系，带手机就行。",
+      "answer": "It does not matter if you go out without your wallet; just taking your phone is enough.",
+      "focus": "也没关系…就行"
+    },
+    {
+      "id": "ce-063",
+      "topic": "technology",
+      "level": 2,
+      "prompt": "长时间看屏幕对眼睛不好。",
+      "answer": "Looking at a screen for a long time is bad for your eyes.",
+      "focus": "对…不好"
+    },
+    {
+      "id": "ce-064",
+      "topic": "technology",
+      "level": 2,
+      "prompt": "网上学习让偏远地区的学生也能听到好老师的课。",
+      "answer": "Online learning allows students in remote areas to attend good teachers' lessons too.",
+      "focus": "让…也能"
+    },
+    {
+      "id": "ce-065",
+      "topic": "technology",
+      "level": 2,
+      "prompt": "有的人每隔几分钟就看一次手机。",
+      "answer": "Some people check their phones every few minutes.",
+      "focus": "每隔…就"
+    },
+    {
+      "id": "ce-066",
+      "topic": "technology",
+      "level": 2,
+      "prompt": "外卖虽然方便，但是产生了大量的塑料垃圾。",
+      "answer": "Although takeaway deliveries are convenient, they produce a large amount of plastic waste.",
+      "focus": "虽然…但是"
+    },
+    {
+      "id": "ce-067",
+      "topic": "technology",
+      "level": 3,
+      "prompt": "过度依赖手机会影响人与人之间的交流。",
+      "answer": "Over-reliance on mobile phones affects communication between people.",
+      "focus": "人与人之间"
+    },
+    {
+      "id": "ce-068",
+      "topic": "technology",
+      "level": 3,
+      "prompt": "在网上发表意见之前，应该先确认消息是否真实。",
+      "answer": "Before expressing an opinion online, you should first check whether the information is true.",
+      "focus": "之前…先…是否"
+    },
+    {
+      "id": "ce-069",
+      "topic": "technology",
+      "level": 3,
+      "prompt": "移动支付的普及给不会用手机的老年人带来了不便。",
+      "answer": "The spread of mobile payment has caused inconvenience for elderly people who cannot use a mobile phone.",
+      "focus": "给…带来"
+    },
+    {
+      "id": "ce-070",
+      "topic": "technology",
+      "level": 3,
+      "prompt": "科技本身没有好坏，关键在于我们怎么使用它。",
+      "answer": "Technology in itself is neither good nor bad; the key lies in how we use it.",
+      "focus": "关键在于"
+    },
+    {
+      "id": "ce-071",
+      "topic": "economy-environment",
+      "level": 1,
+      "prompt": "这条河以前很干净。",
+      "answer": "This river used to be very clean.",
+      "focus": "以前"
+    },
+    {
+      "id": "ce-072",
+      "topic": "economy-environment",
+      "level": 1,
+      "prompt": "坐地铁比开车快得多。",
+      "answer": "Taking the underground is much faster than driving.",
+      "focus": "比…得多"
+    },
+    {
+      "id": "ce-073",
+      "topic": "economy-environment",
+      "level": 1,
+      "prompt": "离开房间的时候，请关灯。",
+      "answer": "Please turn off the light when you leave the room.",
+      "focus": "的时候"
+    },
+    {
+      "id": "ce-074",
+      "topic": "economy-environment",
+      "level": 1,
+      "prompt": "今天的空气不太好，别出去跑步了。",
+      "answer": "The air is not very good today, so don't go out running.",
+      "focus": "别…了"
+    },
+    {
+      "id": "ce-075",
+      "topic": "economy-environment",
+      "level": 1,
+      "prompt": "这些瓶子可以回收。",
+      "answer": "These bottles can be recycled.",
+      "focus": "可以"
+    },
+    {
+      "id": "ce-076",
+      "topic": "economy-environment",
+      "level": 2,
+      "prompt": "越来越多的人开始关心环境问题。",
+      "answer": "More and more people are beginning to care about environmental problems.",
+      "focus": "越来越多"
+    },
+    {
+      "id": "ce-077",
+      "topic": "economy-environment",
+      "level": 2,
+      "prompt": "很多城市要求居民把垃圾分类。",
+      "answer": "Many cities require residents to sort their rubbish.",
+      "focus": "把"
+    },
+    {
+      "id": "ce-078",
+      "topic": "economy-environment",
+      "level": 2,
+      "prompt": "我们应该尽量使用公共交通工具。",
+      "answer": "We should use public transport as much as possible.",
+      "focus": "尽量"
+    },
+    {
+      "id": "ce-079",
+      "topic": "economy-environment",
+      "level": 2,
+      "prompt": "中国是世界上最大的电动汽车市场之一。",
+      "answer": "China is one of the largest electric car markets in the world.",
+      "focus": "之一"
+    },
+    {
+      "id": "ce-080",
+      "topic": "economy-environment",
+      "level": 2,
+      "prompt": "由于污染严重，这家工厂被关闭了。",
+      "answer": "Because it was causing serious pollution, this factory was closed down.",
+      "focus": "由于…被"
+    },
+    {
+      "id": "ce-081",
+      "topic": "economy-environment",
+      "level": 3,
+      "prompt": "发展经济的同时，也要考虑对环境的影响。",
+      "answer": "While developing the economy, we must also consider the impact on the environment.",
+      "focus": "的同时…也"
+    },
+    {
+      "id": "ce-082",
+      "topic": "economy-environment",
+      "level": 3,
+      "prompt": "保护环境不只是政府的责任，而是每个人的责任。",
+      "answer": "Protecting the environment is not just the government's responsibility but everyone's.",
+      "focus": "不只是…而是"
+    },
+    {
+      "id": "ce-083",
+      "topic": "economy-environment",
+      "level": 3,
+      "prompt": "如果继续浪费资源，我们的后代就会付出代价。",
+      "answer": "If we go on wasting resources, future generations will pay the price.",
+      "focus": "如果…就…代价"
+    },
+    {
+      "id": "ce-084",
+      "topic": "economy-environment",
+      "level": 3,
+      "prompt": "旅游业给当地带来了收入，却破坏了自然环境。",
+      "answer": "Tourism has brought income to the area, yet it has damaged the natural environment.",
+      "focus": "给…带来…却"
+    },
+    {
+      "id": "ce-085",
+      "topic": "reform-migration",
+      "level": 1,
+      "prompt": "三十年前，这里都是农田。",
+      "answer": "Thirty years ago, this was all farmland.",
+      "focus": "前…都是"
+    },
+    {
+      "id": "ce-086",
+      "topic": "reform-migration",
+      "level": 1,
+      "prompt": "她为了赚钱离开了家乡。",
+      "answer": "She left her hometown in order to earn money.",
+      "focus": "为了"
+    },
+    {
+      "id": "ce-087",
+      "topic": "reform-migration",
+      "level": 1,
+      "prompt": "我的家乡比以前热闹多了。",
+      "answer": "My hometown is much livelier than before.",
+      "focus": "比…多了"
+    },
+    {
+      "id": "ce-088",
+      "topic": "reform-migration",
+      "level": 1,
+      "prompt": "这个村子里年轻人很少。",
+      "answer": "There are very few young people in this village.",
+      "focus": "里"
+    },
+    {
+      "id": "ce-089",
+      "topic": "reform-migration",
+      "level": 1,
+      "prompt": "现在坐高铁去上海只要四个多小时。",
+      "answer": "It now takes only a little over four hours to get to Shanghai by high-speed train.",
+      "focus": "只要"
+    },
+    {
+      "id": "ce-090",
+      "topic": "reform-migration",
+      "level": 2,
+      "prompt": "中国从1978年开始实行改革开放政策。",
+      "answer": "China began to carry out the policy of reform and opening-up in 1978.",
+      "focus": "从…开始"
+    },
+    {
+      "id": "ce-091",
+      "topic": "reform-migration",
+      "level": 2,
+      "prompt": "城市里的工作机会比农村多。",
+      "answer": "There are more job opportunities in the city than in the countryside.",
+      "focus": "比"
+    },
+    {
+      "id": "ce-092",
+      "topic": "reform-migration",
+      "level": 2,
+      "prompt": "留守儿童一年只能见父母一两次。",
+      "answer": "Children left behind in the countryside can see their parents only once or twice a year.",
+      "focus": "只能"
+    },
+    {
+      "id": "ce-093",
+      "topic": "reform-migration",
+      "level": 2,
+      "prompt": "许多农民工住在又小又旧的房子里。",
+      "answer": "Many migrant workers live in small, old housing.",
+      "focus": "又…又"
+    },
+    {
+      "id": "ce-094",
+      "topic": "reform-migration",
+      "level": 2,
+      "prompt": "有些年轻人受不了大城市的压力，决定回家乡。",
+      "answer": "Some young people cannot stand the pressure of big cities and decide to return to their hometowns.",
+      "focus": "受不了"
+    },
+    {
+      "id": "ce-095",
+      "topic": "reform-migration",
+      "level": 3,
+      "prompt": "城市化改变了几亿人的生活方式。",
+      "answer": "Urbanisation has changed the way of life of hundreds of millions of people.",
+      "focus": "了"
+    },
+    {
+      "id": "ce-096",
+      "topic": "reform-migration",
+      "level": 3,
+      "prompt": "改革开放使中国从一个贫穷的国家变成了世界经济大国。",
+      "answer": "Reform and opening-up turned China from a poor country into a major world economy.",
+      "focus": "使…从…变成"
+    },
+    {
+      "id": "ce-097",
+      "topic": "reform-migration",
+      "level": 3,
+      "prompt": "没有户口，外来人口就很难享受同样的公共服务。",
+      "answer": "Without local household registration, it is hard for people from elsewhere to enjoy the same public services.",
+      "focus": "没有…就"
+    },
+    {
+      "id": "ce-098",
+      "topic": "reform-migration",
+      "level": 3,
+      "prompt": "尽管人们的收入增加了，城乡差距却依然存在。",
+      "answer": "Even though people's incomes have increased, the gap between urban and rural areas still exists.",
+      "focus": "尽管…却"
+    },
+    {
+      "id": "ce-099",
+      "topic": "uk-china",
+      "level": 1,
+      "prompt": "我的英国朋友会用筷子。",
+      "answer": "My British friend can use chopsticks.",
+      "focus": "会"
+    },
+    {
+      "id": "ce-100",
+      "topic": "uk-china",
+      "level": 1,
+      "prompt": "伦敦的中国城离这儿不远。",
+      "answer": "London's Chinatown is not far from here.",
+      "focus": "离"
+    },
+    {
+      "id": "ce-101",
+      "topic": "uk-china",
+      "level": 1,
+      "prompt": "她是去年九月来英国的。",
+      "answer": "She came to Britain in September last year.",
+      "focus": "是…的"
+    },
+    {
+      "id": "ce-102",
+      "topic": "uk-china",
+      "level": 1,
+      "prompt": "学中文的英国学生比以前多了。",
+      "answer": "There are more British students learning Chinese than before.",
+      "focus": "比…多了"
+    },
+    {
+      "id": "ce-103",
+      "topic": "uk-china",
+      "level": 1,
+      "prompt": "英国的天气让他很不习惯。",
+      "answer": "He finds it hard to get used to the British weather.",
+      "focus": "让…习惯"
+    },
+    {
+      "id": "ce-104",
+      "topic": "uk-china",
+      "level": 2,
+      "prompt": "很多中国学生选择去英国留学。",
+      "answer": "Many Chinese students choose to study in Britain.",
+      "focus": "去…留学"
+    },
+    {
+      "id": "ce-105",
+      "topic": "uk-china",
+      "level": 2,
+      "prompt": "中英两国在教育方面的合作越来越多。",
+      "answer": "There is more and more cooperation between China and Britain in education.",
+      "focus": "在…方面…越来越"
+    },
+    {
+      "id": "ce-106",
+      "topic": "uk-china",
+      "level": 2,
+      "prompt": "在英国过春节跟在中国过春节不一样。",
+      "answer": "Celebrating the Spring Festival in Britain is different from celebrating it in China.",
+      "focus": "跟…不一样"
+    },
+    {
+      "id": "ce-107",
+      "topic": "uk-china",
+      "level": 2,
+      "prompt": "通过参加交流项目，我交了很多中国朋友。",
+      "answer": "By taking part in an exchange programme, I made many Chinese friends.",
+      "focus": "通过"
+    },
+    {
+      "id": "ce-108",
+      "topic": "uk-china",
+      "level": 2,
+      "prompt": "许多英国品牌在中国很受欢迎。",
+      "answer": "Many British brands are very popular in China.",
+      "focus": "受欢迎"
+    },
+    {
+      "id": "ce-109",
+      "topic": "uk-china",
+      "level": 3,
+      "prompt": "留学不仅能提高语言水平，还能开阔眼界。",
+      "answer": "Studying abroad can not only improve your language skills but also broaden your horizons.",
+      "focus": "不仅…还"
+    },
+    {
+      "id": "ce-110",
+      "topic": "uk-china",
+      "level": 3,
+      "prompt": "语言障碍是留学生面临的最大挑战之一。",
+      "answer": "The language barrier is one of the biggest challenges facing international students.",
+      "focus": "之一"
+    },
+    {
+      "id": "ce-111",
+      "topic": "uk-china",
+      "level": 3,
+      "prompt": "两国虽然文化不同，但可以互相学习。",
+      "answer": "Although the two countries have different cultures, they can learn from each other.",
+      "focus": "虽然…但…互相"
+    },
+    {
+      "id": "ce-112",
+      "topic": "uk-china",
+      "level": 3,
+      "prompt": "只有互相尊重，两国的关系才能长期稳定发展。",
+      "answer": "Only with mutual respect can relations between the two countries develop steadily in the long term.",
+      "focus": "只有…才"
+    },
+    {
+      "id": "ce-113",
+      "topic": "family",
+      "level": 1,
+      "prompt": "我长得很像我妈妈。",
+      "answer": "I look a lot like my mother.",
+      "focus": "长得…像"
+    },
+    {
+      "id": "ce-114",
+      "topic": "family",
+      "level": 1,
+      "prompt": "你跟父母住在一起吗？",
+      "answer": "Do you live with your parents?",
+      "focus": "跟…住在一起"
+    },
+    {
+      "id": "ce-115",
+      "topic": "family",
+      "level": 1,
+      "prompt": "我爷爷今年八十岁了，身体还很好。",
+      "answer": "My grandfather is eighty this year and still in good health.",
+      "focus": "还"
+    },
+    {
+      "id": "ce-116",
+      "topic": "family",
+      "level": 1,
+      "prompt": "我们全家一年去旅行一次。",
+      "answer": "Our whole family goes travelling once a year.",
+      "focus": "一次"
+    },
+    {
+      "id": "ce-117",
+      "topic": "family",
+      "level": 2,
+      "prompt": "妈妈一边工作，一边照顾我们，非常辛苦。",
+      "answer": "Mum works and looks after us at the same time, which is very hard for her.",
+      "focus": "一边…一边"
+    },
+    {
+      "id": "ce-118",
+      "topic": "family",
+      "level": 2,
+      "prompt": "他很少把自己的心事告诉父母。",
+      "answer": "He rarely tells his parents what is on his mind.",
+      "focus": "把…告诉"
+    },
+    {
+      "id": "ce-119",
+      "topic": "family",
+      "level": 2,
+      "prompt": "有的父母对孩子管得太严了。",
+      "answer": "Some parents are too strict with their children.",
+      "focus": "对…管得太…了"
+    },
+    {
+      "id": "ce-120",
+      "topic": "family",
+      "level": 2,
+      "prompt": "结婚以后，他们不打算要孩子。",
+      "answer": "They do not plan to have children after they get married.",
+      "focus": "以后…不打算"
+    },
+    {
+      "id": "ce-121",
+      "topic": "family",
+      "level": 2,
+      "prompt": "养一个孩子的费用越来越高。",
+      "answer": "The cost of raising a child is getting higher and higher.",
+      "focus": "越来越"
+    },
+    {
+      "id": "ce-122",
+      "topic": "family",
+      "level": 3,
+      "prompt": "代沟并不可怕，可怕的是缺乏沟通。",
+      "answer": "The generation gap itself is not frightening; what is frightening is a lack of communication.",
+      "focus": "并不…的是"
+    },
+    {
+      "id": "ce-123",
+      "topic": "family",
+      "level": 3,
+      "prompt": "父母的一言一行都会影响孩子的成长。",
+      "answer": "Everything parents say and do affects how their children grow up.",
+      "focus": "都会"
+    },
+    {
+      "id": "ce-124",
+      "topic": "family",
+      "level": 3,
+      "prompt": "从2021年起，中国的夫妻可以生三个孩子。",
+      "answer": "Since 2021, couples in China have been allowed to have three children.",
+      "focus": "从…起"
+    },
+    {
+      "id": "ce-125",
+      "topic": "family",
+      "level": 3,
+      "prompt": "越来越多的父亲愿意分担家务，这说明人们的观念在改变。",
+      "answer": "More and more fathers are willing to share the housework, which shows that people's ideas are changing.",
+      "focus": "这说明"
+    },
+    {
+      "id": "ce-126",
+      "topic": "education-work",
+      "level": 1,
+      "prompt": "你最喜欢哪门课？",
+      "answer": "Which subject do you like best?",
+      "focus": "最…哪"
+    },
+    {
+      "id": "ce-127",
+      "topic": "education-work",
+      "level": 1,
+      "prompt": "我弟弟今年上小学三年级。",
+      "answer": "My younger brother is in Year 3 of primary school this year.",
+      "focus": "上"
+    },
+    {
+      "id": "ce-128",
+      "topic": "education-work",
+      "level": 1,
+      "prompt": "他因为生病，没来上课。",
+      "answer": "He did not come to class because he was ill.",
+      "focus": "因为"
+    },
+    {
+      "id": "ce-129",
+      "topic": "education-work",
+      "level": 1,
+      "prompt": "我想当医生，帮助别人。",
+      "answer": "I want to be a doctor and help others.",
+      "focus": "当"
+    },
+    {
+      "id": "ce-130",
+      "topic": "education-work",
+      "level": 2,
+      "prompt": "学习汉字需要花很多时间练习。",
+      "answer": "Learning Chinese characters requires spending a lot of time practising.",
+      "focus": "需要花…时间"
+    },
+    {
+      "id": "ce-131",
+      "topic": "education-work",
+      "level": 2,
+      "prompt": "他每天工作十个小时，几乎没有休息时间。",
+      "answer": "He works ten hours a day and has almost no time to rest.",
+      "focus": "几乎没有"
+    },
+    {
+      "id": "ce-132",
+      "topic": "education-work",
+      "level": 2,
+      "prompt": "她不喜欢现在的工作，想换一份。",
+      "answer": "She does not like her current job and wants to change to another one.",
+      "focus": "换"
+    },
+    {
+      "id": "ce-133",
+      "topic": "education-work",
+      "level": 2,
+      "prompt": "我的同学不是在学习，就是在睡觉。",
+      "answer": "If my classmates are not studying, they are sleeping.",
+      "focus": "不是…就是"
+    },
+    {
+      "id": "ce-134",
+      "topic": "education-work",
+      "level": 2,
+      "prompt": "参加课外活动能让学生学会合作。",
+      "answer": "Taking part in extracurricular activities can teach students to cooperate.",
+      "focus": "让…学会"
+    },
+    {
+      "id": "ce-135",
+      "topic": "education-work",
+      "level": 3,
+      "prompt": "有些学生成绩很好，却缺少独立生活的能力。",
+      "answer": "Some students have very good marks but lack the ability to live independently.",
+      "focus": "却缺少"
+    },
+    {
+      "id": "ce-136",
+      "topic": "education-work",
+      "level": 3,
+      "prompt": "政府减少了学生的作业量，以减轻他们的负担。",
+      "answer": "The government has cut the amount of homework students have, in order to lighten their burden.",
+      "focus": "以减轻"
+    },
+    {
+      "id": "ce-137",
+      "topic": "education-work",
+      "level": 3,
+      "prompt": "年轻人频繁换工作，是因为他们想找到更适合自己的职业。",
+      "answer": "Young people change jobs frequently because they want to find a career that suits them better.",
+      "focus": "是因为…适合"
+    },
+    {
+      "id": "ce-138",
+      "topic": "education-work",
+      "level": 3,
+      "prompt": "失败并不等于结束，而是学习的机会。",
+      "answer": "Failure does not mean the end; rather, it is a chance to learn.",
+      "focus": "并不等于…而是"
+    },
+    {
+      "id": "ce-139",
+      "topic": "traditions",
+      "level": 1,
+      "prompt": "妈妈正在准备年夜饭。",
+      "answer": "Mum is preparing the New Year's Eve dinner.",
+      "focus": "正在"
+    },
+    {
+      "id": "ce-140",
+      "topic": "traditions",
+      "level": 1,
+      "prompt": "今年是什么年？是马年。",
+      "answer": "What year is it this year? It is the Year of the Horse.",
+      "focus": "是"
+    },
+    {
+      "id": "ce-141",
+      "topic": "traditions",
+      "level": 1,
+      "prompt": "我第一次吃月饼的时候，觉得太甜了。",
+      "answer": "The first time I ate a mooncake, I thought it was too sweet.",
+      "focus": "第一次…的时候"
+    },
+    {
+      "id": "ce-142",
+      "topic": "traditions",
+      "level": 1,
+      "prompt": "春节前，火车站里到处都是人。",
+      "answer": "Before the Spring Festival, there are people everywhere in the railway station.",
+      "focus": "到处都是"
+    },
+    {
+      "id": "ce-143",
+      "topic": "traditions",
+      "level": 2,
+      "prompt": "吃鱼表示新的一年会更富裕。",
+      "answer": "Eating fish means that the new year will be more prosperous.",
+      "focus": "表示"
+    },
+    {
+      "id": "ce-144",
+      "topic": "traditions",
+      "level": 2,
+      "prompt": "过年时，晚辈要给长辈拜年。",
+      "answer": "At New Year, younger people should pay New Year greetings to their elders.",
+      "focus": "给…拜年"
+    },
+    {
+      "id": "ce-145",
+      "topic": "traditions",
+      "level": 2,
+      "prompt": "中国人吃饭时习惯大家一起分享菜。",
+      "answer": "When Chinese people eat, they are used to everyone sharing the dishes.",
+      "focus": "习惯"
+    },
+    {
+      "id": "ce-146",
+      "topic": "traditions",
+      "level": 2,
+      "prompt": "南方人赛龙舟，场面十分热闹。",
+      "answer": "People in the south hold dragon boat races, and the scene is very lively.",
+      "focus": "十分"
+    },
+    {
+      "id": "ce-147",
+      "topic": "traditions",
+      "level": 2,
+      "prompt": "红包里的钱最好是双数。",
+      "answer": "It is best for the amount of money in a red envelope to be an even number.",
+      "focus": "最好是"
+    },
+    {
+      "id": "ce-148",
+      "topic": "traditions",
+      "level": 3,
+      "prompt": "清明节既是扫墓的日子，也是春游的好时候。",
+      "answer": "The Qingming Festival is both a day for sweeping graves and a good time for spring outings.",
+      "focus": "既…也"
+    },
+    {
+      "id": "ce-149",
+      "topic": "traditions",
+      "level": 3,
+      "prompt": "即使不能回家，人们也会跟家人视频聊天。",
+      "answer": "Even if they cannot go home, people will still video chat with their families.",
+      "focus": "即使…也"
+    },
+    {
+      "id": "ce-150",
+      "topic": "traditions",
+      "level": 3,
+      "prompt": "不少年轻人害怕过年回家，因为亲戚总是问他们什么时候结婚。",
+      "answer": "Quite a few young people dread going home for New Year because relatives always ask when they are getting married.",
+      "focus": "因为…总是"
+    },
+    {
+      "id": "ce-151",
+      "topic": "traditions",
+      "level": 3,
+      "prompt": "传统婚礼的形式变了，但人们对幸福的期待没有变。",
+      "answer": "The form of traditional weddings has changed, but people's hopes for happiness have not.",
+      "focus": "对…没有变"
+    },
+    {
+      "id": "ce-152",
+      "topic": "culture",
+      "level": 1,
+      "prompt": "你看过这部电影吗？",
+      "answer": "Have you seen this film?",
+      "focus": "过…吗"
+    },
+    {
+      "id": "ce-153",
+      "topic": "culture",
+      "level": 1,
+      "prompt": "他弹钢琴弹了十年了。",
+      "answer": "He has been playing the piano for ten years.",
+      "focus": "弹…弹了…了"
+    },
+    {
+      "id": "ce-154",
+      "topic": "culture",
+      "level": 1,
+      "prompt": "周末我不是看书就是听音乐。",
+      "answer": "At the weekend I either read or listen to music.",
+      "focus": "不是…就是"
+    },
+    {
+      "id": "ce-155",
+      "topic": "culture",
+      "level": 1,
+      "prompt": "这本书很厚，我还没看完。",
+      "answer": "This book is very thick, and I have not finished it yet.",
+      "focus": "还没…完"
+    },
+    {
+      "id": "ce-156",
+      "topic": "culture",
+      "level": 2,
+      "prompt": "这个故事是真的，所以特别感人。",
+      "answer": "This story is true, so it is especially moving.",
+      "focus": "所以"
+    },
+    {
+      "id": "ce-157",
+      "topic": "culture",
+      "level": 2,
+      "prompt": "他的小说已经被翻译成英文了。",
+      "answer": "His novel has already been translated into English.",
+      "focus": "被…成"
+    },
+    {
+      "id": "ce-158",
+      "topic": "culture",
+      "level": 2,
+      "prompt": "打太极拳对老年人的身体有好处。",
+      "answer": "Practising tai chi is good for elderly people's health.",
+      "focus": "对…有好处"
+    },
+    {
+      "id": "ce-159",
+      "topic": "culture",
+      "level": 2,
+      "prompt": "我之所以喜欢这位作家，是因为他的语言很幽默。",
+      "answer": "The reason I like this writer is that his language is very humorous.",
+      "focus": "之所以…是因为"
+    },
+    {
+      "id": "ce-160",
+      "topic": "culture",
+      "level": 2,
+      "prompt": "这位演员演得非常自然，好像在演自己。",
+      "answer": "This actor performs so naturally that it seems as if he is playing himself.",
+      "focus": "得…好像"
+    },
+    {
+      "id": "ce-161",
+      "topic": "culture",
+      "level": 3,
+      "prompt": "主人公面对困难时从不放弃，这一点值得我们学习。",
+      "answer": "The main character never gives up in the face of difficulties, and we should learn from this.",
+      "focus": "从不…值得"
+    },
+    {
+      "id": "ce-162",
+      "topic": "culture",
+      "level": 3,
+      "prompt": "无论什么年龄的观众，都能从这部电影中得到启发。",
+      "answer": "Viewers of any age can draw inspiration from this film.",
+      "focus": "无论…都…从…中"
+    },
+    {
+      "id": "ce-163",
+      "topic": "culture",
+      "level": 3,
+      "prompt": "有人认为明星应该给年轻人树立好榜样。",
+      "answer": "Some people think that celebrities should set a good example for young people.",
+      "focus": "给…树立…榜样"
+    },
+    {
+      "id": "ce-164",
+      "topic": "culture",
+      "level": 3,
+      "prompt": "小说和电影的结局不同，我更喜欢小说的结局。",
+      "answer": "The novel and the film have different endings, and I prefer that of the novel.",
+      "focus": "更喜欢"
+    },
+    {
+      "id": "ce-165",
+      "topic": "technology",
+      "level": 1,
+      "prompt": "我忘了带手机，怎么办？",
+      "answer": "I forgot to bring my phone. What should I do?",
+      "focus": "怎么办"
+    },
+    {
+      "id": "ce-166",
+      "topic": "technology",
+      "level": 1,
+      "prompt": "这个网站对学中文很有用。",
+      "answer": "This website is very useful for learning Chinese.",
+      "focus": "对…有用"
+    },
+    {
+      "id": "ce-167",
+      "topic": "technology",
+      "level": 1,
+      "prompt": "请把你的手机号码告诉我。",
+      "answer": "Please tell me your mobile phone number.",
+      "focus": "把…告诉"
+    },
+    {
+      "id": "ce-168",
+      "topic": "technology",
+      "level": 1,
+      "prompt": "网上的衣服比商店里的便宜。",
+      "answer": "Clothes online are cheaper than those in the shops.",
+      "focus": "比"
+    },
+    {
+      "id": "ce-169",
+      "topic": "technology",
+      "level": 2,
+      "prompt": "弟弟玩游戏玩得忘了吃饭。",
+      "answer": "My younger brother was so absorbed in playing games that he forgot to eat.",
+      "focus": "得"
+    },
+    {
+      "id": "ce-170",
+      "topic": "technology",
+      "level": 2,
+      "prompt": "一下课，同学们就拿出手机来看。",
+      "answer": "As soon as class is over, the students take out their phones to look at.",
+      "focus": "一…就"
+    },
+    {
+      "id": "ce-171",
+      "topic": "technology",
+      "level": 2,
+      "prompt": "不要随便相信网上的陌生人。",
+      "answer": "Do not trust strangers online too easily.",
+      "focus": "随便"
+    },
+    {
+      "id": "ce-172",
+      "topic": "technology",
+      "level": 2,
+      "prompt": "人们可以通过视频跟远方的亲人见面。",
+      "answer": "People can see relatives far away through video calls.",
+      "focus": "通过…跟"
+    },
+    {
+      "id": "ce-173",
+      "topic": "technology",
+      "level": 2,
+      "prompt": "高铁让人们的出行更加方便。",
+      "answer": "High-speed rail makes travelling more convenient for people.",
+      "focus": "让…更加"
+    },
+    {
+      "id": "ce-174",
+      "topic": "technology",
+      "level": 3,
+      "prompt": "有些学生用人工智能写作业，这引起了老师的担心。",
+      "answer": "Some students use artificial intelligence to write their homework, which has caused teachers to worry.",
+      "focus": "引起了"
+    },
+    {
+      "id": "ce-175",
+      "topic": "technology",
+      "level": 3,
+      "prompt": "直播带货成了许多农民卖产品的新方式。",
+      "answer": "Selling through live streaming has become a new way for many farmers to sell their products.",
+      "focus": "成了"
+    },
+    {
+      "id": "ce-176",
+      "topic": "technology",
+      "level": 3,
+      "prompt": "网络给我们提供了大量信息，但我们要学会分辨真假。",
+      "answer": "The internet provides us with a great deal of information, but we must learn to tell true from false.",
+      "focus": "给…提供"
+    },
+    {
+      "id": "ce-177",
+      "topic": "technology",
+      "level": 3,
+      "prompt": "人们在网上的朋友很多，现实生活中却感到孤独。",
+      "answer": "People have many friends online, yet feel lonely in real life.",
+      "focus": "却"
+    },
+    {
+      "id": "ce-178",
+      "topic": "economy-environment",
+      "level": 1,
+      "prompt": "这家商店的东西又好又便宜。",
+      "answer": "The things in this shop are both good and cheap.",
+      "focus": "又…又"
+    },
+    {
+      "id": "ce-179",
+      "topic": "economy-environment",
+      "level": 1,
+      "prompt": "去超市的时候，我自己带袋子。",
+      "answer": "I take my own bag when I go to the supermarket.",
+      "focus": "的时候"
+    },
+    {
+      "id": "ce-180",
+      "topic": "economy-environment",
+      "level": 1,
+      "prompt": "昨天下了一天的雨。",
+      "answer": "It rained all day yesterday.",
+      "focus": "了一天"
+    },
+    {
+      "id": "ce-181",
+      "topic": "economy-environment",
+      "level": 1,
+      "prompt": "这里的水不能喝。",
+      "answer": "The water here is not drinkable.",
+      "focus": "不能"
+    },
+    {
+      "id": "ce-182",
+      "topic": "economy-environment",
+      "level": 2,
+      "prompt": "许多工厂为了赚钱，不顾环境污染。",
+      "answer": "In order to make money, many factories ignore environmental pollution.",
+      "focus": "为了…不顾"
+    },
+    {
+      "id": "ce-183",
+      "topic": "economy-environment",
+      "level": 2,
+      "prompt": "我们学校每年春天都组织学生种树。",
+      "answer": "Every spring our school organises students to plant trees.",
+      "focus": "组织"
+    },
+    {
+      "id": "ce-184",
+      "topic": "economy-environment",
+      "level": 2,
+      "prompt": "风能和太阳能都是可再生能源。",
+      "answer": "Wind power and solar power are both renewable energy sources.",
+      "focus": "都是"
+    },
+    {
+      "id": "ce-185",
+      "topic": "economy-environment",
+      "level": 2,
+      "prompt": "垃圾如果不处理好，会污染土地和水。",
+      "answer": "If rubbish is not dealt with properly, it will pollute the land and water.",
+      "focus": "如果"
+    },
+    {
+      "id": "ce-186",
+      "topic": "economy-environment",
+      "level": 2,
+      "prompt": "这几年，这个地区的旅游业发展得很快。",
+      "answer": "In the last few years, tourism in this area has developed very quickly.",
+      "focus": "得"
+    },
+    {
+      "id": "ce-187",
+      "topic": "economy-environment",
+      "level": 3,
+      "prompt": "全球变暖导致极端天气越来越频繁。",
+      "answer": "Global warming is causing extreme weather to become more and more frequent.",
+      "focus": "导致"
+    },
+    {
+      "id": "ce-188",
+      "topic": "economy-environment",
+      "level": 3,
+      "prompt": "共享单车一方面方便了市民，另一方面也带来了乱停放的问题。",
+      "answer": "Shared bicycles have made life more convenient for city residents on the one hand, but on the other they have led to the problem of careless parking.",
+      "focus": "一方面…另一方面"
+    },
+    {
+      "id": "ce-189",
+      "topic": "economy-environment",
+      "level": 3,
+      "prompt": "低碳生活要从身边的小事做起。",
+      "answer": "Low-carbon living has to start with the small things around us.",
+      "focus": "从…做起"
+    },
+    {
+      "id": "ce-190",
+      "topic": "economy-environment",
+      "level": 3,
+      "prompt": "经济增长固然重要，但人们的健康更重要。",
+      "answer": "Economic growth is certainly important, but people's health is even more important.",
+      "focus": "固然…但…更"
+    },
+    {
+      "id": "ce-191",
+      "topic": "reform-migration",
+      "level": 1,
+      "prompt": "他们住的房子很大。",
+      "answer": "The house they live in is very big.",
+      "focus": "的"
+    },
+    {
+      "id": "ce-192",
+      "topic": "reform-migration",
+      "level": 1,
+      "prompt": "我父母小时候没有电视看。",
+      "answer": "When my parents were little, they had no television to watch.",
+      "focus": "小时候"
+    },
+    {
+      "id": "ce-193",
+      "topic": "reform-migration",
+      "level": 1,
+      "prompt": "城市里什么都有。",
+      "answer": "There is everything in the city.",
+      "focus": "什么都"
+    },
+    {
+      "id": "ce-194",
+      "topic": "reform-migration",
+      "level": 1,
+      "prompt": "他一年只回一次老家。",
+      "answer": "He goes back to his hometown only once a year.",
+      "focus": "只…一次"
+    },
+    {
+      "id": "ce-195",
+      "topic": "reform-migration",
+      "level": 2,
+      "prompt": "改革开放以前，买东西常常要排很长的队。",
+      "answer": "Before reform and opening-up, people often had to stand in long queues to buy things.",
+      "focus": "以前"
+    },
+    {
+      "id": "ce-196",
+      "topic": "reform-migration",
+      "level": 2,
+      "prompt": "越来越多的大学生毕业后回农村工作。",
+      "answer": "More and more university students go back to work in the countryside after graduating.",
+      "focus": "后"
+    },
+    {
+      "id": "ce-197",
+      "topic": "reform-migration",
+      "level": 2,
+      "prompt": "他在工地上干活，又脏又累。",
+      "answer": "He works on a building site, which is dirty and tiring.",
+      "focus": "又…又"
+    },
+    {
+      "id": "ce-198",
+      "topic": "reform-migration",
+      "level": 2,
+      "prompt": "城市里人口太多，造成了交通堵塞。",
+      "answer": "There are too many people in the city, which has caused traffic jams.",
+      "focus": "造成了"
+    },
+    {
+      "id": "ce-199",
+      "topic": "reform-migration",
+      "level": 2,
+      "prompt": "这个地方本来很穷，现在富起来了。",
+      "answer": "This place used to be poor, but now it has become prosperous.",
+      "focus": "本来…起来"
+    },
+    {
+      "id": "ce-200",
+      "topic": "reform-migration",
+      "level": 3,
+      "prompt": "经济特区的建立吸引了大量外国投资。",
+      "answer": "The establishment of special economic zones attracted a great deal of foreign investment.",
+      "focus": "吸引了"
+    },
+    {
+      "id": "ce-201",
+      "topic": "reform-migration",
+      "level": 3,
+      "prompt": "农民工虽然生活在城市，却很难真正融入城市生活。",
+      "answer": "Although migrant workers live in the city, they find it hard to become truly part of city life.",
+      "focus": "虽然…却…融入"
+    },
+    {
+      "id": "ce-202",
+      "topic": "reform-migration",
+      "level": 3,
+      "prompt": "要想彻底摆脱贫困，教育是关键。",
+      "answer": "If we want to escape poverty completely, education is the key.",
+      "focus": "要想…关键"
+    },
+    {
+      "id": "ce-203",
+      "topic": "reform-migration",
+      "level": 3,
+      "prompt": "改革开放不但改变了中国，而且对世界经济产生了深远的影响。",
+      "answer": "Reform and opening-up not only changed China but also had a far-reaching influence on the world economy.",
+      "focus": "不但…而且对…产生…影响"
+    },
+    {
+      "id": "ce-204",
+      "topic": "uk-china",
+      "level": 1,
+      "prompt": "你为什么想学中文？",
+      "answer": "Why do you want to learn Chinese?",
+      "focus": "为什么"
+    },
+    {
+      "id": "ce-205",
+      "topic": "uk-china",
+      "level": 1,
+      "prompt": "中国比英国大得多。",
+      "answer": "China is much bigger than Britain.",
+      "focus": "比…得多"
+    },
+    {
+      "id": "ce-206",
+      "topic": "uk-china",
+      "level": 1,
+      "prompt": "我觉得英国人很有礼貌。",
+      "answer": "I think British people are very polite.",
+      "focus": "觉得"
+    },
+    {
+      "id": "ce-207",
+      "topic": "uk-china",
+      "level": 1,
+      "prompt": "他在北京住过半年。",
+      "answer": "He once lived in Beijing for half a year.",
+      "focus": "过"
+    },
+    {
+      "id": "ce-208",
+      "topic": "uk-china",
+      "level": 2,
+      "prompt": "中国人和英国人都爱喝茶，但是喝茶的方式不同。",
+      "answer": "Chinese and British people both love drinking tea, but they drink it in different ways.",
+      "focus": "但是…不同"
+    },
+    {
+      "id": "ce-209",
+      "topic": "uk-china",
+      "level": 2,
+      "prompt": "我的笔友住在成都，我们经常写信聊天。",
+      "answer": "My pen pal lives in Chengdu, and we often write to each other to chat.",
+      "focus": "经常"
+    },
+    {
+      "id": "ce-210",
+      "topic": "uk-china",
+      "level": 2,
+      "prompt": "留学的费用很高，不是每个家庭都负担得起。",
+      "answer": "Studying abroad costs a lot, and not every family can afford it.",
+      "focus": "得起"
+    },
+    {
+      "id": "ce-211",
+      "topic": "uk-china",
+      "level": 2,
+      "prompt": "英国的足球比赛在中国有很多观众。",
+      "answer": "British football matches have a large audience in China.",
+      "focus": "在…有"
+    },
+    {
+      "id": "ce-212",
+      "topic": "uk-china",
+      "level": 2,
+      "prompt": "刚到英国时，我最想念的是家乡的菜。",
+      "answer": "When I first arrived in Britain, what I missed most was the food from my hometown.",
+      "focus": "最…的是"
+    },
+    {
+      "id": "ce-213",
+      "topic": "uk-china",
+      "level": 3,
+      "prompt": "中英之间的贸易为两国创造了许多就业机会。",
+      "answer": "Trade between China and Britain has created many jobs for both countries.",
+      "focus": "为…创造"
+    },
+    {
+      "id": "ce-214",
+      "topic": "uk-china",
+      "level": 3,
+      "prompt": "只有亲自去中国看看，才能真正了解这个国家。",
+      "answer": "Only by going to see China for yourself can you truly understand the country.",
+      "focus": "只有…才"
+    },
+    {
+      "id": "ce-215",
+      "topic": "uk-china",
+      "level": 3,
+      "prompt": "会说中文的人在国际公司里更有竞争力。",
+      "answer": "People who can speak Chinese are more competitive in international companies.",
+      "focus": "更有竞争力"
+    },
+    {
+      "id": "ce-216",
+      "topic": "uk-china",
+      "level": 3,
+      "prompt": "人们对另一个国家的印象往往受到媒体的影响。",
+      "answer": "People's impressions of another country are often influenced by the media.",
+      "focus": "受到…影响"
+    }
+  ]
+}

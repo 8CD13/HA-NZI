@@ -63,7 +63,7 @@ const server = http.createServer((q, r) => {
   ok(await p.evaluate(() => S.read.length === 0 && document.querySelectorAll('.story').length === 1), 'infinite: reset brings articles back');
   // reference moved into Practice; grammar and idioms
   await go(p, 'practice');
-  ok(await p.evaluate(() => { const h = [...document.querySelectorAll('main h2')].map(x => x.textContent); const c = [...document.querySelectorAll('main .cards')]; return JSON.stringify(h) === '["Reference","In Development"]' && c[0].children.length === 3 && /Reading Comprehension/.test(c[0].textContent) && /Gap Fill/.test(c[0].textContent) && /Sentence Ordering/.test(c[0].textContent) && c[2].querySelectorAll('.wip').length === 3 && [...c[2].querySelectorAll('.wip .tag')].every(t => t.textContent === 'In Development'); }), 'practice: Reading Comprehension, Reference, then In Development items');
+  ok(await p.evaluate(() => { const h = [...document.querySelectorAll('main h2')].map(x => x.textContent); const c = [...document.querySelectorAll('main .cards')]; return JSON.stringify(h) === '["Reference","In Development"]' && c[0].children.length === 5 && /Reading Comprehension/.test(c[0].textContent) && /Gap Fill/.test(c[0].textContent) && /Sentence Ordering/.test(c[0].textContent) && /Listening/.test(c[0].textContent) && /Translation/.test(c[0].textContent) && c[2].querySelectorAll('.wip').length === 1 && [...c[2].querySelectorAll('.wip .tag')].every(t => t.textContent === 'In Development'); }), 'practice: Reading Comprehension, Reference, then In Development items');
   await p.evaluate(() => (location.hash = 'reference')); await p.waitForTimeout(250); ok(await p.evaluate(() => location.hash === '#practice'), '#reference redirects to Practice');
   await p.evaluate(() => (location.hash = 'words')); await p.waitForTimeout(250); ok(await p.evaluate(() => location.hash === '#practice' && !document.body.innerText.includes('Theme Vocabulary')), 'Theme Vocabulary removed');
   await go(p, 'grammar');
@@ -76,9 +76,14 @@ const server = http.createServer((q, r) => {
   await p.fill('#q', '把 sentence'); await p.waitForTimeout(500); ok((await p.textContent('main')).includes('把'), 'site search finds grammar');
   // listening slow option, remembered
   await go(p, 'listening'); await p.evaluate(() => { window.__r = []; const o = speechSynthesis.speak.bind(speechSynthesis); speechSynthesis.speak = u => { window.__r.push(u.rate); }; });
-  await p.click('[data-say="0"]'); await p.click('[data-spd="1"]'); await p.click('[data-say="0"]');
+  await p.click('[data-say^="c:"]'); await p.click('[data-spd="1"]'); await p.click('[data-say^="c:"]');
   ok(await p.evaluate(() => window.__r.length >= 2 && window.__r[window.__r.length-1] < window.__r[0] * 0.7 && window.__r[1] >= 0.4), 'listening: Slow plays clearly slower (rate 0.5 against 0.85)');
   await p.reload(); await p.waitForTimeout(400); ok(await p.evaluate(() => S.slow === true && document.querySelector('[data-spd="1"]').classList.contains('on')), 'listening: choice is remembered');
+  ok(await p.evaluate(() => document.querySelectorAll('[data-say^="c:"]').length === D.lis.clips.length && D.lis.clips.length === 420), 'listening: all 420 clips listed');
+  await p.click('[data-lf="th:2"]'); ok(await p.evaluate(() => document.querySelectorAll('[data-say^="c:"]').length === D.lis.clips.filter(c => c.theme === 2).length), 'listening: theme filter');
+  await go(p, 'translate'); await p.click('[data-tf="dir:zh"]'); await p.click('[data-tf="topic:family"]');
+  ok(await p.evaluate(() => document.querySelectorAll('main section').length === D.trn.zh_to_en.filter(x => x.topic === 'family').length), 'translation: direction and topic filters');
+  await go(p, 'practice'); ok(await p.evaluate(() => !document.querySelector('.wip[href="#translate"],.wip[href="#listening"]') && document.querySelector('a.card[href="#listening"]') && document.querySelector('a.card[href="#translate"]')), 'practice: Listening and Translation are out of In Development');
   // home heading colours
   await go(p, 'home');
   ok(await p.evaluate(() => { const c = q => getComputedStyle(document.querySelector(q)).color; return c('h1 .gd') === 'rgb(218, 165, 32)' && !document.querySelector('.hero p').textContent.includes('Edexcel') && document.querySelectorAll('.hero .rd').length === 2 && [...document.querySelectorAll('.hero .rd')].map(x => x.textContent).join() === 'A-Level Chinese,Highlight any Chinese'; }), 'home: gold A*, red A-Level Chinese and Highlight any Chinese, no "Edexcel"');

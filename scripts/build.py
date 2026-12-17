@@ -108,7 +108,7 @@ def main():
     spk = js('content/speaking.json')
     D = build_dict(stories, spk)
     slim = [{k: v for k, v in s.items() if k not in ('glossary', 'source', 'notes')} for s in stories]
-    blob = json.dumps(dict(dict=D, swaps=build_swaps(), spk=spk, stories=slim, struct=js('content/answer-structures.json'), gram=js('content/grammar.json'), idioms=js('content/idioms.json'), ex=js('content/exercises.json')), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    blob = json.dumps(dict(dict=D, swaps=build_swaps(), spk=spk, stories=slim, struct=js('content/answer-structures.json'), gram=js('content/grammar.json'), idioms=js('content/idioms.json'), ex=js('content/exercises.json'), lis=js('content/listenings.json'), trn=js('content/translations.json')), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     app = rd('src/app.js')
     icons = re.search(r"const ICON=\{(.*?)\};", app).group(1)
     ICON = dict(re.findall(r"(\w+):'([^']+)'", icons))

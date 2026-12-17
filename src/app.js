@@ -191,10 +191,19 @@ function exNext(){const E=EXS;E.i++;E.val='';E.placed=[];E.last=null;if(E.i>=E.i
 const exQuestionOf=ids=>ids.map(id=>EXI[id].it);
 
 const WIP=(h,t,d)=>`<a class="card wip" style="--c:${COL[1]}" href="#${h}"><b>${t}</b><span class="tag">In Development</span><br>${d}</a>`;
-routes.practice=()=>`<h1>Practice</h1><div class="cards"><a class="card" style="--c:${COL[2]}" href="#articles"><b>Reading Comprehension</b>Articles with English questions.</a><a class="card" style="--c:${COL[0]}" href="#exercises/gap"><b>Gap Fill</b>Type the missing word. ${exStat('gap')}</a><a class="card" style="--c:${COL[1]}" href="#exercises/order"><b>Sentence Ordering</b>Put the chunks in order. ${exStat('order')}</a></div>
+routes.practice=()=>`<h1>Practice</h1><div class="cards"><a class="card" style="--c:${COL[2]}" href="#articles"><b>Reading Comprehension</b>Articles with English questions.</a><a class="card" style="--c:${COL[0]}" href="#exercises/gap"><b>Gap Fill</b>Type the missing word. ${exStat('gap')}</a><a class="card" style="--c:${COL[1]}" href="#exercises/order"><b>Sentence Ordering</b>Put the chunks in order. ${exStat('order')}</a><a class="card" style="--c:${COL[1]}" href="#listening"><b>Listening</b>Short clips with English questions.</a><a class="card" style="--c:${COL[3]}" href="#translate"><b>Translation</b>English to Chinese and back.</a></div>
 <h2>Reference</h2><div class="cards">${card('grammar','Grammar Patterns','HSK 1 to 4 structures with examples.',COL[3])}${card('idioms','Idioms and Four-Character Phrases','Set phrases with meanings and examples.',COL[3])}${card('phrases','Useful Phrases','Linking phrases, grouped by purpose.',COL[3])}</div>
-<h2>In Development</h2><p class="dim">These still work, but they are not finished yet.</p><div class="cards">${WIP('translate','Translation','English to Chinese and back.')}${WIP('listening','Listening','Clips with English questions.')}${WIP('paper1','Timed Paper 1 Mini-Set','Ten minutes, three tasks.')}</div>`;
-routes.translate=()=>`<h1>Translation practice</h1>${trBlock('en','English to Chinese')}${trBlock('zh','Chinese to English')}`;
+<h2>In Development</h2><p class="dim">These still work, but they are not finished yet.</p><div class="cards">${WIP('paper1','Timed Paper 1 Mini-Set','Ten minutes, three tasks.')}</div>`;
+let TF={dir:'en',topic:'',lv:0};
+const lvl3={1:'Level 1',2:'Level 2',3:'Level 3'};
+routes.translate=()=>{const T=D.trn,tp=T.topics,items=(TF.dir==='en'?T.en_to_zh:T.zh_to_en).filter(x=>(!TF.topic||x.topic===TF.topic)&&(!TF.lv||x.level===TF.lv));
+const shown=items.slice(0,40);
+return `<h1>Translation Practice</h1><p class="dim">${T.en_to_zh.length+T.zh_to_en.length} sentences in both directions. Write your own version, then compare with the model answer. Other translations can be correct.</p>
+<div class="tools">${[['en','English to Chinese'],['zh','Chinese to English']].map(([k,l])=>`<button class="btn small ${TF.dir===k?'on':''}" data-tf="dir:${k}">${l}</button>`).join('')}</div>
+<div class="tools"><button class="btn small ${TF.topic?'':'on'}" data-tf="topic:">All Topics</button>${Object.entries(tp).map(([k,v])=>`<button class="btn small ${TF.topic===k?'on':''}" data-tf="topic:${k}">${esc(v.en)}</button>`).join('')}</div>
+<div class="tools">${[[0,'All Levels'],[1,'Level 1'],[2,'Level 2'],[3,'Level 3']].map(([n,l])=>`<button class="btn small ${TF.lv===n?'on':''}" data-tf="lv:${n}">${l}</button>`).join('')}</div>
+<p class="dim">${items.length} sentences${items.length>shown.length?`, showing the first ${shown.length}. Choose a topic or level to narrow down.`:'.'}</p>`+
+shown.map(x=>`<section data-ctx="Translation"><p class="dim"><small>${esc(tp[x.topic]?.en||x.topic)} · Level ${x.level}</small></p><p ${TF.dir==='zh'?'lang="zh"':''}>${esc(x.prompt)}</p>${note('tr:'+x.id,'Your translation')}<details><summary>Model answer</summary><p ${TF.dir==='en'?'lang="zh"':''}>${esc(x.answer)}</p>${x.focus?`<p class="dim"><small>Focus: <span lang="zh">${esc(x.focus)}</span></small></p>`:''}</details></section>`).join('')||'<p>Nothing matches.</p>'};
 const LVC={1:'#8fd4c0',2:'#8ab6f5',3:'#f2b38a',4:'#d78fd0'};
 const lvlTag=(n,l)=>`<span class="tag hl" style="--c:${LVC[n]||'#b3b0aa'}">${l}</span>`;
 const exHTML=e=>`<p class="ex"><span lang="zh">${esc(e.zh)}</span><br><span class="py">${esc(e.py)}</span><br><span class="en">${esc(e.en)}</span></p>`;
@@ -219,7 +228,14 @@ function zhVoice(){const v=speechSynthesis.getVoices().filter(x=>/^zh/i.test(x.l
 if(window.speechSynthesis)speechSynthesis.onvoiceschanged=()=>{};
 function say(t){if(!window.speechSynthesis)return toast('Audio is not supported in this browser');speechSynthesis.cancel();const v=zhVoice(),parts=S.slow?(String(t).match(/[^，。！？；、,.!?;\n]+[，。！？；、,.!?;]?/g)||[t]):[t];parts.forEach(x=>{const u=new SpeechSynthesisUtterance(x.trim());u.lang='zh-CN';if(v)u.voice=v;u.rate=S.slow?.5:.85;speechSynthesis.speak(u)});toast('Playing. No sound? Your device may lack a Chinese voice.')}
 const spd=()=>`<span class="seg" role="group" aria-label="Playback speed"><button class="btn small ${S.slow?'':'on'}" data-spd="0">Normal</button><button class="btn small ${S.slow?'on':''}" data-spd="1">Slow</button></span>`;
-routes.listening=()=>'<h1>Listening</h1><p class="dim">Audio uses your device\'s Chinese voice. Answer in English, then check the transcript.</p>'+CLIPS.map(([t,q,a],i)=>`<section><button class="btn" data-say="${i}">${ic('listening')} Play clip ${i+1}</button> ${spd()}<p>${q}</p><details><summary>Answer and transcript</summary><p>${a}</p>${zhp(t)}</details></section>`).join('')+'<a class="btn" href="#paper1">Timed Paper 1 mini-set</a>';
+let LF={th:0,lv:0};
+const LCL=()=>D.lis.clips;
+routes.listening=()=>{const L=D.lis,all=L.clips,sel=all.filter(c=>(!LF.th||c.theme===LF.th)&&(!LF.lv||c.level===LF.lv));
+const topics=[];L.themes.forEach(t=>t.topics.forEach(p=>topics.push([t,p])));
+return `<h1>Listening</h1><p class="dim">${all.length} short clips. Press play, answer the English question, then reveal the answer and transcript. Audio uses your device's Chinese voice.</p>
+<div class="tools"><button class="btn small ${LF.th?'':'on'}" data-lf="th:0">All Themes</button>${L.themes.map(t=>`<button class="btn small ${LF.th===t.id?'on':''}" data-lf="th:${t.id}">Theme ${t.id}</button>`).join('')}</div>
+<div class="tools">${[[0,'All Levels'],[1,'Level 1'],[2,'Level 2'],[3,'Level 3']].map(([n,l])=>`<button class="btn small ${LF.lv===n?'on':''}" data-lf="lv:${n}">${l}</button>`).join('')} ${spd()}</div><p class="dim">${sel.length} clips shown.</p>`+
+topics.map(([t,p])=>{const cs=sel.filter(c=>c.topic===p.id);return cs.length?`<h2 style="color:${COL[t.id-1]}">${esc(p.en)}</h2>`+cs.map((c,i)=>`<section><button class="btn" data-say="c:${c.id}">${ic('listening')} Play Clip ${i+1}</button> <span class="tag">Level ${c.level}</span> <span class="tag">${esc(c.skill)}</span><p>${esc(c.question)}</p><details><summary>Answer and transcript</summary><p>${esc(c.answer)}</p>${zhp(c.transcript)}</details></section>`).join(''):''}).join('')+'<p><a class="btn" href="#paper1">Timed Paper 1 mini-set</a></p>'};
 routes.paper1=()=>`<h1>Timed Paper 1 mini-set</h1><p class="dim">A short practice set, not a full paper.</p><button class="btn red" data-act="timer">Start 10 minutes</button> <b id="clock">10:00</b>
 <section><h3>Listening</h3><button class="btn" data-say="L">${ic('listening')} Play audio</button> ${spd()}${LISTEN_Q.map(([q,a])=>`<p>${q}</p><textarea rows="2"></textarea><details><summary>Answer</summary>${a}</details>`).join('')}<details><summary>Transcript</summary>${zhp(LISTEN)}</details></section>
 <section><h3>Reading</h3>${zhp(READ_TEXT)}${READ_Q.map(([q,a])=>`<p>${q}</p><textarea rows="2"></textarea><details><summary>Answer</summary>${a}</details>`).join('')}</section>${trBlock('zh','Translation into English')}`;
@@ -356,7 +372,7 @@ const key=P.dataset.sp,at=origOffset(P,n,r.startOffset)+s.indexOf(w);if(at<0)ret
 function undoSwap(el){const k=el.dataset.sw,i=k.lastIndexOf(':'),key=k.slice(0,i),at=+k.slice(i+1),l=(S.swaps[key]||[]).filter(x=>x[0]!==at);if(l.length){S.swaps[key]=l;touch('w:'+key)}else{delete S.swaps[key];tomb('w:'+key)}save();redrawPara(key);toast('Swap undone')}
 document.addEventListener('selectionchange',()=>{clearTimeout(selT);selT=setTimeout(()=>{const s=getSelection();if(!s||s.isCollapsed||!s.rangeCount)return;const t=s.toString().trim();if(!ZH.test(t)||t.length>80||!main.contains(s.anchorNode)||s.anchorNode.parentElement?.closest('textarea,input'))return;const r=s.getRangeAt(0);openPop(t,r.getBoundingClientRect(),s.anchorNode,r.cloneRange())},500)});
 /* ---------- events ---------- */
-document.addEventListener('click',e=>{const t=e.target,d=t.closest('[data-w],[data-p],[data-rep],[data-star],[data-set],[data-done],[data-del],[data-edit],[data-saveedit],[data-act],[data-addt],[data-addall],[data-f],[data-rate],[data-fth],[data-say],[data-delp],[data-jump],[data-inext],[data-gl],[data-il],[data-spd],[data-exf],[data-exmix],[data-exretry],[data-exact],[data-ox]');
+document.addEventListener('click',e=>{const t=e.target,d=t.closest('[data-w],[data-p],[data-rep],[data-star],[data-set],[data-done],[data-del],[data-edit],[data-saveedit],[data-act],[data-addt],[data-addall],[data-f],[data-rate],[data-fth],[data-say],[data-tf],[data-lf],[data-delp],[data-jump],[data-inext],[data-gl],[data-il],[data-spd],[data-exf],[data-exmix],[data-exretry],[data-exact],[data-ox]');
 if(pop&&!pop.contains(t)&&!t.closest('.chip')&&getSelection().isCollapsed)closePop();
 const sw=t.closest('.swp');if(sw&&getSelection().isCollapsed){undoSwap(sw);return}
 if(!d)return;const D_=d.dataset;
@@ -373,6 +389,8 @@ if(D_.exmix){const k=D_.exmix,pool=exFilter(k).flatMap(x=>x.items);exStart(k,'mi
 if(D_.exretry){const k=D_.exretry;exStart(k,'retry',shuffle(exWrong(k)).slice(0,20).map(id=>EXI[id].it),'Retry Mistakes');location.hash='exercise/'+k+'/retry';return}
 if(D_.exact&&EXS){const a=D_.exact;if(a==='check')exCheck();else if(a==='next')exNext();else if(a==='reset'){EXS.placed=[];exDraw()}else if(a==='again'){const st=exSets(EXS.kind).find(x=>x.id===EXS.id);const k=EXS.kind,id=EXS.id,ti=EXS.title;exStart(k,id,st?st.items.slice():EXS.items,ti);route()}else if(a==='retrythis'){const k=EXS.kind,w=EXS.log.filter(x=>!x.ok).map(x=>EXI[x.id].it);exStart(k,'retry',w,'Retry Mistakes');location.hash='exercise/'+k+'/retry';route()}return}
 if(D_.ox&&EXS){const[from,i]=D_.ox.split(':');if(from==='bank')EXS.placed.push(+i);else EXS.placed=EXS.placed.filter(x=>x!==+i);exDraw();return}
+if(D_.tf){const[k,v]=D_.tf.split(':');TF[k]=k==='lv'?+v:v;route();return}
+if(D_.lf){const[k,v]=D_.lf.split(':');LF[k]=+v;route();return}
 if(D_.gl!==undefined){GF.lv=+D_.gl;route();return}
 if(D_.il!==undefined){IF.lv=D_.il;route();return}
 if(D_.spd!==undefined){S.slow=D_.spd==='1';touch('s:slow');save();$$('[data-spd]').forEach(b=>b.classList.toggle('on',(b.dataset.spd==='1')===S.slow));return}
@@ -388,7 +406,7 @@ if(D_.del){const[v]=S.vocab.splice(+D_.del,1);tomb('v:'+v.c);if(S.srs[v.c]){dele
 if(D_.delp){const[p]=S.passages.splice(+D_.delp,1);tomb('p:'+ph(p));save();route()}
 if(D_.f){if(D_.f==='flip')CARD.flip=true;else{CARD.dir=CARD.dir==='zh'?'en':'zh';CARD.flip=false}route()}
 if(D_.rate)rateCard(+D_.rate);
-if(D_.say!==undefined){const v=D_.say;say(v==='L'?LISTEN:CLIPS[+v][0])}
+if(D_.say!==undefined){const v=D_.say;say(v==='L'?LISTEN:v.startsWith('c:')?D.lis.clips.find(c=>c.id===v.slice(2)).transcript:CLIPS[+v][0])}
 if(D_.act==='add'){const c=$('#vc').value.trim();if(!c)return toast('Enter the Chinese first');if(addWord(c,$('#vp').value,$('#ve').value,$('#vx').value,'Added by hand',$('#vt').value.trim()))route()}
 if(D_.act==='ankipush')ankiPush();if(D_.act==='ankitest')ankiCall('version').then(v=>ankiMsg('Connected to AnkiConnect (version '+v+').'),ankiFail);
 if(D_.act==='ankimode'){S.ankiMode=S.ankiMode==='en'?'zh':'en';touch('s:ankiMode');save();route()}
