@@ -1,0 +1,336 @@
+{
+ "id": 50,
+ "title": "一堂中文课",
+ "type": "日记",
+ "theme": "学中文、中英交流、笔友",
+ "level": "HSK 4",
+ "mins": "14 min",
+ "body": [
+  [
+   "h",
+   "九月十二日 星期一"
+  ],
+  [
+   "p",
+   "今天是我在布里斯托尔这所中学教中文的第一天。我叫李老师，从北京来，只会说一点点英语。昨天晚上我几乎没睡着，一直在想：万一学生听不懂我的话，该怎么办？走进教室以前，我紧张得手都在发抖。二十二个十三岁的学生坐在下面，他们好奇地看着我，教室里的气氛有点儿尴尬，好像在看一个从另一个世界来的人。"
+  ],
+  [
+   "p",
+   "我先在黑板上写了一个“你”字，问他们：“谁知道这是什么意思？”一个男孩举起手来，大声说：“是不是‘你好’的‘你’？”我高兴极了。原来他在手机上看过中文视频。于是，我决定先教大家写自己的名字，而不是马上学语法。就这样，我的第一堂课在笑声中顺利地开始了。"
+  ],
+  [
+   "h",
+   "九月二十一日 星期三"
+  ],
+  [
+   "p",
+   "这个星期学声调。声调对英国学生来说是最大的困难，因为英语里没有这样的东西，所以他们需要大量的练习。“妈”“麻”“马”“骂”，一个音节，四个意思！学生们读得乱七八糟，连我自己都忍不住笑了。幸运的是，大家的态度都很积极，没有人因此放弃。有一个叫艾玛的女孩把“妈妈”读成了“骂骂”，教室里立刻响起一片笑声。艾玛红着脸问我：“老师，说错了会怎么样？”我告诉她：“最多是大家笑一笑，没有关系。你们只要敢开口，就是成功的一半。”"
+  ],
+  [
+   "p",
+   "我在中国学过教育，书上说，学习一门外语的关键是有兴趣，而不是有压力。可是在英国，很多家长对我说：“中文太难了，孩子恐怕坚持不下去。”我只好耐心地解释，中文并不像想象的那样可怕。汉字虽然复杂，但是每个字都有自己的故事。比如“明”，左边是太阳，右边是月亮，太阳和月亮在一起，当然很明亮！学生们听了以后，都觉得很有趣。"
+  ],
+  [
+   "h",
+   "十月十日 星期一"
+  ],
+  [
+   "p",
+   "今天，学校通知我们，我们班和北京一所中学的班级建立了联系，这是一个非常难得的交流机会，每个学生都会有一个中国笔友。孩子们特别兴奋，下课以后还围着我，不停地问各种问题。他们用中文写了第一封信，内容很简单：“你好！我叫汤姆。我今年十三岁。我喜欢踢足球。”虽然只有几句话，但是每个字都写得十分认真。"
+  ],
+  [
+   "h",
+   "十一月三日 星期四"
+  ],
+  [
+   "p",
+   "回信来了！汤姆的笔友叫王宇，他在信里说他也喜欢足球，还说他的学校没有英国的这么大，但是有一个很漂亮的操场。汤姆读完信，问我：“老师，‘操场’是什么意思？”我说：“就是你们的playground。”他一边点头，一边把这个新词写在本子上。"
+  ],
+  [
+   "p",
+   "除了写信，学校还安排了一次视频聊天。屏幕那边，北京的孩子们穿着蓝白色的校服，整齐地坐在教室里；屏幕这边，布里斯托尔的学生们有的紧张，有的兴奋。刚开始，大家都有点儿害羞，谁也不敢先开口。最后，还是汤姆鼓起勇气，用中文说：“你们好，我是汤姆，你们的早饭吃什么？”北京的孩子们哈哈大笑，回答说：“包子和豆浆！”这次聊天虽然只有十五分钟，但是孩子们的眼睛都亮了。"
+  ],
+  [
+   "p",
+   "我发现，现在孩子们不再只是为了考试而学中文了，他们的兴趣越来越广，范围也越来越大。他们想知道，北京的冬天冷不冷？中国的学生每天几点起床？为什么他们的午饭吃得那么快？一个问题引出另一个问题，我常常回答不完。"
+  ],
+  [
+   "h",
+   "十二月十五日 星期四"
+  ],
+  [
+   "p",
+   "学期快要结束了。今天的最后一堂课，艾玛突然举手，用很慢的中文说：“李老师，谢谢你。我现在喜欢中文了。”她的声调还是不太准，但是我听得清清楚楚。那一刻，我的眼睛有点儿湿了。"
+  ],
+  [
+   "p",
+   "我以前以为，教外国学生说中文是一件很难的事。现在我明白了，真正重要的不是他们的发音多么完美，而是他们愿意了解另一个国家的人。语言是一座桥，它让不同国家的人互相理解、互相尊重，每个孩子都是在这座桥上走出的第一步。明年，我一定还要回到这间教室来。"
+  ]
+ ],
+ "en": "A Chinese Lesson",
+ "typeEn": "Diary",
+ "themeEn": [
+  "Learning Chinese",
+  "China-UK exchange",
+  "Pen pals"
+ ],
+ "edx": 4,
+ "qa": [
+  [
+   "Why was Teacher Li nervous on the first day?",
+   "She had just arrived from Beijing, could speak only a little English, and had twenty-two curious thirteen-year-olds looking at her."
+  ],
+  [
+   "Why is the first lesson a pleasant surprise?",
+   "A boy recognised the character 你 because he had seen Chinese videos on his phone."
+  ],
+  [
+   "What mistake does Emma make with tones, and what does Teacher Li say to her?",
+   "She reads \"māma\" (mum) with the wrong tones so that it sounds like \"scolding\", and the class laughs. Teacher Li tells her that daring to speak is half of success."
+  ],
+  [
+   "What does the school arrange in October?",
+   "A link with a class in a Beijing secondary school, so each student gets a Chinese pen friend."
+  ],
+  [
+   "What does Tom learn from his pen friend's letter?",
+   "Wang Yu likes football too, and his school is smaller than British schools but has a lovely sports field."
+  ],
+  [
+   "How has Teacher Li's view of teaching Chinese changed by December?",
+   "She now thinks perfect pronunciation matters less than being willing to understand people from another country; language is a bridge."
+  ]
+ ],
+ "source": "claude-original",
+ "glossary": [
+  [
+   "李老师",
+   "Teacher Li (name)",
+   "Lǐ lǎoshī"
+  ],
+  [
+   "布里斯托尔",
+   "Bristol (name)",
+   "Bùlǐsītuō'ěr"
+  ],
+  [
+   "好奇",
+   "curious"
+  ],
+  [
+   "发抖",
+   "to tremble; to shake"
+  ],
+  [
+   "原来",
+   "it turns out"
+  ],
+  [
+   "声调",
+   "tone (in Chinese)"
+  ],
+  [
+   "音节",
+   "syllable"
+  ],
+  [
+   "乱七八糟",
+   "in a mess"
+  ],
+  [
+   "艾玛",
+   "Emma (name)",
+   "Àimǎ"
+  ],
+  [
+   "立刻",
+   "immediately"
+  ],
+  [
+   "联系",
+   "link; contact"
+  ],
+  [
+   "笔友",
+   "pen friend"
+  ],
+  [
+   "兴奋",
+   "excited"
+  ],
+  [
+   "汤姆",
+   "Tom (name)",
+   "Tāngmǔ"
+  ],
+  [
+   "王宇",
+   "Wang Yu (name)"
+  ],
+  [
+   "回信",
+   "reply letter"
+  ],
+  [
+   "操场",
+   "sports field; playground"
+  ],
+  [
+   "引出",
+   "to lead to; to bring out"
+  ],
+  [
+   "学期",
+   "term; semester"
+  ],
+  [
+   "准",
+   "accurate"
+  ],
+  [
+   "湿",
+   "wet"
+  ],
+  [
+   "发音",
+   "pronunciation"
+  ],
+  [
+   "完美",
+   "perfect"
+  ],
+  [
+   "愿意",
+   "to be willing"
+  ],
+  [
+   "桥",
+   "bridge"
+  ],
+  [
+   "通知",
+   "to notify"
+  ],
+  [
+   "建立",
+   "to establish"
+  ],
+  [
+   "教育",
+   "education"
+  ],
+  [
+   "关键",
+   "key; crucial point"
+  ],
+  [
+   "压力",
+   "pressure"
+  ],
+  [
+   "恐怕",
+   "I'm afraid; probably"
+  ],
+  [
+   "耐心",
+   "patient"
+  ],
+  [
+   "复杂",
+   "complicated"
+  ],
+  [
+   "明亮",
+   "bright"
+  ],
+  [
+   "害羞",
+   "shy"
+  ],
+  [
+   "勇气",
+   "courage"
+  ],
+  [
+   "包子",
+   "steamed stuffed bun"
+  ],
+  [
+   "豆浆",
+   "soya milk"
+  ],
+  [
+   "校服",
+   "school uniform"
+  ],
+  [
+   "整齐",
+   "neat; tidy"
+  ],
+  [
+   "安排",
+   "to arrange"
+  ],
+  [
+   "顺利",
+   "smoothly"
+  ],
+  [
+   "语法",
+   "grammar"
+  ],
+  [
+   "于是",
+   "so; then"
+  ],
+  [
+   "坚持",
+   "to persist"
+  ],
+  [
+   "视频",
+   "video"
+  ],
+  [
+   "清清楚楚",
+   "perfectly clear"
+  ]
+ ],
+ "sub": "4B",
+ "kind": "fiction",
+ "tr": [
+  "Monday 12 September",
+  "Today was my first day teaching Chinese at this secondary school in Bristol. I am Teacher Li, from Beijing, and I can only speak a little English. Last night I hardly slept, thinking over and over: what if the students cannot understand me? Before walking into the classroom I was so nervous that my hands were shaking. Twenty-two thirteen-year-olds sat below me, looking at me curiously, and the atmosphere in the classroom was a little awkward, as though looking at someone from another world.",
+  "First I wrote the character \"你\" on the blackboard and asked, \"Who knows what this means?\" A boy raised his hand and said loudly, \"Is it the 'ni' in 'ni hao'?\" I was delighted. It turned out he had watched Chinese videos on his phone. So I decided to teach everyone to write their own names first, rather than starting on grammar right away. And so my first lesson began smoothly, amid laughter.",
+  "Wednesday 21 September",
+  "This week we studied tones. For English students, tones are the biggest difficulty, because English has nothing like them, so they need a great deal of practice. \"Mā\", \"má\", \"mǎ\", \"mà\": one syllable, four meanings! The students read them in a complete mess, and even I could not help laughing. Luckily, everyone's attitude was positive and nobody gave up because of it. A girl called Emma read \"māma\" as \"màmà\", and at once a wave of laughter rose in the classroom. Emma asked me with a red face, \"Miss, what happens if you say it wrong?\" I told her, \"At most everyone has a laugh, and it doesn't matter. As long as you dare to open your mouth, you are halfway to success.\"",
+  "I studied education in China, and the books say the key to learning a foreign language is interest, not pressure. But in Britain many parents say to me, 'Chinese is too hard; I'm afraid my child won't keep going.' I have no choice but to explain patiently that Chinese is not as frightening as people imagine. Although characters are complicated, each one has its own story. For example 'ming': on the left is the sun, on the right the moon, and sun and moon together are of course bright! After hearing this, the students all found it very interesting.",
+  "Monday 10 October",
+  "Today the school told us that our class has been linked with a class at a secondary school in Beijing, a very rare chance for exchange, and every student will have a Chinese pen friend. The children were especially excited and, after the lesson, crowded round me asking all sorts of questions. They wrote their first letters in Chinese, with very simple content: \"Hello! My name is Tom. I am thirteen this year. I like playing football.\" Although there were only a few sentences, every character was written very carefully.",
+  "Thursday 3 November",
+  "The reply has come! Tom's pen friend is called Wang Yu. In his letter he says that he also likes football, and that his school is not as big as ones in Britain but has a very nice sports field. After reading the letter Tom asked me, \"Miss, what does 'caochang' mean?\" I said, \"It's your playground.\" Nodding, he wrote the new word in his notebook.",
+  "Besides writing letters, the school also arranged a video chat. On the other side of the screen, the Beijing children, in blue-and-white uniforms, sat neatly in their classroom; on this side, some of the Bristol students were nervous and some excited. At first everyone was a bit shy and nobody dared to speak first. In the end Tom plucked up courage and said in Chinese, 'Hello, I am Tom. What do you eat for breakfast?' The Beijing children burst out laughing and answered, 'Baozi and soya milk!' Although this chat lasted only fifteen minutes, the children's eyes had all lit up.",
+  "I have noticed that the children are no longer learning Chinese just for exams; their interests are getting wider and wider. They want to know whether winters in Beijing are cold, what time Chinese students get up every day, and why they eat lunch so quickly. One question leads to another, and I often cannot finish answering.",
+  "Thursday 15 December",
+  "The term is nearly over. In today's last lesson Emma suddenly put up her hand and said very slowly in Chinese, \"Miss Li, thank you. Now I like Chinese.\" Her tones are still not very accurate, but I heard her perfectly clearly. At that moment my eyes were a little wet.",
+  "I used to think that teaching foreign students to speak Chinese was a very difficult thing. Now I understand that what really matters is not how perfect their pronunciation is but that they are willing to get to know people from another country. Language is a bridge, which lets people from different countries understand and respect each other, and every child's first steps are taken on this bridge. Next year I shall certainly come back to this classroom again."
+ ],
+ "sources": [],
+ "py": [
+  "Jiǔ yuè shí èr rì xīngqīyī",
+  "Jīntiān shì wǒ zài Bùlǐsītuō'ěr zhè suǒ zhōngxué jiào Zhōngwén de dìyī tiān. Wǒ jiào Lǐ lǎoshī, cóng Běijīng lái, zhǐ huì shuō yīdiǎndiǎn Yīngyǔ. Zuótiān wǎnshang wǒ jīhū méi shuìzháo, yīzhí zài xiǎng: wànyī xuésheng tīng bù dǒng wǒ de huà, gāi zěnmebàn? Zǒujìn jiàoshì yǐqián, wǒ jǐnzhāng deshǒu dōu zài fādǒu. Èr shí èr gè shí sān suì de xuésheng zuò zài xiàmiàn, tāmen hàoqí de kàn zhe wǒ, jiàoshì lǐ de qìfēn yǒudiǎnr gāngà, hǎoxiàng zài kàn yī gè cóng lìng yī gè shìjiè lái de rén.",
+  "Wǒ xiān zài hēibǎn shàng xiě le yī gè “nǐ” zì, wèn tāmen: “Shéizhīdào zhè shì shénme yìsi?” Yī gè nánhái jǔ qǐ shǒu lái, dàshēng shuō: “Shì bùshì ‘nǐ hǎo’ de ‘nǐ’?” Wǒ gāoxìng jíle. Yuánlái tā zài shǒujī shàng kàn guò Zhōngwén shìpín. Yúshì, wǒ juédìng xiān jiào dàjiā xiě zìjǐ de míngzi, ér bùshì mǎshàng xué yǔfǎ. Jiù zhèyàng, wǒ de dìyī táng kè zài xiàoshēng zhōng shùnlì de kāishǐ le.",
+  "Jiǔ yuè èr shí yī rì xīngqī sān",
+  "Zhè gè xīngqī xué shēngdiào. Shēngdiào duì Yīngguó xuésheng lái shuō shì zuì dà de kùnnan, yīnwèi Yīngyǔ lǐ méiyǒu zhèyàng de dōngxī, suǒyǐ tāmen xūyào dàliàng de liànxí. “Mā” “má” “mǎ” “mà”, yī gè yīnjié, sì gè yìsi! Xuésheng men dú de luànqībāzāo, lián wǒ zìjǐ dōu rěnbùzhù xiào le. Xìngyùn de shì, dàjiā de tàidu dōu hěn jījí, méiyǒu rén yīncǐ fàngqì. Yǒu yī gè jiào Àimǎ de nǚ hái bǎ “māma” dú chéng le “mà mà”, jiàoshì lǐ lìkè xiǎngqǐ yī piàn xiàoshēng. Àimǎ hóng zhe liǎn wèn wǒ: “Lǎoshī, shuō cuò le huì zěnmeyàng?” Wǒ gàosu tā: “Zuì duō shì dàjiā xiào yī xiào, méiyǒu guānxi. Nǐmen zhǐyào gǎn kāikǒu, jiùshì chénggōng de yībàn.”",
+  "Wǒ zài Zhōngguó xué guò jiàoyù, shū shàng shuō, xuéxí yī mén wàiyǔ de guānjiàn shì yǒu xìngqù, ér bùshì yǒu yālì. Kěshì zài Yīngguó, hěnduō jiāzhǎng duì wǒ shuō: “Zhōngwén tài nán le, háizi kǒngpà jiānchí bù xiàqù.” Wǒ zhǐhǎo nàixīn de jiěshì, Zhōngwén bìng bù xiàng xiǎngxiàng de nàyàng kěpà. Hànzì suīrán fùzá, dànshì měi gè zì dōu yǒu zìjǐ de gùshi. Bǐrú “míng”, zuǒbian shì tàiyang, yòubian shì yuèliang, tàiyang hé yuèliang zài yīqǐ, dāngrán hěn míngliàng! Xuésheng men tīng le yǐhòu, dōu juéde hěn yǒuqù.",
+  "Shí yuè shí rì xīngqīyī",
+  "Jīntiān, xuéxiào tōngzhī wǒmen, wǒmen bān hé Běijīng yī suǒ zhōngxué de bānjí jiànlì le liánxì, zhè shì yī gè fēicháng nánde de jiāoliú jīhuì, měi gè xuésheng dōu huì yǒu yī gè Zhōngguó bǐyǒu. Háizimen tèbié xīngfèn, xiàkè yǐhòu hái wéi zhe wǒ, bùtíng de wèn gèzhǒng wèntí. Tāmen yòng Zhōngwén xiě le dìyī fēng xìn, nèiróng hěn jiǎndān: “Nǐ hǎo! Wǒ jiào Tāngmǔ. Wǒ jīnnián shí sān suì. Wǒ xǐhuan tī zúqiú.” Suīrán zhǐyǒu jǐ jù huà, dànshì měi gè zì dōu xiě de shífēn rènzhēn.",
+  "Shí yī yuè sān rì xīngqī sì",
+  "Huíxìn lái le! Tāngmǔ de bǐyǒu jiào Wáng Yǔ, tā zài xìn lǐ shuō tā yě xǐhuan zúqiú, hái shuō tā de xuéxiào méiyǒu Yīngguó de zhème dà, dànshì yǒu yī gè hěn piàoliang de cāochǎng. Tāngmǔ dúwán xìn, wèn wǒ: “Lǎoshī, ‘cāochǎng’ shì shénme yìsi?” Wǒ shuō: “Jiùshì nǐmen deplayground.” Tā yībiān diǎntóu, yībiān bǎ zhè gè xīn cí xiě zài běnzi shàng.",
+  "Chúle xiě xìn, xuéxiào hái ānpái le yī cì shìpín liáotiān. Píngmù nàbian, Běijīng de háizimen chuānzhe lán báisè de xiàofú, zhěngqí de zuò zài jiàoshì lǐ; píngmù zhèbiān, Bùlǐsītuō'ěr de xuésheng men yǒu de jǐnzhāng, yǒu de xīngfèn. Gāng kāishǐ, dàjiā dōu yǒudiǎnr hàixiū, shéi yě bù gǎn xiān kāikǒu. Zuìhòu, háishi Tāngmǔ gǔ qǐ yǒngqì, yòng Zhōngwén shuō: “Nǐmen hǎo, wǒ shì Tāngmǔ, nǐmen de zǎofàn chī shénme?” Běijīng de háizimen hāhā dà xiào, huídá shuō: “Bāozi hé dòujiāng!” Zhè cì liáotiān suīrán zhǐyǒu shí wǔ fēnzhōng, dànshì háizimen de yǎnjing dōu liàng le.",
+  "Wǒ fāxiàn, xiànzài háizimen bùzài zhǐshì wèile kǎoshì ér xué Zhōngwén le, tāmen de xìngqù yuèláiyuè guǎng, fànwéi yě yuèláiyuè dà. Tāmen xiǎng zhīdào, Běijīng de dōngtiān lěng bù lěng? Zhōngguó de xuésheng měitiān jǐ diǎn qǐchuáng? Wèishénme tāmen de wǔfàn chī de nàme kuài? Yī gè wèntí yǐnchū lìng yī gè wèntí, wǒ chángcháng huídá bù wán.",
+  "Shí èr yuè shí wǔ rì xīngqī sì",
+  "Xuéqī kuàiyào jiéshù le. Jīntiān de zuìhòu yī táng kè, Àimǎ tūrán jǔshǒu, yòng hěn màn de Zhōngwén shuō: “Lǐ lǎoshī, xièxie nǐ. Wǒ xiànzài xǐhuan Zhōngwén le.” Tā de shēngdiào háishi bù tài zhǔn, dànshì wǒ tīng de qīngqīngchǔchǔ. Nà yī kè, wǒ de yǎnjing yǒudiǎnr shī le.",
+  "Wǒ yǐqián yǐwéi, jiào wàiguó xuésheng shuō Zhōngwén shì yī jiàn hěn nán de shì. Xiànzài wǒ míngbai le, zhēnzhèng zhòngyào de bùshì tāmen de fāyīn duōme wánměi, érshì tāmen yuànyì liǎojiě lìng yī gè guójiā de rén. Yǔyán shì yī zuò qiáo, tā ràng bùtóng guójiā de rén hùxiāng lǐjiě, hùxiāng zūnzhòng, měi gè háizi dōu shì zài zhè zuò qiáo shàng zǒu chū de dìyī bù. Míngnián, wǒ yīdìng hái yào huídào zhè jiān jiàoshì lái."
+ ]
+}

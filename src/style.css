@@ -72,3 +72,6 @@ mark.sel{background:rgba(218,165,32,.3);color:inherit;border-radius:3px}
 .av{display:inline-grid;place-items:center;border-radius:50%;background:var(--red);color:#fff;font-weight:800;object-fit:cover;flex:none}
 .avc{border-radius:50%;border:1px solid var(--line2);margin:.5rem 0;max-width:100%}
 .tabs{position:relative;z-index:1}input[type=range]{padding:0;border:0;background:none;vertical-align:middle;max-width:9rem}
+
+#gbtn{margin-top:.7rem;color-scheme:dark;min-height:44px;border-radius:999px;overflow:hidden;display:inline-block}
+#gbtn iframe{border-radius:999px}

@@ -1,0 +1,330 @@
+{
+ "id": 52,
+ "title": "读书会",
+ "type": "对话与讨论",
+ "theme": "阅读、电子书和纸质书、朋友之间的讨论",
+ "level": "HSK 4",
+ "mins": "12 min",
+ "body": [
+  [
+   "p",
+   "下面这段对话是虚构的，书名也是虚构的。四个朋友是大学时的同学，毕业以后工作都很忙，为了保持联系，他们决定每个月在同一家咖啡馆见一次面，讨论大家读过的书。这个月，他们读的是一本小说，名叫《河边的灯》。"
+  ],
+  [
+   "p",
+   "小文：大家都读完了吧？我先说说我的看法。我觉得这本书的结尾太让人失望了，简直像是作者故意这样安排的。作者写了三百多页，让我们那么喜欢那个老船夫，最后却让他一个人离开了村子。为什么不能有一个快乐的结局呢？"
+  ],
+  [
+   "p",
+   "阿杰：我的想法正好相反。我认为这样的结尾才真实。生活本来就不是每次都有快乐的结局，至少，这样的结尾更容易让读者继续思考。而且，老船夫离开的时候，把那盏灯留给了村里的孩子，这不就说明希望一直都在吗？"
+  ],
+  [
+   "p",
+   "美玲：我同意阿杰的看法，不过我更喜欢这本书的语言。作者写河水、写夜晚，写得特别精彩，读起来像一首诗，有些句子我读了两遍还想再读。可惜的是，我是在手机上看的电子书，总觉得缺少了点儿什么。"
+  ],
+  [
+   "p",
+   "大卫：缺少的是纸张的感觉吧？我也是这样。其实我并不反对电子书，只是对我来说，阅读是一种享受，而不只是获得信息。我一直坚持买纸质书，因为我喜欢书的味道，喜欢一页一页地翻。而且，我常常在书上写笔记。电子书当然也方便，可是读着读着，我就忍不住去看别的消息，注意力完全不集中。"
+  ],
+  [
+   "p",
+   "小文：我不太同意。去年我搬家的时候，光是搬书就花了一整天，累得要命。现在我的手机里有两百多本书，出门的时候想读哪一本都可以。对我来说，这才是最大的好处。而且，电子书的字可以放大，我奶奶的眼睛不好，她就特别喜欢。"
+  ],
+  [
+   "p",
+   "阿杰：我补充一点。去年，我参加了一个关于阅读习惯的小调查，调查是我们公司自己做的，所以数字就不说了。不过结果挺有意思：很多人买了很多书，却很少真正读完。无论是纸质书还是电子书，书架上和手机里“没读完”的书，总是比“读完”的多。这让我想到，我们这个读书会的最大好处，其实是让我们有一个按时读完的理由。"
+  ],
+  [
+   "p",
+   "阿杰：这两种方式我都用。在地铁上，我读电子书；在家里，我读纸质书。其实我觉得，重要的不是用什么读，而是有没有真正认真地读，有没有把书里的内容变成自己的想法。如果只是随便翻翻，纸质书和电子书都没有用。"
+  ],
+  [
+   "p",
+   "美玲：说得对。那我们回到小说上来吧。大卫，你还没有告诉我们你对结尾的看法呢。"
+  ],
+  [
+   "p",
+   "美玲：哈哈，你说得太对了！我上个月就是因为读书会，才在最后一个星期把剩下的一百多页读完了。不过，我还想说说书里的人物。那个年轻的女教师，我觉得她是整本书里最勇敢的人。她明明知道留在村里很辛苦，却还是选择了留下来，因为她认为，孩子们比她更需要这盏灯。这样的人，在现实生活里也有很多。"
+  ],
+  [
+   "p",
+   "大卫：我嘛，我觉得小文和阿杰说的都有道理。老船夫走了，让人难过，可是灯留了下来，又让人觉得温暖。也许作者就是想让我们一边难过，一边高兴吧。无论如何，这本书让我们花了整整两个小时的时间讨论，这已经是一本好书的证明了。下个月，我们读什么？"
+  ]
+ ],
+ "en": "The Book Club",
+ "typeEn": "Dialogue and discussion",
+ "themeEn": [
+  "Reading",
+  "E-books and paper books",
+  "Discussions among friends"
+ ],
+ "edx": 2,
+ "qa": [
+  [
+   "Why is Xiao Wen disappointed with the ending?",
+   "The old boatman, whom readers have grown to love, leaves the village alone instead of getting a happy ending."
+  ],
+  [
+   "What does A Jie see in the ending?",
+   "It is true to life, and since the boatman leaves the lamp to the children, it shows hope remains."
+  ],
+  [
+   "What does Mei Ling like most about the novel, and what bothers her?",
+   "She loves the beautiful language about the river and night, but felt something was missing when reading the e-book on her phone."
+  ],
+  [
+   "Why does David prefer paper books?",
+   "He likes the smell and turning pages, writes notes in the margins, and finds e-books too distracting."
+  ],
+  [
+   "Give two advantages of e-books mentioned by Xiao Wen.",
+   "Hundreds of books fit on a phone with no heavy moving, and the text can be enlarged for people with poor eyesight, like his grandmother."
+  ],
+  [
+   "What is A Jie's view of paper versus e-books?",
+   "He uses both, and thinks what matters is reading carefully, not the format."
+  ]
+ ],
+ "source": "claude-original",
+ "glossary": [
+  [
+   "读书会",
+   "book club"
+  ],
+  [
+   "咖啡馆",
+   "café"
+  ],
+  [
+   "小说",
+   "novel"
+  ],
+  [
+   "失望",
+   "disappointed"
+  ],
+  [
+   "船夫",
+   "boatman"
+  ],
+  [
+   "结局",
+   "ending; outcome"
+  ],
+  [
+   "结尾",
+   "ending"
+  ],
+  [
+   "相反",
+   "opposite"
+  ],
+  [
+   "真实",
+   "true; real"
+  ],
+  [
+   "盏",
+   "(measure word for lamps)"
+  ],
+  [
+   "希望",
+   "hope"
+  ],
+  [
+   "同意",
+   "to agree"
+  ],
+  [
+   "语言",
+   "language; wording"
+  ],
+  [
+   "可惜",
+   "a pity"
+  ],
+  [
+   "电子书",
+   "e-book"
+  ],
+  [
+   "缺少",
+   "to lack"
+  ],
+  [
+   "纸张",
+   "paper"
+  ],
+  [
+   "翻",
+   "to turn over; to flip"
+  ],
+  [
+   "笔记",
+   "notes"
+  ],
+  [
+   "注意力",
+   "attention"
+  ],
+  [
+   "集中",
+   "to concentrate"
+  ],
+  [
+   "累得要命",
+   "exhausted"
+  ],
+  [
+   "好处",
+   "advantage; benefit"
+  ],
+  [
+   "放大",
+   "to enlarge"
+  ],
+  [
+   "地铁",
+   "underground; subway"
+  ],
+  [
+   "随便",
+   "casually"
+  ],
+  [
+   "有道理",
+   "to make sense"
+  ],
+  [
+   "温暖",
+   "warm"
+  ],
+  [
+   "小文",
+   "Xiao Wen (name)"
+  ],
+  [
+   "阿杰",
+   "A Jie (name)",
+   "Ā Jié"
+  ],
+  [
+   "美玲",
+   "Mei Ling (name)"
+  ],
+  [
+   "大卫",
+   "David (name)",
+   "Dàwèi"
+  ],
+  [
+   "同学",
+   "classmate"
+  ],
+  [
+   "保持",
+   "to maintain; to keep"
+  ],
+  [
+   "联系",
+   "contact"
+  ],
+  [
+   "补充",
+   "to add; to supplement"
+  ],
+  [
+   "调查",
+   "survey; to investigate"
+  ],
+  [
+   "结果",
+   "result"
+  ],
+  [
+   "按时",
+   "on time"
+  ],
+  [
+   "理由",
+   "reason"
+  ],
+  [
+   "人物",
+   "character; person"
+  ],
+  [
+   "勇敢",
+   "brave"
+  ],
+  [
+   "现实",
+   "reality"
+  ],
+  [
+   "选择",
+   "to choose"
+  ],
+  [
+   "辛苦",
+   "hard; toilsome"
+  ],
+  [
+   "毕业",
+   "to graduate"
+  ],
+  [
+   "无论",
+   "no matter whether"
+  ],
+  [
+   "读完",
+   "to finish reading"
+  ],
+  [
+   "书架",
+   "bookshelf"
+  ],
+  [
+   "教师",
+   "teacher"
+  ],
+  [
+   "纸质",
+   "paper (made of paper)"
+  ],
+  [
+   "点儿",
+   "a bit (r-ending form)"
+  ]
+ ],
+ "sub": "2B",
+ "kind": "fiction",
+ "tr": [
+  "The following conversation is fictional, and so is the book title. Four friends, former university classmates, were all busy with work after graduating, so to stay in touch they decided to meet once a month at the same café to discuss books they have all read. This month they read a novel called \"The Lamp by the River\".",
+  "Xiao Wen: Has everyone finished it? Let me start with what I think. I feel the ending of this book is very disappointing, almost as if the author did it on purpose. The author wrote over three hundred pages and made us like the old boatman so much, and then in the end let him leave the village alone. Why couldn't there be a happy ending?",
+  "A Jie: I think exactly the opposite. I think an ending like this is true to life. Life does not always have a happy ending in the first place; at the very least, an ending like this makes readers keep thinking. Besides, when the old boatman left, he left the lamp to the village children. Doesn't that show that hope is always there?",
+  "Mei Ling: I agree with A Jie, but I like the language of this book even more. The way the author writes about the river and the night is especially brilliant, reading like a poem, and some sentences I read twice and still wanted to read again. The pity is that I read an e-book on my phone, and I always felt something was missing.",
+  "David: What was missing was the feel of paper, wasn't it? I'm the same. In fact I'm not against e-books; it's just that for me reading is a pleasure, not merely getting information. I have always insisted on buying paper books, because I like the smell of a book and like turning it page by page. What's more, I often write notes in my books. E-books are certainly convenient too, but as I read, I can't help checking other messages, and my attention is completely scattered.",
+  "Xiao Wen: I don't quite agree. When I moved house last year, moving the books alone took a whole day and I was exhausted. Now I have over two hundred books on my phone, and when I go out I can read whichever one I want. To me that is the biggest advantage. Besides, the text in e-books can be enlarged, and my grandmother, whose eyesight is poor, particularly likes that.",
+  "A Jie: Let me add a point. Last year I took part in a small survey about reading habits. The survey was done by our own company, so I won't mention the numbers. But the result was quite interesting: many people had bought a lot of books but rarely finished them. Whether paper books or e-books, the 'unfinished' books on the shelf and in the phone always outnumber the 'finished' ones. This made me think that the biggest benefit of our book club is really that it gives us a reason to finish on time.",
+  "A Jie: I use both ways. On the underground I read e-books; at home I read paper books. In fact I think what matters is not what you read on, but whether you really read carefully and turn what is in the book into your own ideas. If you only flick through casually, neither paper books nor e-books are any use.",
+  "Mei Ling: Well said. Then let's return to the novel. David, you still haven't told us what you think of the ending.",
+  "Mei Ling: Ha, you are so right! Last month it was only because of the book club that I finished the remaining hundred or so pages in the last week. But I'd also like to talk about the characters in the book. That young woman teacher: I think she is the bravest person in the whole book. She clearly knew that staying in the village would be hard, but she still chose to stay, because she believed the children needed the lamp more than she did. There are many people like that in real life too.",
+  "David: As for me, I think both Xiao Wen and A Jie have a point. It is sad that the old boatman has gone, but the lamp remains, which feels warm. Perhaps the author just wanted us to feel sad and happy at the same time. At any rate, this book got us talking for a whole two hours, which is already proof of a good book. What shall we read next month?"
+ ],
+ "sources": [],
+ "py": [
+  "Xiàmiàn zhè duàn duìhuà shì xūgòu de, shū míng yě shì xūgòu de. Sì gè péngyou shì dàxué shí de tóngxué, bìyè yǐhòu gōngzuò dōu hěn máng, wèile bǎochí liánxì, tāmen juédìng měi gè yuè zài tóng yī jiā kāfēiguǎn jiàn yī cì miàn, tǎolùn dàjiā dú guò de shū. Zhè gè yuè, tāmen dú de shì yī běn xiǎoshuō, míng jiào 《Hé biān de dēng》.",
+  "Xiǎo Wén: dàjiā dōu dúwán le ba? Wǒ xiān shuō shuō wǒ de kànfǎ. Wǒ juéde zhè běn shū de jiéwěi tài ràng rén shīwàng le, jiǎnzhí xiàng shì zuòzhě gùyì zhèyàng ānpái de. Zuòzhě xiě le sān bǎi duō yè, ràng wǒmen nàme xǐhuan nà gè lǎo chuánfū, zuìhòu què ràng tā yī gè rén líkāi le cūnzi. Wèishénme bù néng yǒu yī gè kuàilè de jiéjú ne?",
+  "Ā Jié: wǒ de xiǎngfǎ zhènghǎo xiāngfǎn. Wǒ rènwéi zhèyàng de jiéwěi cái zhēnshí. Shēnghuó běnlái jiù bùshì měi cì dōu yǒu kuàilè de jiéjú, zhìshǎo, zhèyàng de jiéwěi gèng róngyì ràng dúzhě jìxù sīkǎo. Érqiě, lǎo chuánfū líkāi de shíhou, bǎ nà zhǎn dēng liú gěi le cūn lǐ de háizi, zhè bù jiù shuōmíng xīwàng yīzhí dōu zài ma?",
+  "Měi Líng: wǒ tóngyì Ā Jié de kànfǎ, bùguò wǒ gèng xǐhuan zhè běn shū de yǔyán. Zuòzhě xiě hé shuǐ, xiě yèwǎn, xiě de tèbié jīngcǎi, dú qǐlai xiàng yī shǒu shī, yǒuxiē jùzi wǒ dú le liǎng biàn hái xiǎng zài dú. Kěxī de shì, wǒ shì zài shǒujī shàng kàn de diànzishū, zǒng juéde quēshǎo le diǎnr shénme.",
+  "Dàwèi: quēshǎo de shì zhǐzhāng de gǎnjué ba? Wǒ yě shì zhèyàng. Qíshí wǒ bìng bù fǎnduì diànzishū, zhǐshì duì wǒ lái shuō, yuèdú shì yī zhǒng xiǎngshòu, ér bù zhǐshì huòde xìnxī. Wǒ yīzhí jiānchí mǎi zhǐzhì shū, yīnwèi wǒ xǐhuan shū de wèidao, xǐhuan yī yè yī yè de fān. Érqiě, wǒ chángcháng zài shū shàng xiě bǐjì. Diànzishū dāngrán yě fāngbiàn, kěshì dú zhe dú zhe, wǒ jiù rěnbùzhù qù kàn biéde xiāoxi, zhùyìlì wánquán bù jízhōng.",
+  "Xiǎo Wén: wǒ bù tài tóngyì. Qùnián wǒ bānjiā de shíhou, guāng shì bān shū jiù huā le yī zhěngtiān, lèideyàomìng. Xiànzài wǒ de shǒujī lǐ yǒu liǎng bǎi duō běn shū, chūmén de shíhou xiǎng dú nǎ yī běn dōu kěyǐ. Duì wǒ lái shuō, zhè cái shì zuì dà de hǎochu. Érqiě, diànzishū de zì kěyǐ fàngdà, wǒ nǎinai de yǎnjing bù hǎo, tā jiù tèbié xǐhuan.",
+  "Ā Jié: wǒ bǔchōng yī diǎn. Qùnián, wǒ cānjiā le yī gè guānyú yuèdú xíguàn de xiǎo diàochá, diàochá shì wǒmen gōngsī zìjǐ zuò de, suǒyǐ shùzì jiù bù shuō le. Bùguò jiéguǒ tǐng yǒuyìsi: hěnduō rén mǎi le hěnduō shū, què hěn shǎo zhēnzhèng dúwán. Wúlùn shì zhǐzhì shū háishi diànzishū, shūjià shàng hé shǒujī lǐ “méi dúwán” de shū, zǒngshì bǐ “dúwán” de duō. Zhè ràng wǒ xiǎngdào, wǒmen zhè gè dúshūhuì de zuì dà hǎochu, qíshí shì ràng wǒmen yǒu yī gè ànshí dúwán de lǐyóu.",
+  "Ā Jié: zhè liǎng zhǒng fāngshì wǒ dōu yòng. Zài dìtiě shàng, wǒ dú diànzishū; zài jiālǐ, wǒ dú zhǐzhì shū. Qíshí wǒ juéde, zhòngyào de bùshì yòng shénme dú, érshì yǒu méiyǒu zhēnzhèng rènzhēn de dú, yǒu méiyǒu bǎ shū lǐ de nèiróng biànchéng zìjǐ de xiǎngfǎ. Rúguǒ zhǐshì suíbiàn fān fān, zhǐzhì shū hé diànzishū dōu méiyǒu yòng.",
+  "Měi Líng: shuō de duì. Nà wǒmen huídào xiǎoshuō shànglái ba. Dàwèi, nǐ hái méiyǒu gàosu wǒmen nǐ duì jiéwěi de kànfǎ ne.",
+  "Měi Líng: hāhā, nǐ shuō de tài duìle! Wǒ shànggèyuè jiùshì yīnwèi dúshūhuì, cái zài zuìhòu yī gè xīngqī bǎ shèngxià de yībǎi duō yè dúwán le. Bùguò, wǒ hái xiǎng shuō shuō shū lǐ de rénwù. Nà gè niánqīng de nǚ jiàoshī, wǒ juéde tā shì zhěng běn shū lǐ zuì yǒnggǎn de rén. Tā míngmíng zhīdào liú zài cūn lǐ hěn xīnkǔ, què háishi xuǎnzé le liúxià lái, yīnwèi tā rènwéi, háizimen bǐ tā gèng xūyào zhè zhǎn dēng. Zhèyàng de rén, zài xiànshí shēnghuó lǐ yě yǒu hěnduō.",
+  "Dàwèi: wǒ ma, wǒ juéde Xiǎo Wén hé Ā Jié shuō de dōu yǒudàolǐ. Lǎo chuánfū zǒu le, ràng rén nánguò, kěshì dēng liú le xiàlai, yòu ràng rén juéde wēnnuǎn. Yěxǔ zuòzhě jiùshì xiǎng ràng wǒmen yībiān nánguò, yībiān gāoxìng ba. Wúlùnrúhé, zhè běn shū ràng wǒmen huā le zhěngzhěng liǎng gè xiǎoshí de shíjiān tǎolùn, zhè yǐjīng shì yī běn hǎo shū de zhèngmíng le. Xiàgèyuè, wǒmen dú shénme?"
+ ]
+}

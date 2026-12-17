@@ -1,0 +1,298 @@
+{
+ "id": 53,
+ "title": "村里的快递站",
+ "type": "人物故事",
+ "theme": "农村电商、返乡青年、城乡变化",
+ "level": "HSK 4",
+ "mins": "11 min",
+ "body": [
+  [
+   "p",
+   "李强在广州的一家工厂打了八年工。他每天工作十个小时，有时候还要加班，吃饭、睡觉都在工厂旁边。他二十八岁那年，决定回到老家，一个藏在山里的小村子。大家都觉得很奇怪：城里的工资比村里高多了，他为什么要回来？李强只是笑笑，说：“我想离家人近一点儿。”"
+  ],
+  [
+   "p",
+   "其实，他早就有了一个计划。每次打电话回家，妈妈总是说，村里买东西太不方便了，要坐一个多小时的车才能到镇上。如果村里有一个快递站，村民不用出远门，就可以在网上买到想要的东西，该多好！"
+  ],
+  [
+   "p",
+   "回到村里以后，李强用自己的积蓄，在老房子的一楼开了这个小小的快递站。开始的时候，生意很差。许多老人不会用手机，也不信任网上购物，还有人担心个人信息会泄露。有人对他说：“万一钱付了，东西没到，怎么办？”李强没有生气，也没有放弃，他一个一个地解释，还教大家怎么看商品的图片、怎么付款。他常常说：“不用着急，慢慢来，不懂就问我。”"
+  ],
+  [
+   "p",
+   "然而，困难不只是老人不信任网络。村里的路很窄，快递车开不进来，李强只好自己骑着三轮车，一趟一趟地从镇上把包裹运回来。下雨的时候，路又湿又滑，他有两次差点儿摔倒。有一天，他的妻子心疼地说：“你这样太辛苦了，不如我们回广州吧。”李强沉默了很久，才回答：“再坚持一年吧，只要有一个人需要我，我就不想放弃。”"
+  ],
+  [
+   "p",
+   "渐渐地，情况有了很大的改变。王奶奶是第一个相信他的人。她在网上给孙子买了一双运动鞋，三天以后鞋子真的送到了。孙子高兴得跳了起来。王奶奶也很得意，到处告诉别人：“我也会网上购物了！”从那以后，每天都有人来快递站取东西，有时候门口还排起了队。"
+  ],
+  [
+   "p",
+   "后来，李强发现，快递站不只可以“收”，也可以“寄”。村里的苹果又大又甜，可是以前只能等收购的人来，价格很低，农民的收入也不稳定。现在，他帮村民在网上联系顾客，卖苹果，再用快递送到全国各地。去年秋天，王奶奶的苹果一个星期就卖完了，比以前赚了不少钱。她拿着钱，开心地对李强说：“你这个年轻人，比我的儿子还有办法！”"
+  ],
+  [
+   "p",
+   "现在，李强的快递站已经有了三个年轻的帮手，都是从外地回来的村里人。有人问李强，将来会不会再去城市工作。他想了想，说：“城市有城市的好，村里也有村里的好。我在这里，既可以照顾家人，也可以帮助大家，我觉得这样很好。”"
+  ],
+  [
+   "p",
+   "村里的小学老师说，快递站给孩子们也带来了变化。以前，孩子们很少见到城里的东西，现在，他们在网上订购的图书、画笔和科学玩具，都可以在村里取到。有一个十岁的女孩，用快递来的望远镜观察夜空，说长大以后要当科学家。李强听了十分感动，他觉得，自己做的虽然只是一件小事，但是也许会改变一个孩子的将来。"
+  ],
+  [
+   "p",
+   "这是一个虚构的故事，但是类似的变化，正在中国的许多村子里发生。网络让城市和农村之间的距离变得更近了。"
+  ]
+ ],
+ "en": "The Village Parcel Station",
+ "typeEn": "Profile story",
+ "themeEn": [
+  "Rural e-commerce",
+  "Returning young people",
+  "Urban-rural change"
+ ],
+ "edx": 4,
+ "qa": [
+  [
+   "Why do people find Li Qiang's return odd?",
+   "Wages in the city were much higher than in the village."
+  ],
+  [
+   "What was Li Qiang's idea, and where did it come from?",
+   "To open a parcel station so villagers could shop online; his mum often complained how inconvenient buying things in the village was."
+  ],
+  [
+   "Why was business poor at first?",
+   "Many older people could not use phones and did not trust online shopping."
+  ],
+  [
+   "What made Grandma Wang change people's minds?",
+   "She bought trainers online for her grandson and they arrived in three days, so she told everyone."
+  ],
+  [
+   "How does the station help villagers earn money?",
+   "Li Qiang helps them sell apples online and sends them nationwide by courier, so they get better prices."
+  ],
+  [
+   "Why does Li Qiang prefer staying in the village?",
+   "He can look after his family and help other villagers."
+  ]
+ ],
+ "source": "claude-original",
+ "glossary": [
+  [
+   "李强",
+   "Li Qiang (name)"
+  ],
+  [
+   "广州",
+   "Guangzhou (name)",
+   "Guǎngzhōu"
+  ],
+  [
+   "工厂",
+   "factory"
+  ],
+  [
+   "工资",
+   "wages"
+  ],
+  [
+   "老家",
+   "hometown; ancestral home"
+  ],
+  [
+   "藏",
+   "to hide"
+  ],
+  [
+   "快递站",
+   "parcel station"
+  ],
+  [
+   "村民",
+   "villager"
+  ],
+  [
+   "积蓄",
+   "savings"
+  ],
+  [
+   "生意",
+   "business"
+  ],
+  [
+   "解释",
+   "to explain"
+  ],
+  [
+   "商品",
+   "goods; product"
+  ],
+  [
+   "付款",
+   "to pay"
+  ],
+  [
+   "渐渐",
+   "gradually"
+  ],
+  [
+   "王奶奶",
+   "Grandma Wang (name)",
+   "Wáng nǎinai"
+  ],
+  [
+   "得意",
+   "proud; pleased with oneself"
+  ],
+  [
+   "取",
+   "to collect"
+  ],
+  [
+   "收购",
+   "to buy up; to purchase"
+  ],
+  [
+   "赚",
+   "to earn"
+  ],
+  [
+   "办法",
+   "way; method; resourcefulness"
+  ],
+  [
+   "帮手",
+   "helper"
+  ],
+  [
+   "照顾",
+   "to look after"
+  ],
+  [
+   "虚构",
+   "fictional"
+  ],
+  [
+   "网络",
+   "internet; network"
+  ],
+  [
+   "距离",
+   "distance"
+  ],
+  [
+   "万一",
+   "in case; what if"
+  ],
+  [
+   "加班",
+   "to work overtime"
+  ],
+  [
+   "放弃",
+   "to give up"
+  ],
+  [
+   "信任",
+   "to trust"
+  ],
+  [
+   "三轮车",
+   "tricycle (cargo)"
+  ],
+  [
+   "包裹",
+   "parcel"
+  ],
+  [
+   "滑",
+   "slippery"
+  ],
+  [
+   "摔倒",
+   "to fall over"
+  ],
+  [
+   "沉默",
+   "silent"
+  ],
+  [
+   "坚持",
+   "to persist"
+  ],
+  [
+   "变化",
+   "change"
+  ],
+  [
+   "订购",
+   "to order"
+  ],
+  [
+   "望远镜",
+   "telescope"
+  ],
+  [
+   "观察",
+   "to observe"
+  ],
+  [
+   "科学家",
+   "scientist"
+  ],
+  [
+   "感动",
+   "moved"
+  ],
+  [
+   "将来",
+   "future"
+  ],
+  [
+   "困难",
+   "difficulty"
+  ],
+  [
+   "妻子",
+   "wife"
+  ],
+  [
+   "夜空",
+   "night sky"
+  ],
+  [
+   "窄",
+   "narrow"
+  ],
+  [
+   "工",
+   "work; labour"
+  ]
+ ],
+ "sub": "4A",
+ "kind": "fiction",
+ "tr": [
+  "Li Qiang worked in a factory in Guangzhou for eight years. He worked ten hours a day, sometimes overtime, and ate and slept right next to the factory. The year he turned twenty-eight, he decided to go back to his hometown, a small village hidden in the mountains. Everyone thought it odd: wages in the city were much higher than in the village, so why come back? Li Qiang only smiled and said, \"I want to be closer to my family.\"",
+  "In fact he had had a plan for a long time. Every time he phoned home, his mum would say that buying things in the village was very inconvenient, and you had to travel for more than an hour by bus to reach the town. If the village had a parcel station, villagers could buy what they wanted online without going far; how good that would be!",
+  "After returning to the village, Li Qiang used his own savings to open this little parcel station on the ground floor of his old house. At the beginning business was poor. Many older people could not use a phone and did not trust shopping online, and some worried that personal information would leak out. Someone said to him, \"What if I pay and the goods never arrive?\" Li Qiang did not get angry or give up; he explained one person at a time, and also taught everyone how to look at product photos and how to pay. He often said, \"No need to hurry, take it slowly, and ask me if you don't understand.\"",
+  "However, the difficulty was not only that older people did not trust the internet. The village road was narrow and courier vans could not get in, so Li Qiang had no choice but to ride a tricycle himself, bringing parcels back from town trip after trip. When it rained the road was wet and slippery, and twice he nearly fell. One day his wife said sympathetically, 'You are working too hard. Why don't we go back to Guangzhou?' Li Qiang was silent for a long time before answering, 'Let's hold on one more year. As long as one person needs me, I don't want to give up.'",
+  "Gradually things changed a great deal. Grandma Wang was the first person to trust him. She bought a pair of trainers online for her grandson, and three days later they really arrived. Her grandson was so happy that he jumped up. Grandma Wang was also very proud and told everyone, \"I can shop online too!\" From then on people came to the station to collect things every day, and sometimes there was even a queue at the door.",
+  "Later Li Qiang found that the parcel station could be used not only to \"receive\" but also to \"send\". The apples in the village were big and sweet, but before, villagers could only wait for buyers to come and the price was very low and farmers' incomes were unstable. Now he helps villagers find customers online and sell apples and sends them by courier all over the country. Last autumn, Grandma Wang's apples sold out in a single week, and she earned quite a lot more than before. Holding the money, she said happily to Li Qiang, \"You young man, you are more resourceful than my own son!\"",
+  "Now Li Qiang's parcel station has three young helpers, all villagers who came back from elsewhere. Someone asked Li Qiang whether he would go to work in a city again in the future. He thought for a moment and said, \"The city has its good points, and the village has its good points. Here I can both look after my family and help everyone, and I think that is good.\"",
+  "The village primary-school teacher says the parcel station has also brought changes for children. Before, the children rarely saw things from the city; now the books, paintbrushes and science toys they order online can all be collected in the village. One ten-year-old girl used a telescope delivered by courier to watch the night sky and said that when she grew up she wanted to be a scientist. Li Qiang was deeply moved to hear this; he felt that what he was doing was only a small thing, but perhaps it might change a child's future.",
+  "This is a fictional story, but similar changes are taking place in many villages in China. The internet has brought the distance between city and countryside closer."
+ ],
+ "sources": [],
+ "py": [
+  "Lǐ Qiáng zài Guǎngzhōu de yī jiā gōngchǎng dǎ le bā nián gōng. Tā měitiān gōngzuò shí gè xiǎoshí, yǒushíhou hái yào jiābān, chīfàn, shuìjiào dōu zài gōngchǎng pángbiān. Tā èr shí bā suì nà nián, juédìng huídào lǎojiā, yī gè cáng zài shān lǐ de xiǎo cūnzi. Dàjiā dōu juéde hěn qíguài: chéng lǐ de gōngzī bǐ cūn lǐ gāo duō le, tā wèishénme yào huílai? Lǐ Qiáng zhǐshì xiào xiào, shuō: “Wǒ xiǎng lí jiā rén jìn yīdiǎnr.”",
+  "Qíshí, tā zǎojiù yǒu le yī gè jìhuà. Měi cì dǎdiànhuà huíjiā, māma zǒngshì shuō, cūn lǐ mǎi dōngxī tài bù fāngbiàn le, yào zuò yī gè duō xiǎoshí de chē cáinéng dào zhèn shàng. Rúguǒ cūn lǐ yǒu yī gè kuàidìzhàn, cūnmín bùyòng chū yuǎn mén, jiù kěyǐ zài wǎngshàng mǎi dào xiǎng yào de dōngxī, gāi duō hǎo!",
+  "Huídào cūn lǐ yǐhòu, Lǐ Qiáng yòng zìjǐ de jīxù, zài lǎo fángzi de yī lóu kāi le zhè gè xiǎoxiǎo de kuàidìzhàn. Kāishǐ de shíhou, shēngyì hěn chà. Xǔduō lǎorén bùhuì yòng shǒujī, yě bù xìnrèn wǎngshàng gòuwù, háiyǒu rén dānxīn gè rén xìnxī huì xièlòu. Yǒurén duì tā shuō: “Wànyī qián fù le, dōngxī méi dào, zěnmebàn?” Lǐ Qiáng méiyǒu shēngqì, yě méiyǒu fàngqì, tā yī gè yī gè de jiěshì, hái jiào dàjiā zěnme kàn shāngpǐn de túpiàn, zěnme fùkuǎn. Tā chángcháng shuō: “Bùyòng zháojí, mànmàn lái, bù dǒng jiù wèn wǒ.”",
+  "Rán'ér, kùnnan bù zhǐshì lǎorén bù xìnrèn wǎngluò. Cūn lǐ de lù hěn zhǎi, kuàidì chē kāi bù jìnlái, Lǐ Qiáng zhǐhǎo zìjǐ qí zhe sānlúnchē, yī tàng yī tàng de cóng zhèn shàng bǎ bāoguǒ yùn huílai. Xiàyǔ de shíhou, lù yòu shī yòu huá, tā yǒu liǎng cì chàdiǎnr shuāidǎo. Yǒu yī tiān, tā de qīzǐ xīnténg de shuō: “Nǐ zhèyàng tài xīnkǔ le, bùrú wǒmen huí Guǎngzhōu ba.” Lǐ Qiáng chénmò le hěn jiǔ, cái huídá: “Zài jiānchí yī nián ba, zhǐyào yǒu yī gè rén xūyào wǒ, wǒ jiù bù xiǎng fàngqì.”",
+  "Jiànjiàn de, qíngkuàng yǒu le hěn dà de gǎibiàn. Wáng nǎinai shì dìyī gè xiāngxìn tā de rén. Tā zài wǎngshàng gěi sūnzi mǎi le yī shuāng yùndòng xié, sān tiān yǐhòu xiézi zhēnde sòngdào le. Sūnzi gāoxìng de tiào le qǐlai. Wáng nǎinai yě hěn deyì, dàochù gàosu biéren: “Wǒ yě huì wǎngshàng gòuwù le!” Cóng nà yǐhòu, měitiān dōu yǒurén lái kuàidìzhàn qǔ dōngxī, yǒushíhou ménkǒu hái pái qǐ le duì.",
+  "Hòulái, Lǐ Qiáng fāxiàn, kuàidìzhàn bù zhǐ kěyǐ “shōu”, yě kěyǐ “jì”. Cūn lǐ de píngguǒ yòu dà yòu tián, kěshì yǐqián zhǐnéng děng shōugòu de rén lái, jiàgé hěn dī, nóngmín de shōurù yě bù wěndìng. Xiànzài, tā bāng cūnmín zài wǎngshàng liánxì gùkè, mài píngguǒ, zài yòng kuàidì sòngdào quánguó gèdì. Qùnián qiūtiān, Wáng nǎinai de píngguǒ yī gè xīngqī jiù mài wán le, bǐ yǐqián zhuàn le bùshǎo qián. Tā ná zhe qián, kāixīn de duì Lǐ Qiáng shuō: “Nǐ zhè gè niánqīng rén, bǐ wǒ de érzi háiyǒu bànfǎ!”",
+  "Xiànzài, Lǐ Qiáng de kuàidìzhàn yǐjīng yǒu le sān gè niánqīng de bāngshǒu, dōu shì cóng wàide huílai de cūn lǐ rén. Yǒurén wèn Lǐ Qiáng, jiānglái huì bùhuì zài qù chéngshì gōngzuò. Tā xiǎng le xiǎng, shuō: “Chéngshì yǒu chéngshì de hǎo, cūn lǐ yě yǒu cūn lǐ de hǎo. Wǒ zài zhèlǐ, jì kěyǐ zhàogu jiā rén, yě kěyǐ bāngzhù dàjiā, wǒ juéde zhèyàng hěn hǎo.”",
+  "Cūn lǐ de xiǎoxué lǎoshī shuō, kuàidìzhàn gěi háizimen yě dàilái le biànhuà. Yǐqián, háizimen hěn shǎo jiàndào chéng lǐ de dōngxī, xiànzài, tāmen zài wǎngshàng dìnggòu de túshū, huà bǐ hé kēxué wánjù, dōu kěyǐ zài cūn lǐ qǔ dào. Yǒu yī gè shí suì de nǚ hái, yòng kuàidì lái de wàngyuǎnjìng guānchá yèkōng, shuō zhǎngdà yǐhòu yào dāng kēxuéjiā. Lǐ Qiáng tīng le shífēn gǎndòng, tā juéde, zìjǐ zuò de suīrán zhǐshì yī jiàn xiǎo shì, dànshì yěxǔ huì gǎibiàn yī gè háizi de jiānglái.",
+  "Zhè shì yī gè xūgòu de gùshi, dànshì lèisì de biànhuà, zhèngzài Zhōngguó de xǔduō cūnzi lǐ fāshēng. Wǎngluò ràng chéngshì hé nóngcūn zhījiān de jùlí biàn de gèng jìn le."
+ ]
+}

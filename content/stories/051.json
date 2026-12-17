@@ -1,0 +1,286 @@
+{
+ "id": 51,
+ "title": "包装太多了",
+ "type": "评论文章",
+ "theme": "网上购物、包装垃圾、环保",
+ "level": "HSK 4",
+ "mins": "10 min",
+ "body": [
+  [
+   "p",
+   "上个星期，我在网上买了一支笔，价格只有十块钱。第二天快递就到了，可是我打开箱子的时候，几乎不敢相信自己的眼睛：一个大纸箱，里面装着一个小一点儿的盒子，盒子里面是泡沫塑料，泡沫塑料中间还有一层塑料袋，塑料袋里面才是那支小小的笔。这样的包装，是不是有点儿太夸张了？"
+  ],
+  [
+   "p",
+   "我并不是第一次遇到这种情况，很多朋友也有同样的经历。现在，网上购物已经成了许多人生活的一部分。我们在手机上点一下，东西就会送到家门口。方便当然是方便，但是方便的背后，是越来越多的垃圾。每个周末，我们小区的垃圾站旁边都堆着一座纸箱“小山”，看起来让人担心。"
+  ],
+  [
+   "p",
+   "为什么会这样呢？我认为有三个原因。第一，商家怕东西在路上被压坏，因此宁愿多包几层。第二，商家和顾客都习惯了“包装越好，东西越好”的想法。第三，也是最重要的一点：包装是免费的，所以大家都不心疼。如果每个人都要为多余的包装付钱，我想情况很快就会改变。"
+  ],
+  [
+   "p",
+   "有人也许会反对：商家怕东西坏了，顾客就要投诉，所以多包几层，其实也是对顾客负责。这种看法有一定的道理。然而，我们应该区别“保护”和“浪费”。一本书需要用三层塑料袋吗？一双袜子需要放进一个比鞋盒还大的箱子吗？如果商家愿意花时间想一想，我相信一定有更聪明的办法，既能保证安全，又不会浪费材料。"
+  ],
+  [
+   "p",
+   "那么，我们能做些什么呢？首先，作为顾客，我们可以把几件东西一起买，这样不但可以减少盒子的数量，而且可以节约运费。其次，收到快递以后，可以把纸箱留下来，下次寄东西的时候再用，或者送给需要的人。再次，我们可以在网上留言，告诉商家：“请少用一点儿包装，谢谢！”事实上，很多商家看到这样的留言以后，真的会认真考虑。"
+  ],
+  [
+   "p",
+   "当然，商家也有自己的责任。他们应该想办法设计更合理的盒子，让小东西用小盒子，大东西用大盒子。他们还可以选择更容易分解的材料，比如纸，而不是塑料。我听说，有些公司已经开始使用可以反复使用的快递袋，这是一个很好的开始。"
+  ],
+  [
+   "p",
+   "政府的规定同样重要。如果法律要求商家使用更环保的包装，并且对严重浪费的行为进行处罚，那么情况一定会逐渐好转。另外，学校和社区也可以组织活动，让孩子们从小养成节约的习惯。例如，可以举办“旧纸箱变玩具”的比赛，让大家发现，一个普通的纸箱也能带来很多快乐。"
+  ],
+  [
+   "p",
+   "有人可能会说：“不过是一点儿纸而已，有那么严重吗？”我的回答是：一个人用一点儿纸，当然不严重；但是几百万人、几千万人都这样做，影响就很大了。保护环境，不一定要做什么了不起的大事，从每一次购物开始，我们就可以做出自己的选择。下次再买东西的时候，不妨先问问自己：我真的需要这么多包装吗？"
+  ]
+ ],
+ "en": "Too Much Packaging",
+ "typeEn": "Opinion piece",
+ "themeEn": [
+  "Online shopping",
+  "Packaging waste",
+  "Environmental protection"
+ ],
+ "edx": 3,
+ "qa": [
+  [
+   "What happened when the writer ordered a ten-yuan pen?",
+   "It arrived inside a big box, a smaller box, foam plastic and a plastic bag, which seemed excessive."
+  ],
+  [
+   "Why does the writer say the cardboard \"small mountain\" is worrying?",
+   "It appears every weekend beside the estate's waste station and shows how much rubbish online shopping creates."
+  ],
+  [
+   "List the three reasons the writer gives for too much packaging.",
+   "Sellers fear damage in transit; people think better packaging means a better product; and packaging is free, so nobody feels its cost."
+  ],
+  [
+   "Give two things customers can do.",
+   "Buy several items together; reuse or pass on boxes; leave comments asking sellers to use less packaging."
+  ],
+  [
+   "What can sellers do, according to the writer?",
+   "Design boxes that fit the item, use materials that break down more easily such as paper, and use reusable courier bags."
+  ],
+  [
+   "How does the writer answer the idea that \"it's only a bit of paper\"?",
+   "One person's use is small, but millions doing the same has a large effect, and each purchase is a chance to choose."
+  ]
+ ],
+ "source": "claude-original",
+ "glossary": [
+  [
+   "泡沫塑料",
+   "foam plastic"
+  ],
+  [
+   "夸张",
+   "exaggerated; over the top"
+  ],
+  [
+   "快递",
+   "courier; express delivery"
+  ],
+  [
+   "垃圾站",
+   "waste station; bin area"
+  ],
+  [
+   "堆",
+   "to pile up"
+  ],
+  [
+   "商家",
+   "seller; merchant"
+  ],
+  [
+   "宁愿",
+   "would rather"
+  ],
+  [
+   "免费",
+   "free (of charge)"
+  ],
+  [
+   "心疼",
+   "to feel sorry about the cost"
+  ],
+  [
+   "多余",
+   "unnecessary; extra"
+  ],
+  [
+   "减少",
+   "to reduce"
+  ],
+  [
+   "寄",
+   "to send; to post"
+  ],
+  [
+   "留言",
+   "to leave a comment"
+  ],
+  [
+   "事实上",
+   "in fact"
+  ],
+  [
+   "设计",
+   "to design"
+  ],
+  [
+   "合理",
+   "sensible; reasonable"
+  ],
+  [
+   "材料",
+   "material"
+  ],
+  [
+   "分解",
+   "to break down"
+  ],
+  [
+   "反复",
+   "repeatedly"
+  ],
+  [
+   "影响",
+   "influence; effect"
+  ],
+  [
+   "保护",
+   "to protect"
+  ],
+  [
+   "不妨",
+   "might as well"
+  ],
+  [
+   "了不起",
+   "remarkable"
+  ],
+  [
+   "小区",
+   "housing estate"
+  ],
+  [
+   "方便",
+   "convenient"
+  ],
+  [
+   "投诉",
+   "to complain (officially)"
+  ],
+  [
+   "区别",
+   "to distinguish; difference"
+  ],
+  [
+   "浪费",
+   "to waste"
+  ],
+  [
+   "保证",
+   "to ensure; to guarantee"
+  ],
+  [
+   "安全",
+   "safe; safety"
+  ],
+  [
+   "规定",
+   "regulation; rule"
+  ],
+  [
+   "法律",
+   "law"
+  ],
+  [
+   "环保",
+   "environmentally friendly"
+  ],
+  [
+   "处罚",
+   "to punish; to penalise"
+  ],
+  [
+   "好转",
+   "to improve"
+  ],
+  [
+   "社区",
+   "community"
+  ],
+  [
+   "养成",
+   "to form (a habit)"
+  ],
+  [
+   "习惯",
+   "habit"
+  ],
+  [
+   "节约",
+   "to save; to economise"
+  ],
+  [
+   "举办",
+   "to hold (an event)"
+  ],
+  [
+   "运费",
+   "delivery cost"
+  ],
+  [
+   "经历",
+   "experience"
+  ],
+  [
+   "负责",
+   "to be responsible"
+  ],
+  [
+   "逐渐",
+   "gradually"
+  ],
+  [
+   "纸箱",
+   "cardboard box"
+  ],
+  [
+   "袜子",
+   "sock"
+  ]
+ ],
+ "sub": "3B",
+ "kind": "fiction",
+ "tr": [
+  "Last week I bought a pen online for only ten yuan. The courier arrived the next day, but when I opened the box I almost could not believe my eyes: a large cardboard box, inside it a slightly smaller box, inside that some foam plastic, and in the middle of the foam another layer of plastic bag, and only inside that bag was the tiny pen. Isn't packaging like this a bit over the top?",
+  "This is not the first time I have met this situation. Nowadays online shopping has become part of many people's lives. We tap on our phones and the goods are delivered to our doorstep. It is certainly convenient, but behind the convenience there is more and more rubbish. Every weekend beside the waste station of our housing estate there is a \"small mountain\" of cardboard boxes, which looks worrying.",
+  "Why does this happen? I think there are three reasons. First, sellers are afraid that goods will be crushed on the way, so they would rather wrap them in extra layers. Second, both sellers and customers are used to the idea that \"the better the packaging, the better the product\". Third, and most important: packaging is free, so nobody feels the cost. If everyone had to pay for unnecessary packaging, I think the situation would change very quickly.",
+  "Some people may object: if goods get damaged, customers complain, so wrapping a few extra layers is really being responsible to the customer. There is some truth in this view. However, we should distinguish between 'protection' and 'waste'. Does a book need three layers of plastic bag? Does a pair of socks need to go in a box bigger than a shoebox? If sellers are willing to spend time thinking about it, I believe there is certainly a cleverer way, which can ensure safety without wasting material.",
+  "So what can we do? First, as customers, we can buy several things together, which reduces the number of boxes. Second, after receiving a parcel we can keep the box and use it next time we send something, or give it to someone who needs it. Third, we can leave a comment online telling the seller, \"Please use a little less packaging, thank you!\" In fact, when many sellers see such comments they really do give them serious thought.",
+  "Of course sellers have their own responsibility. They should find ways to design more sensible boxes, with small boxes for small items and big boxes for big items. They could also choose materials that break down more easily, such as paper rather than plastic. I have heard that some companies have already begun to use courier bags that can be used again and again, which is a very good start.",
+  "Government regulations are equally important. If the law requires sellers to use more environmentally friendly packaging and punishes seriously wasteful behaviour, then the situation will surely improve gradually. In addition, schools and communities can organise activities so that children form habits of thrift from a young age. For example, they could hold an 'old cardboard box into toy' competition, letting everyone discover that an ordinary box can also bring a lot of fun.",
+  "Some people may say, \"It's only a bit of paper. Is it really that serious?\" My answer is: one person using a bit of paper is of course not serious; but when millions or tens of millions of people all do the same, the effect is very large. Protecting the environment does not necessarily mean doing something great; from every shopping trip we can make our own choice. The next time you buy something, why not first ask yourself: do I really need this much packaging?"
+ ],
+ "sources": [],
+ "py": [
+  "Shàng gè xīngqī, wǒ zài wǎngshàng mǎi le yī zhī bǐ, jiàgé zhǐyǒu shí kuài qián. Dì'èr tiān kuàidì jiù dào le, kěshì wǒ dǎkāi xiāngzi de shíhou, jīhū bù gǎn xiāngxìn zìjǐ de yǎnjing: yī gè dà zhǐxiāng, lǐmiàn zhuāng zhe yī gè xiǎo yīdiǎnr de hézi, hézi lǐmiàn shì pàomòsùliào, pàomòsùliào zhōngjiān háiyǒu yī céng sùliàodài, sùliàodài lǐmiàn cái shì nà zhī xiǎoxiǎo de bǐ. Zhèyàng de bāozhuāng, shì bùshì yǒudiǎnr tài kuāzhāng le?",
+  "Wǒ bìng bùshì dìyī cì yùdào zhè zhǒng qíngkuàng, hěnduō péngyou yě yǒu tóngyàng de jīnglì. Xiànzài, wǎngshàng gòuwù yǐjīng chéng le xǔduō rén shēnghuó de yībùfen. Wǒmen zài shǒujī shàng diǎn yī xià, dōngxī jiù huì sòngdào jiā ménkǒu. Fāngbiàn dāngrán shì fāngbiàn, dànshì fāngbiàn de bèihòu, shì yuèláiyuè duō de lājī. Měi gè zhōumò, wǒmen xiǎoqū de lājīzhàn pángbiān dōu duī zhe yī zuò zhǐxiāng “xiǎo shān”, kànqǐlai ràng rén dānxīn.",
+  "Wèishénme huì zhèyàng ne? Wǒ rènwéi yǒu sān gè yuányīn. Dìyī, shāngjiā pà dōngxī zài lùshang bèi yā huài, yīncǐ nìngyuàn duō bāo jǐ céng. Dì'èr, shāngjiā hé gùkè dōu xíguàn le “bāozhuāng yuè hǎo, dōngxī yuè hǎo” de xiǎngfǎ. Dì sān, yě shì zuì zhòngyào de yī diǎn: bāozhuāng shì miǎnfèi de, suǒyǐ dàjiā dōu bù xīnténg. Rúguǒ měi gè rén dōu yào wèi duōyú de bāozhuāng fù qián, wǒ xiǎng qíngkuàng hěn kuài jiù huì gǎibiàn.",
+  "Yǒurén yěxǔ huì fǎnduì: shāngjiā pà dōngxī huài le, gùkè jiùyào tóusù, suǒyǐ duō bāo jǐ céng, qíshí yě shì duì gùkè fùzé. Zhè zhǒng kànfǎ yǒu yīdìng de dàoli. Rán'ér, wǒmen yīnggāi qūbié “bǎohù” hé “làngfèi”. Yī běn shū xūyào yòng sān céng sùliàodài ma? Yī shuāng wàzi xūyào fàng jìn yī gè bǐ xié hé hái dà de xiāngzi ma? Rúguǒ shāngjiā yuànyì huā shíjiān xiǎng yī xiǎng, wǒ xiāngxìn yīdìng yǒu gèng cōngming de bànfǎ, jì néng bǎozhèng ānquán, yòu bùhuì làngfèi cáiliào.",
+  "Nàme, wǒmen néng zuò xiē shénme ne? Shǒuxiān, zuòwéi gùkè, wǒmen kěyǐ bǎ jǐ jiàn dōngxī yīqǐ mǎi, zhèyàng bùdàn kěyǐ jiǎnshǎo hézi de shùliàng, érqiě kěyǐ jiéyuē yùnfèi. Qícì, shōudào kuàidì yǐhòu, kěyǐ bǎ zhǐxiāng liúxià lái, xiàcì jì dōngxī de shíhou zài yòng, huòzhě sònggěi xūyào de rén. Zàicì, wǒmen kěyǐ zài wǎngshàng liúyán, gàosu shāngjiā: “Qǐng shǎo yòng yīdiǎnr bāozhuāng, xièxie!” Shìshíshàng, hěnduō shāngjiā kàndào zhèyàng de liúyán yǐhòu, zhēnde huì rènzhēn kǎolǜ.",
+  "Dāngrán, shāngjiā yě yǒu zìjǐ de zérèn. Tāmen yīnggāi xiǎng bànfǎ shèjì gèng hélǐ de hézi, ràng xiǎo dōngxī yòng xiǎo hézi, dà dōngxī yòng dà hézi. Tāmen hái kěyǐ xuǎnzé gèng róngyì fēnjiě de cáiliào, bǐrú zhǐ, ér bùshì sùliào. Wǒ tīngshuō, yǒuxiē gōngsī yǐjīng kāishǐ shǐyòng kěyǐ fǎnfù shǐyòng de kuàidì dài, zhè shì yī gè hěn hǎo de kāishǐ.",
+  "Zhèngfǔ de guīdìng tóngyàng zhòngyào. Rúguǒ fǎlǜ yāoqiú shāngjiā shǐyòng gèng huánbǎo de bāozhuāng, bìngqiě duì yánzhòng làngfèi de xíngwéi jìnxíng chǔfá, nàme qíngkuàng yīdìng huì zhújiàn hǎozhuǎn. Lìngwài, xuéxiào hé shèqū yě kěyǐ zǔzhī huódòng, ràng háizimen cóngxiǎo yǎngchéng jiéyuē de xíguàn. Lìrú, kěyǐ jǔbàn “jiù zhǐxiāng biàn wánjù” de bǐsài, ràng dàjiā fāxiàn, yī gè pǔtōng de zhǐxiāng yě néng dàilái hěnduō kuàilè.",
+  "Yǒurén kěnéng huì shuō: “Bùguò shì yīdiǎnr zhǐ éryǐ, yǒu nàme yánzhòng ma?” Wǒ de huídá shì: yī gè rén yòng yīdiǎnr zhǐ, dāngrán bù yánzhòng; dànshì jǐ bǎi wàn rén, jǐ qiānwàn rén dōu zhèyàng zuò, yǐngxiǎng jiù hěn dà le. Bǎohù huánjìng, bù yīdìng yào zuò shénme lebùqǐ de dàshì, cóng měi yī cì gòuwù kāishǐ, wǒmen jiù kěyǐ zuò chū zìjǐ de xuǎnzé. Xiàcì zài mǎi dōngxī de shíhou, bùfáng xiān wèn wèn zìjǐ: wǒ zhēnde xūyào zhème duō bāozhuāng ma?"
+ ]
+}
