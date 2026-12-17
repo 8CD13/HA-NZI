@@ -61,6 +61,27 @@ const server = http.createServer((q, r) => {
   ok((await p.textContent('main')).includes('You Have Read Every Article') && !!(await p.$('[data-act="resetread"]')) && !!(await p.$('a[href="#stories"].btn')), 'infinite: friendly all-read message with reset and library buttons');
   await p.click('[data-act="resetread"]'); await p.waitForTimeout(150);
   ok(await p.evaluate(() => S.read.length === 0 && document.querySelectorAll('.story').length === 1), 'infinite: reset brings articles back');
+  // reference moved into Practice; grammar and idioms
+  await go(p, 'practice');
+  ok(await p.evaluate(() => { const h = [...document.querySelectorAll('main h2')].map(x => x.textContent); const c = [...document.querySelectorAll('main .cards')]; return JSON.stringify(h) === '["Reference","In Development"]' && c[0].children.length === 1 && /Reading Comprehension/.test(c[0].textContent) && c[2].querySelectorAll('.wip').length === 4 && [...c[2].querySelectorAll('.wip .tag')].every(t => t.textContent === 'In Development'); }), 'practice: Reading Comprehension, Reference, then In Development items');
+  await p.evaluate(() => (location.hash = 'reference')); await p.waitForTimeout(250); ok(await p.evaluate(() => location.hash === '#practice'), '#reference redirects to Practice');
+  await p.evaluate(() => (location.hash = 'words')); await p.waitForTimeout(250); ok(await p.evaluate(() => location.hash === '#practice' && !document.body.innerText.includes('Theme Vocabulary')), 'Theme Vocabulary removed');
+  await go(p, 'grammar');
+  ok(await p.evaluate(() => document.querySelectorAll('.gc').length === D.gram.length && D.gram.length > 190 && D.gram.every(g => g.examples.length >= 1 && g.explanation && g.meaning)), 'grammar: every pattern has a card with explanation and examples (' + await p.evaluate(() => D.gram.length) + ')');
+  await p.click('[data-gl="3"]'); ok(await p.evaluate(() => [...document.querySelectorAll('.gc .tag.hl')].every(t => t.textContent === 'HSK 3') && document.querySelectorAll('.gc').length > 50), 'grammar: HSK level filter');
+  await p.fill('#gq', '把'); await p.waitForTimeout(100); ok(await p.evaluate(() => document.querySelectorAll('.gc').length >= 1 && document.querySelectorAll('.gc').length < 15), 'grammar: text filter works with the level filter');
+  await go(p, 'idioms');
+  ok(await p.evaluate(() => { const d = document.querySelector('details.as'); return d && !d.open && d.querySelector('summary').textContent.startsWith('Beyond HSK 4') && document.querySelectorAll('.gc').length === D.idioms.length; }), 'idioms: core list plus collapsed Beyond HSK 4 group');
+  await p.fill('#q', '一帆风顺'); await p.waitForTimeout(500); ok((await p.textContent('main')).includes('一帆风顺'), 'site search finds idioms');
+  await p.fill('#q', '把 sentence'); await p.waitForTimeout(500); ok((await p.textContent('main')).includes('把'), 'site search finds grammar');
+  // listening slow option, remembered
+  await go(p, 'listening'); await p.evaluate(() => { window.__r = []; const o = speechSynthesis.speak.bind(speechSynthesis); speechSynthesis.speak = u => { window.__r.push(u.rate); }; });
+  await p.click('[data-say="0"]'); await p.click('[data-spd="1"]'); await p.click('[data-say="0"]');
+  ok(await p.evaluate(() => window.__r.length === 2 && window.__r[1] < window.__r[0] * 0.8 && window.__r[1] > window.__r[0] * 0.7), 'listening: Slow plays at about 0.75x');
+  await p.reload(); await p.waitForTimeout(400); ok(await p.evaluate(() => S.slow === true && document.querySelector('[data-spd="1"]').classList.contains('on')), 'listening: choice is remembered');
+  // home heading colours
+  await go(p, 'home');
+  ok(await p.evaluate(() => { const c = q => getComputedStyle(document.querySelector(q)).color; return c('h1 .gd') === 'rgb(218, 165, 32)' && !document.querySelector('.hero p').textContent.includes('Edexcel') && document.querySelectorAll('.hero .rd').length === 2 && [...document.querySelectorAll('.hero .rd')].map(x => x.textContent).join() === 'A-Level Chinese,Highlight any Chinese'; }), 'home: gold A*, red A-Level Chinese and Highlight any Chinese, no "Edexcel"');
   // title case
   await go(p, 'home');
   const heads = await p.$$eval('main h1,main h2', a => a.map(x => x.textContent.trim()));
