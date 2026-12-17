@@ -1,6 +1,6 @@
 # Feature audit (Phase 0)
 
-Audited against `docs/ORIGINAL_FEATURES.md` on 2026-12-17, by reading `src/app.js`, `src/content.js`, `content/` and `docs/ARCHITECTURE.md`. Status is for the site as it stands before the overhaul. "Plan" says what this brief does about it. A final pass will update the statuses at the end of Phase 4.
+Audited against `docs/ORIGINAL_FEATURES.md` on 2026-12-17, by reading `src/app.js`, `src/content.js`, `content/` and `docs/ARCHITECTURE.md`. Status is for the site as it stands before the overhaul. "Plan" says what this brief does about it. Final statuses are in the Outcome section at the end.
 
 | # | Feature | Status | Note | Plan |
 |---|---|---|---|---|
@@ -65,3 +65,7 @@ Audited against `docs/ORIGINAL_FEATURES.md` on 2026-12-17, by reading `src/app.j
   - **Timed Paper 1 with real audio (#44)**: needs recorded audio; the current mini-set stays, labelled as a practice set.
   - **Content work**: model answers (#3), more stories (#17), model essays (#16), extra set works, corrections for translation practice (#41, #42), grammar mistakes (#37).
 - Realistic in this brief: navigation (Phase 1), visuals (Phase 2), dictionary Swap and Edexcel relevance (Phase 3), accounts, dashboard, bank filters and import, notes on vocab, Anki spec, settings (Phase 4).
+
+## Outcome (end of Phase 4)
+
+Changed since the table above: 1 (sub-theme headings, Phase 1), 20 (library filters, Phase 1), 21/28/29/30 (dictionary popup, per-word breakdown, dictionary-backed Swap, Edexcel relevance tag, Phase 3), 22/25/31/33 (Account page: bank, filters, bookmarks, difficult flag, dashboard, Phase 4) are now Done. 34 is Partial (dictionary-similar words only; no antonyms or collocations). Still Missing or Deferred: 3, 6, 7, 10, 16 (model answers and content depth), 17 (more stories), 24 (AI story generator, needs key and cost decision) and an LLM explain-in-context for 28.

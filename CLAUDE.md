@@ -1,11 +1,11 @@
 # HA*NZI - project guide for Claude Code
 
-An all-in-one **Edexcel A-level Chinese (9CN0)** revision site for one student (Connor, Oxbridge applicant). Built as **one self-contained `dist/index.html`**, deployed by GitHub upload to **Cloudflare Pages**. Simplified characters only for now. **Dark mode only** (no light mode yet, by request).
+An all-in-one **Edexcel A-level Chinese (9CN0)** revision site for one student (Connor, Oxbridge applicant). Built as **one self-contained `dist/index.html`**, deployed by GitHub upload to **Cloudflare Pages**. Simplified characters only for now. **Dark mode only** (no light mode yet, by request). Accounts (Google sign-in, sync) are optional; guests keep everything in the browser.
 
 ## Product rules (decided by the user - do not change without asking)
-1. **All navigation and main content is English.** Only the learning content is Chinese (reading texts, speaking key vocabulary, Chinese examples). Never put Chinese in menus, headings, buttons or explanations.
+1. **All navigation and main content is English.** Only the learning content is Chinese (reading texts, speaking key vocabulary, Chinese examples). Never put Chinese in menus, headings, buttons or explanations. One exception: large faint decorative glyphs behind page headers (`.deco`, `aria-hidden`).
 2. **One file.** The site must keep working as a single HTML file (it is previewed inside the Claude app). Only split data out if the file passes about 3 MB and performance suffers - and then keep a `--single` build.
-3. **Look and feel:** liquid-glass (backdrop-filter), minimal and modern, background `#202020`, royal red `#AB2330` main accent, royal gold `#DAA520` ONLY for special highlights (the A* in the logo), matching orange / purple / yellow for colour coding the four themes (`COL` in `src/content.js`). Fonts Gloock, Schibsted Grotesk, Noto Serif SC. Top bar is a short rounded glass pill (logo, search, hamburger with Speaking / Reading / Writing); on mobile it becomes a short rounded bottom bar with round icons. Home page has three square cards (Speaking, Listening, Reading), **no progress bars**.
+3. **Look and feel (ink, lacquer and seal, see docs/DECISIONS.md):** background `#202020` with four surface levels, grain, blur only on the top bar, mobile bar and popup. Royal red `#AB2330` for fills, borders and seal badges (red text uses `--rt`), royal gold `#DAA520` ONLY for hairlines, stars, HSK tags and the A* in the logo, four theme accent colours (`COL` in `src/content.js`). Fonts: Bricolage Grotesque (Latin) and Noto Sans SC (Chinese); Gloock, Schibsted Grotesk and Noto Serif SC are retired. Nav (desktop pill / mobile bottom bar): Home, Speaking, Set works, Stories, Practice, Reference, Search, Account. Home has three square cards (Speaking, Listening, Reading), **no progress bars** (the Account dashboard may have them).
 4. **Copyright:** never embed text from the set works 《一只叫凤的鸽子》 / 《十七岁的单车》 (or any other copyrighted book/film script). Own-words notes and a "paste your own copy" box (stored in the browser only) are fine. Stories in `content/stories` are the user's own or original.
 5. Be honest in the UI: fictional people/data are labelled as fictional in the story text; no invented statistics presented as real.
 
@@ -13,6 +13,7 @@ An all-in-one **Edexcel A-level Chinese (9CN0)** revision site for one student (
 ```
 pip install -r requirements.txt     # jieba, pypinyin (build only)
 npm install && npx playwright install chromium   # tests only
+npm run dict         # rebuild dict/ shards from CC-CEDICT (data/cedict_raw, git-ignored)
 npm run validate     # content checks (schema, glossary coverage, resources)   <- run first
 npm run build        # content/ + src/ -> dist/index.html  (+ syntax check)
 npm test             # headless smoke test of dist/index.html (desktop + 390px mobile)
@@ -33,6 +34,9 @@ content/hsk_base.json     word -> [pinyin, english, hskLevel] (level 7 = HSK 7-9
 content/dict_extra.json   extra glossed non-HSK words
 content/swaps.txt         "word|easier;alternatives|note" for the Swap button
 content/resources.json    Resources page data (NOT yet wired into the app - see ROADMAP)
+dict/ (+ dist/dict/)      64 CC-CEDICT shards, fetched lazily by the popup
+functions/api/            Cloudflare Pages Functions (Google login, profile, sync) on D1
+migrations/               D1 schema; manual setup steps in docs/SETUP_ACCOUNTS.md
 content/planned/          story backlog (briefs, not yet written)
 assets/                   logo data URIs (.b64) and the brand pack PNG
 scripts/build.py          the whole build; scripts/validate.py content checks
@@ -42,12 +46,14 @@ docs/                     ARCHITECTURE, CONTENT_GUIDE, ROADMAP, DEPLOY, STORY_BA
 
 ## How things work (read docs/ARCHITECTURE.md for detail)
 - Build injects all data as one JSON blob (`<script id="data">`), then `src/content.js` + `src/app.js` run in a single `<script>`. Router is hash-based (`#speaking/1/1.1a`).
-- State is one object `S`, saved to `localStorage['hanzi3']` (vocab bank, notes, marks, passages, read, time, settings). No backend yet: **no accounts or cloud sync**.
+- State is one object `S`, saved to `localStorage['hanzi3']` (vocab bank, notes, marks, passages, read, time, settings). Optional Google sign-in syncs it to D1 via `functions/api` (newest change per key wins; see docs/DECISIONS.md Phase 4).
 - **Dictionary rule that matters:** the popup segments Chinese greedily using only dictionary keys. A non-HSK word is a key only if it has an English gloss (story `glossary` or speaking gloss). Un-glossed compounds are deliberately left out so they split into known parts. `scripts/build.py:seg` must mirror `seg()` in `app.js`.
 - Selection popup (Translate / Swap for easier / Add to bank / Save passage) listens to `selectionchange` with a 500 ms debounce so it works with touch selection. Chips (`.chip`) open the same popup on tap.
-- Anki export: UTF-8 with BOM, every field quoted, **no header row**, `english,"chinese pinyin"` or reversed.
+- Anki export: no BOM, **no header row**, comma separated, quote only where needed, `english,chinese,pinyin` or `chinese,pinyin,english`.
 
 ## Gotchas that already bit us
+- Windows: the npm scripts use `python`, not `python3`.
+- `git push origin main` deploys the live site (Cloudflare Pages). Pushing is allowed via `.claude/settings.local.json`.
 - `'use strict'` is on: declare every `routes.x`/variable (`const routes={}` etc.).
 - Ids contain dots (`q-1.1a`): use `getElementById` or `[id="q-1.1a"]`, never `#q-1.1a`.
 - Never call `feed.i++` inside a `.find()` predicate (it ran once per element and skipped stories).
