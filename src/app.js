@@ -119,7 +119,7 @@ const PARENT={pigeon:'setworks',bicycle:'setworks',essays:'setworks',irp:'speaki
 const NAMES={home:'Home',speaking:'Speaking',setworks:'Set works',stories:'Stories',practice:'Practice',reference:'Reference',account:'Account',search:'Search'};
 function route(){closePop();clearInterval(timer);io?.disconnect();const h=location.hash.replace(/^#\/?/,'')||'home',[r,...a]=h.split('/');$$('#q,#mq').forEach(i=>i.value='');const fn=routes[r]||routes.home;const top=PARENT[r]||(r==='stories'&&a[0]?'stories':(r==='speaking'&&a[0]?'speaking':r));let crumb='';
 if(PARENT[r]||a[0])crumb=`<nav class="crumb" aria-label="Breadcrumb"><a href="#${PARENT[r]||r}">${NAMES[PARENT[r]||r]}</a></nav>`;
-main.innerHTML=crumb+fn(...a);
+const DECO={home:'汉',speaking:'说',setworks:'书',stories:'读',practice:'练',reference:'典',account:'我'},dz=r==='speaking'&&a[0]?['','家','文','网','改'][+a[0]]:DECO[top]||'汉';main.innerHTML=`<div class="deco" lang="zh" aria-hidden="true" style="--ac:${COL[(r==='speaking'&&+a[0]?+a[0]:(({home:1,speaking:1,setworks:3,stories:3,practice:2,reference:4,account:1})[top]||1))-1]}">${dz}</div>`+crumb+fn(...a);
 $$('.tab a,.dnav a').forEach(x=>x.classList.toggle('on',x.getAttribute('href')==='#'+(NAMES[top]?top:'home')));
 if(r==='stories'&&a[0]){const st=ST.find(x=>x.id==a[0]);if(st){S.last={h,t:st.en};save()}}if(r==='speaking'&&a[1]){S.last={h,t:'Question '+a[1]};save()}
 if(r==='infinite')setupFeed();
@@ -133,7 +133,7 @@ function sentenceOf(node,t){const el=(node.nodeType===3?node.parentElement:node)
 const ctxOf=n=>(n.nodeType===3?n.parentElement:n).closest('[data-ctx]')?.dataset.ctx||'';
 function openPop(text,rect,node,range){closePop();const chip=!!(node.nodeType===3?node.parentElement:node).closest('.chip');cur={text,sent:chip?'':sentenceOf(node,text),ctx:ctxOf(node),range};pop=document.createElement('div');pop.className='pop';
 pop.innerHTML=`<b lang="zh" style="font-size:1.15rem">${esc(text)}</b> <span class="py">${esc(pinyinOf(text))}</span><div class="row"><button class="btn small" data-p="tr">Translate</button><button class="btn small" data-p="sw">Swap for easier</button><button class="btn small red" data-p="add">Add to bank</button><button class="btn small" data-p="save">Save passage</button></div><div class="res"></div>`;
-document.body.append(pop);pop.style.top=rect.bottom+scrollY+8+'px';pop.style.left=Math.max(6,Math.min(rect.left+scrollX,innerWidth+scrollX-pop.offsetWidth-6))+'px';
+document.body.append(pop);pop.style.top=rect.bottom+scrollY+8+'px';pop.style.left=Math.max(6,Math.min(rect.left+scrollX,innerWidth+scrollX-pop.offsetWidth-16))+'px';
 pop.addEventListener('mousedown',e=>e.preventDefault());showTr()}
 const res=h=>{if(pop)$('.res',pop).innerHTML=h};
 function showTr(){const ws=zhWords(cur.text);let list=ws;if(ws.length>8)list=ws.filter(w=>(DICT[w]?.[2]||9)>=4).slice(0,10);
