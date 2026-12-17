@@ -1,0 +1,610 @@
+[
+ {
+  "id": "i1",
+  "idiom": "不好意思",
+  "pinyin": "bùhǎo yìsī",
+  "literal": "not good meaning",
+  "meaning": "excuse me; embarrassed; sorry",
+  "usage": "Polite apology or a way to say you feel awkward. Also used to soften a request.",
+  "example": {
+   "zh": "不好意思，请问洗手间在哪儿？",
+   "py": "bùhǎoyìsī, qǐngwèn xǐshǒujiān zài nǎér?",
+   "en": "Excuse me, where is the toilet?"
+  },
+  "level": 2,
+  "list": "HSK 2 · 3.0",
+  "group": "core"
+ },
+ {
+  "id": "i2",
+  "idiom": "一路平安",
+  "pinyin": "yīlù píngān",
+  "literal": "one road peace-and-safe",
+  "meaning": "have a safe journey",
+  "usage": "Said to someone who is about to travel.",
+  "example": {
+   "zh": "明天你要出发了，祝你一路平安。",
+   "py": "míngtiān nǐ yào chūfā le, zhù nǐ yílùpíngān.",
+   "en": "You are leaving tomorrow, have a safe journey."
+  },
+  "level": 2,
+  "list": "HSK 2 · 3.0",
+  "group": "core"
+ },
+ {
+  "id": "i3",
+  "idiom": "一路顺风",
+  "pinyin": "yīlù shùnfēng",
+  "literal": "one road following-wind",
+  "meaning": "bon voyage; smooth sailing",
+  "usage": "A friendly farewell to a traveller. Slightly lighter than 一路平安.",
+  "example": {
+   "zh": "祝你一路顺风，到了给我打电话。",
+   "py": "zhù nǐ yīlùshùnfēng, dào le gěi wǒ dǎdiànhuà.",
+   "en": "Have a good trip and phone me when you arrive."
+  },
+  "level": 2,
+  "list": "HSK 2 · 3.0",
+  "group": "core"
+ },
+ {
+  "id": "i4",
+  "idiom": "五颜六色",
+  "pinyin": "wǔyán liùsè",
+  "literal": "five faces six colours",
+  "meaning": "colourful; of every colour",
+  "usage": "Describes many bright colours together, often for flowers, clothes or lights.",
+  "example": {
+   "zh": "公园里有五颜六色的花。",
+   "py": "gōngyuán lǐ yǒu wǔyánliùsè de huā.",
+   "en": "There are flowers of every colour in the park."
+  },
+  "level": 4,
+  "list": "HSK 4 · 3.0",
+  "group": "core"
+ },
+ {
+  "id": "i5",
+  "idiom": "另一方面",
+  "pinyin": "lìngyī fāngmiàn",
+  "literal": "other one aspect",
+  "meaning": "on the other hand",
+  "usage": "A linking phrase in arguments. Pairs with 一方面. A set phrase rather than a classical idiom.",
+  "example": {
+   "zh": "一方面他喜欢这份工作，另一方面工资太低。",
+   "py": "yìfāngmiàn tā xǐhuān zhèfèn gōngzuò, lìngyìfāngmiàn gōngzī tàidī.",
+   "en": "On the one hand he likes the job; on the other the pay is too low."
+  },
+  "level": 3,
+  "list": "HSK 3 · 3.0",
+  "group": "core"
+ },
+ {
+  "id": "i6",
+  "idiom": "一般来说",
+  "pinyin": "yībān láishuō",
+  "literal": "general come say",
+  "meaning": "generally speaking",
+  "usage": "Introduces a general rule before an exception. Useful in speaking and essays.",
+  "example": {
+   "zh": "一般来说，中国人晚饭吃得比较早。",
+   "py": "yìbānláishuō, zhōngguó rén wǎnfàn chī dé bǐjiào zǎo.",
+   "en": "Generally speaking, Chinese people eat dinner fairly early."
+  },
+  "level": 4,
+  "list": "HSK 4 · 3.0",
+  "group": "core"
+ },
+ {
+  "id": "i7",
+  "idiom": "各种各样",
+  "pinyin": "gèzhǒng gèyàng",
+  "literal": "each kind each manner",
+  "meaning": "all kinds of; varied",
+  "usage": "Describes variety. Goes before a noun, often with 的.",
+  "example": {
+   "zh": "商店里有各种各样的水果。",
+   "py": "shāngdiàn lǐ yǒu gèzhǒnggèyàng de shuǐguǒ.",
+   "en": "The shop has all kinds of fruit."
+  },
+  "level": 0,
+  "list": "Not in HSK 3.0 list",
+  "group": "beyond"
+ },
+ {
+  "id": "i8",
+  "idiom": "马马虎虎",
+  "pinyin": "mǎmǎ hǔhǔ",
+  "literal": "horse-horse tiger-tiger",
+  "meaning": "so-so; careless",
+  "usage": "As an answer to 'How are you?' it means 'so-so'. Describing a person it means careless.",
+  "example": {
+   "zh": "我的汉语马马虎虎。",
+   "py": "wǒ de hànyǔ mǎmǎhǔhǔ.",
+   "en": "My Chinese is so-so."
+  },
+  "level": 0,
+  "list": "Not in HSK 3.0 list",
+  "group": "beyond"
+ },
+ {
+  "id": "i9",
+  "idiom": "一模一样",
+  "pinyin": "yīmú yīyàng",
+  "literal": "one mould one manner",
+  "meaning": "exactly the same",
+  "usage": "Says two things look or are identical.",
+  "example": {
+   "zh": "这两个包一模一样。",
+   "py": "zhè liǎnggè bāo yīmúyīyàng.",
+   "en": "These two bags are exactly the same."
+  },
+  "level": 6,
+  "list": "HSK 6 · 3.0",
+  "group": "beyond"
+ },
+ {
+  "id": "i10",
+  "idiom": "乱七八糟",
+  "pinyin": "luànqī bāzāo",
+  "literal": "chaotic seven eight messy",
+  "meaning": "in a mess; chaotic",
+  "usage": "Describes a messy room, thoughts or situation. Informal.",
+  "example": {
+   "zh": "他的房间乱七八糟。",
+   "py": "tā de fángjiān luànqībāzāo.",
+   "en": "His room is a complete mess."
+  },
+  "level": 7,
+  "list": "HSK 7–9 · 3.0",
+  "group": "beyond"
+ },
+ {
+  "id": "i11",
+  "idiom": "讨价还价",
+  "pinyin": "tǎojià huánjià",
+  "literal": "ask price pay-back price",
+  "meaning": "to haggle",
+  "usage": "Bargaining over price at a market. Can be figurative for negotiating.",
+  "example": {
+   "zh": "她在市场上和老板讨价还价。",
+   "py": "tā zài shìchǎng shàng hé lǎobǎn tǎojiàhuánjià.",
+   "en": "She is haggling with the stallholder at the market."
+  },
+  "level": 6,
+  "list": "HSK 6 · 3.0",
+  "group": "beyond"
+ },
+ {
+  "id": "i12",
+  "idiom": "自言自语",
+  "pinyin": "zìyán zìyǔ",
+  "literal": "self speak self talk",
+  "meaning": "to talk to oneself",
+  "usage": "Describes someone muttering or thinking aloud.",
+  "example": {
+   "zh": "他一边走路，一边自言自语。",
+   "py": "tā yībiān zǒulù, yībiān zìyánzìyǔ.",
+   "en": "He mutters to himself as he walks."
+  },
+  "level": 6,
+  "list": "HSK 6 · 3.0",
+  "group": "beyond"
+ },
+ {
+  "id": "i13",
+  "idiom": "不知不觉",
+  "pinyin": "bùzhī bùjué",
+  "literal": "not know not feel",
+  "meaning": "without realising",
+  "usage": "Time or change passes without being noticed.",
+  "example": {
+   "zh": "不知不觉，一年过去了。",
+   "py": "bùzhībùjué, yīnián guòqù le.",
+   "en": "Without realising it, a year had passed."
+  },
+  "level": 7,
+  "list": "HSK 7–9 · 3.0",
+  "group": "beyond"
+ },
+ {
+  "id": "i14",
+  "idiom": "丰富多彩",
+  "pinyin": "fēngfù duōcǎi",
+  "literal": "rich many colours",
+  "meaning": "rich and varied",
+  "usage": "Used about life, activities, culture and content. A positive, formal phrase.",
+  "example": {
+   "zh": "大学生活丰富多彩。",
+   "py": "dàxué shēnghuó fēngfùduōcǎi.",
+   "en": "University life is rich and varied."
+  },
+  "level": 7,
+  "list": "HSK 7–9 · 3.0",
+  "group": "beyond"
+ },
+ {
+  "id": "i15",
+  "idiom": "大吃一惊",
+  "pinyin": "dàchī yījīng",
+  "literal": "big eat one fright",
+  "meaning": "to be greatly surprised",
+  "usage": "Often used in a narrative after hearing or seeing something surprising.",
+  "example": {
+   "zh": "听到这个消息，我大吃一惊。",
+   "py": "tīngdào zhège xiāoxī, wǒ dàchīyījīng.",
+   "en": "I was greatly shocked to hear the news."
+  },
+  "level": 7,
+  "list": "HSK 7–9 · 3.0",
+  "group": "beyond"
+ },
+ {
+  "id": "i16",
+  "idiom": "一心一意",
+  "pinyin": "yīxīn yīyì",
+  "literal": "one heart one mind",
+  "meaning": "wholeheartedly",
+  "usage": "Doing something with full concentration or loyalty.",
+  "example": {
+   "zh": "她一心一意地照顾孩子。",
+   "py": "tā yìxīnyíyì dì zhàogù háizi.",
+   "en": "She looks after the child with all her heart."
+  },
+  "level": 7,
+  "list": "HSK 7–9 · 3.0",
+  "group": "beyond"
+ },
+ {
+  "id": "i17",
+  "idiom": "三心二意",
+  "pinyin": "sānxīn èryì",
+  "literal": "three hearts two minds",
+  "meaning": "half-hearted",
+  "usage": "The opposite of 一心一意: lacking focus or being unsure.",
+  "example": {
+   "zh": "做作业不能三心二意。",
+   "py": "zuòzuòyè bùnéng sānxīnèryì.",
+   "en": "You cannot do homework half-heartedly."
+  },
+  "level": 0,
+  "list": "Not in HSK 3.0 list",
+  "group": "beyond"
+ },
+ {
+  "id": "i18",
+  "idiom": "自由自在",
+  "pinyin": "zìyóu zìzài",
+  "literal": "free and at ease",
+  "meaning": "carefree; free",
+  "usage": "Describes a relaxed, unrestricted way of life.",
+  "example": {
+   "zh": "小鸟在天空中自由自在地飞。",
+   "py": "xiǎoniǎo zài tiānkōng zhōng zìyóuzìzài dìfēi.",
+   "en": "Birds fly freely in the sky."
+  },
+  "level": 7,
+  "list": "HSK 7–9 · 3.0",
+  "group": "beyond"
+ },
+ {
+  "id": "i19",
+  "idiom": "与众不同",
+  "pinyin": "yǔzhòng bùtóng",
+  "literal": "with the crowd not same",
+  "meaning": "stand out; unique",
+  "usage": "Describes someone or something different from the others, usually positive.",
+  "example": {
+   "zh": "他的想法与众不同。",
+   "py": "tā de xiǎngfǎ yǔzhòngbùtóng.",
+   "en": "His ideas are different from everyone else's."
+  },
+  "level": 7,
+  "list": "HSK 7–9 · 3.0",
+  "group": "beyond"
+ },
+ {
+  "id": "i20",
+  "idiom": "无论如何",
+  "pinyin": "wúlùn rúhé",
+  "literal": "no matter how",
+  "meaning": "in any case; whatever happens",
+  "usage": "Expresses determination or a bottom line.",
+  "example": {
+   "zh": "无论如何，我明天一定来。",
+   "py": "wúlùnrúhé, wǒ míngtiān yídìng lái.",
+   "en": "Whatever happens, I will come tomorrow."
+  },
+  "level": 7,
+  "list": "HSK 7–9 · 3.0",
+  "group": "beyond"
+ },
+ {
+  "id": "i21",
+  "idiom": "总而言之",
+  "pinyin": "zǒngér yánzhī",
+  "literal": "sum and speak",
+  "meaning": "in short; to sum up",
+  "usage": "Opens a conclusion. Useful at the end of an essay or speaking answer.",
+  "example": {
+   "zh": "总而言之，我们应该保护环境。",
+   "py": "zǒngéryánzhī, wǒmen yīnggāi bǎohùhuánjìng.",
+   "en": "In short, we should protect the environment."
+  },
+  "level": 6,
+  "list": "HSK 6 · 3.0",
+  "group": "beyond"
+ },
+ {
+  "id": "i22",
+  "idiom": "实事求是",
+  "pinyin": "shíshì qiúshì",
+  "literal": "truth seek from facts",
+  "meaning": "be practical and realistic",
+  "usage": "Judge by facts, not opinions. A phrase from Chinese political language that is also used in everyday speech.",
+  "example": {
+   "zh": "做研究要实事求是。",
+   "py": "zuò yánjiū yào shíshìqiúshì.",
+   "en": "Research must be based on facts."
+  },
+  "level": 6,
+  "list": "HSK 6 · 3.0",
+  "group": "beyond"
+ },
+ {
+  "id": "i23",
+  "idiom": "名胜古迹",
+  "pinyin": "míngshèng gǔjì",
+  "literal": "famous scenery old traces",
+  "meaning": "scenic spots and historic sites",
+  "usage": "Used for tourist attractions and heritage places.",
+  "example": {
+   "zh": "北京有很多名胜古迹。",
+   "py": "běijīng yǒu hěnduō míngshènggǔjì.",
+   "en": "Beijing has many famous sights and historic sites."
+  },
+  "level": 0,
+  "list": "Not in HSK 3.0 list",
+  "group": "beyond"
+ },
+ {
+  "id": "i24",
+  "idiom": "入乡随俗",
+  "pinyin": "rùxiāng suísú",
+  "literal": "enter village follow customs",
+  "meaning": "when in Rome, do as the Romans do",
+  "usage": "Advice to follow local customs when abroad or among others.",
+  "example": {
+   "zh": "到了中国，要入乡随俗。",
+   "py": "dào le zhōngguó, yào rùxiāngsuísú.",
+   "en": "When in China, follow local customs."
+  },
+  "level": 0,
+  "list": "Not in HSK 3.0 list",
+  "group": "beyond"
+ },
+ {
+  "id": "i25",
+  "idiom": "一举两得",
+  "pinyin": "yījǔ liǎngdé",
+  "literal": "one move two gains",
+  "meaning": "kill two birds with one stone",
+  "usage": "One action with two benefits.",
+  "example": {
+   "zh": "边走路边听英语，一举两得。",
+   "py": "biān zǒu lùbiān tīng yīngyǔ, yījǔliǎngdé.",
+   "en": "Listening to English while walking gets two things done at once."
+  },
+  "level": 6,
+  "list": "HSK 6 · 3.0",
+  "group": "beyond"
+ },
+ {
+  "id": "i26",
+  "idiom": "半途而废",
+  "pinyin": "bàntú érfèi",
+  "literal": "half way and give up",
+  "meaning": "give up halfway",
+  "usage": "Stopping before finishing, usually a criticism.",
+  "example": {
+   "zh": "学习不能半途而废。",
+   "py": "xuéxí bùnéng bàntúérfèi.",
+   "en": "You must not give up studying halfway."
+  },
+  "level": 6,
+  "list": "HSK 6 · 3.0",
+  "group": "beyond"
+ },
+ {
+  "id": "i27",
+  "idiom": "十全十美",
+  "pinyin": "shíquán shíměi",
+  "literal": "ten full ten beautiful",
+  "meaning": "perfect in every way",
+  "usage": "Usually used in the negative: nobody and nothing is perfect.",
+  "example": {
+   "zh": "世界上没有十全十美的人。",
+   "py": "shìjiè shàng méiyǒu shíquánshíměi de rén.",
+   "en": "There is no one in the world who is perfect."
+  },
+  "level": 0,
+  "list": "Not in HSK 3.0 list",
+  "group": "beyond"
+ },
+ {
+  "id": "i28",
+  "idiom": "七上八下",
+  "pinyin": "qīshàng bāxià",
+  "literal": "seven up eight down",
+  "meaning": "unsettled; anxious",
+  "usage": "Describes a restless, nervous mind, for example while waiting for results.",
+  "example": {
+   "zh": "等成绩的时候，我心里七上八下。",
+   "py": "děng chéngjì de shíhòu, wǒ xīnlǐ qīshàngbāxià.",
+   "en": "I felt very anxious while waiting for my results."
+  },
+  "level": 0,
+  "list": "Not in HSK 3.0 list",
+  "group": "beyond"
+ },
+ {
+  "id": "i29",
+  "idiom": "一帆风顺",
+  "pinyin": "yīfān fēngshùn",
+  "literal": "one sail wind smooth",
+  "meaning": "smooth sailing",
+  "usage": "Wish for or description of a trouble-free process. Often in good-wish phrases.",
+  "example": {
+   "zh": "祝你工作一帆风顺。",
+   "py": "zhù nǐ gōngzuò yīfānfēngshùn.",
+   "en": "I wish you smooth sailing at work."
+  },
+  "level": 6,
+  "list": "HSK 6 · 3.0",
+  "group": "beyond"
+ },
+ {
+  "id": "i30",
+  "idiom": "万事如意",
+  "pinyin": "wànshì rúyì",
+  "literal": "ten-thousand things as wish",
+  "meaning": "may all go well",
+  "usage": "A New Year good-wish greeting.",
+  "example": {
+   "zh": "新年快乐，万事如意！",
+   "py": "xīnniánkuàilè, wànshìrúyì!",
+   "en": "Happy New Year, may everything go well!"
+  },
+  "level": 0,
+  "list": "Not in HSK 3.0 list",
+  "group": "beyond"
+ },
+ {
+  "id": "i31",
+  "idiom": "心想事成",
+  "pinyin": "xīnxiǎng shìchéng",
+  "literal": "heart think thing succeed",
+  "meaning": "may your wishes come true",
+  "usage": "Good-wish greeting for birthdays, New Year, graduation.",
+  "example": {
+   "zh": "祝你生日快乐，心想事成！",
+   "py": "zhù nǐ shēngrìkuàilè, xīnxiǎngshìchéng!",
+   "en": "Happy birthday, may all your wishes come true!"
+  },
+  "level": 7,
+  "list": "HSK 7–9 · 3.0",
+  "group": "beyond"
+ },
+ {
+  "id": "i32",
+  "idiom": "来来往往",
+  "pinyin": "láilái wǎngwǎng",
+  "literal": "come-come go-go",
+  "meaning": "coming and going",
+  "usage": "Describes a steady stream of people or vehicles.",
+  "example": {
+   "zh": "街上来来往往的人很多。",
+   "py": "jiēshàng láiláiwǎngwǎng de rén hěnduō.",
+   "en": "There are many people coming and going on the street."
+  },
+  "level": 0,
+  "list": "Not in HSK 3.0 list",
+  "group": "beyond"
+ },
+ {
+  "id": "i33",
+  "idiom": "亲眼看见",
+  "pinyin": "qīnyǎn kànjiàn",
+  "literal": "own eye see",
+  "meaning": "to see with one's own eyes",
+  "usage": "A plain phrase rather than a classical idiom: stresses that you witnessed it yourself.",
+  "example": {
+   "zh": "我亲眼看见他把钱放进了包里。",
+   "py": "wǒ qīnyǎnkànjiàn tā bǎ qián fàngjìn le bāolǐ.",
+   "en": "I saw with my own eyes how he put the money into the bag."
+  },
+  "level": 0,
+  "list": "Not in HSK 3.0 list",
+  "group": "beyond"
+ },
+ {
+  "id": "i34",
+  "idiom": "千方百计",
+  "pinyin": "qiānfāng bǎijì",
+  "literal": "thousand ways hundred plans",
+  "meaning": "by every possible means",
+  "usage": "Shows great effort to reach a goal.",
+  "example": {
+   "zh": "他千方百计想找到工作。",
+   "py": "tā qiānfāngbǎijì xiǎng zhǎodào gōngzuò.",
+   "en": "He tried every means to find a job."
+  },
+  "level": 6,
+  "list": "HSK 6 · 3.0",
+  "group": "beyond"
+ },
+ {
+  "id": "i35",
+  "idiom": "成千上万",
+  "pinyin": "chéngqiān shàngwàn",
+  "literal": "become thousand go-up ten-thousand",
+  "meaning": "thousands upon thousands",
+  "usage": "Describes a very large number.",
+  "example": {
+   "zh": "成千上万的游客来到长城。",
+   "py": "chéngqiānshàngwàn de yóukè láidào chángchéng.",
+   "en": "Thousands upon thousands of tourists come to the Great Wall."
+  },
+  "level": 7,
+  "list": "HSK 7–9 · 3.0",
+  "group": "beyond"
+ },
+ {
+  "id": "i36",
+  "idiom": "一干二净",
+  "pinyin": "yīgàn èrjìng",
+  "literal": "one dry two clean",
+  "meaning": "completely; thoroughly clean",
+  "usage": "Often follows 吃 or 忘: eaten up, forgotten entirely.",
+  "example": {
+   "zh": "他把饭吃得一干二净。",
+   "py": "tā bǎ fàn chī dé yīgānèrjìng.",
+   "en": "He ate up all of his meal."
+  },
+  "level": 7,
+  "list": "HSK 7–9 · 3.0",
+  "group": "beyond"
+ },
+ {
+  "id": "i37",
+  "idiom": "说来说去",
+  "pinyin": "shuōlái shuōqù",
+  "literal": "say come say go",
+  "meaning": "after all is said and done",
+  "usage": "Introduces the final point after a long discussion, often a complaint.",
+  "example": {
+   "zh": "说来说去，还是钱的问题。",
+   "py": "shuōláishuōqù, háishì qián de wèntí.",
+   "en": "When all is said and done, it is a matter of money."
+  },
+  "level": 0,
+  "list": "Not in HSK 3.0 list",
+  "group": "beyond"
+ },
+ {
+  "id": "i38",
+  "idiom": "想方设法",
+  "pinyin": "xiǎngfāng shèfǎ",
+  "literal": "think method set method",
+  "meaning": "to think of every method",
+  "usage": "Similar to 千方百计, with more stress on trying out ways.",
+  "example": {
+   "zh": "老师想方设法让学生爱上读书。",
+   "py": "lǎoshī xiǎngfāngshèfǎ ràng xuéshēng àishàng dúshū.",
+   "en": "The teacher tries every way to make students love reading."
+  },
+  "level": 6,
+  "list": "HSK 6 · 3.0",
+  "group": "beyond"
+ }
+]

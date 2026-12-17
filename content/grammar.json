@@ -1,0 +1,3272 @@
+[
+ {
+  "id": "g1-1",
+  "level": 1,
+  "pattern": "A 是 B",
+  "pinyin": "A shì B",
+  "meaning": "A is B (identity)",
+  "explanation": "Use 是 to say what or who something is. The verb does not change, and 是 is not used before an adjective on its own.",
+  "examples": [
+   {
+    "zh": "我是学生。",
+    "py": "wǒ shì xuéshēng.",
+    "en": "I am a student."
+   },
+   {
+    "zh": "这是我的书。",
+    "py": "zhè shì wǒ de shū.",
+    "en": "This is my book."
+   }
+  ]
+ },
+ {
+  "id": "g1-2",
+  "level": 1,
+  "pattern": "不 / 没",
+  "pinyin": "bù / méi",
+  "meaning": "not / did not, do not have",
+  "explanation": "不 negates habits, the present and the future, and 是. 没(有) negates 有 and past actions. Never use 不 with 有.",
+  "examples": [
+   {
+    "zh": "我不喝茶。",
+    "py": "wǒ bù hēchá.",
+    "en": "I do not drink tea."
+   },
+   {
+    "zh": "他没有手机。",
+    "py": "tā méiyǒu shǒujī.",
+    "en": "He does not have a mobile phone."
+   }
+  ]
+ },
+ {
+  "id": "g1-3",
+  "level": 1,
+  "pattern": "……吗？",
+  "pinyin": "… ma?",
+  "meaning": "yes/no question",
+  "explanation": "Add 吗 to the end of a statement to turn it into a yes/no question. Do not use 吗 together with a question word.",
+  "examples": [
+   {
+    "zh": "你是老师吗？",
+    "py": "nǐ shì lǎoshī ma?",
+    "en": "Are you a teacher?"
+   }
+  ]
+ },
+ {
+  "id": "g1-4",
+  "level": 1,
+  "pattern": "……呢？",
+  "pinyin": "… ne?",
+  "meaning": "and what about …? (follow-up question)",
+  "explanation": "呢 after a noun asks the same question again about someone or something else. It can also ask where something is.",
+  "examples": [
+   {
+    "zh": "我很好，你呢？",
+    "py": "wǒ hěn hǎo, nǐ ne?",
+    "en": "I am fine, and you?"
+   },
+   {
+    "zh": "我的书呢？",
+    "py": "wǒ de shū ne?",
+    "en": "Where is my book?"
+   }
+  ]
+ },
+ {
+  "id": "g1-5",
+  "level": 1,
+  "pattern": "的",
+  "pinyin": "de",
+  "meaning": "possession and description",
+  "explanation": "Noun + 的 + noun shows ownership. Adjective + 的 + noun describes. 的 is often dropped for close relations (我妈妈).",
+  "examples": [
+   {
+    "zh": "这是我的杯子。",
+    "py": "zhè shì wǒ de bēizi.",
+    "en": "This is my cup."
+   },
+   {
+    "zh": "她是好学生。",
+    "py": "tā shì hǎo xuéshēng.",
+    "en": "She is a good student."
+   }
+  ]
+ },
+ {
+  "id": "g1-6",
+  "level": 1,
+  "pattern": "很 + adjective",
+  "pinyin": "hěn + adjective",
+  "meaning": "very (adjective predicate)",
+  "explanation": "Chinese adjectives do not need 是. 很 is added to link the subject and adjective, and is often weak, meaning just 'is'.",
+  "examples": [
+   {
+    "zh": "今天很热。",
+    "py": "jīntiān hěn rè.",
+    "en": "It is hot today."
+   }
+  ]
+ },
+ {
+  "id": "g1-7",
+  "level": 1,
+  "pattern": "也 / 都",
+  "pinyin": "yě / dōu",
+  "meaning": "also / all, both",
+  "explanation": "Both go before the verb. 也 adds another subject; 都 covers every member of a group. They can be combined as 也都.",
+  "examples": [
+   {
+    "zh": "我也是学生。",
+    "py": "wǒ yě shì xuéshēng.",
+    "en": "I am a student too."
+   },
+   {
+    "zh": "我们都喝茶。",
+    "py": "wǒmen dōu hēchá.",
+    "en": "We all drink tea."
+   }
+  ]
+ },
+ {
+  "id": "g1-8",
+  "level": 1,
+  "pattern": "太……了",
+  "pinyin": "tài … le",
+  "meaning": "too …, so …",
+  "explanation": "Shows a strong feeling. Often negative (too much) but also positive (so good!).",
+  "examples": [
+   {
+    "zh": "这个太贵了。",
+    "py": "zhège tàiguì le.",
+    "en": "This is too expensive."
+   },
+   {
+    "zh": "太好了！",
+    "py": "tàihǎole!",
+    "en": "That is great!"
+   }
+  ]
+ },
+ {
+  "id": "g1-9",
+  "level": 1,
+  "pattern": "在 + place",
+  "pinyin": "zài + place",
+  "meaning": "to be at a place",
+  "explanation": "在 as the main verb says where someone or something is. 在 + place also goes before an action verb to say where it happens.",
+  "examples": [
+   {
+    "zh": "我在家。",
+    "py": "wǒ zàijiā.",
+    "en": "I am at home."
+   },
+   {
+    "zh": "他在学校学习。",
+    "py": "tā zài xuéxiào xuéxí.",
+    "en": "He studies at school."
+   }
+  ]
+ },
+ {
+  "id": "g1-10",
+  "level": 1,
+  "pattern": "有",
+  "pinyin": "yǒu",
+  "meaning": "to have; there is",
+  "explanation": "有 shows possession or existence. Pattern: place + 有 + thing means 'there is' in the place. Its negative is 没有.",
+  "examples": [
+   {
+    "zh": "我有两个哥哥。",
+    "py": "wǒ yǒu liǎnggè gēgē.",
+    "en": "I have two older brothers."
+   },
+   {
+    "zh": "桌子上有一本书。",
+    "py": "zhuōzi shàng yǒu yī běnshū.",
+    "en": "There is a book on the table."
+   }
+  ]
+ },
+ {
+  "id": "g1-11",
+  "level": 1,
+  "pattern": "二 vs 两",
+  "pinyin": "èr vs liǎng",
+  "meaning": "two",
+  "explanation": "Use 二 when counting and in numbers (二十, 第二). Use 两 before a measure word (两个人).",
+  "examples": [
+   {
+    "zh": "我有两个朋友。",
+    "py": "wǒ yǒu liǎnggè péngyǒu.",
+    "en": "I have two friends."
+   },
+   {
+    "zh": "现在是二月。",
+    "py": "xiànzài shì èryuè.",
+    "en": "It is February now."
+   }
+  ]
+ },
+ {
+  "id": "g1-12",
+  "level": 1,
+  "pattern": "Numbers, 几 vs 多少",
+  "pinyin": "Numbers, jǐ vs duōshǎo",
+  "meaning": "how many / how much",
+  "explanation": "几 asks about small numbers (usually under ten) and needs a measure word. 多少 can be any size and measure words are optional.",
+  "examples": [
+   {
+    "zh": "你有几个孩子？",
+    "py": "nǐ yǒu jǐgè háizi?",
+    "en": "How many children do you have?"
+   },
+   {
+    "zh": "这个多少钱？",
+    "py": "zhège duōshǎo qián?",
+    "en": "How much is this?"
+   }
+  ]
+ },
+ {
+  "id": "g1-13",
+  "level": 1,
+  "pattern": "这 / 那 / 哪 + measure word",
+  "pinyin": "zhè / nà / nǎ + measure word",
+  "meaning": "this / that / which + noun",
+  "explanation": "这、那 and 哪 must be followed by a measure word before the noun: 这本书, 那个人, 哪件衣服.",
+  "examples": [
+   {
+    "zh": "这本书很好看。",
+    "py": "zhè běnshū hěn hǎokàn.",
+    "en": "This book is good to read."
+   },
+   {
+    "zh": "你要哪个？",
+    "py": "nǐ yào nǎge?",
+    "en": "Which one do you want?"
+   }
+  ]
+ },
+ {
+  "id": "g1-14",
+  "level": 1,
+  "pattern": "Common measure words (个、本、口、岁、块)",
+  "pinyin": "Common measure words (gè, běn, kǒu, suì, kuài)",
+  "meaning": "counting words",
+  "explanation": "Numbers need a measure word before a noun. 个 is the general one, 本 for books, 口 for family members, 岁 for age, 块 for yuan and pieces.",
+  "examples": [
+   {
+    "zh": "我家有四口人。",
+    "py": "wǒjiā yǒu sìkǒu rén.",
+    "en": "There are four people in my family."
+   },
+   {
+    "zh": "我二十岁。",
+    "py": "wǒ èrshísuì.",
+    "en": "I am twenty years old."
+   }
+  ]
+ },
+ {
+  "id": "g1-15",
+  "level": 1,
+  "pattern": "Question words: 什么、谁、哪儿、怎么、怎么样",
+  "pinyin": "Question words: shénme, shuí, nǎér, zěnme, zěnmeyàng",
+  "meaning": "what, who, where, how, how about",
+  "explanation": "The question word stays in the place of the answer: no word-order change. 怎么样 asks for an opinion.",
+  "examples": [
+   {
+    "zh": "你想吃什么？",
+    "py": "nǐ xiǎng chī shénme?",
+    "en": "What do you want to eat?"
+   },
+   {
+    "zh": "这个怎么样？",
+    "py": "zhège zěnmeyàng?",
+    "en": "How about this one?"
+   }
+  ]
+ },
+ {
+  "id": "g1-16",
+  "level": 1,
+  "pattern": "会 / 能 / 想",
+  "pinyin": "huì / néng / xiǎng",
+  "meaning": "can (skill), can (ability), want to",
+  "explanation": "会 is a learned skill, 能 is ability or permission in the situation, 想 is wanting. They go before the main verb.",
+  "examples": [
+   {
+    "zh": "我会说汉语。",
+    "py": "wǒhuì shuō hànyǔ.",
+    "en": "I can speak Chinese."
+   },
+   {
+    "zh": "我想去北京。",
+    "py": "wǒ xiǎng qù běijīng.",
+    "en": "I want to go to Beijing."
+   }
+  ]
+ },
+ {
+  "id": "g1-17",
+  "level": 1,
+  "pattern": "了 (completed action / change)",
+  "pinyin": "le (completed action / change)",
+  "meaning": "completed action, new situation",
+  "explanation": "Verb + 了 shows an action is finished. 了 at the end of a sentence shows a change or new situation.",
+  "examples": [
+   {
+    "zh": "我吃了早饭。",
+    "py": "wǒ chī le zǎofàn.",
+    "en": "I have eaten breakfast."
+   },
+   {
+    "zh": "天黑了。",
+    "py": "tiānhēi le.",
+    "en": "It has got dark."
+   }
+  ]
+ },
+ {
+  "id": "g1-18",
+  "level": 1,
+  "pattern": "是……的",
+  "pinyin": "shì … de",
+  "meaning": "it was … that (time, place, manner)",
+  "explanation": "Used for a past action that is already known, to stress when, where or how it happened.",
+  "examples": [
+   {
+    "zh": "我是昨天来的。",
+    "py": "wǒ shì zuótiān lái de.",
+    "en": "I came yesterday."
+   },
+   {
+    "zh": "她是坐飞机去的。",
+    "py": "tā shì zuòfēijī qù de.",
+    "en": "She went by plane."
+   }
+  ]
+ },
+ {
+  "id": "g1-19",
+  "level": 1,
+  "pattern": "和",
+  "pinyin": "hé",
+  "meaning": "and (joining nouns)",
+  "explanation": "和 joins nouns, not whole sentences. For two verbs or clauses use 还 or 也 instead.",
+  "examples": [
+   {
+    "zh": "我和朋友去看电影。",
+    "py": "wǒ hé péngyǒu qù kàn diànyǐng.",
+    "en": "My friend and I are going to see a film."
+   }
+  ]
+ },
+ {
+  "id": "g1-20",
+  "level": 1,
+  "pattern": "在 + verb (呢)",
+  "pinyin": "zài + verb (ne)",
+  "meaning": "be doing (action in progress)",
+  "explanation": "Put 在 before a verb to show it is happening now. 呢 can be added at the end.",
+  "examples": [
+   {
+    "zh": "他在看书呢。",
+    "py": "tā zài kànshū ne.",
+    "en": "He is reading."
+   }
+  ]
+ },
+ {
+  "id": "g1-21",
+  "level": 1,
+  "pattern": "请 + verb",
+  "pinyin": "qǐng + verb",
+  "meaning": "please …",
+  "explanation": "请 is put before a verb to politely ask someone to do it, or to invite them.",
+  "examples": [
+   {
+    "zh": "请坐。",
+    "py": "qǐng zuò.",
+    "en": "Please sit down."
+   },
+   {
+    "zh": "请喝茶。",
+    "py": "qǐng hēchá.",
+    "en": "Please have some tea."
+   }
+  ]
+ },
+ {
+  "id": "g1-22",
+  "level": 1,
+  "pattern": "叫",
+  "pinyin": "jiào",
+  "meaning": "to be called",
+  "explanation": "叫 gives a name: 我叫……. It is also used in the question 你叫什么名字？",
+  "examples": [
+   {
+    "zh": "我叫小明。",
+    "py": "wǒ jiào xiǎomíng.",
+    "en": "My name is Xiao Ming."
+   }
+  ]
+ },
+ {
+  "id": "g1-23",
+  "level": 1,
+  "pattern": "多 + adjective",
+  "pinyin": "duō + adjective",
+  "meaning": "how … ? (多大、多高)",
+  "explanation": "多 before a one-syllable adjective asks about degree: age, height, length, distance.",
+  "examples": [
+   {
+    "zh": "你今年多大？",
+    "py": "nǐ jīnnián duōdà?",
+    "en": "How old are you this year?"
+   },
+   {
+    "zh": "他多高？",
+    "py": "tā duō gāo?",
+    "en": "How tall is he?"
+   }
+  ]
+ },
+ {
+  "id": "g1-24",
+  "level": 1,
+  "pattern": "Location words: 前、后、里、上、下",
+  "pinyin": "Location words: qián, hòu, lǐ, shàng, xià",
+  "meaning": "in front, behind, inside, on, under",
+  "explanation": "Place word + 边 / 面 forms a location: 前边, 里面, 上面. In 在 + noun + location word the word comes after the noun.",
+  "examples": [
+   {
+    "zh": "书在桌子上。",
+    "py": "shū zài zhuōzi shàng.",
+    "en": "The book is on the table."
+   },
+   {
+    "zh": "学校前面有一家商店。",
+    "py": "xuéxiào qiánmiàn yǒu yījiā shāngdiàn.",
+    "en": "There is a shop in front of the school."
+   }
+  ]
+ },
+ {
+  "id": "g1-25",
+  "level": 1,
+  "pattern": "Dates and time: 年、月、日、星期、点、分",
+  "pinyin": "Dates and time: nián, yuè, rì, xīngqī, diǎn, fēn",
+  "meaning": "dates and times",
+  "explanation": "Large units come first: year, month, day, weekday, hour. Time words go before the verb, after the subject.",
+  "examples": [
+   {
+    "zh": "今天是三月五号，星期二。",
+    "py": "jīntiān shì sānyuè wǔhào, xīngqīèr.",
+    "en": "Today is the 5th of March, Tuesday."
+   },
+   {
+    "zh": "我七点起床。",
+    "py": "wǒ qīdiǎn qǐchuáng.",
+    "en": "I get up at seven o'clock."
+   }
+  ]
+ },
+ {
+  "id": "g1-26",
+  "level": 1,
+  "pattern": "……吧",
+  "pinyin": "… ba",
+  "meaning": "suggestion, 'let us …', 'right?'",
+  "explanation": "吧 softens a request, suggests something or guesses and asks for agreement.",
+  "examples": [
+   {
+    "zh": "我们走吧。",
+    "py": "wǒmen zǒu ba.",
+    "en": "Let us go."
+   }
+  ]
+ },
+ {
+  "id": "g1-27",
+  "level": 1,
+  "pattern": "一点儿",
+  "pinyin": "yìdiǎnér",
+  "meaning": "a little",
+  "explanation": "一点儿 follows a verb or adjective to mean a small amount. Verb + 一点儿 + noun, or adjective + 一点儿 to say 'a bit more …'.",
+  "examples": [
+   {
+    "zh": "我想喝一点儿水。",
+    "py": "wǒ xiǎng hē yìdiǎnér shuǐ.",
+    "en": "I would like a little water."
+   },
+   {
+    "zh": "请说慢一点儿。",
+    "py": "qǐng shuō màn yìdiǎnér.",
+    "en": "Please speak a bit slower."
+   }
+  ]
+ },
+ {
+  "id": "g1-28",
+  "level": 1,
+  "pattern": "Word order: time and place before the verb",
+  "pinyin": "",
+  "meaning": "subject + time + place + verb",
+  "explanation": "Chinese puts when and where before the verb, never at the end of the sentence.",
+  "examples": [
+   {
+    "zh": "我明天在学校见朋友。",
+    "py": "wǒ míngtiān zài xuéxiào jiàn péngyǒu.",
+    "en": "Tomorrow I will meet a friend at school."
+   }
+  ]
+ },
+ {
+  "id": "g2-1",
+  "level": 2,
+  "pattern": "A 比 B + adjective",
+  "pinyin": "A bǐ B + adjective",
+  "meaning": "A is more … than B",
+  "explanation": "比 compares two things. Put the difference after the adjective: 高一点儿 (a bit), 高多了 (much). Do not use 很 before the adjective.",
+  "examples": [
+   {
+    "zh": "今天比昨天冷。",
+    "py": "jīntiān bǐ zuótiān lěng.",
+    "en": "Today is colder than yesterday."
+   },
+   {
+    "zh": "他比我高一点儿。",
+    "py": "tā bǐ wǒ gāo yìdiǎnér.",
+    "en": "He is a bit taller than me."
+   }
+  ]
+ },
+ {
+  "id": "g2-2",
+  "level": 2,
+  "pattern": "已经……了",
+  "pinyin": "yǐjīng … le",
+  "meaning": "already",
+  "explanation": "已经 goes before the verb and 了 usually ends the sentence, showing the action or state has already happened.",
+  "examples": [
+   {
+    "zh": "他已经走了。",
+    "py": "tā yǐjīng zǒu le.",
+    "en": "He has already left."
+   }
+  ]
+ },
+ {
+  "id": "g2-3",
+  "level": 2,
+  "pattern": "要……了 / 快……了",
+  "pinyin": "yào … le / kuài … le",
+  "meaning": "about to happen",
+  "explanation": "Shows something will happen very soon. 快要 and 就要 also work. A time word can be put before 就要 but not before 快.",
+  "examples": [
+   {
+    "zh": "电影要开始了。",
+    "py": "diànyǐng yào kāishǐ le.",
+    "en": "The film is about to start."
+   },
+   {
+    "zh": "快到春节了。",
+    "py": "kuàidào chūnjié le.",
+    "en": "The Spring Festival is coming soon."
+   }
+  ]
+ },
+ {
+  "id": "g2-4",
+  "level": 2,
+  "pattern": "正在 + verb",
+  "pinyin": "zhèngzài + verb",
+  "meaning": "be in the middle of doing",
+  "explanation": "正在 stresses that an action is in progress at that moment. It can be shortened to 在 or 正.",
+  "examples": [
+   {
+    "zh": "我正在做饭。",
+    "py": "wǒ zhèngzài zuòfàn.",
+    "en": "I am in the middle of cooking."
+   }
+  ]
+ },
+ {
+  "id": "g2-5",
+  "level": 2,
+  "pattern": "Verb + 着",
+  "pinyin": "Verb + zhe",
+  "meaning": "state continuing",
+  "explanation": "着 after a verb shows a continuing state or posture, not a quick action. Often used in descriptions.",
+  "examples": [
+   {
+    "zh": "门开着。",
+    "py": "ménkāi zhe.",
+    "en": "The door is open."
+   },
+   {
+    "zh": "他站着看书。",
+    "py": "tā zhàn zhe kànshū.",
+    "en": "He is reading standing up."
+   }
+  ]
+ },
+ {
+  "id": "g2-6",
+  "level": 2,
+  "pattern": "Verb + 过",
+  "pinyin": "Verb + guò",
+  "meaning": "have done (experience)",
+  "explanation": "过 after a verb says someone has had this experience at some time. Its negative is 没 + verb + 过.",
+  "examples": [
+   {
+    "zh": "我去过北京。",
+    "py": "wǒ qùguò běijīng.",
+    "en": "I have been to Beijing."
+   },
+   {
+    "zh": "她没吃过饺子。",
+    "py": "tā méichīguò jiǎozi.",
+    "en": "She has never eaten dumplings."
+   }
+  ]
+ },
+ {
+  "id": "g2-7",
+  "level": 2,
+  "pattern": "Verb + 得 + adjective",
+  "pinyin": "Verb + dé + adjective",
+  "meaning": "how well / how (degree complement)",
+  "explanation": "After the verb, 得 introduces how the action is done. If there is an object, repeat the verb: 说汉语说得好.",
+  "examples": [
+   {
+    "zh": "她跑得很快。",
+    "py": "tā pǎo dé hěnkuài.",
+    "en": "She runs very fast."
+   },
+   {
+    "zh": "他说汉语说得不错。",
+    "py": "tā shuō hànyǔ shuō dé bùcuò.",
+    "en": "He speaks Chinese quite well."
+   }
+  ]
+ },
+ {
+  "id": "g2-8",
+  "level": 2,
+  "pattern": "因为……所以……",
+  "pinyin": "yīnwèi … suǒyǐ …",
+  "meaning": "because … so …",
+  "explanation": "Gives a reason and result. In Chinese both words can be used together, unlike in English.",
+  "examples": [
+   {
+    "zh": "因为下雨，所以我没去。",
+    "py": "yīnwèi xiàyǔ, suǒyǐ wǒ méi qù.",
+    "en": "Because it rained, I did not go."
+   }
+  ]
+ },
+ {
+  "id": "g2-9",
+  "level": 2,
+  "pattern": "就 (as early as / emphasis)",
+  "pinyin": "jiù (as early as / emphasis)",
+  "meaning": "already, right away, just",
+  "explanation": "就 before a verb can show something happens early or quickly, or stress a fact: 就是 means 'exactly'.",
+  "examples": [
+   {
+    "zh": "他六点就起床了。",
+    "py": "tā liùdiǎn jiù qǐchuáng le.",
+    "en": "He got up as early as six."
+   },
+   {
+    "zh": "我家就在前面。",
+    "py": "wǒjiā jiù zài qiánmiàn.",
+    "en": "My home is just ahead."
+   }
+  ]
+ },
+ {
+  "id": "g2-10",
+  "level": 2,
+  "pattern": "从……到……",
+  "pinyin": "cóng … dào …",
+  "meaning": "from … to …",
+  "explanation": "Works for time and place: 从 starts, 到 ends.",
+  "examples": [
+   {
+    "zh": "我从八点工作到五点。",
+    "py": "wǒ cóng bādiǎn gōngzuò dào wǔdiǎn.",
+    "en": "I work from eight to five."
+   },
+   {
+    "zh": "从我家到学校很近。",
+    "py": "cóng wǒjiā dào xuéxiào hěnjìn.",
+    "en": "It is close from my home to the school."
+   }
+  ]
+ },
+ {
+  "id": "g2-11",
+  "level": 2,
+  "pattern": "离",
+  "pinyin": "lí",
+  "meaning": "distance from",
+  "explanation": "A 离 B + distance says how far apart A and B are. No verb is needed.",
+  "examples": [
+   {
+    "zh": "学校离我家很近。",
+    "py": "xuéxiào lí wǒjiā hěnjìn.",
+    "en": "The school is very close to my home."
+   }
+  ]
+ },
+ {
+  "id": "g2-12",
+  "level": 2,
+  "pattern": "对 + person",
+  "pinyin": "duì + person",
+  "meaning": "to, towards (对我说、对身体好)",
+  "explanation": "对 introduces the person or thing an action or attitude is directed at.",
+  "examples": [
+   {
+    "zh": "老师对我们很好。",
+    "py": "lǎoshī duì wǒmen hěn hǎo.",
+    "en": "The teacher is very kind to us."
+   },
+   {
+    "zh": "运动对身体好。",
+    "py": "yùndòng duì shēntǐ hǎo.",
+    "en": "Exercise is good for your health."
+   }
+  ]
+ },
+ {
+  "id": "g2-13",
+  "level": 2,
+  "pattern": "给 + person + verb",
+  "pinyin": "gěi + person + verb",
+  "meaning": "for someone / to someone",
+  "explanation": "给 marks who receives or benefits from the action and goes before the verb.",
+  "examples": [
+   {
+    "zh": "我给妈妈打电话。",
+    "py": "wǒ gěi māmā dǎdiànhuà.",
+    "en": "I phone my mum."
+   }
+  ]
+ },
+ {
+  "id": "g2-14",
+  "level": 2,
+  "pattern": "往 + direction",
+  "pinyin": "wǎng + direction",
+  "meaning": "towards",
+  "explanation": "往 + direction word + verb says which way to go.",
+  "examples": [
+   {
+    "zh": "请往前走。",
+    "py": "qǐng wǎngqiánzǒu.",
+    "en": "Please walk forward."
+   }
+  ]
+ },
+ {
+  "id": "g2-15",
+  "level": 2,
+  "pattern": "再 vs 又",
+  "pinyin": "zài vs yòu",
+  "meaning": "again",
+  "explanation": "再 is for repeating in the future or a request, 又 is for repeating already done.",
+  "examples": [
+   {
+    "zh": "请再说一遍。",
+    "py": "qǐng zàishuō yībiàn.",
+    "en": "Please say it once again."
+   },
+   {
+    "zh": "他昨天来了，今天又来了。",
+    "py": "tā zuótiān lái le, jīntiān yòu lái le.",
+    "en": "He came yesterday and has come again today."
+   }
+  ]
+ },
+ {
+  "id": "g2-16",
+  "level": 2,
+  "pattern": "别 / 不要 + verb",
+  "pinyin": "bié / búyào + verb",
+  "meaning": "do not …",
+  "explanation": "Tells someone not to do something. 别 is more casual. Often with 了 to stop something already begun.",
+  "examples": [
+   {
+    "zh": "别说话。",
+    "py": "bié shuōhuà.",
+    "en": "Do not talk."
+   }
+  ]
+ },
+ {
+  "id": "g2-17",
+  "level": 2,
+  "pattern": "可以",
+  "pinyin": "kěyǐ",
+  "meaning": "may, can (permission)",
+  "explanation": "可以 asks for or gives permission. For ability from learning use 会, for situation or ability use 能.",
+  "examples": [
+   {
+    "zh": "我可以进来吗？",
+    "py": "wǒ kěyǐ jìnlái ma?",
+    "en": "May I come in?"
+   }
+  ]
+ },
+ {
+  "id": "g2-18",
+  "level": 2,
+  "pattern": "要 (want / need / will)",
+  "pinyin": "yào (want / need / will)",
+  "meaning": "want, need, will",
+  "explanation": "要 before a verb means to want to or need to; before a noun it means to want it. Its negative is 不想 or 不用.",
+  "examples": [
+   {
+    "zh": "我要一杯水。",
+    "py": "wǒyào yībēi shuǐ.",
+    "en": "I would like a glass of water."
+   },
+   {
+    "zh": "明天我要工作。",
+    "py": "míngtiān wǒyào gōngzuò.",
+    "en": "I need to work tomorrow."
+   }
+  ]
+ },
+ {
+  "id": "g2-19",
+  "level": 2,
+  "pattern": "Verb + 一下",
+  "pinyin": "Verb + yīxià",
+  "meaning": "do it briefly, 'just'",
+  "explanation": "一下 makes a request softer or shows a short, light action.",
+  "examples": [
+   {
+    "zh": "请等一下。",
+    "py": "qǐngděngyíxià.",
+    "en": "Please wait a moment."
+   }
+  ]
+ },
+ {
+  "id": "g2-20",
+  "level": 2,
+  "pattern": "Verb reduplication (看看、试试)",
+  "pinyin": "Verb reduplication (kànkàn, shìshì)",
+  "meaning": "do it a little",
+  "explanation": "Doubling a verb makes it relaxed or short. A one-syllable verb can be doubled with 一 in the middle.",
+  "examples": [
+   {
+    "zh": "你试试这件衣服。",
+    "py": "nǐ shìshì zhèjiàn yīfú.",
+    "en": "Try this piece of clothing."
+   }
+  ]
+ },
+ {
+  "id": "g2-21",
+  "level": 2,
+  "pattern": "有点儿 + adjective",
+  "pinyin": "yǒudiǎnér + adjective",
+  "meaning": "a bit …, rather (negative feeling)",
+  "explanation": "有点儿 before an adjective usually shows the speaker feels it is a little too much. It is different from 一点儿.",
+  "examples": [
+   {
+    "zh": "今天有点儿冷。",
+    "py": "jīntiān yǒudiǎnér lěng.",
+    "en": "It is a bit cold today."
+   }
+  ]
+ },
+ {
+  "id": "g2-22",
+  "level": 2,
+  "pattern": "最",
+  "pinyin": "zuì",
+  "meaning": "the most",
+  "explanation": "最 + adjective or verb makes the superlative.",
+  "examples": [
+   {
+    "zh": "我最喜欢这本书。",
+    "py": "wǒ zuì xǐhuān zhè běnshū.",
+    "en": "I like this book the most."
+   }
+  ]
+ },
+ {
+  "id": "g2-23",
+  "level": 2,
+  "pattern": "非常 / 真",
+  "pinyin": "fēicháng / zhēn",
+  "meaning": "very, really",
+  "explanation": "Both strengthen an adjective. 真 shows feeling and is often used in exclamations.",
+  "examples": [
+   {
+    "zh": "这个菜非常好吃。",
+    "py": "zhège cài fēicháng hǎochī.",
+    "en": "This dish is very delicious."
+   },
+   {
+    "zh": "你真聪明！",
+    "py": "nǐ zhēn cōngmíng!",
+    "en": "You are really clever!"
+   }
+  ]
+ },
+ {
+  "id": "g2-24",
+  "level": 2,
+  "pattern": "一起",
+  "pinyin": "yìqǐ",
+  "meaning": "together",
+  "explanation": "一起 goes before the verb. 和……一起 names the person.",
+  "examples": [
+   {
+    "zh": "我和同学一起去图书馆。",
+    "py": "wǒ hé tóngxué yìqǐ qù túshūguǎn.",
+    "en": "I go to the library together with my classmates."
+   }
+  ]
+ },
+ {
+  "id": "g2-25",
+  "level": 2,
+  "pattern": "每 + measure word + 都",
+  "pinyin": "měi + measure word + dōu",
+  "meaning": "every …",
+  "explanation": "每 with a measure word names each one. 都 almost always follows.",
+  "examples": [
+   {
+    "zh": "我每天都跑步。",
+    "py": "wǒ měitiān dōu pǎobù.",
+    "en": "I run every day."
+   }
+  ]
+ },
+ {
+  "id": "g2-26",
+  "level": 2,
+  "pattern": "第 + number",
+  "pinyin": "dì + number",
+  "meaning": "ordinal numbers (first, second …)",
+  "explanation": "第 before a number makes it an ordinal. A measure word follows when counting things.",
+  "examples": [
+   {
+    "zh": "这是我第一次来中国。",
+    "py": "zhè shì wǒ dìyīcì lái zhōngguó.",
+    "en": "This is my first time in China."
+   }
+  ]
+ },
+ {
+  "id": "g2-27",
+  "level": 2,
+  "pattern": "还是",
+  "pinyin": "háishì",
+  "meaning": "or (in questions)",
+  "explanation": "还是 offers a choice in a question. In statements, use 或者.",
+  "examples": [
+   {
+    "zh": "你喝茶还是喝咖啡？",
+    "py": "nǐ hēchá háishì hēkāfēi?",
+    "en": "Do you drink tea or coffee?"
+   }
+  ]
+ },
+ {
+  "id": "g2-28",
+  "level": 2,
+  "pattern": "Result complements: 完、好、到、懂、见、错",
+  "pinyin": "Result complements: wán, hǎo, dào, dǒng, jiàn, cuò",
+  "meaning": "verb + result",
+  "explanation": "The complement after a verb tells the result: 做完 (finished), 听懂 (understood), 看见 (saw), 写错 (wrote wrongly).",
+  "examples": [
+   {
+    "zh": "我已经做完作业了。",
+    "py": "wǒ yǐjīng zuòwánzuòyè le.",
+    "en": "I have finished my homework."
+   },
+   {
+    "zh": "我没听懂。",
+    "py": "wǒ méi tīngdǒng.",
+    "en": "I did not understand (by listening)."
+   }
+  ]
+ },
+ {
+  "id": "g2-29",
+  "level": 2,
+  "pattern": "Duration: verb + 了 + time",
+  "pinyin": "Duration: verb + le + time",
+  "meaning": "how long (duration)",
+  "explanation": "Time spent comes after the verb. With an object: verb + object + verb + 了 + time.",
+  "examples": [
+   {
+    "zh": "我学了两年汉语。",
+    "py": "wǒxué le liǎngnián hànyǔ.",
+    "en": "I have studied Chinese for two years."
+   }
+  ]
+ },
+ {
+  "id": "g2-30",
+  "level": 2,
+  "pattern": "Verb + number + 次",
+  "pinyin": "Verb + number + cì",
+  "meaning": "number of times",
+  "explanation": "次 counts how many times something happens, placed after the verb.",
+  "examples": [
+   {
+    "zh": "我去过两次北京。",
+    "py": "wǒ qùguò liǎngcì běijīng.",
+    "en": "I have been to Beijing twice."
+   }
+  ]
+ },
+ {
+  "id": "g2-31",
+  "level": 2,
+  "pattern": "还",
+  "pinyin": "hái",
+  "meaning": "still / also",
+  "explanation": "还 means 'still' for something continuing, 'also' when adding more.",
+  "examples": [
+   {
+    "zh": "他还在睡觉。",
+    "py": "tā hái zài shuìjiào.",
+    "en": "He is still sleeping."
+   },
+   {
+    "zh": "我要买面包，还要买牛奶。",
+    "py": "wǒyào mǎi miànbāo, háiyào mǎi niúnǎi.",
+    "en": "I want to buy bread and also milk."
+   }
+  ]
+ },
+ {
+  "id": "g2-32",
+  "level": 2,
+  "pattern": "Serial verbs (去……买……)",
+  "pinyin": "Serial verbs (qù … mǎi …)",
+  "meaning": "two actions in a row",
+  "explanation": "Two verbs can follow one another without a joining word. The first action is usually the purpose or means.",
+  "examples": [
+   {
+    "zh": "我去商店买东西。",
+    "py": "wǒ qù shāngdiàn mǎi dōngxī.",
+    "en": "I go to the shop to buy things."
+   }
+  ]
+ },
+ {
+  "id": "g2-33",
+  "level": 2,
+  "pattern": "V不V questions (是不是、去不去)",
+  "pinyin": "V bù V questions (shìbúshì, qùbùqù)",
+  "meaning": "yes/no questions with the verb repeated",
+  "explanation": "Verb + 不 + verb asks a question without 吗. It is common in speech and asks a neutral question.",
+  "examples": [
+   {
+    "zh": "你去不去？",
+    "py": "nǐ qùbùqù?",
+    "en": "Are you going or not?"
+   },
+   {
+    "zh": "这是不是你的书？",
+    "py": "zhè shìbúshì nǐ de shū?",
+    "en": "Is this your book?"
+   }
+  ]
+ },
+ {
+  "id": "g3-1",
+  "level": 3,
+  "pattern": "虽然……但是……",
+  "pinyin": "suīrán … dànshì …",
+  "meaning": "although …, yet …",
+  "explanation": "虽然 admits a fact and 但是 / 可是 gives the contrast. In Chinese, 但是 is normally kept even though English drops one of the two words.",
+  "examples": [
+   {
+    "zh": "虽然工作很忙，但是他每天给父母打电话。",
+    "py": "suīrán gōngzuò hěn máng, dànshì tā měitiān gěi fùmǔ dǎdiànhuà.",
+    "en": "Although work is busy, he phones his parents every day."
+   },
+   {
+    "zh": "虽然天气不好，我们还是去了。",
+    "py": "suīrán tiānqì bùhǎo, wǒmen háishì qù le.",
+    "en": "Although the weather was bad, we went anyway."
+   }
+  ]
+ },
+ {
+  "id": "g3-2",
+  "level": 3,
+  "pattern": "把 sentence",
+  "pinyin": "bǎ sentence",
+  "meaning": "把 + object + verb + complement",
+  "explanation": "把 moves the object in front of the verb to show what is done to it. The verb must have a complement, 了 or a result. The object is known to both speakers.",
+  "examples": [
+   {
+    "zh": "请把门关上。",
+    "py": "qǐng bǎmén guānshàng.",
+    "en": "Please close the door."
+   },
+   {
+    "zh": "我把作业写完了。",
+    "py": "wǒ bǎ zuòyè xiě wán le.",
+    "en": "I have finished writing my homework."
+   }
+  ]
+ },
+ {
+  "id": "g3-3",
+  "level": 3,
+  "pattern": "被 passive",
+  "pinyin": "bèi passive",
+  "meaning": "is done by …",
+  "explanation": "被 marks the passive. The thing affected is the subject; the doer comes after 被 and can be left out. Often used for things that happen unwillingly.",
+  "examples": [
+   {
+    "zh": "我的书被朋友拿走了。",
+    "py": "wǒ de shū bèi péngyǒu názǒu le.",
+    "en": "My book was taken away by a friend."
+   },
+   {
+    "zh": "杯子被他打破了。",
+    "py": "bēizi bèi tā dǎpò le.",
+    "en": "The cup was broken by him."
+   }
+  ]
+ },
+ {
+  "id": "g3-4",
+  "level": 3,
+  "pattern": "让 / 叫 (causative and passive)",
+  "pinyin": "ràng / jiào (causative and passive)",
+  "meaning": "make/let; by (passive)",
+  "explanation": "让 and 叫 can mean 'make or let someone do', or like 被 in spoken passive sentences with the doer always stated.",
+  "examples": [
+   {
+    "zh": "妈妈让我早点儿回家。",
+    "py": "māmā ràng wǒ zǎodiǎnér huíjiā.",
+    "en": "Mum told me to come home early."
+   },
+   {
+    "zh": "我的手机叫弟弟弄坏了。",
+    "py": "wǒ de shǒujī jiào dìdi nònghuàile.",
+    "en": "My phone was broken by my little brother."
+   }
+  ]
+ },
+ {
+  "id": "g3-5",
+  "level": 3,
+  "pattern": "越来越 + adjective",
+  "pinyin": "yuèláiyuè + adjective",
+  "meaning": "more and more …",
+  "explanation": "Shows steady change over time. The subject comes first.",
+  "examples": [
+   {
+    "zh": "天气越来越冷了。",
+    "py": "tiānqì yuèláiyuè lěng le.",
+    "en": "The weather is getting colder and colder."
+   }
+  ]
+ },
+ {
+  "id": "g3-6",
+  "level": 3,
+  "pattern": "越……越……",
+  "pinyin": "yuè … yuè …",
+  "meaning": "the more …, the more …",
+  "explanation": "Two parallel clauses where the second changes along with the first.",
+  "examples": [
+   {
+    "zh": "他越说越快。",
+    "py": "tā yuè shuō yuè kuài.",
+    "en": "The more he talks, the faster he gets."
+   },
+   {
+    "zh": "水果越新鲜越好吃。",
+    "py": "shuǐguǒ yuè xīnxiān yuè hǎochī.",
+    "en": "The fresher the fruit, the tastier it is."
+   }
+  ]
+ },
+ {
+  "id": "g3-7",
+  "level": 3,
+  "pattern": "一边……一边……",
+  "pinyin": "yībiān … yībiān …",
+  "meaning": "while … -ing, … -ing",
+  "explanation": "Two actions done by the same subject at the same time. Put each 一边 before a verb.",
+  "examples": [
+   {
+    "zh": "他一边吃饭一边看电视。",
+    "py": "tā yībiān chīfàn yībiān kàndiànshì.",
+    "en": "He watches TV while eating."
+   }
+  ]
+ },
+ {
+  "id": "g3-8",
+  "level": 3,
+  "pattern": "先……再 / 然后……",
+  "pinyin": "xiān … zài / ránhòu …",
+  "meaning": "first …, then …",
+  "explanation": "Orders actions in time. 再 is used for future or planned actions, 然后 is neutral.",
+  "examples": [
+   {
+    "zh": "我们先吃饭，再去看电影。",
+    "py": "wǒmen xiān chīfàn, zài qù kàn diànyǐng.",
+    "en": "Let us eat first, then go to the cinema."
+   }
+  ]
+ },
+ {
+  "id": "g3-9",
+  "level": 3,
+  "pattern": "如果……就……",
+  "pinyin": "rúguǒ … jiù …",
+  "meaning": "if …, then …",
+  "explanation": "如果 gives the condition and 就 introduces the result. 的话 can be put at the end of the first clause.",
+  "examples": [
+   {
+    "zh": "如果明天下雨，我们就不去了。",
+    "py": "rúguǒ míngtiān xiàyǔ, wǒmen jiù bù qù le.",
+    "en": "If it rains tomorrow, we will not go."
+   }
+  ]
+ },
+ {
+  "id": "g3-10",
+  "level": 3,
+  "pattern": "只有……才……",
+  "pinyin": "zhǐyǒu … cái …",
+  "meaning": "only if … can …",
+  "explanation": "The condition is the only way to get the result. 才 shows the result is not easy.",
+  "examples": [
+   {
+    "zh": "只有努力学习，才能考好。",
+    "py": "zhǐyǒu nǔlìxuéxí, cáinéng kǎohǎo.",
+    "en": "Only by studying hard can you do well in the exam."
+   }
+  ]
+ },
+ {
+  "id": "g3-11",
+  "level": 3,
+  "pattern": "不但……而且……",
+  "pinyin": "bùdàn … érqiě …",
+  "meaning": "not only … but also …",
+  "explanation": "Adds a second, stronger point. If the subjects differ, put 不但 before the first subject.",
+  "examples": [
+   {
+    "zh": "她不但聪明，而且很努力。",
+    "py": "tā bùdàn cōngmíng, érqiě hěn nǔlì.",
+    "en": "She is not only clever but also hard-working."
+   }
+  ]
+ },
+ {
+  "id": "g3-12",
+  "level": 3,
+  "pattern": "一……就……",
+  "pinyin": "yī … jiù …",
+  "meaning": "as soon as …, then …",
+  "explanation": "The second action follows the first immediately, or happens whenever the first does.",
+  "examples": [
+   {
+    "zh": "他一到家就睡觉了。",
+    "py": "tā yīdào jiā jiù shuìjiào le.",
+    "en": "As soon as he got home, he went to bed."
+   }
+  ]
+ },
+ {
+  "id": "g3-13",
+  "level": 3,
+  "pattern": "除了……以外，还 / 都……",
+  "pinyin": "chúle … yǐwài, hái / dōu …",
+  "meaning": "besides … / except …",
+  "explanation": "With 还: besides X, also Y. With 都: everyone except X.",
+  "examples": [
+   {
+    "zh": "除了英语以外，他还会说汉语。",
+    "py": "chúle yīngyǔ yǐwài, tā hái huì shuō hànyǔ.",
+    "en": "Besides English, he can also speak Chinese."
+   },
+   {
+    "zh": "除了我以外，大家都去了。",
+    "py": "chúle wǒ yǐwài, dàjiā dōu qù le.",
+    "en": "Everyone went except me."
+   }
+  ]
+ },
+ {
+  "id": "g3-14",
+  "level": 3,
+  "pattern": "跟 / 和……一样 / 不一样",
+  "pinyin": "gēn / hé … yīyàng / bù yīyàng",
+  "meaning": "the same as / different from",
+  "explanation": "Compares two things for sameness. Add an adjective to say in what way.",
+  "examples": [
+   {
+    "zh": "我的手机跟你的一样。",
+    "py": "wǒ de shǒujī gēn nǐ de yīyàng.",
+    "en": "My phone is the same as yours."
+   },
+   {
+    "zh": "他跟我一样高。",
+    "py": "tā gēn wǒ yīyàng gāo.",
+    "en": "He is as tall as me."
+   }
+  ]
+ },
+ {
+  "id": "g3-15",
+  "level": 3,
+  "pattern": "A 没有 B + adjective",
+  "pinyin": "A méiyǒu B + adjective",
+  "meaning": "A is not as … as B",
+  "explanation": "The negative of the 比 comparison. It says A falls short of B.",
+  "examples": [
+   {
+    "zh": "今天没有昨天冷。",
+    "py": "jīntiān méiyǒu zuótiān lěng.",
+    "en": "Today is not as cold as yesterday."
+   }
+  ]
+ },
+ {
+  "id": "g3-16",
+  "level": 3,
+  "pattern": "比……多了 / 一点儿 / 得多",
+  "pinyin": "bǐ … duō le / yìdiǎnér / dé duō",
+  "meaning": "much more / a little more",
+  "explanation": "After 比 comparisons the size of the difference follows the adjective: 一点儿 (a little), 得多 or 多了 (much more).",
+  "examples": [
+   {
+    "zh": "这个比那个便宜得多。",
+    "py": "zhège bǐ nàge piányi dé duō.",
+    "en": "This one is much cheaper than that one."
+   }
+  ]
+ },
+ {
+  "id": "g3-17",
+  "level": 3,
+  "pattern": "Adjective + 极了",
+  "pinyin": "Adjective + jíle",
+  "meaning": "extremely …",
+  "explanation": "极了 at the end of an adjective shows an extreme degree and is spoken with feeling.",
+  "examples": [
+   {
+    "zh": "这个电影好极了。",
+    "py": "zhège diànyǐng hǎojíle.",
+    "en": "This film is extremely good."
+   }
+  ]
+ },
+ {
+  "id": "g3-18",
+  "level": 3,
+  "pattern": "才 vs 就",
+  "pinyin": "cái vs jiù",
+  "meaning": "late / early (才 and 就)",
+  "explanation": "才 shows something happens later, slower or less than expected. 就 shows it is earlier or quicker.",
+  "examples": [
+   {
+    "zh": "他十点才起床。",
+    "py": "tā shídiǎn cái qǐchuáng.",
+    "en": "He did not get up until ten."
+   },
+   {
+    "zh": "他八点就到了。",
+    "py": "tā bādiǎn jiù dào le.",
+    "en": "He was already there at eight."
+   }
+  ]
+ },
+ {
+  "id": "g3-19",
+  "level": 3,
+  "pattern": "还是 (had better)",
+  "pinyin": "háishì (had better)",
+  "meaning": "had better …",
+  "explanation": "还是 before a verb gives a suggestion that is the better of options.",
+  "examples": [
+   {
+    "zh": "天气不好，我们还是在家吧。",
+    "py": "tiānqì bùhǎo, wǒmen háishì zàijiā ba.",
+    "en": "The weather is bad, so we had better stay at home."
+   }
+  ]
+ },
+ {
+  "id": "g3-20",
+  "level": 3,
+  "pattern": "一直",
+  "pinyin": "yìzhí",
+  "meaning": "all along, straight",
+  "explanation": "一直 shows an action continues without change, or means 'straight ahead'.",
+  "examples": [
+   {
+    "zh": "他一直在等你。",
+    "py": "tā yìzhí zài děng nǐ.",
+    "en": "He has been waiting for you all the time."
+   },
+   {
+    "zh": "一直往前走。",
+    "py": "yìzhí wǎngqiánzǒu.",
+    "en": "Go straight ahead."
+   }
+  ]
+ },
+ {
+  "id": "g3-21",
+  "level": 3,
+  "pattern": "终于",
+  "pinyin": "zhōngyú",
+  "meaning": "at last",
+  "explanation": "终于 shows something finally happened after a long wait or effort.",
+  "examples": [
+   {
+    "zh": "我们终于到了。",
+    "py": "wǒmen zhōngyú dào le.",
+    "en": "We have finally arrived."
+   }
+  ]
+ },
+ {
+  "id": "g3-22",
+  "level": 3,
+  "pattern": "其实",
+  "pinyin": "qíshí",
+  "meaning": "actually, in fact",
+  "explanation": "其实 introduces what the real situation is, often contrasting with what was said before.",
+  "examples": [
+   {
+    "zh": "他看起来很年轻，其实已经四十岁了。",
+    "py": "tā kànqǐlái hěn niánqīng, qíshí yǐjīng sìshísuì le.",
+    "en": "He looks young, but he is actually forty."
+   }
+  ]
+ },
+ {
+  "id": "g3-23",
+  "level": 3,
+  "pattern": "只 (only)",
+  "pinyin": "zhǐ (only)",
+  "meaning": "only",
+  "explanation": "只 goes before a verb and limits an amount. 只有 and 只要 are different patterns.",
+  "examples": [
+   {
+    "zh": "我只会说一点儿汉语。",
+    "py": "wǒ zhǐhuì shuō yìdiǎnér hànyǔ.",
+    "en": "I can only speak a little Chinese."
+   }
+  ]
+ },
+ {
+  "id": "g3-24",
+  "level": 3,
+  "pattern": "刚 vs 刚才",
+  "pinyin": "gāng vs gāngcái",
+  "meaning": "just now",
+  "explanation": "刚 is an adverb before a verb. 刚才 is a time word and can go before the subject.",
+  "examples": [
+   {
+    "zh": "我刚到家。",
+    "py": "wǒgāng dào jiā.",
+    "en": "I have just got home."
+   },
+   {
+    "zh": "刚才有人找你。",
+    "py": "gāngcái yǒurén zhǎo nǐ.",
+    "en": "Someone was looking for you just now."
+   }
+  ]
+ },
+ {
+  "id": "g3-25",
+  "level": 3,
+  "pattern": "一定",
+  "pinyin": "yídìng",
+  "meaning": "definitely, must",
+  "explanation": "一定 shows firm certainty or determination. Negative 不一定 means 'not necessarily'.",
+  "examples": [
+   {
+    "zh": "明天我一定来。",
+    "py": "míngtiān wǒ yídìng lái.",
+    "en": "I will definitely come tomorrow."
+   }
+  ]
+ },
+ {
+  "id": "g3-26",
+  "level": 3,
+  "pattern": "必须",
+  "pinyin": "bìxū",
+  "meaning": "must, have to",
+  "explanation": "必须 is a strong obligation. The negative is 不用 or 不必, not 不必须.",
+  "examples": [
+   {
+    "zh": "你必须今天完成。",
+    "py": "nǐ bìxū jīntiān wánchéng.",
+    "en": "You must finish it today."
+   }
+  ]
+ },
+ {
+  "id": "g3-27",
+  "level": 3,
+  "pattern": "应该",
+  "pinyin": "yīnggāi",
+  "meaning": "should, ought to",
+  "explanation": "应该 gives advice or expectation. Negative: 不应该.",
+  "examples": [
+   {
+    "zh": "你应该多休息。",
+    "py": "nǐ yīnggāi duō xiūxī.",
+    "en": "You should rest more."
+   }
+  ]
+ },
+ {
+  "id": "g3-28",
+  "level": 3,
+  "pattern": "敢",
+  "pinyin": "gǎn",
+  "meaning": "to dare",
+  "explanation": "敢 + verb means 'dare to'. 不敢 shows fear or politeness.",
+  "examples": [
+   {
+    "zh": "他不敢一个人去。",
+    "py": "tā bùgǎn yígè rénqù.",
+    "en": "He does not dare to go alone."
+   }
+  ]
+ },
+ {
+  "id": "g3-29",
+  "level": 3,
+  "pattern": "愿意",
+  "pinyin": "yuànyì",
+  "meaning": "to be willing",
+  "explanation": "愿意 shows willingness or wish. It is followed by a verb phrase.",
+  "examples": [
+   {
+    "zh": "我愿意帮你。",
+    "py": "wǒ yuànyì bāng nǐ.",
+    "en": "I am willing to help you."
+   }
+  ]
+ },
+ {
+  "id": "g3-30",
+  "level": 3,
+  "pattern": "为了",
+  "pinyin": "wèile",
+  "meaning": "in order to, for",
+  "explanation": "为了 gives the purpose. It can start a sentence or go before a noun.",
+  "examples": [
+   {
+    "zh": "为了学好汉语，他每天听录音。",
+    "py": "wèile xuéhǎo hànyǔ, tā měitiān tīng lùyīn.",
+    "en": "To learn Chinese well, he listens to recordings every day."
+   }
+  ]
+ },
+ {
+  "id": "g3-31",
+  "level": 3,
+  "pattern": "关于",
+  "pinyin": "guānyú",
+  "meaning": "about, concerning",
+  "explanation": "关于 introduces a topic. 关于……的 + noun forms a phrase.",
+  "examples": [
+   {
+    "zh": "这是一本关于中国历史的书。",
+    "py": "zhèshì yīběn guānyú zhōngguó lìshǐ de shū.",
+    "en": "This is a book about Chinese history."
+   }
+  ]
+ },
+ {
+  "id": "g3-32",
+  "level": 3,
+  "pattern": "根据",
+  "pinyin": "gēnjù",
+  "meaning": "according to",
+  "explanation": "根据 + source, then the conclusion. It cannot go after the verb.",
+  "examples": [
+   {
+    "zh": "根据天气预报，明天会下雨。",
+    "py": "gēnjù tiānqìyùbào, míngtiān huì xiàyǔ.",
+    "en": "According to the weather forecast, it will rain tomorrow."
+   }
+  ]
+ },
+ {
+  "id": "g3-33",
+  "level": 3,
+  "pattern": "向 (towards)",
+  "pinyin": "xiàng (towards)",
+  "meaning": "towards, to",
+  "explanation": "向 + person or direction + verb. Often used in 向……学习 (learn from).",
+  "examples": [
+   {
+    "zh": "我们要向他学习。",
+    "py": "wǒmen yào xiàng tā xuéxí.",
+    "en": "We should learn from him."
+   }
+  ]
+ },
+ {
+  "id": "g3-34",
+  "level": 3,
+  "pattern": "Simple directional complements (来 / 去)",
+  "pinyin": "Simple directional complements (lái / qù)",
+  "meaning": "verb + 来 / 去",
+  "explanation": "来 means the movement is toward the speaker; 去 is away from the speaker.",
+  "examples": [
+   {
+    "zh": "他走进来了。",
+    "py": "tā zǒujìn lái le.",
+    "en": "He walked in (towards the speaker)."
+   },
+   {
+    "zh": "请把书拿去。",
+    "py": "qǐng bǎ shū ná qù.",
+    "en": "Please take the book (away)."
+   }
+  ]
+ },
+ {
+  "id": "g3-35",
+  "level": 3,
+  "pattern": "Compound directional complements (上来、下去、出来、进去、回来、过去、起来)",
+  "pinyin": "Compound directional complements (shànglái, xiàqù, chūlái, jìnqù, huílái, guòqù, qǐlái)",
+  "meaning": "verb + direction + 来 / 去",
+  "explanation": "Combine a direction word with 来 or 去 to show the path of movement from the speaker's viewpoint.",
+  "examples": [
+   {
+    "zh": "他从楼上走下来了。",
+    "py": "tā cóng lóushàng zǒu xiàlái le.",
+    "en": "He walked down from upstairs."
+   },
+   {
+    "zh": "她跑回家去了。",
+    "py": "tā pǎo huíjiā qù le.",
+    "en": "She ran back home."
+   }
+  ]
+ },
+ {
+  "id": "g3-36",
+  "level": 3,
+  "pattern": "Potential complements (看得懂 / 看不懂)",
+  "pinyin": "Potential complements (kàndedǒng / kànbùdǒng)",
+  "meaning": "able / not able to …",
+  "explanation": "Verb + 得 + result says it is possible. Verb + 不 + result says it is not.",
+  "examples": [
+   {
+    "zh": "这个字我看不懂。",
+    "py": "zhège zì wǒ kànbùdǒng.",
+    "en": "I cannot understand this character."
+   },
+   {
+    "zh": "你听得见吗？",
+    "py": "nǐ tīngdejiàn ma?",
+    "en": "Can you hear it?"
+   }
+  ]
+ },
+ {
+  "id": "g3-37",
+  "level": 3,
+  "pattern": "Double 了 (学了两年了)",
+  "pinyin": "Double le (xuéle liǎngnián le)",
+  "meaning": "has been … for …",
+  "explanation": "The first 了 is after the verb, the second at the end. It shows the action has lasted up to now.",
+  "examples": [
+   {
+    "zh": "我学了两年汉语了。",
+    "py": "wǒxué le liǎngnián hànyǔ le.",
+    "en": "I have been studying Chinese for two years (and still do)."
+   }
+  ]
+ },
+ {
+  "id": "g3-38",
+  "level": 3,
+  "pattern": "地 (adverbial: 高兴地说)",
+  "pinyin": "dì (adverbial: gāoxìng dìshuō)",
+  "meaning": "adverb + 地 + verb",
+  "explanation": "地 turns a descriptive word into an adverb that goes before the verb.",
+  "examples": [
+   {
+    "zh": "她高兴地笑了。",
+    "py": "tā gāoxìng dìxiào le.",
+    "en": "She smiled happily."
+   }
+  ]
+ },
+ {
+  "id": "g3-39",
+  "level": 3,
+  "pattern": "的 / 得 / 地 compared",
+  "pinyin": "de / dé / dì compared",
+  "meaning": "three words, all pronounced de",
+  "explanation": "的 connects a modifier to a noun, 地 a modifier to a verb, 得 a verb to its complement.",
+  "examples": [
+   {
+    "zh": "他慢慢地走，走得很慢。",
+    "py": "tā mànmàn dì zǒu, zǒudé hěnmàn.",
+    "en": "He walks slowly, and he walks very slowly."
+   }
+  ]
+ },
+ {
+  "id": "g3-40",
+  "level": 3,
+  "pattern": "又……又……",
+  "pinyin": "yòu … yòu …",
+  "meaning": "both … and …",
+  "explanation": "Joins two adjectives or verbs that describe the same subject at the same time.",
+  "examples": [
+   {
+    "zh": "这个菜又好吃又便宜。",
+    "py": "zhège cài yòu hǎochī yòu piányi.",
+    "en": "This dish is both delicious and cheap."
+   }
+  ]
+ },
+ {
+  "id": "g3-41",
+  "level": 3,
+  "pattern": "一点儿也 / 都 + 不 / 没",
+  "pinyin": "yìdiǎnér yě / dōu + bù / méi",
+  "meaning": "not … at all",
+  "explanation": "一点儿 before 也 or 都 and a negative emphasises 'not even a little'.",
+  "examples": [
+   {
+    "zh": "我一点儿也不累。",
+    "py": "wǒ yìdiǎnér yě bùlèi.",
+    "en": "I am not tired at all."
+   }
+  ]
+ },
+ {
+  "id": "g3-42",
+  "level": 3,
+  "pattern": "一会儿",
+  "pinyin": "yīhuìer",
+  "meaning": "a little while",
+  "explanation": "一会儿 is a short time. Verb + 一会儿 and 一会儿 + verb are both possible.",
+  "examples": [
+   {
+    "zh": "我想休息一会儿。",
+    "py": "wǒ xiǎng xiūxī yīhuìer.",
+    "en": "I want to rest for a while."
+   }
+  ]
+ },
+ {
+  "id": "g3-43",
+  "level": 3,
+  "pattern": "或者 vs 还是",
+  "pinyin": "huòzhě vs háishì",
+  "meaning": "or (statement / question)",
+  "explanation": "或者 is for statements, 还是 for questions.",
+  "examples": [
+   {
+    "zh": "你可以坐地铁或者打车。",
+    "py": "nǐ kěyǐ zuòdìtiě huòzhě dǎchē.",
+    "en": "You can take the metro or a taxi."
+   }
+  ]
+ },
+ {
+  "id": "g3-44",
+  "level": 3,
+  "pattern": "什么的",
+  "pinyin": "shénme de",
+  "meaning": "and so on",
+  "explanation": "什么的 goes at the end of a list, like 'and so on'.",
+  "examples": [
+   {
+    "zh": "她喜欢唱歌、跳舞什么的。",
+    "py": "tā xǐhuān chànggē, tiàowǔ shénme de.",
+    "en": "She likes singing, dancing and so on."
+   }
+  ]
+ },
+ {
+  "id": "g3-45",
+  "level": 3,
+  "pattern": "好像",
+  "pinyin": "hǎoxiàng",
+  "meaning": "seems like, as if",
+  "explanation": "好像 shows a guess based on impression. Often with 一样 or 似的.",
+  "examples": [
+   {
+    "zh": "他好像不高兴。",
+    "py": "tā hǎoxiàng bù gāoxìng.",
+    "en": "He seems unhappy."
+   }
+  ]
+ },
+ {
+  "id": "g3-46",
+  "level": 3,
+  "pattern": "不是……吗？",
+  "pinyin": "búshì … ma?",
+  "meaning": "isn't it …? (rhetorical)",
+  "explanation": "A question that expects agreement, or shows surprise.",
+  "examples": [
+   {
+    "zh": "你不是学生吗？",
+    "py": "nǐ búshì xuéshēng ma?",
+    "en": "Aren't you a student?"
+   }
+  ]
+ },
+ {
+  "id": "g3-47",
+  "level": 3,
+  "pattern": "怎么了？",
+  "pinyin": "zěnme le?",
+  "meaning": "what is wrong?",
+  "explanation": "Asks what has happened, usually when someone looks upset.",
+  "examples": [
+   {
+    "zh": "你怎么了？",
+    "py": "nǐ zěnme le?",
+    "en": "What is the matter with you?"
+   }
+  ]
+ },
+ {
+  "id": "g3-48",
+  "level": 3,
+  "pattern": "多（么）+ adjective + 啊",
+  "pinyin": "duō (me) + adjective + a",
+  "meaning": "how … !",
+  "explanation": "An exclamation about degree. 多么 is a bit more formal.",
+  "examples": [
+   {
+    "zh": "这儿的花多美啊！",
+    "py": "zhèér de huāduōměi a!",
+    "en": "How beautiful the flowers are here!"
+   }
+  ]
+ },
+ {
+  "id": "g3-49",
+  "level": 3,
+  "pattern": "……的时候 / 以前 / 以后",
+  "pinyin": "… de shíhòu / yǐqián / yǐhòu",
+  "meaning": "when … / before … / after …",
+  "explanation": "Time clauses go before the main clause. 的时候 follows a verb phrase.",
+  "examples": [
+   {
+    "zh": "我小的时候住在北京。",
+    "py": "wǒ xiǎo de shíhòu zhù zài běijīng.",
+    "en": "When I was small I lived in Beijing."
+   },
+   {
+    "zh": "吃饭以前要洗手。",
+    "py": "chīfàn yǐqián yào xǐshǒu.",
+    "en": "Wash your hands before eating."
+   }
+  ]
+ },
+ {
+  "id": "g3-50",
+  "level": 3,
+  "pattern": "然后",
+  "pinyin": "ránhòu",
+  "meaning": "then, after that",
+  "explanation": "然后 begins a clause that follows the previous action in time.",
+  "examples": [
+   {
+    "zh": "先买票，然后进去。",
+    "py": "xiān mǎipiào, ránhòu jìnqù.",
+    "en": "Buy a ticket first, then go in."
+   }
+  ]
+ },
+ {
+  "id": "g3-51",
+  "level": 3,
+  "pattern": "其他 vs 别的",
+  "pinyin": "qítā vs biéde",
+  "meaning": "other, else",
+  "explanation": "其他 is more formal and can describe people and things. 别的 is spoken and used for things.",
+  "examples": [
+   {
+    "zh": "其他人都走了。",
+    "py": "qítārén dōu zǒu le.",
+    "en": "The other people have all left."
+   },
+   {
+    "zh": "你还要别的吗？",
+    "py": "nǐ háiyào biéde ma?",
+    "en": "Do you want anything else?"
+   }
+  ]
+ },
+ {
+  "id": "g3-52",
+  "level": 3,
+  "pattern": "Adjective reduplication (高高兴兴、干干净净)",
+  "pinyin": "Adjective reduplication (gāogāoxìngxìng, gāngānjìngjìng)",
+  "meaning": "vivid description",
+  "explanation": "Two-syllable adjectives are doubled as AABB, making the description more vivid or more positive.",
+  "examples": [
+   {
+    "zh": "房间打扫得干干净净。",
+    "py": "fángjiān dǎsǎo dé gāngānjìngjìng.",
+    "en": "The room was cleaned till it was spotless."
+   }
+  ]
+ },
+ {
+  "id": "g3-53",
+  "level": 3,
+  "pattern": "半 / 刻 (half / quarter hours)",
+  "pinyin": "bàn / kè (half / quarter hours)",
+  "meaning": "half past, quarter past",
+  "explanation": "半 is half an hour and 刻 is 15 minutes: 三点一刻, 三点半.",
+  "examples": [
+   {
+    "zh": "现在是两点半。",
+    "py": "xiànzài shì liǎngdiǎn bàn.",
+    "en": "It is half past two now."
+   }
+  ]
+ },
+ {
+  "id": "g3-54",
+  "level": 3,
+  "pattern": "更 / 还 (comparative emphasis)",
+  "pinyin": "gèng / hái (comparative emphasis)",
+  "meaning": "even more …",
+  "explanation": "更 and 还 before an adjective show 'even more' than something already mentioned.",
+  "examples": [
+   {
+    "zh": "今天比昨天更冷。",
+    "py": "jīntiān bǐ zuótiān gèng lěng.",
+    "en": "Today is even colder than yesterday."
+   }
+  ]
+ },
+ {
+  "id": "g3-55",
+  "level": 3,
+  "pattern": "比较 + adjective",
+  "pinyin": "bǐjiào + adjective",
+  "meaning": "fairly, relatively",
+  "explanation": "比较 before an adjective means 'rather', not a direct comparison with a named thing.",
+  "examples": [
+   {
+    "zh": "这家饭馆比较便宜。",
+    "py": "zhèjiā fànguǎn bǐjiào piányi.",
+    "en": "This restaurant is fairly cheap."
+   }
+  ]
+ },
+ {
+  "id": "g3-56",
+  "level": 3,
+  "pattern": "Verb + 在 + place",
+  "pinyin": "Verb + zài + place",
+  "meaning": "ends up at …",
+  "explanation": "在 after a verb says where the thing ends up.",
+  "examples": [
+   {
+    "zh": "请把书放在桌子上。",
+    "py": "qǐng bǎ shū fàngzài zhuōzi shàng.",
+    "en": "Please put the book on the table."
+   }
+  ]
+ },
+ {
+  "id": "g3-57",
+  "level": 3,
+  "pattern": "Verb + 给",
+  "pinyin": "Verb + gěi",
+  "meaning": "give / to someone",
+  "explanation": "给 after a verb says to whom the action is directed: 送给, 借给, 还给.",
+  "examples": [
+   {
+    "zh": "我把书还给了他。",
+    "py": "wǒ bǎ shū huángěi le tā.",
+    "en": "I returned the book to him."
+   }
+  ]
+ },
+ {
+  "id": "g3-58",
+  "level": 3,
+  "pattern": "有的……有的……",
+  "pinyin": "yǒu de … yǒu de …",
+  "meaning": "some …, others …",
+  "explanation": "Splits a group into parts. 有的 is followed by a verb or noun.",
+  "examples": [
+   {
+    "zh": "班里有的人喜欢画画，有的人喜欢唱歌。",
+    "py": "bānlǐ yǒu de rén xǐhuān huàhuà, yǒu de rén xǐhuān chànggē.",
+    "en": "In the class some like drawing, others like singing."
+   }
+  ]
+ },
+ {
+  "id": "g3-59",
+  "level": 3,
+  "pattern": "最好",
+  "pinyin": "zuìhǎo",
+  "meaning": "had better, it would be best to …",
+  "explanation": "最好 + verb advises the best thing to do. Negative: 最好不要.",
+  "examples": [
+   {
+    "zh": "你最好早点儿睡觉。",
+    "py": "nǐ zuìhǎo zǎodiǎnér shuìjiào.",
+    "en": "You had better go to bed earlier."
+   }
+  ]
+ },
+ {
+  "id": "g3-60",
+  "level": 3,
+  "pattern": "对……感兴趣",
+  "pinyin": "duì … gǎnxìngqù",
+  "meaning": "be interested in …",
+  "explanation": "对 introduces what the interest is directed at. 感兴趣 follows.",
+  "examples": [
+   {
+    "zh": "我对中国历史很感兴趣。",
+    "py": "wǒ duì zhōngguó lìshǐ hěngǎnxìngqù.",
+    "en": "I am very interested in Chinese history."
+   }
+  ]
+ },
+ {
+  "id": "g3-61",
+  "level": 3,
+  "pattern": "刚……就……",
+  "pinyin": "gāng … jiù …",
+  "meaning": "as soon as … just …",
+  "explanation": "The second action follows the first immediately. 刚 shows the first has only just happened.",
+  "examples": [
+   {
+    "zh": "我刚坐下，电话就响了。",
+    "py": "wǒgāng zuòxià, diànhuà jiùxiǎng le.",
+    "en": "I had only just sat down when the phone rang."
+   }
+  ]
+ },
+ {
+  "id": "g3-62",
+  "level": 3,
+  "pattern": "后来 vs 以后",
+  "pinyin": "hòulái vs yǐhòu",
+  "meaning": "later / afterwards",
+  "explanation": "后来 narrates past events and cannot be used for the future. 以后 can follow a time or stand alone for the future.",
+  "examples": [
+   {
+    "zh": "后来他搬到北京去了。",
+    "py": "hòulái tā bān dào běijīng qù le.",
+    "en": "Later he moved to Beijing."
+   },
+   {
+    "zh": "下课以后我们去吃饭。",
+    "py": "xiàkè yǐhòu wǒmen qù chīfàn.",
+    "en": "After class we will go and eat."
+   }
+  ]
+ },
+ {
+  "id": "g3-63",
+  "level": 3,
+  "pattern": "还没……呢",
+  "pinyin": "hái méi … ne",
+  "meaning": "not yet",
+  "explanation": "还没 + verb + 呢 shows something has not happened yet, with an expectation it will.",
+  "examples": [
+   {
+    "zh": "他还没来呢。",
+    "py": "tā hái méilái ne.",
+    "en": "He has not come yet."
+   }
+  ]
+ },
+ {
+  "id": "g3-64",
+  "level": 3,
+  "pattern": "咱们 vs 我们",
+  "pinyin": "zánmen vs wǒmen",
+  "meaning": "we (including the listener) / we",
+  "explanation": "咱们 includes the person you are talking to. 我们 can exclude them.",
+  "examples": [
+   {
+    "zh": "咱们一起走吧。",
+    "py": "zánmen yìqǐ zǒu ba.",
+    "en": "Let us go together."
+   }
+  ]
+ },
+ {
+  "id": "g4-1",
+  "level": 4,
+  "pattern": "连……也 / 都……",
+  "pinyin": "lián … yě / dōu …",
+  "meaning": "even …",
+  "explanation": "连 marks the extreme example. 也 or 都 follows the subject and verb. Often used with a negative.",
+  "examples": [
+   {
+    "zh": "他忙得连饭都忘了吃。",
+    "py": "tā máng dé liánfàn dōu wàng le chī.",
+    "en": "He was so busy that he even forgot to eat."
+   },
+   {
+    "zh": "这个问题连老师也不知道。",
+    "py": "zhège wèntí lián lǎoshī yě bù zhīdào.",
+    "en": "Even the teacher does not know this problem."
+   }
+  ]
+ },
+ {
+  "id": "g4-2",
+  "level": 4,
+  "pattern": "只要……就……",
+  "pinyin": "zhǐyào … jiù …",
+  "meaning": "as long as …, then …",
+  "explanation": "只要 gives a sufficient condition (easy to meet). Compare 只有……才, which is the only condition.",
+  "examples": [
+   {
+    "zh": "只要你努力，就能成功。",
+    "py": "zhǐyào nǐ nǔlì, jiù néng chénggōng.",
+    "en": "As long as you work hard, you can succeed."
+   }
+  ]
+ },
+ {
+  "id": "g4-3",
+  "level": 4,
+  "pattern": "无论 / 不管……都……",
+  "pinyin": "wúlùn / bùguǎn … dōu …",
+  "meaning": "no matter …, always …",
+  "explanation": "无论 or 不管 introduces a range of cases (often with a question word or 还是), and 都 says the result is the same for all.",
+  "examples": [
+   {
+    "zh": "无论天气怎么样，我都去跑步。",
+    "py": "wúlùn tiānqì zěnmeyàng, wǒ dōu qù pǎobù.",
+    "en": "No matter what the weather is like, I go running."
+   }
+  ]
+ },
+ {
+  "id": "g4-4",
+  "level": 4,
+  "pattern": "即使……也……",
+  "pinyin": "jíshǐ … yě …",
+  "meaning": "even if …, still …",
+  "explanation": "即使 admits a possible or extreme condition, and 也 says the result does not change.",
+  "examples": [
+   {
+    "zh": "即使很累，他也坚持学习。",
+    "py": "jíshǐ hěnlèi, tā yě jiānchí xuéxí.",
+    "en": "Even if he is very tired, he keeps studying."
+   }
+  ]
+ },
+ {
+  "id": "g4-5",
+  "level": 4,
+  "pattern": "既……又 / 也……",
+  "pinyin": "jì … yòu / yě …",
+  "meaning": "both … and …",
+  "explanation": "Joins two qualities of the same subject. More formal than 又……又.",
+  "examples": [
+   {
+    "zh": "这个地方既安静又干净。",
+    "py": "zhège dìfāng jì ānjìng yòu gānjìng.",
+    "en": "This place is both quiet and clean."
+   }
+  ]
+ },
+ {
+  "id": "g4-6",
+  "level": 4,
+  "pattern": "不仅……也 / 而且……",
+  "pinyin": "bùjǐn … yě / érqiě …",
+  "meaning": "not only … but also …",
+  "explanation": "A formal version of 不但……而且, with 也 or 还 also possible in the second clause.",
+  "examples": [
+   {
+    "zh": "她不仅会唱歌，而且会跳舞。",
+    "py": "tā bùjǐn huì chànggē, érqiě huì tiàowǔ.",
+    "en": "She can not only sing but also dance."
+   }
+  ]
+ },
+ {
+  "id": "g4-7",
+  "level": 4,
+  "pattern": "不是……而是……",
+  "pinyin": "búshì … érshì …",
+  "meaning": "not … but …",
+  "explanation": "Corrects a wrong idea: 不是 denies the first, 而是 gives the right one.",
+  "examples": [
+   {
+    "zh": "他不是不想去，而是没有时间。",
+    "py": "tā búshì bùxiǎng qù, érshì méiyǒu shíjiān.",
+    "en": "It is not that he does not want to go, he just has no time."
+   }
+  ]
+ },
+ {
+  "id": "g4-8",
+  "level": 4,
+  "pattern": "不是……就是……",
+  "pinyin": "búshì … jiùshì …",
+  "meaning": "either … or …",
+  "explanation": "Shows only two possibilities, one of which is always true.",
+  "examples": [
+   {
+    "zh": "周末他不是看书就是睡觉。",
+    "py": "zhōumò tā búshì kànshū jiùshì shuìjiào.",
+    "en": "At weekends he is either reading or sleeping."
+   }
+  ]
+ },
+ {
+  "id": "g4-9",
+  "level": 4,
+  "pattern": "要是……（的话），就……",
+  "pinyin": "yàoshì … (dehuà), jiù …",
+  "meaning": "if …, then …",
+  "explanation": "Spoken version of 如果. 的话 can be put at the end of the condition.",
+  "examples": [
+   {
+    "zh": "要是明天下雨的话，我们就不去了。",
+    "py": "yàoshì míngtiān xiàyǔ dehuà, wǒmen jiù bù qù le.",
+    "en": "If it rains tomorrow, we will not go."
+   }
+  ]
+ },
+ {
+  "id": "g4-10",
+  "level": 4,
+  "pattern": "既然……就……",
+  "pinyin": "jìrán … jiù …",
+  "meaning": "since …, then …",
+  "explanation": "既然 states a fact both people accept, and the result follows from it.",
+  "examples": [
+   {
+    "zh": "既然你不舒服，就早点儿回家吧。",
+    "py": "jìrán nǐ bù shūfú, jiù zǎodiǎnér huíjiāba.",
+    "en": "Since you are unwell, go home early."
+   }
+  ]
+ },
+ {
+  "id": "g4-11",
+  "level": 4,
+  "pattern": "尽管……但是 / 还是……",
+  "pinyin": "jǐnguǎn … dànshì / háishì …",
+  "meaning": "although …, still …",
+  "explanation": "尽管 admits a fact and 但是 or 还是 points to the unexpected result. Stronger than 虽然.",
+  "examples": [
+   {
+    "zh": "尽管很累，他还是完成了工作。",
+    "py": "jǐnguǎn hěnlèi, tā háishì wánchéng le gōngzuò.",
+    "en": "Although tired, he still finished the work."
+   }
+  ]
+ },
+ {
+  "id": "g4-12",
+  "level": 4,
+  "pattern": "宁可……也不……",
+  "pinyin": "nìngkě … yě bù …",
+  "meaning": "would rather … than …",
+  "explanation": "Chooses the lesser evil. 宁可 + chosen option, 也不 + rejected option.",
+  "examples": [
+   {
+    "zh": "我宁可走路，也不坐车。",
+    "py": "wǒ nìngkě zǒulù, yě bù zuòchē.",
+    "en": "I would rather walk than take a bus."
+   }
+  ]
+ },
+ {
+  "id": "g4-13",
+  "level": 4,
+  "pattern": "再……也……",
+  "pinyin": "zài … yě …",
+  "meaning": "however …, still …",
+  "explanation": "再 before an adjective means 'however much', and 也 shows the result stays the same.",
+  "examples": [
+   {
+    "zh": "再忙也要吃早饭。",
+    "py": "zài máng yě yào chī zǎofàn.",
+    "en": "However busy you are, you must eat breakfast."
+   }
+  ]
+ },
+ {
+  "id": "g4-14",
+  "level": 4,
+  "pattern": "否则",
+  "pinyin": "fǒuzé",
+  "meaning": "otherwise",
+  "explanation": "否则 starts a clause that gives the bad result if the previous condition is not met.",
+  "examples": [
+   {
+    "zh": "快点儿走，否则要迟到了。",
+    "py": "kuàidiǎnér zǒu, fǒuzé yào chídào le.",
+    "en": "Hurry up, or we will be late."
+   }
+  ]
+ },
+ {
+  "id": "g4-15",
+  "level": 4,
+  "pattern": "于是",
+  "pinyin": "yúshì",
+  "meaning": "so, then, as a result",
+  "explanation": "于是 links an event to what followed because of it, usually in a narrative.",
+  "examples": [
+   {
+    "zh": "天气很热，于是我们去游泳了。",
+    "py": "tiānqì hěn rè, yúshì wǒmen qù yóuyǒng le.",
+    "en": "It was hot, so we went swimming."
+   }
+  ]
+ },
+ {
+  "id": "g4-16",
+  "level": 4,
+  "pattern": "因此",
+  "pinyin": "yīncǐ",
+  "meaning": "therefore",
+  "explanation": "因此 introduces a result in writing or formal speech.",
+  "examples": [
+   {
+    "zh": "他每天练习，因此进步很快。",
+    "py": "tā měitiān liànxí, yīncǐ jìnbù hěnkuài.",
+    "en": "He practises every day, so he progresses quickly."
+   }
+  ]
+ },
+ {
+  "id": "g4-17",
+  "level": 4,
+  "pattern": "由于",
+  "pinyin": "yóuyú",
+  "meaning": "because of, due to",
+  "explanation": "由于 gives the reason in formal writing. Often paired with 因此 or 所以.",
+  "examples": [
+   {
+    "zh": "由于下雨，比赛推迟了。",
+    "py": "yóuyú xiàyǔ, bǐsài tuīchí le.",
+    "en": "Because of rain, the match was postponed."
+   }
+  ]
+ },
+ {
+  "id": "g4-18",
+  "level": 4,
+  "pattern": "而 (contrast / and)",
+  "pinyin": "ér (contrast / and)",
+  "meaning": "while, but, and",
+  "explanation": "而 joins contrasting or parallel ideas, more formal than 但是. Not used between simple nouns.",
+  "examples": [
+   {
+    "zh": "他喜欢热闹，而我喜欢安静。",
+    "py": "tā xǐhuān rènào, ér wǒ xǐhuān ānjìng.",
+    "en": "He likes it lively, whereas I like it quiet."
+   }
+  ]
+ },
+ {
+  "id": "g4-19",
+  "level": 4,
+  "pattern": "并且",
+  "pinyin": "bìngqiě",
+  "meaning": "and, moreover",
+  "explanation": "并且 joins two verbs or clauses to add a further point.",
+  "examples": [
+   {
+    "zh": "他完成了任务，并且做得很好。",
+    "py": "tā wánchéng le rènwù, bìngqiě zuò dé hěn hǎo.",
+    "en": "He finished the task and did it very well."
+   }
+  ]
+ },
+ {
+  "id": "g4-20",
+  "level": 4,
+  "pattern": "并 + 不 / 没",
+  "pinyin": "bìng + bù / méi",
+  "meaning": "actually not (emphatic negation)",
+  "explanation": "并 before a negative stresses that the opposite idea is wrong.",
+  "examples": [
+   {
+    "zh": "我并不觉得难。",
+    "py": "wǒ bìng bù juéde nán.",
+    "en": "I do not actually find it difficult."
+   }
+  ]
+ },
+ {
+  "id": "g4-21",
+  "level": 4,
+  "pattern": "却",
+  "pinyin": "què",
+  "meaning": "but, yet",
+  "explanation": "却 goes before the verb and shows a surprising contrast. Often follows a clause without 但是.",
+  "examples": [
+   {
+    "zh": "他很努力，成绩却不好。",
+    "py": "tā hěn nǔlì, chéngjì què bùhǎo.",
+    "en": "He works hard, yet his results are poor."
+   }
+  ]
+ },
+ {
+  "id": "g4-22",
+  "level": 4,
+  "pattern": "甚至",
+  "pinyin": "shènzhì",
+  "meaning": "even, to the point that",
+  "explanation": "甚至 raises the example to an extreme. Often followed by 都 or 也.",
+  "examples": [
+   {
+    "zh": "他忙得甚至没时间睡觉。",
+    "py": "tā máng dé shènzhì méi shíjiān shuìjiào.",
+    "en": "He was so busy that he did not even have time to sleep."
+   }
+  ]
+ },
+ {
+  "id": "g4-23",
+  "level": 4,
+  "pattern": "然而",
+  "pinyin": "ránér",
+  "meaning": "however",
+  "explanation": "然而 is a formal 'but' that starts a clause with a contrast.",
+  "examples": [
+   {
+    "zh": "他很聪明，然而不够努力。",
+    "py": "tā hěn cōngmíng, ránér bùgòu nǔlì.",
+    "en": "He is clever, however not hard-working enough."
+   }
+  ]
+ },
+ {
+  "id": "g4-24",
+  "level": 4,
+  "pattern": "同时",
+  "pinyin": "tóngshí",
+  "meaning": "at the same time",
+  "explanation": "同时 can mean simultaneously or 'in addition'.",
+  "examples": [
+   {
+    "zh": "她一边工作，同时还在学习。",
+    "py": "tā yībiān gōngzuò, tóngshí hái zài xuéxí.",
+    "en": "She works and at the same time studies."
+   }
+  ]
+ },
+ {
+  "id": "g4-25",
+  "level": 4,
+  "pattern": "另外",
+  "pinyin": "lìngwài",
+  "meaning": "in addition, besides",
+  "explanation": "另外 adds something new. It can also mean 'the other'.",
+  "examples": [
+   {
+    "zh": "我想去北京，另外还想去上海。",
+    "py": "wǒ xiǎng qù běijīng, lìngwài hái xiǎng qù shànghǎi.",
+    "en": "I want to go to Beijing, and also to Shanghai."
+   }
+  ]
+ },
+ {
+  "id": "g4-26",
+  "level": 4,
+  "pattern": "例如 / 比如",
+  "pinyin": "lìrú / bǐrú",
+  "meaning": "for example",
+  "explanation": "例如 is more formal. Both introduce examples, 比如 is common in speech.",
+  "examples": [
+   {
+    "zh": "我喜欢运动，比如游泳和跑步。",
+    "py": "wǒ xǐhuān yùndòng, bǐrú yóuyǒng hé pǎobù.",
+    "en": "I like sports, for example swimming and running."
+   }
+  ]
+ },
+ {
+  "id": "g4-27",
+  "level": 4,
+  "pattern": "首先……其次……最后……",
+  "pinyin": "shǒuxiān … qícì … zuìhòu …",
+  "meaning": "first …, second …, finally …",
+  "explanation": "Organises a list of points in order. Used in speech and writing.",
+  "examples": [
+   {
+    "zh": "首先要想好，其次要写清楚，最后要检查。",
+    "py": "shǒuxiān yào xiǎng hǎo, qícì yào xiě qīngchǔ, zuìhòu yào jiǎnchá.",
+    "en": "First think it through, second write it clearly, finally check it."
+   }
+  ]
+ },
+ {
+  "id": "g4-28",
+  "level": 4,
+  "pattern": "一方面……另一方面……",
+  "pinyin": "yìfāngmiàn … lìngyìfāngmiàn …",
+  "meaning": "on the one hand …, on the other hand …",
+  "explanation": "Gives two sides of an issue. Often combined with 但是 in the second part.",
+  "examples": [
+   {
+    "zh": "一方面我想去，另一方面我没有钱。",
+    "py": "yìfāngmiàn wǒ xiǎng qù, lìngyìfāngmiàn wǒ méiyǒu qián.",
+    "en": "On the one hand I want to go, on the other I have no money."
+   }
+  ]
+ },
+ {
+  "id": "g4-29",
+  "level": 4,
+  "pattern": "通过",
+  "pinyin": "tōngguò",
+  "meaning": "through, by means of",
+  "explanation": "通过 introduces the method or process by which something is achieved.",
+  "examples": [
+   {
+    "zh": "通过努力，他考上了大学。",
+    "py": "tōngguò nǔlì, tā kǎoshàng le dàxué.",
+    "en": "Through hard work he got into university."
+   }
+  ]
+ },
+ {
+  "id": "g4-30",
+  "level": 4,
+  "pattern": "对于",
+  "pinyin": "duìyú",
+  "meaning": "regarding, as for",
+  "explanation": "对于 introduces the thing being discussed, more formal than 对.",
+  "examples": [
+   {
+    "zh": "对于这个问题，我有不同的看法。",
+    "py": "duìyú zhège wèntí, wǒ yǒu bùtóng de kànfǎ.",
+    "en": "As for this problem, I have a different view."
+   }
+  ]
+ },
+ {
+  "id": "g4-31",
+  "level": 4,
+  "pattern": "对……来说",
+  "pinyin": "duì … láishuō",
+  "meaning": "for …, from the viewpoint of …",
+  "explanation": "Gives the viewpoint of a person or group.",
+  "examples": [
+   {
+    "zh": "对学生来说，休息很重要。",
+    "py": "duì xuéshēng láishuō, xiūxī hěn zhòngyào.",
+    "en": "For students, rest is important."
+   }
+  ]
+ },
+ {
+  "id": "g4-32",
+  "level": 4,
+  "pattern": "拿……来说",
+  "pinyin": "ná … láishuō",
+  "meaning": "take … for example",
+  "explanation": "Picks one thing as an example. 拿 + noun + 来说.",
+  "examples": [
+   {
+    "zh": "拿我自己来说，我每天都锻炼。",
+    "py": "ná wǒ zìjǐ láishuō, wǒ měitiān dōu duànliàn.",
+    "en": "Take myself as an example, I exercise every day."
+   }
+  ]
+ },
+ {
+  "id": "g4-33",
+  "level": 4,
+  "pattern": "由 (由……负责、由……组成)",
+  "pinyin": "yóu (yóu … fùzé, yóu … zǔchéng)",
+  "meaning": "by, made up of",
+  "explanation": "由 shows who is responsible or what something consists of.",
+  "examples": [
+   {
+    "zh": "这个班由二十个学生组成。",
+    "py": "zhège bān yóu èrshígè xuéshēng zǔchéng.",
+    "en": "This class is made up of twenty students."
+   },
+   {
+    "zh": "这件事由我负责。",
+    "py": "zhèjiàn shìyóu wǒ fùzé.",
+    "en": "I am in charge of this matter."
+   }
+  ]
+ },
+ {
+  "id": "g4-34",
+  "level": 4,
+  "pattern": "按照",
+  "pinyin": "ànzhào",
+  "meaning": "according to, in accordance with",
+  "explanation": "按照 + rule or plan, then the action.",
+  "examples": [
+   {
+    "zh": "请按照老师说的做。",
+    "py": "qǐng ànzhào lǎoshī shuō de zuò.",
+    "en": "Please do as the teacher says."
+   }
+  ]
+ },
+ {
+  "id": "g4-35",
+  "level": 4,
+  "pattern": "随着",
+  "pinyin": "suízhe",
+  "meaning": "as, along with",
+  "explanation": "随着 introduces a change that brings another one. Very common in essays.",
+  "examples": [
+   {
+    "zh": "随着经济的发展，生活越来越好。",
+    "py": "suízhe jīngjì de fāzhǎn, shēnghuó yuèláiyuè hǎo.",
+    "en": "As the economy develops, life gets better and better."
+   }
+  ]
+ },
+ {
+  "id": "g4-36",
+  "level": 4,
+  "pattern": "以……为……",
+  "pinyin": "yǐ … wèi …",
+  "meaning": "take … as …",
+  "explanation": "以 + A + 为 + B means 'treat A as B'. Formal and often in set phrases.",
+  "examples": [
+   {
+    "zh": "他以学习汉语为目标。",
+    "py": "tā yǐ xuéxí hànyǔ wèi mùbiāo.",
+    "en": "He takes learning Chinese as his goal."
+   }
+  ]
+ },
+ {
+  "id": "g4-37",
+  "level": 4,
+  "pattern": "在……上 / 中 / 下 / 方面",
+  "pinyin": "zài … shàng / zhōng / xià / fāngmiàn",
+  "meaning": "in the area of …",
+  "explanation": "这些 frame words show the field or condition: 在学习上, 在帮助下, 在这方面.",
+  "examples": [
+   {
+    "zh": "在老师的帮助下，我进步很快。",
+    "py": "zài lǎoshī de bāngzhù xià, wǒ jìnbù hěnkuài.",
+    "en": "With the teacher's help, I made fast progress."
+   },
+   {
+    "zh": "在学习方面，他很努力。",
+    "py": "zài xuéxí fāngmiàn, tā hěn nǔlì.",
+    "en": "In studies he works hard."
+   }
+  ]
+ },
+ {
+  "id": "g4-38",
+  "level": 4,
+  "pattern": "与 / 跟……有关",
+  "pinyin": "yǔ / gēn … yǒuguān",
+  "meaning": "be related to …",
+  "explanation": "有关 shows a connection. The negative is 无关 or 没有关系.",
+  "examples": [
+   {
+    "zh": "这件事跟我没有关系。",
+    "py": "zhèjiàn shì gēn wǒ méiyǒu guānxì.",
+    "en": "This matter has nothing to do with me."
+   }
+  ]
+ },
+ {
+  "id": "g4-39",
+  "level": 4,
+  "pattern": "使 (pivotal sentences / 兼语句)",
+  "pinyin": "shǐ (pivotal sentences / jiān yǔjù)",
+  "meaning": "to make, to cause",
+  "explanation": "使 + person + verb or adjective: the first clause causes the second. 使 is more formal than 让.",
+  "examples": [
+   {
+    "zh": "这个消息使大家很高兴。",
+    "py": "zhège xiāoxī shǐ dàjiā hěn gāoxìng.",
+    "en": "This news made everyone very happy."
+   }
+  ]
+ },
+ {
+  "id": "g4-40",
+  "level": 4,
+  "pattern": "以为 vs 认为",
+  "pinyin": "yǐwéi vs rènwéi",
+  "meaning": "thought (wrongly) / think",
+  "explanation": "以为 shows a mistaken belief that turned out false. 认为 states an opinion.",
+  "examples": [
+   {
+    "zh": "我以为你不来了。",
+    "py": "wǒ yǐwéi nǐ bùlái le.",
+    "en": "I thought you were not coming (but you came)."
+   },
+   {
+    "zh": "我认为这个办法很好。",
+    "py": "wǒ rènwéi zhège bànfǎ hěn hǎo.",
+    "en": "I think this method is very good."
+   }
+  ]
+ },
+ {
+  "id": "g4-41",
+  "level": 4,
+  "pattern": "究竟 / 到底",
+  "pinyin": "jiūjìng / dàodǐ",
+  "meaning": "on earth, really (in a question)",
+  "explanation": "Both stress a question and ask for the real answer. 到底 is also used to mean 'in the end'.",
+  "examples": [
+   {
+    "zh": "你到底想做什么？",
+    "py": "nǐ dàodǐ xiǎng zuò shénme?",
+    "en": "What on earth do you want to do?"
+   }
+  ]
+ },
+ {
+  "id": "g4-42",
+  "level": 4,
+  "pattern": "竟然",
+  "pinyin": "jìngrán",
+  "meaning": "unexpectedly",
+  "explanation": "竟然 shows surprise that something happened.",
+  "examples": [
+   {
+    "zh": "他竟然忘了自己的生日。",
+    "py": "tā jìngrán wàng le zìjǐ de shēngrì.",
+    "en": "He actually forgot his own birthday."
+   }
+  ]
+ },
+ {
+  "id": "g4-43",
+  "level": 4,
+  "pattern": "原来",
+  "pinyin": "yuánlái",
+  "meaning": "so (it turns out), originally",
+  "explanation": "原来 shows someone has just discovered the real situation, or what was the case in the past.",
+  "examples": [
+   {
+    "zh": "原来你在这儿！",
+    "py": "yuánlái nǐ zài zhèér!",
+    "en": "So you are here!"
+   }
+  ]
+ },
+ {
+  "id": "g4-44",
+  "level": 4,
+  "pattern": "难道……吗？",
+  "pinyin": "nándào … ma?",
+  "meaning": "could it be that …? (rhetorical)",
+  "explanation": "难道 makes a question that expresses disbelief or doubt.",
+  "examples": [
+   {
+    "zh": "难道你不知道吗？",
+    "py": "nándào nǐ bù zhīdào ma?",
+    "en": "Do you mean you do not know?"
+   }
+  ]
+ },
+ {
+  "id": "g4-45",
+  "level": 4,
+  "pattern": "千万（别）",
+  "pinyin": "qiānwàn (bié)",
+  "meaning": "by all means, do not …",
+  "explanation": "千万 is a strong warning. Mostly with 别 or 不要.",
+  "examples": [
+   {
+    "zh": "千万别忘了带钥匙。",
+    "py": "qiānwàn biéwàngle dài yàoshi.",
+    "en": "Do not forget your key whatever you do."
+   }
+  ]
+ },
+ {
+  "id": "g4-46",
+  "level": 4,
+  "pattern": "恐怕",
+  "pinyin": "kǒngpà",
+  "meaning": "I am afraid that …",
+  "explanation": "恐怕 introduces a guess about something unwelcome.",
+  "examples": [
+   {
+    "zh": "今天恐怕要下雨。",
+    "py": "jīntiān kǒngpà yào xiàyǔ.",
+    "en": "I am afraid it will rain today."
+   }
+  ]
+ },
+ {
+  "id": "g4-47",
+  "level": 4,
+  "pattern": "也许 / 可能",
+  "pinyin": "yěxǔ / kěnéng",
+  "meaning": "maybe, possibly",
+  "explanation": "Both express uncertainty. 可能 can also be an adjective or noun.",
+  "examples": [
+   {
+    "zh": "他也许已经走了。",
+    "py": "tā yěxǔ yǐjīng zǒu le.",
+    "en": "Maybe he has already left."
+   }
+  ]
+ },
+ {
+  "id": "g4-48",
+  "level": 4,
+  "pattern": "稍微",
+  "pinyin": "shāowēi",
+  "meaning": "slightly",
+  "explanation": "稍微 before a verb or adjective, usually with 一点儿 or 一下.",
+  "examples": [
+   {
+    "zh": "请稍微等一下。",
+    "py": "qǐng shāowēi děng yīxià.",
+    "en": "Please wait just a moment."
+   }
+  ]
+ },
+ {
+  "id": "g4-49",
+  "level": 4,
+  "pattern": "几乎",
+  "pinyin": "jīhū",
+  "meaning": "almost, nearly",
+  "explanation": "几乎 shows something nearly happens. It can combine with 没有.",
+  "examples": [
+   {
+    "zh": "我几乎忘了。",
+    "py": "wǒ jīhū wàng le.",
+    "en": "I almost forgot."
+   }
+  ]
+ },
+ {
+  "id": "g4-50",
+  "level": 4,
+  "pattern": "尤其",
+  "pinyin": "yóuqí",
+  "meaning": "especially",
+  "explanation": "尤其 singles out the most obvious case.",
+  "examples": [
+   {
+    "zh": "我喜欢水果，尤其是苹果。",
+    "py": "wǒ xǐhuān shuǐguǒ, yóuqí shì píngguǒ.",
+    "en": "I like fruit, especially apples."
+   }
+  ]
+ },
+ {
+  "id": "g4-51",
+  "level": 4,
+  "pattern": "只好 / 不得不",
+  "pinyin": "zhǐhǎo / bùdébù",
+  "meaning": "have no choice but to",
+  "explanation": "只好 means 'the only thing to do is'. 不得不 means being forced to.",
+  "examples": [
+   {
+    "zh": "车坏了，我们只好走路回家。",
+    "py": "chēhuài le, wǒmen zhǐhǎo zǒulù huíjiā.",
+    "en": "The car broke down, so we had to walk home."
+   }
+  ]
+ },
+ {
+  "id": "g4-52",
+  "level": 4,
+  "pattern": "差不多 vs 差点儿",
+  "pinyin": "chàbuduō vs chàdiǎnér",
+  "meaning": "nearly the same / almost (but did not)",
+  "explanation": "差不多 means nearly the same or almost. 差点儿 shows something almost happened, usually a bad thing that did not.",
+  "examples": [
+   {
+    "zh": "我们差不多高。",
+    "py": "wǒmen chàbuduō gāo.",
+    "en": "We are about the same height."
+   },
+   {
+    "zh": "我差点儿迟到。",
+    "py": "wǒ chàdiǎnér chídào.",
+    "en": "I was almost late."
+   }
+  ]
+ },
+ {
+  "id": "g4-53",
+  "level": 4,
+  "pattern": "挺……的",
+  "pinyin": "tǐng … de",
+  "meaning": "quite …",
+  "explanation": "挺 before an adjective with 的 at the end is a spoken way to say 'quite'.",
+  "examples": [
+   {
+    "zh": "这个电影挺好看的。",
+    "py": "zhège diànyǐng tǐng hǎokàn de.",
+    "en": "This film is quite good."
+   }
+  ]
+ },
+ {
+  "id": "g4-54",
+  "level": 4,
+  "pattern": "毕竟",
+  "pinyin": "bìjìng",
+  "meaning": "after all",
+  "explanation": "毕竟 reminds the listener of a basic fact that explains something.",
+  "examples": [
+   {
+    "zh": "毕竟他还是个孩子。",
+    "py": "bìjìng tā háishì gè háizi.",
+    "en": "He is only a child after all."
+   }
+  ]
+ },
+ {
+  "id": "g4-55",
+  "level": 4,
+  "pattern": "正好 / 刚好",
+  "pinyin": "zhènghǎo / gānghǎo",
+  "meaning": "just right, just in time",
+  "explanation": "Both show good timing or fit. 正好 is also 'exactly'.",
+  "examples": [
+   {
+    "zh": "你来得正好。",
+    "py": "nǐ láide zhènghǎo.",
+    "en": "You have come at just the right time."
+   }
+  ]
+ },
+ {
+  "id": "g4-56",
+  "level": 4,
+  "pattern": "一下子",
+  "pinyin": "yīxiàzi",
+  "meaning": "suddenly, all at once",
+  "explanation": "一下子 shows something happens quickly or all together.",
+  "examples": [
+   {
+    "zh": "一下子来了很多人。",
+    "py": "yīxiàzi lái le hěnduō rén.",
+    "en": "Suddenly a lot of people came."
+   }
+  ]
+ },
+ {
+  "id": "g4-57",
+  "level": 4,
+  "pattern": "Verb + 起来",
+  "pinyin": "Verb + qǐlái",
+  "meaning": "start to; seems (when evaluating)",
+  "explanation": "起来 shows the start of an action, or an impression: 看起来 (looks), 听起来 (sounds).",
+  "examples": [
+   {
+    "zh": "大家都笑起来了。",
+    "py": "dàjiā dōu xiào qǐlái le.",
+    "en": "Everybody started laughing."
+   },
+   {
+    "zh": "这个菜看起来很好吃。",
+    "py": "zhège cài kànqǐlái hěn hǎochī.",
+    "en": "This dish looks delicious."
+   }
+  ]
+ },
+ {
+  "id": "g4-58",
+  "level": 4,
+  "pattern": "Verb + 下来 / 下去",
+  "pinyin": "Verb + xiàlái / xiàqù",
+  "meaning": "continue; settle down",
+  "explanation": "下去 continues something already happening. 下来 shows something comes to rest or is kept.",
+  "examples": [
+   {
+    "zh": "请你说下去。",
+    "py": "qǐng nǐ shuō xiàqù.",
+    "en": "Please go on speaking."
+   },
+   {
+    "zh": "他一听就安静下来了。",
+    "py": "tā yī tīng jiù ānjìngxiàlái le.",
+    "en": "As soon as he heard it he calmed down."
+   }
+  ]
+ },
+ {
+  "id": "g4-59",
+  "level": 4,
+  "pattern": "Verb + 出来",
+  "pinyin": "Verb + chūlái",
+  "meaning": "out; recognised, produced",
+  "explanation": "出来 shows something coming out, or being recognised: 看出来, 想出来.",
+  "examples": [
+   {
+    "zh": "我听出来了，是你的声音。",
+    "py": "wǒ tīng chūlái le, shì nǐ de shēngyīn.",
+    "en": "I recognised it by hearing — it is your voice."
+   }
+  ]
+ },
+ {
+  "id": "g4-60",
+  "level": 4,
+  "pattern": "Verb + 起",
+  "pinyin": "Verb + qǐ",
+  "meaning": "bring up; 看不起 look down on",
+  "explanation": "起 after certain verbs shows raising or mentioning something: 想起 (remember), 提起 (mention), 买不起 (cannot afford).",
+  "examples": [
+   {
+    "zh": "我想起来了。",
+    "py": "wǒ xiǎng qǐlái le.",
+    "en": "I remembered it."
+   },
+   {
+    "zh": "这个东西太贵，我买不起。",
+    "py": "zhège dōngxī tàiguì, wǒ mǎibùqǐ.",
+    "en": "This is too expensive, I cannot afford it."
+   }
+  ]
+ },
+ {
+  "id": "g4-61",
+  "level": 4,
+  "pattern": "Question words meaning 'every' (谁都、什么都、哪儿都)",
+  "pinyin": "Question words meaning ' every ' (shuí dōu, shénme dōu, nǎér dōu)",
+  "meaning": "everyone, everything, everywhere",
+  "explanation": "A question word followed by 都 means all or any. With a negative it means none.",
+  "examples": [
+   {
+    "zh": "谁都知道这件事。",
+    "py": "shuí dōu zhīdào zhèjiàn shì.",
+    "en": "Everyone knows about this."
+   },
+   {
+    "zh": "他什么都会做。",
+    "py": "tā shénme dōu huì zuò.",
+    "en": "He can do anything."
+   }
+  ]
+ },
+ {
+  "id": "g4-62",
+  "level": 4,
+  "pattern": "Question words as indefinites (哪儿也不去)",
+  "pinyin": "Question words as indefinites (nǎér yě bù qù)",
+  "meaning": "nowhere, nothing, nobody",
+  "explanation": "Question word + 也 / 都 + negative means 'not … anything / anywhere'.",
+  "examples": [
+   {
+    "zh": "我今天哪儿也不去。",
+    "py": "wǒ jīntiān nǎér yě bù qù.",
+    "en": "I am not going anywhere today."
+   }
+  ]
+ },
+ {
+  "id": "g4-63",
+  "level": 4,
+  "pattern": "Approximate numbers: 来、左右、多",
+  "pinyin": "Approximate numbers: lái, zuǒyòu, duō",
+  "meaning": "about, around",
+  "explanation": "来 and 多 follow a number; 左右 goes after a number and measure word.",
+  "examples": [
+   {
+    "zh": "他今年三十来岁。",
+    "py": "tā jīnnián sānshí lái suì.",
+    "en": "He is about thirty years old."
+   },
+   {
+    "zh": "这本书一百块左右。",
+    "py": "zhè běnshū yìbǎikuài zuǒyòu.",
+    "en": "This book costs about 100 yuan."
+   }
+  ]
+ },
+ {
+  "id": "g4-64",
+  "level": 4,
+  "pattern": "倍、分之、百分之",
+  "pinyin": "bèi, fēn zhī, bǎifēnzhī",
+  "meaning": "multiples, fractions, percentages",
+  "explanation": "倍 means 'times as many'. 分之 forms fractions: 三分之一 (one third). 百分之 means 'per cent'.",
+  "examples": [
+   {
+    "zh": "我的书是他的两倍。",
+    "py": "wǒ de shū shì tā de liǎngbèi.",
+    "en": "I have twice as many books as he does."
+   },
+   {
+    "zh": "百分之五十的人同意。",
+    "py": "bǎifēnzhīwǔshí de rén tóngyì.",
+    "en": "Fifty per cent of people agree."
+   }
+  ]
+ },
+ {
+  "id": "g4-65",
+  "level": 4,
+  "pattern": "Verbal measure words: 次、遍、趟、场",
+  "pinyin": "Verbal measure words: cì, biàn, tàng, chǎng",
+  "meaning": "times, round, trip, show",
+  "explanation": "Different measure words for actions: 次 general, 遍 from beginning to end, 趟 for trips, 场 for matches or shows.",
+  "examples": [
+   {
+    "zh": "请再读一遍。",
+    "py": "qǐng zài dú yībiàn.",
+    "en": "Please read it once more."
+   },
+   {
+    "zh": "我去了一趟上海。",
+    "py": "wǒ qù le yītàng shànghǎi.",
+    "en": "I made a trip to Shanghai."
+   }
+  ]
+ },
+ {
+  "id": "g4-66",
+  "level": 4,
+  "pattern": "之 (之一、之间、之后)",
+  "pinyin": "zhī (zhīyī, zhījiān, zhīhòu)",
+  "meaning": "of; one of; between; after",
+  "explanation": "之 is a formal 的. Common phrases: 之一, 之间, 之后, 之前.",
+  "examples": [
+   {
+    "zh": "北京是中国最大的城市之一。",
+    "py": "běijīng shì zhōngguó zuìdà de chéngshì zhīyī.",
+    "en": "Beijing is one of China's largest cities."
+   }
+  ]
+ },
+ {
+  "id": "g4-67",
+  "level": 4,
+  "pattern": "所 + verb + 的",
+  "pinyin": "suǒ + verb + de",
+  "meaning": "what …, the … that …",
+  "explanation": "所 before a verb marks a formal relative clause: 我所知道的 means 'what I know'. Mostly in writing.",
+  "examples": [
+   {
+    "zh": "这就是我所想的。",
+    "py": "zhè jiùshì wǒ suǒ xiǎng de.",
+    "en": "This is just what I think."
+   }
+  ]
+ },
+ {
+  "id": "g4-68",
+  "level": 4,
+  "pattern": "……的话",
+  "pinyin": "… dehuà",
+  "meaning": "if … (informal)",
+  "explanation": "的话 at the end of a clause shows a condition, with or without 如果 / 要是.",
+  "examples": [
+   {
+    "zh": "你有时间的话，就来吧。",
+    "py": "nǐ yǒu shíjiān dehuà, jiù lái ba.",
+    "en": "If you have time, then come."
+   }
+  ]
+ },
+ {
+  "id": "g4-69",
+  "level": 4,
+  "pattern": "任何……都……",
+  "pinyin": "rènhé … dōu …",
+  "meaning": "any … at all",
+  "explanation": "任何 + noun + 都 / 也 means every one, with no exception.",
+  "examples": [
+   {
+    "zh": "任何人都可以参加。",
+    "py": "rènhérén dōu kěyǐ cānjiā.",
+    "en": "Anyone can take part."
+   }
+  ]
+ },
+ {
+  "id": "g4-70",
+  "level": 4,
+  "pattern": "Verb + 得了 / 不了 (liǎo)",
+  "pinyin": "Verb + dé le / bùliǎo (li ǎ o)",
+  "meaning": "can / cannot manage",
+  "explanation": "得了 / 不了 shows possibility. 吃不了 means 'cannot finish eating'.",
+  "examples": [
+   {
+    "zh": "这么多菜我吃不了。",
+    "py": "zhème duōcài wǒ chī bùliǎo.",
+    "en": "I cannot eat this many dishes."
+   }
+  ]
+ },
+ {
+  "id": "g4-71",
+  "level": 4,
+  "pattern": "A 不如 B",
+  "pinyin": "A bùrú B",
+  "meaning": "A is not as good as B",
+  "explanation": "不如 says A falls short of B. 不如 can also mean 'it would be better to …'.",
+  "examples": [
+   {
+    "zh": "我的汉语不如他。",
+    "py": "wǒ de hànyǔ bùrú tā.",
+    "en": "My Chinese is not as good as his."
+   }
+  ]
+ },
+ {
+  "id": "g4-72",
+  "level": 4,
+  "pattern": "要不",
+  "pinyin": "yào bù",
+  "meaning": "otherwise; how about …",
+  "explanation": "要不 offers a suggestion or means 'or else'. 要不然 is a longer form.",
+  "examples": [
+   {
+    "zh": "要不我们明天再去吧？",
+    "py": "yào bù wǒmen míngtiān zài qù ba?",
+    "en": "How about we go again tomorrow?"
+   }
+  ]
+ }
+]

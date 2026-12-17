@@ -3,7 +3,7 @@
 --sh1:0 1px 0 rgba(255,255,255,.05) inset,0 1px 2px rgba(0,0,0,.4),0 6px 16px rgba(0,0,0,.25);--sh2:0 1px 0 rgba(255,255,255,.07) inset,0 2px 4px rgba(0,0,0,.4),0 14px 34px rgba(0,0,0,.4);
 --zh:'Noto Sans SC','PingFang SC','Microsoft YaHei','Hiragino Sans GB',system-ui,sans-serif;--lat:'Bricolage Grotesque','Segoe UI Variable','Segoe UI',system-ui,-apple-system,sans-serif}
 *{box-sizing:border-box}html{scroll-padding-top:5.5rem}
-body{margin:0;min-height:100vh;color:var(--text);font:500 16px/1.65 var(--lat);background:radial-gradient(40rem 26rem at 0 0,rgba(171,35,48,.28),transparent),var(--s0) fixed}
+body{margin:0;min-height:100vh;color:var(--text);font:500 16px/1.65 var(--lat);background-color:var(--s0);background-attachment:fixed;background-image:radial-gradient(40rem 26rem at 0 0,rgba(171,35,48,.28),transparent),radial-gradient(24rem 32rem at 100% 42%,rgba(171,35,48,.13),transparent),radial-gradient(30rem 22rem at 0 80%,rgba(171,35,48,.12),transparent),radial-gradient(26rem 20rem at 100% 100%,rgba(171,35,48,.15),transparent)}
 body:before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
 [lang=zh],.zh{font-family:var(--zh);font-weight:500}
 h1,h2,h3{font-family:var(--lat);font-weight:700;line-height:1.15;margin:1.8rem 0 .6rem;letter-spacing:-.01em}
@@ -102,3 +102,19 @@ body:after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;b
 @keyframes liq{to{--ang:360deg}}
 @media(prefers-reduced-motion:reduce){.next-liquid:before,.next-liquid .gl{animation:none!important}.next-liquid .gl{opacity:.2}}
 section.done{text-align:center;padding:2rem 1.2rem}section.done b{font-size:1.25rem}
+
+/* hero colours: gold for the A*, a lightened royal red (#e8737e, 4.5:1 or better on the dark page and its red glows) for red text; plain #AB2330 is only 2.3:1 */
+.gd{color:var(--gold)}.rd{color:#e8737e}
+@media(max-width:640px){body{background-image:radial-gradient(28rem 22rem at 0 0,rgba(171,35,48,.26),transparent),radial-gradient(18rem 24rem at 100% 55%,rgba(171,35,48,.1),transparent),radial-gradient(20rem 16rem at 0 92%,rgba(171,35,48,.1),transparent)}}
+
+/* grammar and idiom cards: glass cards with a level colour (--c) */
+.gc{--c:var(--dim);margin:.7rem 0;padding:1rem 1.2rem 1rem 1.4rem;border-radius:16px;position:relative;overflow:hidden;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 9%,rgba(42,41,40,.9)),rgba(42,41,40,.9) 60%);border:1px solid color-mix(in srgb,var(--c) 30%,var(--line));box-shadow:var(--sh1);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.gc:before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--c)}
+.gc .gh{display:flex;justify-content:space-between;align-items:flex-start;gap:.6rem}.gc h3{margin:0 0 .1rem;color:var(--text);font-size:1.3rem}
+.gc .mean{margin:.2rem 0;font-weight:700;color:var(--c)}.gc .ex{margin:.6rem 0 0;padding:.5rem .8rem;border-radius:10px;background:rgba(0,0,0,.2)}.gc .ex [lang=zh]{font-size:1.1rem}.gc .ex .en{color:var(--dim)}
+.tag.hl{color:var(--c);border-color:var(--c);white-space:nowrap;flex:none}
+#gq,#iq{width:100%;margin:.4rem 0 .8rem}
+.gl{padding:0 1rem 1rem}details.as>.gl .gc:first-child{margin-top:.3rem}
+/* practice: unfinished items look muted but stay usable */
+.card.wip{opacity:.72;border-style:dashed;background:rgba(42,41,40,.6)}.card.wip:hover{opacity:1}.card.wip .tag{margin-left:.2rem}
+.seg{display:inline-flex;gap:.2rem;margin-left:.3rem}

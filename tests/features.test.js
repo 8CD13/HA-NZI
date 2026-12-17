@@ -28,7 +28,7 @@ const server = http.createServer((q, r) => {
   ok(await p.evaluate(() => [...document.querySelectorAll('.top .ib')].length === 2 && !document.querySelector('.dnav')), 'top bar: only home and menu icons');
   ok(await p.evaluate(() => getComputedStyle(document.querySelector('#menu')).display === 'none'), 'menu starts closed');
   await p.click('#mb'); ok(await p.isVisible('#menu'), 'hamburger opens the menu');
-  ok(JSON.stringify(await p.$$eval('#menu a', a => a.map(x => x.textContent.trim()))) === JSON.stringify(['Speaking', 'Set Works', 'Articles', 'Practice', 'Reference']), 'menu items and order');
+  ok(JSON.stringify(await p.$$eval('#menu a', a => a.map(x => x.textContent.trim()))) === JSON.stringify(['Speaking', 'Set Works', 'Articles', 'Practice']), 'menu items and order');
   await p.mouse.click(600, 600); ok(!(await p.isVisible('#menu')), 'outside click closes menu');
   await p.click('#mb'); await p.keyboard.press('Escape'); ok(!(await p.isVisible('#menu')), 'Esc closes menu');
   await p.click('#mb'); await p.click('#menu a[href="#stories"]'); await p.waitForTimeout(200);
