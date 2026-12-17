@@ -27,7 +27,7 @@ Work top to bottom. Each item has acceptance criteria so it can be pasted into C
 **3.3 AI story generator.** `POST /api/story {theme, sub, level, type}` using the CONTENT_GUIDE as the system prompt; output must pass the same schema checks; show a "generated, not checked" label; allow saving to the reader.
 
 ## 4. Polish and quality
-- PWA (manifest + service worker) for offline use; small icon set from `assets/brand-pack.png`.
+- PWA (manifest + service worker) for offline use; icons already in `assets/brand` (see `scripts/make_brand.py`).
 - Light mode only if the user asks. Traditional characters toggle (later).
 - Accessibility pass: focus order, aria labels, contrast of gold on dark, `prefers-reduced-motion`.
 - Performance: if `dist/index.html` passes ~3 MB, add `--split` build that lazy-loads stories, keep `--single` default.

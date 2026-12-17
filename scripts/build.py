@@ -9,7 +9,7 @@ Pipeline: content/stories/*.json + content/speaking.json + dictionary + swaps
              src/style.css, src/content.js, src/app.js and the logo data URIs.
 Needs: pip install -r requirements.txt   (jieba, pypinyin)
 """
-import json, re, sys, subprocess
+import base64, json, shutil, re, sys, subprocess
 from pathlib import Path
 import jieba
 from pypinyin import lazy_pinyin, Style
@@ -113,11 +113,12 @@ def main():
     icons = re.search(r"const ICON=\{(.*?)\};", app).group(1)
     ICON = dict(re.findall(r"(\w+):'([^']+)'", icons))
     svg = lambda k: f'<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="{ICON[k]}"/></svg>'
-    ic, wd = rd('assets/logo-icon.b64').strip(), rd('assets/logo-wordmark.b64').strip()
+    uri = lambda f: 'data:image/png;base64,' + base64.b64encode((ROOT / 'assets/brand' / f).read_bytes()).decode()
+    lock, icon, fav = uri('embed-lockup.png'), uri('embed-icon.png'), uri('favicon-32.png')
     NAV = [('speaking', 'Speaking'), ('setworks', 'Set Works'), ('stories', 'Articles'), ('practice', 'Practice'), ('reference', 'Reference')]
     menu = ''.join(f'<a href="#{k}" data-nav="{k}">__{k}__<span>{l}</span></a>' for k, l in NAV)
     html = rd('src/index.template.html')
-    for k, v in {'{{LOGO_ICON}}': ic, '{{LOGO_WORDMARK}}': wd, '{{STYLE}}': rd('src/style.css'), '{{MENU}}': menu,
+    for k, v in {'{{LOGO_LOCKUP}}': lock, '{{LOGO_ICON}}': icon, '{{FAVICON}}': fav, '{{STYLE}}': rd('src/style.css'), '{{MENU}}': menu,
                  '{{DATA}}': blob, '{{CONTENT_JS}}': rd('src/content.js'), '{{APP_JS}}': app}.items():
         html = html.replace(k, v)
     for k in ICON:
@@ -127,6 +128,12 @@ def main():
     out.write_text(html, encoding='utf-8')
     # Cloudflare Pages for learnhanzi.uk serves the repo root, so mirror the build there too.
     (ROOT / 'index.html').write_text(html, encoding='utf-8')
+    brand = ['favicon-16.png', 'favicon-32.png', 'favicon-48.png', 'favicon-192.png', 'favicon-512.png', 'favicon.ico', 'apple-touch-icon.png', 'maskable-512.png', 'og-image.png', 'lockup-light.png', 'icon-light.png', 'wordmark-light.png']
+    manifest = json.dumps({'name': 'HA*NZI', 'short_name': 'HA*NZI', 'description': 'Edexcel A-level Chinese revision', 'start_url': './', 'display': 'standalone', 'background_color': '#202020', 'theme_color': '#202020',
+                           'icons': [{'src': 'assets/brand/favicon-192.png', 'sizes': '192x192', 'type': 'image/png'}, {'src': 'assets/brand/favicon-512.png', 'sizes': '512x512', 'type': 'image/png'}, {'src': 'assets/brand/maskable-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'maskable'}]}, indent=2)
+    (ROOT / 'manifest.webmanifest').write_text(manifest, encoding='utf-8'); (ROOT / 'dist/manifest.webmanifest').write_text(manifest, encoding='utf-8')
+    (ROOT / 'dist/assets/brand').mkdir(parents=True, exist_ok=True)
+    for f in brand: shutil.copyfile(ROOT / 'assets/brand' / f, ROOT / 'dist/assets/brand' / f)
     if not quiet:
         words = sum(len(''.join(t for _, t in s['body'])) for s in stories)
         print(f'dist/index.html  {len(html)//1024} KB | {len(stories)} stories ({words} chars) | {len(spk["qs"])} questions | {len(D)} dict entries')
