@@ -16,7 +16,7 @@ a{color:var(--rt)}small,.dim{color:var(--dim)}p{margin:.5rem 0}
 header.top,.tab,.pop{background:rgba(42,41,40,.86);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid var(--line2);box-shadow:var(--sh2)}
 main section,.q,.story{background:var(--s1);border:1px solid var(--line);box-shadow:var(--sh1)}
 header.top{position:sticky;top:.7rem;z-index:30;width:fit-content;max-width:calc(100% - 1.4rem);margin:.7rem auto;display:flex;align-items:center;gap:.8rem;padding:.45rem .7rem;border-radius:20px}
-.logo{display:flex;align-items:center;gap:.5rem;text-decoration:none}.logo .lk{height:1.9rem;width:auto;display:block}.tab .hm img{height:1.5rem;width:auto;display:block}
+.logo{display:flex;align-items:center;gap:.5rem;text-decoration:none}.logo .lk{height:2.1rem;width:auto;display:block}.tab .hm img{height:1.5rem;width:auto;display:block}
 .find{display:flex;align-items:center;gap:.4rem;width:10rem;border:1px solid var(--line);border-radius:12px;padding-left:.7rem;background:rgba(0,0,0,.22)}.find input{border:0;background:none;width:100%;min-width:0;padding-left:0}
 svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
 input,textarea,select,.btn{font:inherit;color:var(--text);background:var(--s0);border:1px solid var(--line2);border-radius:10px;padding:.45rem .8rem;max-width:100%}
@@ -79,7 +79,6 @@ mark.sel{background:rgba(218,165,32,.3);color:inherit;border-radius:3px}
 /* sign-in row: label and Google button on one centre line, no stray strip under the button (iframe must share the page colour-scheme-free light canvas so it stays transparent) */
 main section.signin{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 #gbtn{height:40px;min-width:200px;line-height:0;border-radius:999px;overflow:hidden;color-scheme:light;background:transparent}#gbtn>div,#gbtn iframe{display:block;margin:0!important;border:0;color-scheme:light;background:transparent}
-.btn.big{font-size:1.15rem;padding:.7rem 1.6rem;border-radius:14px;background:var(--red);border-color:#c8414d;color:#fff}.btn.big:hover{background:#c02a39}
 .lock{display:inline-grid;place-items:center;width:2.2rem;height:2.2rem;border-radius:10px;background:var(--s2);border:1px solid var(--line2);color:var(--dim);position:relative;vertical-align:middle;cursor:help}
 .lock:hover:after,.lock:focus:after{content:attr(data-tip);position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);width:max-content;max-width:15rem;padding:.4rem .6rem;border-radius:8px;background:var(--s3);border:1px solid var(--line2);color:var(--text);font-size:.8rem;line-height:1.3;box-shadow:var(--sh2);z-index:5;white-space:normal}
 .swp{color:var(--gold);cursor:pointer;border-bottom:1px dotted var(--gold)}.swp:hover{background:rgba(218,165,32,.15)}
@@ -94,7 +93,7 @@ body:after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;b
 
 /* Next Article: liquid border (rotating conic gradient in red and gold); static gradient under reduced motion */
 @property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
-.next-liquid{position:relative;display:block;width:min(100%,22rem);margin:1.6rem auto 0;padding:1rem 2rem;border:0;border-radius:18px;background:transparent;color:#fff;font:700 1.1rem var(--lat);cursor:pointer;isolation:isolate;-webkit-tap-highlight-color:transparent}
+.next-liquid{text-align:center;text-decoration:none;position:relative;display:block;width:min(100%,22rem);margin:1.6rem auto 0;padding:1rem 2rem;border:0;border-radius:18px;background:transparent;color:#fff;font:700 1.1rem var(--lat);cursor:pointer;isolation:isolate;-webkit-tap-highlight-color:transparent}
 .next-liquid:before{content:'';position:absolute;inset:0;border-radius:18px;z-index:-2;background:conic-gradient(from var(--ang),#AB2330,#DAA520 18%,#AB2330 38%,#e86a78 55%,#DAA520 75%,#AB2330);animation:liq 5s linear infinite}
 .next-liquid:after{content:'';position:absolute;inset:2.5px;border-radius:15.5px;background:var(--s1);z-index:-1;transition:background .2s}
 .next-liquid .gl{position:absolute;inset:-4px;border-radius:22px;z-index:-3;background:conic-gradient(from var(--ang),#AB2330,#DAA520,#AB2330,#DAA520,#AB2330);filter:blur(12px);opacity:.38;animation:liq 5s linear infinite}
@@ -118,3 +117,5 @@ section.done{text-align:center;padding:2rem 1.2rem}section.done b{font-size:1.25
 /* practice: unfinished items look muted but stay usable */
 .card.wip{opacity:.72;border-style:dashed;background:rgba(42,41,40,.6)}.card.wip:hover{opacity:1}.card.wip .tag{margin-left:.2rem}
 .seg{display:inline-flex;gap:.2rem;margin-left:.3rem}
+
+.next-liquid.start{margin:1rem 0 .3rem}

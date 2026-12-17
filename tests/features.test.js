@@ -35,7 +35,7 @@ const server = http.createServer((q, r) => {
   ok(!(await p.isVisible('#menu')) && (await p.textContent('main h1')).trim() === 'Article Library', 'menu link navigates and closes; page is "Article Library"');
   ok(!(await p.evaluate(() => /\bstor(y|ies)\b/i.test([...document.querySelectorAll('main h1,main p,main label,main .btn')].map(x => x.innerText).join(' ')))), 'articles page has no "story/stories" wording in headings, text or buttons');
   // Infinite Reading button sits straight under the sub-heading, bigger than normal buttons
-  ok(await p.evaluate(() => { const b = document.querySelector('a.btn.big'), h = document.querySelector('main h1'); return b && b.getBoundingClientRect().height > 40 && b.getBoundingClientRect().top - h.getBoundingClientRect().bottom < 120; }), 'Infinite Reading button is large and under the sub-heading');
+  ok(await p.evaluate(() => { const b = document.querySelector('a.next-liquid'), h = document.querySelector('main h1'); return b && b.getBoundingClientRect().height > 40 && b.getBoundingClientRect().top - h.getBoundingClientRect().bottom < 120; }), 'Infinite Reading button (liquid style) is large and under the sub-heading');
   // sort
   const order = async v => { await p.selectOption('#sortsel', v); await p.waitForTimeout(150); return p.$$eval('.cards .card', a => a.map(x => x.getAttribute('href'))); };
   const ids = a => a.map(h => +h.split('/')[1]);

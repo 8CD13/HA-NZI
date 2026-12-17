@@ -70,11 +70,11 @@ for k in ('wordmark', 'icon', 'lockup'):
 for k in ('pill', 'tile_black', 'tile_red', 'tile_gold'):
     save(solid(T[k]), k.replace('_', '-') + '.png')
 
-# favicons from the red tile: rounded "any" icons, plus opaque full-bleed versions for Apple and maskable
-tile = Image.open(B / 'tile-red.png'); w, h = tile.size; sq = tile.crop((0, 0, w, h)).resize((512, 512), Image.LANCZOS) if abs(w - h) < 6 else fit(tile, 512)
+# favicons from the gold tile: rounded "any" icons, plus opaque full-bleed versions for Apple and maskable
+tile = Image.open(B / 'tile-gold.png'); w, h = tile.size; sq = tile.crop((0, 0, w, h)).resize((512, 512), Image.LANCZOS) if abs(w - h) < 6 else fit(tile, 512)
 for n in (16, 32, 48, 192, 512): save(sq, f'favicon-{n}.png', (n, n))
-red = tuple(int(c) for c in np.asarray(Image.open(B / 'tile-red.png').convert('RGB'))[8, w // 2])
-inner = Image.open(B / 'tile-red.png').convert('RGBA'); m = round(w * .09)
+red = tuple(int(c) for c in np.asarray(Image.open(B / 'tile-gold.png').convert('RGB'))[8, w // 2])
+inner = Image.open(B / 'tile-gold.png').convert('RGBA'); m = round(w * .09)
 full = Image.new('RGB', (w, h), red); full.paste(inner.crop((m, m, w - m, h - m)).resize((w, h), Image.LANCZOS), (0, 0), inner.crop((m, m, w - m, h - m)).resize((w, h), Image.LANCZOS))
 save(full.convert('RGBA'), 'apple-touch-icon.png', (180, 180)); save(full.convert('RGBA'), 'maskable-512.png', (512, 512))
 sq.resize((48, 48), Image.LANCZOS).save(B / 'favicon.ico', sizes=[(16, 16), (32, 32), (48, 48)])
