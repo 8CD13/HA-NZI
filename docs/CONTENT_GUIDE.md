@@ -38,3 +38,6 @@ Every story gets `edx` (1-4) and `sub` (e.g. "2A"). Check coverage with the tabl
 
 ## Resources
 `content/resources.json`: each item needs title, https url, `what` (one line), `status` (verified | listed | unverified). Re-verify links before publishing; mark Pearson links `verified` only after opening them.
+
+## Importing article batches
+`python scripts/import_articles.py file.json [...]` converts `hanzi-articles-*.json` batches (`articles` array: titleEn/titleZh, theme, subTheme, type, level, minutes, paragraphs, headings, questions, vocab) into `content/stories/NNN.json`. It never overwrites an existing id. `vocab` becomes the glossary, `headings` become `h` paragraphs, `basis` becomes `kind`. Batches 54-101 and 102-117 were imported this way (64 articles, 116 in total). After importing, run `npm run validate`: names and word fragments with no English meaning still show as glossary WARNs for some of these articles.

@@ -1,0 +1,184 @@
+{
+ "id": 63,
+ "title": "实习生的第一个星期",
+ "en": "The Intern's First Week",
+ "type": "幽默故事",
+ "typeEn": "Humorous Story",
+ "theme": "Internships、Office Culture、Mistakes",
+ "themeEn": [
+  "Internships",
+  "Office Culture",
+  "Mistakes"
+ ],
+ "edx": 1,
+ "sub": "1B",
+ "level": "HSK 3–4",
+ "mins": "10 min",
+ "body": [
+  [
+   "h",
+   "星期一"
+  ],
+  [
+   "p",
+   "马丽是大学三年级的学生。今天是她第一天实习，公司在二十六楼，电梯里的人都穿着黑色的衣服，只有她穿了一件黄色的毛衣。同事们看了她一眼，有人说：“真有活力啊。”马丽很高兴，说了声谢谢。过了两天她才明白，这句话的意思是“你穿得太亮了”。"
+  ],
+  [
+   "p",
+   "经理姓高，个子不高。他给了马丽一张桌子、一台电脑和一句话：“有什么不懂的，随时问我。”马丽马上就问了七个问题。高经理看了看手表，说：“我们先熟悉一下环境吧。”"
+  ],
+  [
+   "h",
+   "星期二"
+  ],
+  [
+   "p",
+   "上午开会，大家说了很多话，每个字马丽都认识，连在一起她就不懂了。“我们要对齐一下。”“这件事需要闭环。”“大家拉通一下。”马丽把这些词认真地写在本子上，旁边画了一个大大的问号。"
+  ],
+  [
+   "p",
+   "中午，坐在旁边的小程悄悄告诉她：“对齐，就是大家商量一下。闭环，就是把事情做完，然后告诉老板。拉通，也是商量一下。”马丽问：“那为什么不说‘商量一下’呢？”小程想了想，说：“那样开会就太短了。”"
+  ],
+  [
+   "h",
+   "星期三"
+  ],
+  [
+   "p",
+   "高经理说：“马丽，你把这份文件打印一下，不着急。”马丽真的没有着急，先去吃了午饭，还喝了一杯奶茶。两点钟，高经理走过来问：“文件呢？”马丽说：“您说不着急。”高经理的表情很复杂。小程在后面小声说：“老板说‘不着急’，意思是‘今天上午’。老板说‘尽快’，意思是‘现在’。”"
+  ],
+  [
+   "p",
+   "“那老板说‘现在’呢？”"
+  ],
+  [
+   "p",
+   "“意思是‘为什么还没做完’。”"
+  ],
+  [
+   "h",
+   "星期四"
+  ],
+  [
+   "p",
+   "今天马丽决定什么都快一点儿。高经理刚说完“把这个发给客户”，她就发出去了。三分钟以后，她发现自己发错了。她发给客户的不是报价单，而是自己的笔记，就是那张写着“对齐=商量，闭环=做完，不着急=今天上午”的笔记。"
+  ],
+  [
+   "p",
+   "马丽的心都快停了。她想了三个办法：第一，说电脑坏了；第二，说有人用了她的电脑；第三，马上辞职回学校。她在洗手间里站了五分钟，最后走进了高经理的办公室。"
+  ],
+  [
+   "p",
+   "“经理，对不起，我发错文件了。”她把事情从头到尾说了一遍，没有找理由。高经理听完，闭上眼睛，深深地吸了一口气。就在这个时候，电话响了，是客户打来的。"
+  ],
+  [
+   "p",
+   "马丽站在旁边，听见高经理说：“是的……对，是我们的实习生……非常抱歉……什么？”他忽然笑了起来，笑得很大声。放下电话，他对马丽说：“客户说，这是他今年收到的最有用的文件。他刚来这个行业，也听不懂我们说话。他问你能不能再写长一点儿。”"
+  ],
+  [
+   "h",
+   "星期五"
+  ],
+  [
+   "p",
+   "早上的会议上，高经理说：“从今天开始，我们说话简单一点儿。一句话能说清楚的，不要用三句。”大家互相看看，都觉得很轻松。会议只开了十五分钟。"
+  ],
+  [
+   "p",
+   "不过，高经理也找马丽谈了话。“昨天你运气好，”他说，“下一次客户不一定会笑。重要的邮件，发出去以前要检查三遍。”马丽点点头。高经理又说：“但是，有一件事你做得很对：出了问题，你马上来告诉我。很多人工作了十年，还做不到。”"
+  ],
+  [
+   "p",
+   "下班的时候，马丽穿上外套，发现小程今天穿了一件橙色的毛衣。“好看吗？”小程问。"
+  ],
+  [
+   "p",
+   "“真有活力。”马丽说。"
+  ],
+  [
+   "p",
+   "两个人一起笑了，走进了那个满是黑衣服的电梯。"
+  ]
+ ],
+ "qa": [
+  [
+   "What did colleagues really mean by \"真有活力啊\"?",
+   "That her yellow jumper was too bright for the office."
+  ],
+  [
+   "What joke does Xiao Cheng make about meetings?",
+   "If people simply said \"let's discuss it\" instead of using jargon, meetings would be too short."
+  ],
+  [
+   "What misunderstanding happens on Wednesday?",
+   "The boss says there is no hurry with the printing, but he means it should be done that morning."
+  ],
+  [
+   "What mistake does Ma Li make on Thursday, and what does she decide to do?",
+   "She sends the client her private jargon notes instead of the quotation; after thinking of excuses, she tells her manager honestly."
+  ],
+  [
+   "How does the client respond?",
+   "He laughs and says it is the most useful document of the year, because he doesn't understand the jargon either."
+  ],
+  [
+   "What does Mr Gao praise and what does he warn her about?",
+   "He praises her for reporting the mistake at once, but says important emails must be checked three times."
+  ]
+ ],
+ "glossary": [
+  [
+   "实习",
+   "internship; to intern",
+   "shíxí"
+  ],
+  [
+   "活力",
+   "energy, vitality",
+   "huólì"
+  ],
+  [
+   "随时",
+   "at any time",
+   "suíshí"
+  ],
+  [
+   "熟悉",
+   "to become familiar with",
+   "shúxī"
+  ],
+  [
+   "打印",
+   "to print",
+   "dǎyìn"
+  ],
+  [
+   "复杂",
+   "complicated",
+   "fùzá"
+  ],
+  [
+   "尽快",
+   "as soon as possible",
+   "jǐnkuài"
+  ],
+  [
+   "客户",
+   "client",
+   "kèhù"
+  ],
+  [
+   "抱歉",
+   "sorry",
+   "bàoqiàn"
+  ],
+  [
+   "检查",
+   "to check",
+   "jiǎnchá"
+  ]
+ ],
+ "source": "claude-original",
+ "kind": "fiction",
+ "summary": "Polite, hard-working and completely lost: Ma Li learns that office Chinese is a language of its own."
+}

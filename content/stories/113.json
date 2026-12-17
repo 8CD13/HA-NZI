@@ -1,0 +1,277 @@
+{
+ "id": 113,
+ "title": "小区通知栏",
+ "en": "Residents Are Reminded",
+ "type": "布告栏通知",
+ "typeEn": "Notices on a Board",
+ "theme": "Urban Wildlife、Community、Humour",
+ "themeEn": [
+  "Urban Wildlife",
+  "Community",
+  "Humour"
+ ],
+ "edx": 3,
+ "sub": "3B",
+ "level": "HSK 4",
+ "mins": "13 min",
+ "body": [
+  [
+   "p",
+   "（说明：上海的小区里真的住着很多貉，下面的通知是虚构的。貉，读作hé，是一种样子有点儿像狐狸、又有点儿像小熊的野生动物。）"
+  ],
+  [
+   "h",
+   "【通知一】四月八日"
+  ],
+  [
+   "p",
+   "各位居民：最近晚上，有人在五号楼下面看见一只“奇怪的狗”，灰色的毛，眼睛旁边是黑的，好像没睡好。请狗的主人把它带回家，出门的时候记得用绳子。谢谢。——物业"
+  ],
+  [
+   "p",
+   "（有人用铅笔写在下面：不是我家的狗。我家的狗看见它就跑了。）"
+  ],
+  [
+   "h",
+   "【通知二】四月十五日"
+  ],
+  [
+   "p",
+   "各位居民：经过林业部门的专家确认，它不是狗，也不是小熊猫，是貉。成语“一丘之貉”里的那个“貉”。它是国家二级保护动物，请不要抓，不要打，也不要摸。专家说，上海有几百个小区都有貉，一般情况下它们不会主动咬人。——物业"
+  ],
+  [
+   "p",
+   "（下面写着：二级保护？我在这里住了二十年，怎么没有人保护我？——七号楼老许）"
+  ],
+  [
+   "h",
+   "【通知三】五月二十日"
+  ],
+  [
+   "p",
+   "好消息，也是坏消息：貉生孩子了。一共六只，住在三号楼下面的洞里。请大家走路轻一点儿。另外，有的居民每天晚上给它们送猫粮、火腿肠，昨天还有人送了一整只烤鸭。请不要这样做！——物业"
+  ],
+  [
+   "p",
+   "（下面写着：烤鸭是我送的。它妈妈太瘦了。——四号楼吴奶奶）"
+  ],
+  [
+   "h",
+   "【通知四】六月十二日"
+  ],
+  [
+   "p",
+   "最近的情况越来越严重了。因为吃的东西太多，别的小区的貉也搬来了，现在晚上有二十多只。它们跟着人走，还会站起来要吃的。前天晚上，六号楼的小贺下班回家，手里提着外卖，被五只貉围住了。小贺把外卖给了它们，自己饿着肚子跑上了楼。"
+  ],
+  [
+   "p",
+   "星期六下午两点，请大家到活动室开会。——居委会"
+  ],
+  [
+   "h",
+   "【会议记录】六月十五日"
+  ],
+  [
+   "p",
+   "来了八十三个人，椅子不够。"
+  ],
+  [
+   "p",
+   "老许说：要么它们走，要么我走。我孙子晚上都不敢下楼。"
+  ],
+  [
+   "p",
+   "吴奶奶说：它们是小动物，懂什么？我儿子在国外，一年回来一次，它们天天来。"
+  ],
+  [
+   "p",
+   "小贺说：我不讨厌它们，我只是想吃我的晚饭。"
+  ],
+  [
+   "p",
+   "三号楼的小学生唐一诺举手说：老师说，这里几十年以前都是田和小河，貉本来就住在这里。是我们搬到了它们家，还是它们搬到了我们家？（大家没有说话。）"
+  ],
+  [
+   "p",
+   "请来的大学老师说：都不用搬。问题不在貉，在吃的。野生动物自己会找吃的，老鼠、虫子、果子，都可以。人一给吃的，它们就会越来越多，也不怕人了，容易生病，还会打架。真正喜欢它们，就不要喂它们。"
+  ],
+  [
+   "p",
+   "吴奶奶哭了，说：我不知道，我以为我在帮它们。"
+  ],
+  [
+   "h",
+   "【通知五】六月十六日"
+  ],
+  [
+   "p",
+   "经过讨论，我们决定："
+  ],
+  [
+   "p",
+   "第一，从今天开始，谁也不喂貉。猫粮请放在高的地方，吃完马上收走。"
+  ],
+  [
+   "p",
+   "第二，垃圾桶全部换成有盖子的。"
+  ],
+  [
+   "p",
+   "第三，看见貉，不要跑，不要叫，不要跟它拍照，慢慢地走开。"
+  ],
+  [
+   "p",
+   "第四，请志愿者参加晚上的“数貉”活动，把数字告诉专家。现在已经报名的有：唐一诺、小贺、老许。"
+  ],
+  [
+   "p",
+   "（下面写着：老许？真的吗？——小贺）"
+  ],
+  [
+   "p",
+   "（下面写着：我是去看它们什么时候走的。——老许）"
+  ],
+  [
+   "h",
+   "【通知六】七月二十七日"
+  ],
+  [
+   "p",
+   "“数貉”结果：第一个星期二十三只，第三个星期十五只，昨天晚上七只。专家说，这个数字比较正常。没有人赶它们，是它们自己走的，因为这里没有免费的晚饭了。"
+  ],
+  [
+   "p",
+   "剩下的就是三号楼下面的那一家，一个妈妈和几个孩子。它们现在看见人就躲起来，这是好事。"
+  ],
+  [
+   "p",
+   "（下面写着：昨天晚上，妈妈带着孩子们从我前面走过去，排成一队，很有礼貌，比有些人还会走路。我关了手电筒，让它们先走。——老许）"
+  ],
+  [
+   "p",
+   "（下面写着：许大爷，您不是说要搬家吗？——小贺）"
+  ],
+  [
+   "p",
+   "（下面写着：你数你的貉。——老许）"
+  ],
+  [
+   "h",
+   "【通知七】九月一日"
+  ],
+  [
+   "p",
+   "为了方便孩子们学习，三号楼的旁边新放了一块牌子，画是唐一诺画的。牌子上写着：“这里住着人，也住着貉。请小声一点儿，大家都要睡觉。”"
+  ],
+  [
+   "p",
+   "另外，吴奶奶请我们通知大家，她每个星期六下午在活动室教做点心，欢迎参加。烤鸭也有，只给人吃。——物业"
+  ]
+ ],
+ "qa": [
+  [
+   "Why was the first notice wrong?",
+   "It took the raccoon dog for somebody's stray pet dog."
+  ],
+  [
+   "What caused the numbers to rise so fast?",
+   "Residents were feeding them, so animals from other estates moved in too."
+  ],
+  [
+   "What happened to Xiao He?",
+   "Five raccoon dogs surrounded him and he gave up his takeaway."
+  ],
+  [
+   "What point does the schoolgirl make at the meeting?",
+   "The area used to be fields and streams, so people may have moved into the animals' home."
+  ],
+  [
+   "What advice does the university teacher give?",
+   "Don't feed them; they can find their own food, and feeding makes them numerous, fearless, sick and aggressive."
+  ],
+  [
+   "How does Lao Xu change, and how do we know?",
+   "At first he wants them gone, but he joins the count and turns off his torch to let the family pass."
+  ]
+ ],
+ "glossary": [
+  [
+   "通知",
+   "notice; to notify",
+   "tōngzhī"
+  ],
+  [
+   "居民",
+   "resident",
+   "jūmín"
+  ],
+  [
+   "确认",
+   "to confirm",
+   "quèrèn"
+  ],
+  [
+   "保护",
+   "to protect",
+   "bǎohù"
+  ],
+  [
+   "主动",
+   "on one's own initiative",
+   "zhǔdòng"
+  ],
+  [
+   "严重",
+   "serious",
+   "yánzhòng"
+  ],
+  [
+   "讨厌",
+   "to dislike",
+   "tǎoyàn"
+  ],
+  [
+   "喂",
+   "to feed",
+   "wèi"
+  ],
+  [
+   "决定",
+   "to decide; decision",
+   "juédìng"
+  ],
+  [
+   "志愿者",
+   "volunteer",
+   "zhìyuànzhě"
+  ],
+  [
+   "数字",
+   "number, figure",
+   "shùzì"
+  ],
+  [
+   "正常",
+   "normal",
+   "zhèngcháng"
+  ],
+  [
+   "免费",
+   "free of charge",
+   "miǎnfèi"
+  ],
+  [
+   "躲",
+   "to hide",
+   "duǒ"
+  ],
+  [
+   "点心",
+   "pastry, snack",
+   "diǎnxin"
+  ]
+ ],
+ "source": "claude-original",
+ "kind": "mixed",
+ "summary": "A Shanghai housing estate's noticeboard records one summer of war, peace and compromise with a family of raccoon dogs."
+}

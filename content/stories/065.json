@@ -1,0 +1,181 @@
+{
+ "id": 65,
+ "title": "三十八岁，重新开始",
+ "en": "Starting Again at Thirty-Eight",
+ "type": "采访",
+ "typeEn": "Interview",
+ "theme": "Career Change、Age Discrimination、Nursing",
+ "themeEn": [
+  "Career Change",
+  "Age Discrimination",
+  "Nursing"
+ ],
+ "edx": 1,
+ "sub": "1B",
+ "level": "HSK 4",
+ "mins": "11 min",
+ "body": [
+  [
+   "p",
+   "（说明：采访中的人物是虚构的。）"
+  ],
+  [
+   "p",
+   "在中国的网络公司，有一种说法，叫“三十五岁危机”。很多招聘广告写着“三十五岁以下”，不少人过了这个年龄，就开始担心自己的工作。彭涛曾经是一名程序员，三十六岁的时候被公司裁员。现在他三十八岁，是南京一家医院的护士。"
+  ],
+  [
+   "p",
+   "记者：被裁员的那天，您还记得吗？"
+  ],
+  [
+   "p",
+   "彭涛：记得很清楚。那天是星期二，领导叫我去一个小会议室，桌子上放着一包纸巾。我一看见纸巾就明白了。他说了十五分钟，我只记住了最后一句：“这不是你的问题。”我说，那是谁的问题呢？他没有回答。"
+  ],
+  [
+   "p",
+   "记者：您告诉家人了吗？"
+  ],
+  [
+   "p",
+   "彭涛：没有马上说。有两个星期，我每天早上还是穿好衣服出门，坐在图书馆里发简历。我发了一百四十多份，只有六家公司给我打电话，听到我的年龄，有四家就没有下文了。后来是我妻子发现的。她说：“你的包怎么这么轻？你的电脑呢？”"
+  ],
+  [
+   "p",
+   "记者：从程序员到护士，这个变化很大。您是怎么想到的？"
+  ],
+  [
+   "p",
+   "彭涛：那段时间，我父亲住院，我在医院照顾他。晚上有一个男护士，帮我父亲翻身、换药，动作又快又轻。我父亲是个脾气很大的人，可是他听那个护士的话。有一天夜里，我问他累不累，他说：“累，可是没有人觉得我可以被代替。”这句话，我想了好几天。"
+  ],
+  [
+   "p",
+   "记者：家人支持您吗？"
+  ],
+  [
+   "p",
+   "彭涛：我妻子问了我三个问题：要学几年？要花多少钱？你是真的喜欢，还是因为害怕？前两个问题我马上就回答了，第三个问题我过了一个星期才回答。我母亲反对，她说，护士是女孩子做的工作。我父亲躺在床上说：“你去问问这里的病人，夜里要上厕所的时候，是希望来一个力气大的，还是力气小的？”"
+  ],
+  [
+   "p",
+   "记者：学习的时候困难吗？"
+  ],
+  [
+   "p",
+   "彭涛：非常困难。我的同学都是十八九岁的孩子，他们叫我“叔叔”，后来叫我“涛哥”，算是进步了。我记东西比他们慢，人体有二百零六块骨头，我背了一个月。第一次练习打针，我的手一直抖。写程序的时候，写错了可以改；打针打错了，人家会疼的。"
+  ],
+  [
+   "p",
+   "记者：以前的工作经验有没有帮助？"
+  ],
+  [
+   "p",
+   "彭涛：有。程序员习惯一步一步地找问题。病人说“我不舒服”，这就像电脑出了错，但是不告诉你错在哪儿。你要问，要看，要比较。不过也有不一样的地方：电脑不会害怕，病人会。有时候，他们需要的不是答案，而是有人在旁边坐五分钟。"
+  ],
+  [
+   "p",
+   "记者：收入方面呢？"
+  ],
+  [
+   "p",
+   "彭涛：（笑）大概是以前的三分之一吧。我们卖了一辆车，孩子的钢琴课也换成了在学校学。我不想骗大家，说钱不重要。钱很重要。但是以前我每天工作到半夜，不知道做的东西谁在用；现在，病人出院的时候会跟我说再见。"
+  ],
+  [
+   "p",
+   "记者：您想对遇到同样问题的人说什么？"
+  ],
+  [
+   "p",
+   "彭涛：我不敢说“你也可以”。我运气好，有家人支持，有一点儿存款，很多人没有这些条件。我更想对公司说：一个三十六岁的人，眼睛没有坏，脑子也没有坏。你们不要因为一个数字，就不看后面的人。"
+  ],
+  [
+   "p",
+   "采访快结束的时候，走廊里的铃响了。彭涛马上站起来，说：“八号床的老先生，他不会按别的，只会按这个。”他一边走一边洗手，动作很快，也很轻。"
+  ]
+ ],
+ "qa": [
+  [
+   "What is the \"age-35 crisis\"?",
+   "Many job adverts ask for people under 35, so workers past that age fear for their jobs."
+  ],
+  [
+   "How did his wife find out he had lost his job?",
+   "She noticed that his bag was very light because his work computer was gone."
+  ],
+  [
+   "What made him think of nursing?",
+   "He watched a skilled male nurse care for his father, who said nobody thought he could be replaced."
+  ],
+  [
+   "How does his father answer the idea that nursing is for women?",
+   "He says patients needing help at night would prefer someone strong."
+  ],
+  [
+   "How is nursing similar to and different from programming?",
+   "Both mean finding a fault step by step, but patients feel fear and sometimes need company rather than answers."
+  ],
+  [
+   "Why does he refuse to tell others \"you can do it too\"?",
+   "He had family support and savings, which many people lack; he would rather ask companies not to judge by age."
+  ]
+ ],
+ "glossary": [
+  [
+   "危机",
+   "crisis",
+   "wēijī"
+  ],
+  [
+   "招聘",
+   "to recruit",
+   "zhāopìn"
+  ],
+  [
+   "程序员",
+   "programmer",
+   "chéngxùyuán"
+  ],
+  [
+   "裁员",
+   "to lay off staff",
+   "cáiyuán"
+  ],
+  [
+   "简历",
+   "CV",
+   "jiǎnlì"
+  ],
+  [
+   "护士",
+   "nurse",
+   "hùshi"
+  ],
+  [
+   "脾气",
+   "temper",
+   "píqi"
+  ],
+  [
+   "代替",
+   "to replace",
+   "dàitì"
+  ],
+  [
+   "经验",
+   "experience",
+   "jīngyàn"
+  ],
+  [
+   "存款",
+   "savings",
+   "cúnkuǎn"
+  ],
+  [
+   "走廊",
+   "corridor",
+   "zǒuláng"
+  ]
+ ],
+ "source": "claude-original",
+ "kind": "fiction",
+ "summary": "A laid-off programmer retrains as a nurse and finds that patients are harder to debug than software."
+}

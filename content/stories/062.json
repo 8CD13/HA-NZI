@@ -1,0 +1,168 @@
+{
+ "id": 62,
+ "title": "晚一点儿退休",
+ "en": "Retiring a Little Later",
+ "type": "科普文章",
+ "typeEn": "Explainer",
+ "theme": "Retirement、Ageing Population、Work",
+ "themeEn": [
+  "Retirement",
+  "Ageing Population",
+  "Work"
+ ],
+ "edx": 1,
+ "sub": "1B",
+ "level": "HSK 4",
+ "mins": "11 min",
+ "body": [
+  [
+   "p",
+   "六十岁生日那天，很多中国男人以前会收到两份礼物：一份是家人的蛋糕，一份是单位的退休证。不过，从2025年1月1日开始，这第二份礼物要晚一点儿到了。"
+  ],
+  [
+   "h",
+   "退休年龄是怎么改变的？"
+  ],
+  [
+   "p",
+   "按照以前的规定，中国的男职工六十岁退休，女干部五十五岁退休，女工人五十岁退休。这个规定是上个世纪五十年代定下来的，用了七十多年。现在，国家决定用十五年的时间，一步一步地把退休年龄往后推：男职工推到六十三岁，女职工分别推到五十八岁和五十五岁。"
+  ],
+  [
+   "p",
+   "听起来一下子多了好几年，其实变化是很慢的。对男职工来说，每过四个月，退休年龄才推迟一个月。比如，一个1970年1月出生的男人，应该在六十一岁零四个月的时候退休。一个现在二十岁的大学生，才会真正在六十三岁退休。"
+  ],
+  [
+   "h",
+   "为什么要改变？"
+  ],
+  [
+   "p",
+   "最重要的原因是人们活得更长了。七十多年前，中国人的平均寿命只有四十岁左右，现在已经超过了七十八岁。五十岁的人，在以前是“老人”，现在很多人还在跑马拉松。同时，年轻人越来越少，老人越来越多。退休金主要是由正在工作的人交的，如果交钱的人少了，拿钱的人多了，时间长了就会出问题。"
+  ],
+  [
+   "h",
+   "可以自己选择吗？"
+  ],
+  [
+   "p",
+   "可以，但是有条件。新的规定里有一个词，叫“弹性退休”。如果你交养老保险的时间够长，可以选择早一点儿退休，最多早三年，但是不能早于原来的年龄。如果你还想工作，单位也同意，可以晚一点儿退休，最多晚三年。"
+  ],
+  [
+   "h",
+   "大家怎么看？"
+  ],
+  [
+   "p",
+   "我们用三个虚构的人物，来说一说三种常见的看法。"
+  ],
+  [
+   "p",
+   "老赵，五十四岁，建筑工人。他说：“坐在办公室里的人，多干三年没关系。我每天在外面，夏天四十度，冬天手都冻破了。我的腰现在就不行了，六十三岁还怎么爬那么高的架子？”对做重体力劳动的人来说，年龄不只是一个数字。"
+  ],
+  [
+   "p",
+   "林教授，五十七岁，大学老师。她说：“我最好的研究是五十岁以后做的。以前女同事比男同事早退休五年，我一直觉得不公平。我们的脑子又不是到了五十五岁就坏了。”她打算选择晚一点儿离开。"
+  ],
+  [
+   "p",
+   "小贾，二十三岁，正在找工作。他的担心不一样：“老人不走，我们的位子在哪儿？而且，公司喜欢要三十五岁以下的，国家说要工作到六十三岁，那中间的二十八年，我做什么？”他说完自己也笑了，但是笑得有点儿苦。"
+  ],
+  [
+   "p",
+   "专家说，老人和年轻人做的工作不完全一样，所以不一定会互相影响。不过，小贾说的“三十五岁”问题确实存在，不少人希望法律能更好地保护中年人。"
+  ],
+  [
+   "p",
+   "还有一个问题，很少有人想到。在中国，很多家庭是靠退休的爷爷奶奶照顾孩子的。如果奶奶要晚几年退休，谁去幼儿园门口接孩子？所以，退休年龄的改变，不只是一个人的事，它会影响三代人的生活。也因为这样，很多城市正在开办更多的托儿所。"
+  ],
+  [
+   "p",
+   "其他国家也有同样的问题。英国人现在要到六十六岁以后才能拿国家养老金，而且年龄还会继续提高。法国改变退休年龄的时候，几十万人走上街头表示反对。"
+  ],
+  [
+   "p",
+   "工作是为了什么？什么时候应该停下来？这两个问题，一张退休证回答不了。老赵说，他退休以后想回老家种菜；林教授说，她想写一本小说。小贾想了想，说：“我先找到第一份工作再说吧。”"
+  ]
+ ],
+ "qa": [
+  [
+   "How will retirement ages change over fifteen years?",
+   "Men go from 60 to 63; women from 55 to 58 or from 50 to 55, depending on their job."
+  ],
+  [
+   "Why does the article say the change is slow?",
+   "For men the age rises by just one month for every four months, so only younger people will actually retire at 63."
+  ],
+  [
+   "What two reasons are given for the reform?",
+   "People live much longer, and there are fewer young workers paying for a growing number of pensioners."
+  ],
+  [
+   "What does \"flexible retirement\" allow?",
+   "Retiring up to three years early (not before the old age) if enough insurance has been paid, or up to three years late if the employer agrees."
+  ],
+  [
+   "Compare Lao Zhao's and Professor Lin's views.",
+   "He does heavy outdoor work and doubts his body can last; she welcomes it because she is still productive and found earlier female retirement unfair."
+  ],
+  [
+   "What effect on families does the article point out?",
+   "Grandmothers who work longer cannot collect grandchildren, so childcare for young children becomes a problem."
+  ]
+ ],
+ "glossary": [
+  [
+   "退休",
+   "to retire",
+   "tuìxiū"
+  ],
+  [
+   "推迟",
+   "to postpone",
+   "tuīchí"
+  ],
+  [
+   "平均寿命",
+   "average life expectancy",
+   "píngjūn shòumìng"
+  ],
+  [
+   "养老保险",
+   "pension insurance",
+   "yǎnglǎo bǎoxiǎn"
+  ],
+  [
+   "体力劳动",
+   "physical labour",
+   "tǐlì láodòng"
+  ],
+  [
+   "公平",
+   "fair",
+   "gōngpíng"
+  ],
+  [
+   "影响",
+   "to influence",
+   "yǐngxiǎng"
+  ],
+  [
+   "保护",
+   "to protect",
+   "bǎohù"
+  ],
+  [
+   "托儿所",
+   "nursery",
+   "tuō'érsuǒ"
+  ],
+  [
+   "反对",
+   "to oppose",
+   "fǎnduì"
+  ]
+ ],
+ "source": "claude-original",
+ "kind": "mixed",
+ "summary": "China has begun raising its retirement age for the first time in decades. How does it work, and what do people think?"
+}

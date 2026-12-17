@@ -1,0 +1,161 @@
+{
+ "id": 66,
+ "title": "一年有二十四个名字",
+ "en": "Twenty-Four Names for a Year",
+ "type": "科普文章",
+ "typeEn": "Explainer",
+ "theme": "Solar Terms、Nature、Traditional Knowledge",
+ "themeEn": [
+  "Solar Terms",
+  "Nature",
+  "Traditional Knowledge"
+ ],
+ "edx": 2,
+ "sub": "2A",
+ "level": "HSK 4–5",
+ "mins": "10 min",
+ "body": [
+  [
+   "p",
+   "如果你问一个中国人：“今天冷吗？”他可能会回答：“当然冷，昨天都大寒了。”“大寒”不是一种感觉，而是一个日子。在中国的传统里，一年不但有四季和十二个月，还有二十四个“节气”。"
+  ],
+  [
+   "h",
+   "什么是节气？"
+  ],
+  [
+   "p",
+   "地球围着太阳转一圈，是一年。古代的中国人观察太阳的位置，把这一圈分成二十四份，每一份大约十五天，都起了一个名字。因为节气是按照太阳来算的，所以每年的日期差不多一样。比如，夏至总是在6月21日左右，冬至总是在12月22日左右。这一点跟春节不同，春节是按照农历算的，每年的日期都会变。"
+  ],
+  [
+   "h",
+   "这些名字是什么意思？"
+  ],
+  [
+   "p",
+   "有的名字说的是季节，比如立春、立夏、立秋、立冬，“立”就是开始的意思。有的说的是天气，比如小雪、大雪、小暑、大暑。有的说的是庄稼，比如“芒种”，意思是有的粮食要收了，有的粮食要种了，农民这时候最忙。还有一个特别可爱，叫“惊蛰”。古人相信，三月初的时候，天上第一次打雷，会把冬天在地下睡觉的小虫子叫醒。"
+  ],
+  [
+   "h",
+   "以前的人为什么需要节气？"
+  ],
+  [
+   "p",
+   "两千多年前，没有天气预报，农民怎么知道什么时候种地呢？种早了，天气太冷，种子会冻死；种晚了，秋天就收不到粮食。节气就像一本看不见的日历。很多地方都有这样的说法：“清明前后，种瓜种豆。”孩子们还会背一首节气歌，把二十四个名字都放在里面，又短又好记。"
+  ],
+  [
+   "p",
+   "不过，中国很大，节气不是到处都准。它最早是根据黄河附近的气候定下来的。到了“大雪”那一天，北京可能真的下雪了，可是广州的人还穿着短袖吃冰激凌。所以，各地的农民会根据自己的经验来改一改。"
+  ],
+  [
+   "h",
+   "节气和吃有什么关系？"
+  ],
+  [
+   "p",
+   "关系太大了。在中国，几乎每个节气都有应该吃的东西。立春，北方人吃春饼，叫“咬春”，好像一口把春天吃进了肚子里。夏至，北京人吃面条。立秋，有的地方要吃肉，因为夏天太热，人吃不下东西，变瘦了，现在要把肉“贴”回来。到了冬至，问题就来了：北方人说一定要吃饺子，不然耳朵会冻掉；南方很多地方的人说应该吃汤圆。每年的这一天，网上都会开玩笑地“吵”一次。"
+  ],
+  [
+   "h",
+   "现在还有用吗？"
+  ],
+  [
+   "p",
+   "今天，大部分年轻人不种地了，坐在办公室里，夏天有空调，冬天有暖气。有人说，节气已经没有用了。可是，有意思的是，每到一个节气，手机里还是会收到很多消息：妈妈提醒你“今天立冬，多穿一点儿”，饭馆推出新的菜，学校带孩子们去公园看花。2016年，二十四节气被联合国教科文组织列入了人类非物质文化遗产代表作名录。2022年北京冬奥会开幕的时候，倒计时用的就是二十四节气，从“雨水”开始，一直数到“立春”，而开幕那天正好是立春。"
+  ],
+  [
+   "p",
+   "也许，现在的人需要节气，原因和古人不一样。古人看节气，是怕错过种地的时间。我们看节气，是因为每天看着屏幕，常常忘了外面是什么季节。节气好像一个老朋友，每过十五天就来敲一次门，说：“别忙了，出来看看，花开了。”"
+  ],
+  [
+   "p",
+   "你的生日在哪个节气？不妨查一查。说不定，你出生的那天，正好有一只小虫子刚刚醒过来。"
+  ]
+ ],
+ "qa": [
+  [
+   "How are solar terms calculated, and why do their dates hardly change?",
+   "By the sun's position: the earth's yearly circle is divided into 24 parts, so dates are nearly fixed, unlike the lunar New Year."
+  ],
+  [
+   "What belief lies behind the name 惊蛰?",
+   "That the first thunder in early March wakes insects sleeping underground."
+  ],
+  [
+   "Why were solar terms vital to farmers?",
+   "With no forecasts, they showed when to plant; too early and seeds froze, too late and there was no harvest."
+  ],
+  [
+   "Why do solar terms not fit the whole of China?",
+   "They were based on the climate near the Yellow River, so at \"Great Snow\" Guangzhou may still be in short sleeves."
+  ],
+  [
+   "What yearly joke-argument takes place at the winter solstice?",
+   "Northerners insist on dumplings, while many southerners say you should eat tangyuan."
+  ],
+  [
+   "According to the writer, why might modern people still need them?",
+   "They remind people who stare at screens to notice the season outside."
+  ]
+ ],
+ "glossary": [
+  [
+   "节气",
+   "solar term",
+   "jiéqì"
+  ],
+  [
+   "观察",
+   "to observe",
+   "guānchá"
+  ],
+  [
+   "季节",
+   "season",
+   "jìjié"
+  ],
+  [
+   "庄稼",
+   "crops",
+   "zhuāngjia"
+  ],
+  [
+   "打雷",
+   "to thunder",
+   "dǎléi"
+  ],
+  [
+   "种子",
+   "seed",
+   "zhǒngzi"
+  ],
+  [
+   "气候",
+   "climate",
+   "qìhòu"
+  ],
+  [
+   "根据",
+   "according to; basis",
+   "gēnjù"
+  ],
+  [
+   "提醒",
+   "to remind",
+   "tíxǐng"
+  ],
+  [
+   "倒计时",
+   "countdown",
+   "dàojìshí"
+  ],
+  [
+   "错过",
+   "to miss",
+   "cuòguò"
+  ]
+ ],
+ "source": "claude-original",
+ "kind": "factual",
+ "summary": "The twenty-four solar terms told farmers when to plant and cooks what to eat, and people still check them on their phones."
+}
