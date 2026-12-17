@@ -67,3 +67,8 @@ mark.sel{background:rgba(218,165,32,.3);color:inherit;border-radius:3px}
 @media(max-width:1000px) and (min-width:641px){.dnav a{padding:.35rem .45rem;font-size:.85rem}.logo .wd{display:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important;scroll-behavior:auto!important}.card:hover{transform:none}}
 .tag.rel{color:#8fd4c0;border-color:rgba(143,212,192,.5)}
+.toast a{color:#fff;font-weight:700}
+.dr{display:grid;grid-template-columns:1fr auto;gap:.2rem .8rem;margin:.5rem 0}.dr b{font-weight:700}.bar{grid-column:1/-1;height:6px;border-radius:3px;background:var(--s0);overflow:hidden}.bar i{display:block;height:100%;background:var(--c);border-radius:3px}
+.av{display:inline-grid;place-items:center;border-radius:50%;background:var(--red);color:#fff;font-weight:800;object-fit:cover;flex:none}
+.avc{border-radius:50%;border:1px solid var(--line2);margin:.5rem 0;max-width:100%}
+.tabs{position:relative;z-index:1}input[type=range]{padding:0;border:0;background:none;vertical-align:middle;max-width:9rem}

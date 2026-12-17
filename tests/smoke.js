@@ -19,7 +19,7 @@ const ok = (c, m) => { if (!c) { fails.push(m); console.log('FAIL', m); } else c
 
   // 1. every route renders something
   const routes = ['home','speaking','speaking/1','speaking/2','speaking/3','speaking/4','irp','setworks','reference','account','infinite','stories','stories/3',
-    'pigeon','bicycle','listening','paper1','essays','practice','translate','exercises','grammar','phrases','vocab','words','cards','saved','resources','settings'];
+    'pigeon','bicycle','listening','paper1','essays','practice','translate','exercises','grammar','phrases','words','account/bank','account/cards','account/bookmarks','account/notes','account/history','account/settings','resources'];
   for (const r of routes) {
     await p.evaluate(h => (location.hash = h), r); await p.waitForTimeout(120);
     const n = await p.evaluate(() => document.querySelector('#main').innerText.length);
@@ -68,13 +68,23 @@ const ok = (c, m) => { if (!c) { fails.push(m); console.log('FAIL', m); } else c
   await p.evaluate(() => loadMore()); await p.waitForTimeout(200);
   ok(await p.evaluate(() => document.querySelectorAll('.story').length) > before, 'infinite feed appends a story');
 
-  // 6. Anki CSV: no header, quoted
-  const csv = await p.evaluate(() => csv('en', [{ c: '独生子女政策', p: 'dúshēngzǐnǚ zhèngcè', e: 'one-child policy' }]));
-  ok(csv === '"one-child policy","独生子女政策 dúshēngzǐnǚ zhèngcè"', 'Anki CSV: no header, quoted, english first');
+  // 6. Anki CSV: no header, no BOM, three fields, RFC 4180 quoting only where needed
+  const rows = [{ c: '独生子女政策', p: 'dúshēngzǐnǚ zhèngcè', e: 'one-child policy' }, { c: '好', p: 'hǎo', e: 'good, "fine"' }];
+  const en = await p.evaluate(r => csv('en', r), rows), zh = await p.evaluate(r => csv('zh', r), rows);
+  ok(en === 'one-child policy,独生子女政策,dúshēngzǐnǚ zhèngcè\n"good, ""fine""",好,hǎo', 'Anki CSV en->zh: english, chinese, pinyin, no header');
+  ok(zh === '独生子女政策,dúshēngzǐnǚ zhèngcè,one-child policy\n好,hǎo,"good, ""fine"""', 'Anki CSV zh->en: chinese, pinyin, english');
+  const imp = await p.evaluate(() => { const before = S.vocab.length; const r = importCSV('english,chinese,pinyin\none-child policy,独生子女政策,dúshēngzǐnǚ zhèngcè\ngood,好,hǎo\n'); return [r, S.vocab.length - before]; });
+  ok(imp[0][0] >= 1 && imp[1] === imp[0][0] && imp[0][1] >= 1, 'CSV import adds new words, skips the header and duplicates (' + JSON.stringify(imp) + ')');
+  await p.goto(FILE + '#account/bank'); await p.waitForTimeout(300);
+  ok(await p.evaluate(() => !!document.querySelector('[data-act="anki"]') && !!document.querySelector('#vlist')), 'bank page has Anki export and filters');
+  await p.fill('#vq', 'zzzz'); ok((await p.innerText('#vlist')).includes('0 of'), 'bank search filters the list');
+  await p.goto(FILE + '#account'); await p.waitForTimeout(500);
+  const acct = await p.innerText('#main');
+  ok(acct.includes('not configured') || acct.includes('Checking'), 'account page shows guest / not configured state');
 
   // 7. mobile: no horizontal overflow
   const m = await mk({ width: 390, height: 800 }, { isMobile: true, hasTouch: true, deviceScaleFactor: 2 });
-  for (const h of ['home', 'speaking/2/2.1a', 'stories', 'vocab', 'practice', 'account']) {
+  for (const h of ['home', 'speaking/2/2.1a', 'stories', 'account/bank', 'practice', 'account']) {
     await m.goto(FILE + '#' + h); await m.waitForTimeout(300);
     const w = await m.evaluate(() => [document.documentElement.scrollWidth, innerWidth]);
     ok(w[0] <= w[1], 'mobile #' + h + ' has no horizontal scroll (' + w.join(' vs ') + ')');

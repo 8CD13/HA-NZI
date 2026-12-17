@@ -4,13 +4,18 @@ const DICT=D.dict,SW=D.swaps,SPK=D.spk,ST=D.stories;
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ZH=/[\u4e00-\u9fff]/;
-let S={vocab:[],notes:{},marks:[],passages:[],read:[],time:{},py:true,en:true,pig:'',edit:-1};
+let S={vocab:[],notes:{},marks:[],passages:[],read:[],time:{},py:true,en:true,pig:'',edit:-1,ts:{},del:{},syncAt:0,sentAt:0,vf:{},ankiMode:'en'};
 try{Object.assign(S,JSON.parse(localStorage.getItem('hanzi3')||'{}'))}catch{}
-const save=()=>{try{localStorage.setItem('hanzi3',JSON.stringify(S))}catch{}};
+S.ts||={};S.del||={};S.vf||={};
+const persist=()=>{try{localStorage.setItem('hanzi3',JSON.stringify(S))}catch{}};
+const save=()=>{persist();queueSync()};
+/* per-item updated_at, used to merge with the cloud copy: S.ts[key] = last change, S.del[key] = deletion time */
+const touch=k=>{S.ts[k]=Date.now();delete S.del[k]},tomb=k=>{S.del[k]=Date.now();delete S.ts[k]};
+const ph=p=>{let h=0;for(const c of p.t+'|'+(p.ctx||''))h=(h*31+c.charCodeAt(0))|0;return (h>>>0).toString(36)};
 const main=$('#main');
 const ICON={home:'M4 11l8-7 8 7v9h-5v-6H9v6H4z',speaking:'M12 3a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3',listening:'M4 14v-2a8 8 0 0 1 16 0v2M4 14h4v6H4zM16 14h4v6h-4z',reading:'M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14',writing:'M4 20l4-1L20 7l-3-3L5 16zM14 7l3 3',search:'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4-4',menu:'M4 7h16M4 12h16M4 17h16',setworks:'M4 19.5V5a2 2 0 0 1 2-2h13v14H6a2 2 0 0 0-2 2.5zM4 19.5A2.5 2.5 0 0 0 6.5 22H19v-5',stories:'M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14',practice:'M4 20l4-1L20 7l-3-3L5 16zM14 7l3 3',reference:'M8 6h12M8 12h12M8 18h12M3.5 6h.01M3.5 12h.01M3.5 18h.01',account:'M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8z'};
 const ic=k=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="${ICON[k]}"/></svg>`;
-function toast(m){const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.append(t);setTimeout(()=>t.remove(),2600)}
+function toast(m,href){const t=document.createElement('div');t.className='toast';t.innerHTML=esc(m)+(href?` <a href="${href}">View bank</a>`:'');document.body.append(t);setTimeout(()=>t.remove(),href?4200:2600)}
 const lvl=l=>!l?'not in HSK list':l<=6?'HSK '+l:'HSK 7–9';
 const lvTag=l=>l?`<span class="tag lv">${lvl(l)}</span>`:'';
 /* ---------- dictionary helpers ---------- */
@@ -29,7 +34,7 @@ const pinyinOf=t=>zhWords(t).map(w=>E_(w)?.[0]||'').join(' ').trim();
 function meaningOf(t){if(E_(t)?.[1])return E_(t)[1];return zhWords(t).map(w=>(E_(w)?.[1]||'').split(';')[0]).filter(Boolean).join(' / ')}
 function levelOf(t){let m=0;for(const w of zhWords(t)){const l=E_(w)?.[2];if(!l)return 0;m=Math.max(m,l)}return m}
 /* ---------- bank ---------- */
-function addWord(c,p,e,x,ctx,tag){if(S.vocab.some(v=>v.c===c)){toast('Already in your bank');return false}S.vocab.push({c,p:p||pinyinOf(c),e:e||meaningOf(c),x:x||'',ctx:ctx||'',tag:tag||'',lv:levelOf(c),t:Date.now()});save();return true}
+function addWord(c,p,e,x,ctx,tag,n){if(S.vocab.some(v=>v.c===c)){toast('Already in your bank','#account/bank');return false}S.vocab.push({c,p:p||pinyinOf(c),e:e||meaningOf(c),x:x||'',ctx:ctx||'',tag:tag||'',n:n||'',lv:levelOf(c),t:Date.now()});touch('v:'+c);save();return true}
 /* ---------- rendering helpers ---------- */
 const star=k=>`<button class="star" data-star="${k}" aria-label="Bookmark">${S.marks.includes(k)?'★':'☆'}</button>`;
 const note=(k,ph='Your notes')=>`<textarea rows="3" data-note="${esc(k)}" placeholder="${ph}">${esc(S.notes[k]||'')}</textarea>`;
@@ -67,14 +72,30 @@ const id=feed.order[feed.i++];return ST.find(s=>s.id===id)}
 routes.infinite=()=>{feed={order:[],i:0};return `<h1>Infinite reading</h1><p class="dim">A new story appears as you scroll. Unread stories come first.</p><div class="tools"><button class="btn small ${F.th?'':'on'}" data-fth="0" data-feed>All themes</button>${[1,2,3,4].map(n=>`<button class="btn small ${F.th==n?'on':''}" data-fth="${n}" data-feed>Theme ${n}</button>`).join('')}</div><div id="feed"></div><div id="sentinel" style="height:1px"></div>`};
 function loadMore(){const f=$('#feed');if(!f)return;const s=nextFeed();if(!s)return;f.insertAdjacentHTML('beforeend',storyHTML(s))}
 let io=null;function setupFeed(){io?.disconnect();const sn=$('#sentinel');if(!sn)return;loadMore();io=new IntersectionObserver(e=>{if(e[0].isIntersecting)loadMore()},{rootMargin:'600px'});io.observe(sn)}
-/* ---------- vocab ---------- */
-function csv(mode,rows){const f=s=>'"'+String(s).replace(/"/g,'""')+'"';return rows.map(v=>{const z=(v.c+' '+(v.p||'')).trim();return (mode==='en'?[v.e,z]:[z,v.e]).map(f).join(',')}).join('\n')}
-const vRow=(v,i)=>S.edit===i?`<section><input data-ef="c" value="${esc(v.c)}" size="8"> <input data-ef="p" value="${esc(v.p)}" size="10"> <input data-ef="e" value="${esc(v.e)}" size="16"><br><input data-ef="x" value="${esc(v.x)}" placeholder="Example sentence" style="width:100%;margin:.3rem 0"><input data-ef="tag" value="${esc(v.tag)}" placeholder="Tag (theme, topic, grammar type)"> <button class="btn small red" data-saveedit="${i}">Save</button> <button class="btn small" data-edit="-1">Cancel</button></section>`:`<section><input type="checkbox" data-sel="${i}" checked aria-label="Include in export"> <span class="zh" lang="zh" style="font-size:1.3rem">${esc(v.c)}</span> <span class="py">${esc(v.p)}</span> <span class="gl">${esc(v.e)}</span> ${lvTag(v.lv)}${v.tag?`<span class="tag">${esc(v.tag)}</span>`:''}<br>${v.x?`<small lang="zh">${esc(v.x)}</small><br>`:''}${v.ctx?`<small>From: ${esc(v.ctx)}</small><br>`:''}<button class="btn small" data-edit="${i}">Edit</button> <button class="btn small" data-del="${i}">Delete</button></section>`;
-routes.vocab=()=>`<h1>My vocabulary bank</h1><p class="dim">${S.vocab.length} words. Highlight Chinese anywhere to add more.</p>${tools()}<section><b>Add a word</b><br><input id="vc" placeholder="Chinese" size="8"> <input id="vp" placeholder="Pinyin" size="10"> <input id="ve" placeholder="English" size="16"> <input id="vx" placeholder="Example sentence" style="width:100%;margin:.3rem 0"><button class="btn small red" data-act="add">Add word</button></section>
-<section><b>Export for Anki</b> <small>(no header row; tick the words to include)</small><br><select id="mode"><option value="en">English → Chinese + pinyin</option><option value="zh">Chinese + pinyin → English</option></select> <button class="btn" data-act="anki">Download CSV</button> <button class="btn" data-act="copycsv">Copy CSV</button> <button class="btn" data-act="export">Back up</button> <label class="btn">Restore <input type="file" id="imp" accept=".json" hidden></label></section>${S.vocab.map(vRow).join('')||'<p>Nothing here yet. Highlight Chinese in a story or tap <b>+ Bank</b> on a question.</p>'}`;
+/* ---------- vocab bank (lives under Account) ---------- */
+const cf=x=>/[",\r\n]/.test(x)?'"'+String(x).replace(/"/g,'""')+'"':String(x);
+/* Anki: no header row, no BOM, RFC 4180 quoting only where needed. en: english,chinese,pinyin  zh: chinese,pinyin,english */
+function csv(mode,rows){return rows.map(v=>(mode==='en'?[v.e,v.c,v.p]:[v.c,v.p,v.e]).map(x=>cf(x??'')).join(',')).join('\n')}
+function parseCSV(t){const rows=[];let r=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}else if(c==='"')q=true;else if(c===','){r.push(f);f=''}else if(c==='\n'||c==='\r'){if(c==='\r'&&t[i+1]==='\n')i++;r.push(f);f='';if(r.some(x=>x.trim()))rows.push(r);r=[]}else f+=c}r.push(f);if(r.some(x=>x.trim()))rows.push(r);return rows}
+function importCSV(t){let n=0,skip=0;for(let r of parseCSV(t.replace(/^\ufeff/,''))){r=r.map(x=>x.trim());const zi=r.findIndex(x=>ZH.test(x));if(zi<0){skip++;continue}
+let c=r[zi],p='',e='';const m=c.match(/^([\u4e00-\u9fff，。、·\s]+?)\s+([A-Za-züāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ'\s]+)$/);if(m){c=m[1].trim();p=m[2].trim()}
+const rest=r.filter((_,i)=>i!==zi);if(!p&&rest.length>1){p=zi===0?rest[0]:rest[1];e=zi===0?rest[1]:rest[0]}else e=rest[0]||'';
+if(addWordQuiet(c,p,e,'','Imported'))n++;else skip++}
+return [n,skip]}
+function addWordQuiet(c,p,e,x,ctx,tag){if(!c||S.vocab.some(v=>v.c===c))return false;S.vocab.push({c,p:p||pinyinOf(c),e:e||meaningOf(c),x:x||'',ctx:ctx||'',tag:tag||'',n:'',lv:levelOf(c),t:Date.now()});touch('v:'+c);return true}
+const vTheme=v=>(/^Speaking (\d)/.exec(v.ctx||'')||[])[1]||'';
+const bankFiltered=()=>{const f=S.vf,q=(f.q||'').toLowerCase();return S.vocab.map((v,i)=>[v,i]).filter(([v])=>(!q||(v.c+v.p+v.e+v.x+(v.n||'')+v.tag).toLowerCase().includes(q))&&(!f.tag||v.tag===f.tag)&&(!f.lv||(f.lv==='0'?!v.lv:v.lv&&v.lv<=+f.lv))&&(!f.th||vTheme(v)===f.th))};
+const vRow=(v,i)=>S.edit===i?`<section><input data-ef="c" value="${esc(v.c)}" size="8"> <input data-ef="p" value="${esc(v.p)}" size="10"> <input data-ef="e" value="${esc(v.e)}" size="16"><br><input data-ef="x" value="${esc(v.x)}" placeholder="Example sentence" style="width:100%;margin:.3rem 0"><input data-ef="n" value="${esc(v.n||'')}" placeholder="Your note" style="width:100%;margin:.3rem 0"><input data-ef="tag" value="${esc(v.tag)}" placeholder="Tag (topic, grammar type)"> <button class="btn small red" data-saveedit="${i}">Save</button> <button class="btn small" data-edit="-1">Cancel</button></section>`:`<section><input type="checkbox" data-sel="${i}" aria-label="Select for export"> <span class="zh" lang="zh" style="font-size:1.3rem">${esc(v.c)}</span> <span class="py">${esc(v.p)}</span> <span class="gl">${esc(v.e)}</span> ${lvTag(v.lv)}${vTheme(v)?thTag(vTheme(v)):''}${v.tag?`<span class="tag">${esc(v.tag)}</span>`:''}<br>${v.x?`<small lang="zh">${esc(v.x)}</small><br>`:''}${v.n?`<small>Note: ${esc(v.n)}</small><br>`:''}${v.ctx?`<small>From: ${esc(v.ctx)}</small><br>`:''}<button class="btn small" data-edit="${i}">Edit</button> <button class="btn small" data-del="${i}">Delete</button></section>`;
+const bankList=()=>{const l=bankFiltered();return `<p class="dim">${l.length} of ${S.vocab.length} words shown.</p>`+(l.map(([v,i])=>vRow(v,i)).join('')||'<p>Nothing here yet. Highlight Chinese in a story or tap <b>+ Bank</b> on a question.</p>')};
+const sel=(id,cur,opts)=>`<select class="vfsel" id="${id}" aria-label="${id}">${opts.map(([v,l])=>`<option value="${v}" ${String(cur||'')===String(v)?'selected':''}>${l}</option>`).join('')}</select>`;
+function bankHTML(){const tags=[...new Set(S.vocab.map(v=>v.tag).filter(Boolean))].sort(),f=S.vf;
+return `<p class="dim">${S.vocab.length} words. Highlight Chinese anywhere to add more.</p><section><b>Add a word</b><br><input id="vc" placeholder="Chinese" size="8"> <input id="vp" placeholder="Pinyin" size="10"> <input id="ve" placeholder="English" size="16"> <input id="vt" placeholder="Tag" size="10"> <input id="vx" placeholder="Example sentence" style="width:100%;margin:.3rem 0"><button class="btn small red" data-act="add">Add word</button></section>
+<section><b>Export to Anki</b> <small>(CSV, no header row. Tick words to export, or leave none ticked to export everything.)</small><br><button class="btn small" data-act="ankimode">${S.ankiMode==='en'?'English → Chinese, pinyin':'Chinese, pinyin → English'}</button> <button class="btn" data-act="anki">Download CSV</button> <button class="btn small" data-act="copycsv">Copy CSV</button><br><small>${S.ankiMode==='en'?'Columns: english, chinese, pinyin':'Columns: chinese, pinyin, english'}</small></section>
+<section><b>Import and back up</b><br><label class="btn small">Import CSV or backup <input type="file" id="imp" accept=".csv,.txt,.json" hidden></label> <button class="btn small" data-act="export">Back up (JSON)</button> <small>CSV: english, chinese, pinyin or chinese, pinyin, english.</small></section>
+<div class="tools"><input id="vq" type="search" placeholder="Search your bank" value="${esc(f.q||'')}" aria-label="Search your bank"> ${sel('vth',f.th,[['','Any theme'],['1','Theme 1'],['2','Theme 2'],['3','Theme 3'],['4','Theme 4']])} ${sel('vlv',f.lv,[['','Any level'],['2','HSK 1–2'],['4','HSK 1–4'],['6','HSK 1–6'],['0','Not in HSK']])} ${sel('vtg',f.tag,[['','Any tag'],...tags.map(t=>[t,t])])} <button class="btn small" data-act="selall">Tick shown</button> <button class="btn small" data-act="selnone">Untick all</button></div><div id="vlist">${bankList()}</div>`}
 let CARD={i:0,flip:false,dir:'zh'};
-routes.cards=()=>{if(!S.vocab.length)return '<h1>Flashcards</h1><p>Add words to your bank first. Try <a href="#words">theme vocabulary</a>.</p>';const v=S.vocab[CARD.i%S.vocab.length],front=CARD.dir==='zh'?`<span lang="zh" style="font-size:2.6rem">${esc(v.c)}</span>`:`<span style="font-size:1.5rem">${esc(v.e)}</span>`,back=CARD.dir==='zh'?`${esc(v.p)} · ${esc(v.e)}`:`<span lang="zh" style="font-size:2rem">${esc(v.c)}</span> ${esc(v.p)}`;
-return `<h1>Flashcards</h1><section style="text-align:center;padding:2rem"><p>${front}</p><p>${CARD.flip?back:'…'}</p></section><button class="btn" data-f="flip">Show answer</button> <button class="btn red" data-f="next">Next card</button> <button class="btn" data-f="dir">${CARD.dir==='zh'?'Chinese → English':'English → Chinese'}</button>`};
+function cardsHTML(){if(!S.vocab.length)return '<p>Add words to your bank first. Try <a href="#words">theme vocabulary</a>.</p>';const v=S.vocab[CARD.i%S.vocab.length],front=CARD.dir==='zh'?`<span lang="zh" style="font-size:2.6rem">${esc(v.c)}</span>`:`<span style="font-size:1.5rem">${esc(v.e)}</span>`,back=CARD.dir==='zh'?`${esc(v.p)} · ${esc(v.e)}`:`<span lang="zh" style="font-size:2rem">${esc(v.c)}</span> ${esc(v.p)}`;
+return `<section style="text-align:center;padding:2rem"><p>${front}</p><p>${CARD.flip?back:'…'}</p></section><button class="btn" data-f="flip">Show answer</button> <button class="btn red" data-f="next">Next card</button> <button class="btn" data-f="dir">${CARD.dir==='zh'?'Chinese → English':'English → Chinese'}</button>`}
 routes.words=()=>'<h1>Theme vocabulary</h1>'+Object.keys(CORE).map(s=>`<section><h3>${s}</h3>${CORE[s].split(';').map(w=>w.split('|')).map(([c,p,e])=>`<p><span lang="zh" style="font-size:1.2rem">${c}</span> <span class="py">${p}</span> <span class="gl">${e}</span> <button class="btn small" data-addt="${c}|${s}">+ Bank</button></p>`).join('')}</section>`).join('');
 /* ---------- other pages ---------- */
 routes.home=()=>{const nx=ST.find(s=>!S.read.includes(s.id))||ST[0],mins=Math.round(Object.values(S.time).reduce((a,b)=>a+b,0)/60);
@@ -107,11 +128,62 @@ routes.listening=()=>'<h1>Listening</h1><p class="dim">Audio uses your device\'s
 routes.paper1=()=>`<h1>Timed Paper 1 mini-set</h1><p class="dim">A short practice set, not a full paper.</p><button class="btn red" data-act="timer">Start 10 minutes</button> <b id="clock">10:00</b>
 <section><h3>Listening</h3><button class="btn" data-say="L">${ic('listening')} Play audio</button>${LISTEN_Q.map(([q,a])=>`<p>${q}</p><textarea rows="2"></textarea><details><summary>Answer</summary>${a}</details>`).join('')}<details><summary>Transcript</summary>${zhp(LISTEN)}</details></section>
 <section><h3>Reading</h3>${zhp(READ_TEXT)}${READ_Q.map(([q,a])=>`<p>${q}</p><textarea rows="2"></textarea><details><summary>Answer</summary>${a}</details>`).join('')}</section>${trBlock('zh','Translation into English')}`;
-routes.saved=()=>{const items=S.marks.map(k=>{const[t,id]=k.split(':');if(t==='q'){const q=SPK.qs.find(x=>x.id===id);return q?`<section><a href="#speaking/${q.th}/${q.id}"><b>${q.id}</b> <span lang="zh">${esc(q.zh)}</span></a><br><small>${esc(q.en)}</small></section>`:''}const s=ST.find(x=>x.id==id);return s?`<section><a href="#stories/${s.id}"><b>${esc(s.en)}</b> <span lang="zh" class="dim">${esc(s.title)}</span></a></section>`:''}).join('');
-return `<h1>Saved</h1><h2>Bookmarks</h2>${items||'<p>Tap ☆ next to a question or story to keep it here.</p>'}<h2>Favourite passages</h2>${S.passages.map((p,i)=>`<section><p lang="zh">${esc(p.t)}</p><small>${esc(p.ctx||'')}</small> <button class="btn small" data-delp="${i}">Remove</button></section>`).join('')||'<p>Highlight Chinese and choose Save passage.</p>'}`};
-routes.account=()=>hub('Account',[['vocab','Vocabulary bank',S.vocab.length+' words. Edit, export to Anki, back up.'],['cards','Flashcards','Review your saved words.'],['saved','Bookmarks and passages',S.marks.length+' bookmarks, '+S.passages.length+' passages.'],['settings','Settings','Pinyin, English and your data.'],['resources','Resources and credits','Official documents and data sources.']],'<section><b>Guest mode</b><p class="dim">Sign-in is not set up yet. Everything is saved in this browser only.</p></section>');
+
+/* ---------- account: profile, dashboard, bank, bookmarks, notes, history, settings ---------- */
+const initials=n=>(n||'?').trim().slice(0,2).toUpperCase();
+const avatarHTML=(m,sz=64)=>m?.avatar?`<img class="av" width="${sz}" height="${sz}" src="${m.avatar}" alt="Your profile picture">`:`<span class="av" style="width:${sz}px;height:${sz}px">${esc(initials(m?.username||m?.name))}</span>`;
+const nextAt=t=>t&&t>Date.now()?new Date(t).toLocaleString('en-GB',{dateStyle:'medium',timeStyle:'short'}):'';
+function profileHTML(){if(!CFG)return '<section><b>Profile</b><p class="dim">Checking sign-in…</p></section>';
+if(!CFG.configured)return '<section><b>Guest mode</b><p class="dim">Sign-in is not configured on this site yet, so nothing is synced. Everything works and is saved in this browser only. Use Back up in the vocabulary bank to keep a copy.</p></section>';
+if(!ME)return '<section><b>Sign in to sync</b><p class="dim">Optional. Your vocabulary, progress, bookmarks, notes and settings are merged with the copy on this device, so nothing is lost. You can keep using the site as a guest.</p><div id="gbtn"></div></section>';
+const un=nextAt(ME.usernameNext),av=nextAt(ME.avatarNext);
+return `<section><div style="display:flex;gap:1rem;align-items:center">${avatarHTML(ME)}<div><b>${esc(ME.username||'Choose a username')}</b><br><small>${SYNC.msg||'Signed in'}</small></div></div>
+<p><label>Username <input id="un" value="${esc(ME.username||'')}" maxlength="20" autocomplete="off" ${un?'disabled':''}></label> <button class="btn small red" data-act="saveun" ${un?'disabled':''}>Save username</button><br><small id="unmsg">${un?'You can change your username again after '+un+'.':'3 to 20 letters, numbers or underscores. You can change it once every 24 hours.'}</small></p>
+<p><label class="btn small ${av?'dim':''}">Change picture <input type="file" id="avf" accept="image/*" hidden ${av?'disabled':''}></label> <small>${av?'You can change your picture again after '+av+'.':'Cropped to a small square. Once every 24 hours.'}</small></p>
+<div id="avedit" hidden><canvas id="avc" width="160" height="160" class="avc"></canvas><br><label>Zoom <input type="range" id="avz" min="1" max="3" step=".05" value="1"></label> <label>Left/right <input type="range" id="avx" min="-50" max="50" value="0"></label> <label>Up/down <input type="range" id="avy" min="-50" max="50" value="0"></label><br><button class="btn small red" data-act="avsave">Use this picture</button> <button class="btn small" data-act="avcancel">Cancel</button></div>
+<button class="btn small" data-act="syncnow">Sync now</button> <button class="btn small" data-act="logout">Sign out</button></section>`}
+const bar=(n,t,c)=>`<div class="bar" style="--c:${c}"><i style="width:${t?Math.round(100*n/t):0}%"></i></div>`;
+function dashHTML(){const mins=Math.round(Object.values(S.time).reduce((a,b)=>a+b,0)/60);
+const st=[1,2,3,4].map(n=>{const l=ST.filter(x=>x.edx===n),r=l.filter(x=>S.read.includes(x.id)).length;return `<div class="dr"><span>Theme ${n} stories</span><b>${r} of ${l.length}</b>${bar(r,l.length,COL[n-1])}</div>`}).join('');
+const sp=[1,2,3,4].map(n=>{const l=SPK.qs.filter(q=>q.th===n),d=l.filter(q=>S.marks.includes('q:'+q.id)||(S.notes['q:'+q.id]||'').trim()).length;return `<div class="dr"><span>Theme ${n} speaking questions worked on</span><b>${d} of ${l.length}</b>${bar(d,l.length,COL[n-1])}</div>`}).join('');
+const lv=[[1,2],[3,4],[5,6]].map(([a,b])=>`HSK ${a}–${b}: ${S.vocab.filter(v=>v.lv>=a&&v.lv<=b).length}`).concat('other: '+S.vocab.filter(v=>!v.lv||v.lv>6).length).join(' · ');
+return `<h2>Your progress</h2><section class="stats"><span><b>${S.read.length}</b> of ${ST.length} stories read</span><span><b>${mins}</b> minutes reading</span><span><b>${S.vocab.length}</b> words in your bank</span><span><b>${S.marks.length}</b> bookmarks</span></section><section>${st}</section><section>${sp}</section><section><b>Vocabulary by level</b><p class="dim">${lv}</p></section>`}
+const noteLink=k=>{const[t,id]=[k.split(':')[0],k.slice(k.indexOf(':')+1)];if(t==='q'){const q=SPK.qs.find(x=>x.id===id);return q?[`#speaking/${q.th}/${q.id}`,'Speaking '+q.id]:null}if(t==='s'){const s=ST.find(x=>x.id==id);return s?['#stories/'+s.id,s.en]:null}if(t==='w')return [{pigeon:'#pigeon',bicycle:'#bicycle',irp:'#irp'}[id]||'#setworks','Notes: '+id];if(t==='e')return ['#essays','Essay draft'];if(t==='tr')return ['#translate','Translation'];return null};
+const ACC={
+overview:()=>profileHTML()+dashHTML(),
+bank:()=>bankHTML(),
+cards:()=>cardsHTML(),
+bookmarks:()=>{const items=S.marks.map(k=>{const[t,id]=k.split(':');if(t==='q'){const q=SPK.qs.find(x=>x.id===id);return q?`<section><a href="#speaking/${q.th}/${q.id}"><b>${q.id}</b> <span lang="zh">${esc(q.zh)}</span></a><br><small>${esc(q.en)}</small></section>`:''}const s=ST.find(x=>x.id==id);return s?`<section><a href="#stories/${s.id}"><b>${esc(s.en)}</b> <span lang="zh" class="dim">${esc(s.title)}</span></a></section>`:''}).join('');
+const ps=S.passages.map((p,i)=>[p,i]).sort((a,b)=>!!b[0].hard-!!a[0].hard);
+return `<h2>Bookmarks</h2>${items||'<p>Tap ☆ next to a question or story to keep it here.</p>'}<h2>Favourite passages</h2>${ps.map(([p,i])=>`<section><p lang="zh">${esc(p.t)}</p><small>${esc(p.ctx||'')}</small> <button class="btn small ${p.hard?'on':''}" data-act="hard" data-i="${i}">${p.hard?'Difficult ✓':'Mark as difficult'}</button> <button class="btn small" data-delp="${i}">Remove</button></section>`).join('')||'<p>Highlight Chinese and choose Save passage.</p>'}`},
+notes:()=>{const l=Object.entries(S.notes).filter(([k,v])=>v&&v.trim());return `<h2>Your notes</h2>`+(l.map(([k,v])=>{const lk=noteLink(k);return `<section>${lk?`<a href="${lk[0]}"><b>${esc(lk[1])}</b></a>`:`<small>${esc(k)}</small>`}<p>${esc(v.slice(0,300))}${v.length>300?'…':''}</p></section>`}).join('')||'<p>Notes you write on questions, stories and set works appear here. Vocabulary notes are in the bank.</p>')},
+history:()=>{const l=ST.filter(s=>S.read.includes(s.id)||S.time[s.id]).sort((a,b)=>(S.time[b.id]||0)-(S.time[a.id]||0));return `<h2>Reading history</h2>`+(l.map(s=>`<section><a href="#stories/${s.id}"><b>${esc(s.en)}</b> <span lang="zh" class="dim">${esc(s.title)}</span></a><br><small>${S.read.includes(s.id)?'Read ✓ · ':''}${Math.round((S.time[s.id]||0)/60)} min spent</small></section>`).join('')||'<p>Stories you open will be listed here.</p>')},
+settings:()=>`<h2>Settings</h2>${tools()}<section><b>Theme</b><p class="dim">Dark only for now.</p><b>Character style</b><p class="dim">Simplified only for now.</p></section><section><b>Your data</b><p class="dim">Everything is stored in this browser${ME?' and synced to your account':''}. Back up and restore in the vocabulary bank.</p><button class="btn" data-act="reset">Clear all my data on this device</button></section>`};
+const ATABS=[['overview','Overview'],['bank','Vocabulary bank'],['cards','Flashcards'],['bookmarks','Bookmarks'],['notes','Notes'],['history','Reading history'],['settings','Settings']];
+routes.account=(t='overview')=>{if(!ACC[t])t='overview';return `<h1>Account</h1><div class="tools tabs">${ATABS.map(([k,l])=>`<a class="btn small ${k===t?'on':''}" href="#account/${k}">${l}</a>`).join('')}</div>`+ACC[t]()};
+/* ---- cloud sync (Cloudflare Pages Functions + D1). Optional: guests keep everything locally. ---- */
+let ME=null,CFG=null,syncT,syncing=false;const SYNC={msg:''};
+async function api(path,body){const r=await fetch('/api/'+path,{method:body?'POST':'GET',headers:body?{'content-type':'application/json'}:{},body:body?JSON.stringify(body):undefined,credentials:'same-origin'});const j=await r.json().catch(()=>({}));if(!r.ok)throw Object.assign(new Error(j.error||'Request failed'),{status:r.status});return j}
+async function initAuth(){try{CFG=await api('config');if(CFG.configured){ME=(await api('me')).me;if(ME)queueSync(400)}}catch{CFG={configured:false}}if(location.hash.startsWith('#account'))route()}
+function queueSync(ms=8000){if(!ME)return;clearTimeout(syncT);syncT=setTimeout(doSync,ms)}
+function records(){const o=[];S.vocab.forEach(v=>o.push(['v:'+v.c,v]));Object.entries(S.notes).forEach(([k,v])=>o.push(['n:'+k,v]));S.marks.forEach(k=>o.push(['m:'+k,true]));S.passages.forEach(p=>o.push(['p:'+ph(p),p]));S.read.forEach(i=>o.push(['r:'+i,true]));Object.entries(S.time).forEach(([i,t])=>o.push(['t:'+i,t]));o.push(['s:py',S.py],['s:en',S.en]);
+return o.map(([k,d])=>({k,d,u:S.ts[k]||1})).concat(Object.entries(S.del).map(([k,u])=>({k,d:null,u,x:1})))}
+function applyRec(r){const k=r.k,t=k[0],id=k.slice(2);if(r.u<=Math.max(S.ts[k]||0,S.del[k]||0))return false;const del=!!r.x;
+if(t==='v'){S.vocab=S.vocab.filter(v=>v.c!==id);if(!del)S.vocab.push(r.d)}else if(t==='n'){if(del)delete S.notes[id];else S.notes[id]=r.d}else if(t==='m'){S.marks=S.marks.filter(x=>x!==id);if(!del)S.marks.push(id)}else if(t==='p'){S.passages=S.passages.filter(p=>ph(p)!==id);if(!del)S.passages.push(r.d)}else if(t==='r'){S.read=S.read.filter(x=>String(x)!==id);if(!del)S.read.push(+id)}else if(t==='t'){S.time[id]=Math.max(S.time[id]||0,r.d||0)}else if(t==='s'){S[id]=!!r.d}else return false;
+if(del){S.del[k]=r.u;delete S.ts[k]}else{S.ts[k]=r.u;delete S.del[k]}return true}
+async function doSync(){if(!ME||syncing||!navigator.onLine)return;syncing=true;let changed=0;try{const start=Date.now(),items=records().filter(r=>r.u>S.sentAt);let since=S.syncAt,res;
+for(let i=0;i===0||i<items.length;i+=200){res=await api('sync',{since,items:items.slice(i,i+200)});res.items.forEach(r=>{if(applyRec(r))changed++})}
+S.syncAt=res.now;S.sentAt=start;persist();SYNC.msg='Synced '+new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})}catch(e){SYNC.msg=e.status===401?'Signed out':'Could not sync. Will retry.';if(e.status===401)ME=null}
+syncing=false;if(location.hash.startsWith('#account')&&!document.activeElement?.closest('input,textarea,select'))route()}
+addEventListener('online',()=>queueSync(500));setInterval(()=>queueSync(100),120000);
+function accountInit(){if(CFG?.configured&&!ME&&$('#gbtn')){const go=()=>{google.accounts.id.initialize({client_id:CFG.clientId,callback:async r=>{try{ME=(await api('auth/google',{credential:r.credential})).me;toast('Signed in');await doSync();route()}catch(e){toast(e.message)}}});google.accounts.id.renderButton($('#gbtn'),{theme:'filled_black',size:'large',text:'signin_with'})};if(window.google?.accounts)go();else{const sc=document.createElement('script');sc.src='https://accounts.google.com/gsi/client';sc.async=true;sc.onload=go;document.head.append(sc)}}}
+/* ---- avatar: crop and resize to a small WebP in the browser ---- */
+let AV=null;
+function drawAv(c=$('#avc'),size=160){const g=c.getContext('2d'),{img,z,x,y}=AV,sc=Math.max(size/img.width,size/img.height)*z;g.fillStyle='#202020';g.fillRect(0,0,size,size);g.drawImage(img,(size-img.width*sc)/2+x*size/100,(size-img.height*sc)/2+y*size/100,img.width*sc,img.height*sc)}
+async function saveAv(){const c=document.createElement('canvas');c.width=c.height=128;drawAv(c,128);let q=.85,b;do{b=await new Promise(r=>c.toBlob(r,'image/webp',q));q-=.1}while(b&&b.size>55000&&q>.2);if(!b||b.type!=='image/webp')return toast('This browser cannot make WebP pictures');
+const url=await new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(b)});try{ME=(await api('profile',{avatar:url})).me;toast('Picture updated');route()}catch(e){toast(e.message)}}
+let unT;
 routes.resources=()=>'<h1>Resources and credits</h1><p class="dim">Official Pearson Edexcel documents for A level Chinese (9CN0).</p>'+RESOURCES.map(([u,t])=>`<section><a href="${u}" target="_blank" rel="noopener">${esc(t)} ↗</a></section>`).join('')+'<h2>Credits</h2><section><p><b>CC-CEDICT</b> supplies the full dictionary used by Translate and Swap. It is published by MDBG and maintained by its community, under the <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">Creative Commons Attribution-ShareAlike 4.0</a> licence. The files in <code>dict/</code> are adapted from it (pinyin converted to tone marks, long entries shortened) and are shared under the same licence.</p><p><b>HSK word lists</b> come from the open-source complete-hsk-vocabulary project. HSK levels show the easier of the 2.0 and 3.0 lists. The licence of that data has not been checked yet.</p><p><b>Swap suggestions</b> are generated by matching English meanings. They are suggestions only, not a guarantee of correct grammar or nuance. The curated swaps are written by hand.</p></section>';
-routes.settings=()=>`<h1>Settings</h1>${tools()}<section><b>Character style</b><p class="dim">Simplified only for now. Traditional will come later.</p></section><section><b>Your data</b><p class="dim">Everything is stored in this browser. Use Back up in the vocabulary bank to move it.</p><button class="btn" data-act="reset">Clear all my data</button></section>`;
 /* ---------- search ---------- */
 function search(q){q=q.trim();if(!q)return route();const L=q.toLowerCase(),out=[];
 const sec=(t,items)=>items.length?`<h2>${t} (${items.length})</h2>`+items.join(''):'';
@@ -124,14 +196,14 @@ const nt=Object.entries(S.notes).filter(([k,v])=>v.toLowerCase().includes(L)).ma
 const gr=GRAMMAR.filter(g=>g.join(' ').toLowerCase().includes(L)).map(g=>`<section><a href="#grammar" lang="zh">${g[0]}</a> <span class="dim">${esc(g[1])}</span></section>`);
 main.innerHTML=`<h1>Results for “${esc(q)}”</h1>`+(sec('Speaking questions',sp)+sec('Stories',stt)+sec('Dictionary',dc)+sec('My vocabulary',vb)+sec('My notes',nt)+sec('Grammar',gr)||'<p>No matches. Try fewer words, or search in pinyin or English.</p>')}
 /* ---------- router ---------- */
-const PARENT={pigeon:'setworks',bicycle:'setworks',essays:'setworks',irp:'speaking',infinite:'stories',grammar:'reference',phrases:'reference',words:'reference',exercises:'practice',translate:'practice',listening:'practice',paper1:'practice',vocab:'account',cards:'account',saved:'account',settings:'account',resources:'account'};
+const PARENT={pigeon:'setworks',bicycle:'setworks',essays:'setworks',irp:'speaking',infinite:'stories',grammar:'reference',phrases:'reference',words:'reference',exercises:'practice',translate:'practice',listening:'practice',paper1:'practice',resources:'account'};
 const NAMES={home:'Home',speaking:'Speaking',setworks:'Set works',stories:'Stories',practice:'Practice',reference:'Reference',account:'Account',search:'Search'};
 function route(){closePop();clearInterval(timer);io?.disconnect();const h=location.hash.replace(/^#\/?/,'')||'home',[r,...a]=h.split('/');$$('#q,#mq').forEach(i=>i.value='');const fn=routes[r]||routes.home;const top=PARENT[r]||(r==='stories'&&a[0]?'stories':(r==='speaking'&&a[0]?'speaking':r));let crumb='';
 if(PARENT[r]||a[0])crumb=`<nav class="crumb" aria-label="Breadcrumb"><a href="#${PARENT[r]||r}">${NAMES[PARENT[r]||r]}</a></nav>`;
 const DECO={home:'汉',speaking:'说',setworks:'书',stories:'读',practice:'练',reference:'典',account:'我'},dz=r==='speaking'&&a[0]?['','家','文','网','改'][+a[0]]:DECO[top]||'汉';main.innerHTML=`<div class="deco" lang="zh" aria-hidden="true" style="--ac:${COL[(r==='speaking'&&+a[0]?+a[0]:(({home:1,speaking:1,setworks:3,stories:3,practice:2,reference:4,account:1})[top]||1))-1]}">${dz}</div>`+crumb+fn(...a);
 $$('.tab a,.dnav a').forEach(x=>x.classList.toggle('on',x.getAttribute('href')==='#'+(NAMES[top]?top:'home')));
 if(r==='stories'&&a[0]){const st=ST.find(x=>x.id==a[0]);if(st){S.last={h,t:st.en};save()}}if(r==='speaking'&&a[1]){S.last={h,t:'Question '+a[1]};save()}
-if(r==='infinite')setupFeed();
+if(r==='infinite')setupFeed();if(r==='account')accountInit();
 if(r==='speaking'&&a[1]){const d=document.getElementById('q-'+a[1]);if(d){d.open=true;setTimeout(()=>d.scrollIntoView({block:'start'}),50)}}else scrollTo(0,0);
 document.body.classList.toggle('nopy',!S.py);document.body.classList.toggle('noen',!S.en)}
 let timer;
@@ -177,41 +249,55 @@ if(pop&&!pop.contains(t)&&!t.closest('.chip')&&getSelection().isCollapsed)closeP
 if(!d)return;const D_=d.dataset;
 if(D_.w){const r=d.getBoundingClientRect();openPop(D_.w,r,d,null)}
 if(D_.p==='tr')showTr();if(D_.p==='sw'){showSw();needDict(cur.text).then(()=>cur&&cur.tab==='sw'&&showSw())}
-if(D_.p==='add'){if(addWord(cur.text,'','',cur.sent,cur.ctx))toast('Added “'+cur.text+'” to your bank')}
-if(D_.p==='save'){S.passages.push({t:cur.text,ctx:cur.ctx});save();toast('Passage saved')}
+if(D_.p==='add'){if(addWord(cur.text,'','',cur.sent,cur.ctx))toast('Added “'+cur.text+'” to your bank','#account/bank')}
+if(D_.p==='save'){const ps={t:cur.text,ctx:cur.ctx};S.passages.push(ps);touch('p:'+ph(ps));save();toast('Passage saved')}
 if(D_.rep){const[w,a]=D_.rep.split('|');doRep(w,a)}
-if(D_.star){e.preventDefault();const k=D_.star;S.marks=S.marks.includes(k)?S.marks.filter(x=>x!==k):[...S.marks,k];save();$$(`[data-star="${k}"]`).forEach(b=>b.textContent=S.marks.includes(k)?'★':'☆')}
-if(D_.set){S[D_.set]=!S[D_.set];save();route()}
-if(D_.done){const id=+D_.done;S.read=S.read.includes(id)?S.read.filter(x=>x!==id):[...S.read,id];save();$$(`[data-done="${id}"]`).forEach(b=>{const on=S.read.includes(id);b.textContent=on?'Read ✓':'Mark as read';b.classList.toggle('on',on)})}
+if(D_.star){e.preventDefault();const k=D_.star;S.marks=S.marks.includes(k)?S.marks.filter(x=>x!==k):[...S.marks,k];S.marks.includes(k)?touch('m:'+k):tomb('m:'+k);save();$$(`[data-star="${k}"]`).forEach(b=>b.textContent=S.marks.includes(k)?'★':'☆')}
+if(D_.set){S[D_.set]=!S[D_.set];touch('s:'+D_.set);save();route()}
+if(D_.done){const id=+D_.done;S.read=S.read.includes(id)?S.read.filter(x=>x!==id):[...S.read,id];S.read.includes(id)?touch('r:'+id):tomb('r:'+id);save();$$(`[data-done="${id}"]`).forEach(b=>{const on=S.read.includes(id);b.textContent=on?'Read ✓':'Mark as read';b.classList.toggle('on',on)})}
 if(D_.next!==undefined&&d.hasAttribute('data-next')){const a=d.closest('.story');if(!a.nextElementSibling?.classList.contains('story'))loadMore();(a.nextElementSibling||a).scrollIntoView({block:'start'})}
 if(D_.fth!==undefined){F.th=+D_.fth;route()}
 if(D_.jump){const n=$('#'+D_.jump);if(n){e.preventDefault();n.scrollIntoView({block:'start'})}}
-if(D_.addt){const[c,src]=D_.addt.split('|');const g=SPK.gloss[c]||(CORE_FLAT[c]);const e1=g?[g[0],g[1]]:[DICT[c]?.[0],DICT[c]?.[1]?.split(';')[0]];if(addWord(c,e1[0],e1[1],'','Speaking '+src))toast('Added “'+c+'”')}
-if(D_.addall){const q=SPK.qs.find(x=>x.id===D_.addall);let n=0;[...q.keys,...q.qw].forEach(c=>{const g=SPK.gloss[c];if(addWord(c,g?g[0]:DICT[c][0],g?g[1]:DICT[c][1].split(';')[0],'','Speaking '+q.id))n++});toast(n+' words added')}
+if(D_.addt){const[c,src]=D_.addt.split('|');const g=SPK.gloss[c]||(CORE_FLAT[c]);const e1=g?[g[0],g[1]]:[DICT[c]?.[0],DICT[c]?.[1]?.split(';')[0]];if(addWord(c,e1[0],e1[1],'','Speaking '+src))toast('Added “'+c+'”','#account/bank')}
+if(D_.addall){const q=SPK.qs.find(x=>x.id===D_.addall);let n=0;[...q.keys,...q.qw].forEach(c=>{const g=SPK.gloss[c];if(addWord(c,g?g[0]:DICT[c][0],g?g[1]:DICT[c][1].split(';')[0],'','Speaking '+q.id))n++});toast(n+' words added','#account/bank')}
 if(D_.edit!==undefined){S.edit=+D_.edit;route()}
-if(D_.saveedit!==undefined){const i=+D_.saveedit;$$('[data-ef]').forEach(x=>S.vocab[i][x.dataset.ef]=x.value);S.edit=-1;save();route()}
-if(D_.del){S.vocab.splice(+D_.del,1);save();route()}
-if(D_.delp){S.passages.splice(+D_.delp,1);save();route()}
+if(D_.saveedit!==undefined){const i=+D_.saveedit,old=S.vocab[i].c;$$('[data-ef]').forEach(x=>S.vocab[i][x.dataset.ef]=x.value);if(S.vocab[i].c!==old)tomb('v:'+old);touch('v:'+S.vocab[i].c);S.edit=-1;save();route()}
+if(D_.del){const[v]=S.vocab.splice(+D_.del,1);tomb('v:'+v.c);save();route()}
+if(D_.delp){const[p]=S.passages.splice(+D_.delp,1);tomb('p:'+ph(p));save();route()}
 if(D_.f){if(D_.f==='flip')CARD.flip=true;else if(D_.f==='next'){CARD.i++;CARD.flip=false}else{CARD.dir=CARD.dir==='zh'?'en':'zh';CARD.flip=false}route()}
 if(D_.o){const[i,j]=D_.o.split('-').map(Number);BUILT[i].push(j);route()}
 if(D_.r!==undefined&&d.hasAttribute('data-r')){BUILT[+D_.r]=[];route()}
 if(D_.say!==undefined){const v=D_.say;say(v==='L'?LISTEN:CLIPS[+v][0])}
-if(D_.act==='add'){const c=$('#vc').value.trim();if(!c)return toast('Enter the Chinese first');if(addWord(c,$('#vp').value,$('#ve').value,$('#vx').value,'Added by hand'))route()}
+if(D_.act==='add'){const c=$('#vc').value.trim();if(!c)return toast('Enter the Chinese first');if(addWord(c,$('#vp').value,$('#ve').value,$('#vx').value,'Added by hand',$('#vt').value.trim()))route()}
 if(D_.act==='check'){let n=0;$$('[data-gap]').forEach(i=>{const ok=i.value.trim()===GAPS[i.dataset.gap][1];n+=ok;i.style.borderColor=ok?'#4cc38a':'var(--soft)'});$('#score').textContent=n+' of '+GAPS.length+' correct'}
-if(D_.act==='anki'||D_.act==='copycsv'){const rows=$$('[data-sel]:checked').map(b=>S.vocab[b.dataset.sel]);if(!rows.length)return toast('Tick at least one word');const txt=csv($('#mode').value,rows);
-if(D_.act==='copycsv'){navigator.clipboard?.writeText(txt).then(()=>toast('CSV copied'),()=>toast('Copy blocked in this view'));return}
-try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+txt],{type:'text/csv'}));a.download='hanzi-anki.csv';a.click();toast('Download started')}catch{toast('Download blocked here. Use Copy CSV instead.')}}
+if(D_.act==='ankimode'){S.ankiMode=S.ankiMode==='en'?'zh':'en';persist();route()}
+if(D_.act==='selall'||D_.act==='selnone')$$('[data-sel]').forEach(x=>x.checked=D_.act==='selall');
+if(D_.act==='anki'||D_.act==='copycsv'){const ticked=$$('[data-sel]:checked').map(b=>S.vocab[b.dataset.sel]),rows=ticked.length?ticked:S.vocab;if(!rows.length)return toast('Your bank is empty');const txt=csv(S.ankiMode,rows);
+if(D_.act==='copycsv'){navigator.clipboard?.writeText(txt).then(()=>toast('CSV copied ('+rows.length+' words)'),()=>toast('Copy blocked in this view'));return}
+try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/csv;charset=utf-8'}));a.download='hanzi-vocab-'+(S.ankiMode==='en'?'en-zh':'zh-en')+'.csv';a.click();toast('Downloaded '+rows.length+' words')}catch{toast('Download blocked here. Use Copy CSV instead.')}}
+if(D_.act==='hard'){const p=S.passages[+D_.i];p.hard=!p.hard;touch('p:'+ph(p));save();route()}
+if(D_.act==='saveun'){api('profile',{username:$('#un').value.trim()}).then(r=>{ME=r.me;toast('Username saved');route()},e=>$('#unmsg').textContent=e.message)}
+if(D_.act==='avsave')saveAv();if(D_.act==='avcancel')$('#avedit').hidden=true;
+if(D_.act==='logout'){api('auth/logout',{}).catch(()=>{}).then(()=>{ME=null;SYNC.msg='';route()})}
+if(D_.act==='syncnow')doSync().then(()=>toast(SYNC.msg));
 if(D_.act==='export'){try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download='hanzi-backup.json';a.click()}catch{toast('Download blocked here')}}
 if(D_.act==='savepig'){S.pig=$('#pig').value;save();route()}if(D_.act==='clearpig'){S.pig='';save();route()}
 if(D_.act==='timer'){clearInterval(timer);const end=Date.now()+6e5;timer=setInterval(()=>{const s=Math.max(0,Math.round((end-Date.now())/1000));$('#clock').textContent=s?`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`:'Time is up';if(!s)clearInterval(timer)},500)}
 if(D_.act==='reset'){if(d.dataset.sure){localStorage.removeItem('hanzi3');location.reload()}else{d.dataset.sure=1;d.textContent='Click again to confirm'}}
 if(d.dataset.feed!==undefined)route()});
-document.addEventListener('input',e=>{const t=e.target;if(t.dataset.note!==undefined){S.notes[t.dataset.note]=t.value;save();if('count' in t.dataset)t.nextElementSibling.textContent=t.value.length+' characters'}});
-document.addEventListener('change',async e=>{if(e.target.id==='imp'){try{const d=JSON.parse(await e.target.files[0].text());if(!Array.isArray(d.vocab))throw 0;Object.assign(S,d);save();route();toast('Backup restored')}catch{toast('That file is not a HA*NZI backup')}}});
+document.addEventListener('input',e=>{const t=e.target;
+if(t.id==='vq'){S.vf.q=t.value;persist();$('#vlist').innerHTML=bankList()}
+if(t.id==='un'){clearTimeout(unT);const v=t.value.trim();unT=setTimeout(()=>{if(v.length<3)return $('#unmsg').textContent='At least 3 characters.';api('username?name='+encodeURIComponent(v)).then(r=>$('#unmsg').textContent=r.available?'Available':r.reason||'Not available',()=>{})},350)}
+if(AV&&(t.id==='avz'||t.id==='avx'||t.id==='avy')){AV.z=+$('#avz').value;AV.x=+$('#avx').value;AV.y=+$('#avy').value;drawAv()}
+if(t.dataset.note!==undefined){S.notes[t.dataset.note]=t.value;touch('n:'+t.dataset.note);save();if('count' in t.dataset)t.nextElementSibling.textContent=t.value.length+' characters'}});
+document.addEventListener('change',async e=>{const t=e.target;
+if(t.id==='imp'){const f=t.files[0];if(!f)return;const txt=await f.text();if(/\.json$/i.test(f.name)){try{const d=JSON.parse(txt);if(!Array.isArray(d.vocab))throw 0;Object.assign(S,d);S.vocab.forEach(v=>touch('v:'+v.c));save();route();toast('Backup restored')}catch{toast('That file is not a HA*NZI backup')}}else{const[n,k]=importCSV(txt);save();route();toast(n+' words imported'+(k?', '+k+' skipped':''))}}
+if(t.id==='vth'||t.id==='vlv'||t.id==='vtg'){S.vf[{vth:'th',vlv:'lv',vtg:'tag'}[t.id]]=t.value;persist();$('#vlist').innerHTML=bankList()}
+if(t.id==='avf'&&t.files[0]){const img=new Image();img.onload=()=>{AV={img,z:1,x:0,y:0};$('#avedit').hidden=false;$('#avz').value=1;$('#avx').value=0;$('#avy').value=0;drawAv()};img.src=URL.createObjectURL(t.files[0])}});
 let sT;$$('#q,#mq').forEach(i=>i.addEventListener('input',e=>{clearTimeout(sT);sT=setTimeout(()=>search(e.target.value),180)}));
 $('#sb').addEventListener('click',()=>{const m=$('.mfind');m.hidden=!m.hidden;if(!m.hidden)$('#mq').focus()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){closePop();$$('#q,#mq').forEach(i=>{i.value=''});0}});
 const CORE_FLAT={};Object.values(CORE).forEach(s=>s.split(';').forEach(w=>{const[c,p,en]=w.split('|');CORE_FLAT[c]=[p,en]}));
 /* reading time */
-setInterval(()=>{if(document.visibilityState!=='visible')return;$$('.story').forEach(a=>{const r=a.getBoundingClientRect();if(r.top<innerHeight*.6&&r.bottom>innerHeight*.4){S.time[a.dataset.id]=(S.time[a.dataset.id]||0)+5}});save()},5000);
-addEventListener('hashchange',route);route();
+setInterval(()=>{if(document.visibilityState!=='visible')return;$$('.story').forEach(a=>{const r=a.getBoundingClientRect();if(r.top<innerHeight*.6&&r.bottom>innerHeight*.4){S.time[a.dataset.id]=(S.time[a.dataset.id]||0)+5;touch('t:'+a.dataset.id)}});save()},5000);
+addEventListener('hashchange',route);route();initAuth();
