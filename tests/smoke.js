@@ -18,13 +18,23 @@ const ok = (c, m) => { if (!c) { fails.push(m); console.log('FAIL', m); } else c
   await p.goto(FILE); await p.waitForTimeout(400);
 
   // 1. every route renders something
-  const routes = ['home','speaking','speaking/1','speaking/2','speaking/3','speaking/4','irp','reading','infinite','stories','stories/3',
-    'pigeon','bicycle','listening','paper1','writing','essays','practice','order','grammar','phrases','vocab','words','cards','saved','resources','settings'];
+  const routes = ['home','speaking','speaking/1','speaking/2','speaking/3','speaking/4','irp','setworks','reference','account','infinite','stories','stories/3',
+    'pigeon','bicycle','listening','paper1','essays','practice','translate','exercises','grammar','phrases','vocab','words','cards','saved','resources','settings'];
   for (const r of routes) {
     await p.evaluate(h => (location.hash = h), r); await p.waitForTimeout(120);
     const n = await p.evaluate(() => document.querySelector('#main').innerText.length);
     if (r !== 'cards') ok(n > 80, 'route #' + r + ' renders (' + n + ' chars)');   // cards is empty until the bank has words
   }
+
+  // 1b. no dead internal links on any route
+  const known = await p.evaluate(() => Object.keys(routes));
+  const dead = [];
+  for (const r of routes) {
+    await p.evaluate(h => (location.hash = h), r); await p.waitForTimeout(80);
+    const hs = await p.evaluate(() => [...document.querySelectorAll('a[href^="#"]')].map(a => a.getAttribute('href').slice(1).split('/')[0]));
+    hs.forEach(h => { if (h && !known.includes(h)) dead.push(r + ' -> ' + h); });
+  }
+  ok(!dead.length, 'no dead internal links ' + dead.join(', '));
 
   // 2. every story opens, has body text and Q&A
   const stories = await p.evaluate(() => ST.map(s => ({ id: s.id, n: s.body.length, qa: s.qa.length, en: !!s.en })));
@@ -64,7 +74,7 @@ const ok = (c, m) => { if (!c) { fails.push(m); console.log('FAIL', m); } else c
 
   // 7. mobile: no horizontal overflow
   const m = await mk({ width: 390, height: 800 }, { isMobile: true, hasTouch: true, deviceScaleFactor: 2 });
-  for (const h of ['home', 'speaking/2/2.1a', 'stories', 'vocab']) {
+  for (const h of ['home', 'speaking/2/2.1a', 'stories', 'vocab', 'practice', 'account']) {
     await m.goto(FILE + '#' + h); await m.waitForTimeout(300);
     const w = await m.evaluate(() => [document.documentElement.scrollWidth, innerWidth]);
     ok(w[0] <= w[1], 'mobile #' + h + ' has no horizontal scroll (' + w.join(' vs ') + ')');

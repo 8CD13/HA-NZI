@@ -114,9 +114,11 @@ def main():
     ICON = dict(re.findall(r"(\w+):'([^']+)'", icons))
     svg = lambda k: f'<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="{ICON[k]}"/></svg>'
     ic, wd = rd('assets/logo-icon.b64').strip(), rd('assets/logo-wordmark.b64').strip()
-    tabs = ''.join(f'<a href="#{k}" aria-label="{k.title()}">__{k}__</a>' for k in ['home', 'speaking', 'reading', 'writing'])
+    NAV = [('home', 'Home'), ('speaking', 'Speaking'), ('setworks', 'Set works'), ('stories', 'Stories'), ('practice', 'Practice'), ('reference', 'Reference')]
+    tabs = ''.join(f'<a href="#{k}" aria-label="{l}">__{k}__</a>' for k, l in NAV)
+    dnav = ''.join(f'<a href="#{k}">{l}</a>' for k, l in NAV)
     html = rd('src/index.template.html')
-    for k, v in {'{{LOGO_ICON}}': ic, '{{LOGO_WORDMARK}}': wd, '{{STYLE}}': rd('src/style.css'), '{{TABS}}': tabs,
+    for k, v in {'{{LOGO_ICON}}': ic, '{{LOGO_WORDMARK}}': wd, '{{STYLE}}': rd('src/style.css'), '{{TABS}}': tabs, '{{DNAV}}': dnav,
                  '{{DATA}}': blob, '{{CONTENT_JS}}': rd('src/content.js'), '{{APP_JS}}': app}.items():
         html = html.replace(k, v)
     for k in ICON:

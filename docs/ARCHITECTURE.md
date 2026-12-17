@@ -15,7 +15,7 @@ Story fields `glossary`, `source`, `notes` are stripped from the shipped blob; `
 Any schema change needs a migration in the `Object.assign(S, ...)` load code (keep old keys working).
 
 ## Routes (hash router, `routes.name(arg1,arg2)`)
-home, speaking[/theme[/qid]], irp, reading, infinite, stories[/id], pigeon, bicycle, listening, paper1, writing, essays, practice, order, grammar, phrases, vocab, words, cards, saved, resources, settings. Search (`#q`, mobile `#mq`) indexes questions, stories, dictionary and saved items.
+home, speaking[/theme[/qid]], irp, setworks, pigeon, bicycle, essays, stories[/id], infinite, practice, exercises, translate, listening, paper1, reference, grammar, phrases, words, account, vocab, cards, saved, resources, settings. See docs/DECISIONS.md. Search (`#q`, mobile `#mq`) indexes questions, stories, dictionary and saved items.
 
 ## Popup (`selectionchange`)
 Selection -> greedy segmentation (`seg`) -> for each word pinyin/meaning/HSK level; sentence = enclosing sentence; actions: Translate (word breakdown + Google Translate link), Swap (`SW` table; replaces text in place), Add to bank (stores sentence as `x`, source as `ctx`), Save passage.
