@@ -4,6 +4,7 @@
   "description": "HA*NZI - Edexcel A-level Chinese (9CN0) revision site, built to one static index.html",
   "scripts": {
     "build": "python3 scripts/build.py && node scripts/check_syntax.js",
+    "dict": "python3 scripts/build_cedict.py",
     "validate": "python3 scripts/validate.py",
     "test": "node tests/smoke.js",
     "all": "npm run validate && npm run build && npm test",

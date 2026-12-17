@@ -14,11 +14,20 @@ function toast(m){const t=document.createElement('div');t.className='toast';t.te
 const lvl=l=>!l?'not in HSK list':l<=6?'HSK '+l:'HSK 7–9';
 const lvTag=l=>l?`<span class="tag lv">${lvl(l)}</span>`:'';
 /* ---------- dictionary helpers ---------- */
-function seg(t){const o=[];let i=0;while(i<t.length){let hit=null;for(let n=Math.min(7,t.length-i);n>0;n--){const w=t.substr(i,n);if(DICT[w]){hit=w;break}}if(hit){o.push(hit);i+=hit.length}else{o.push(t[i]);i++}}return o}
+/* Full dictionary: CC-CEDICT shards in dict/NN.json, fetched on first use and cached in IndexedDB. Built-in DICT (HSK + glossed words) always wins. */
+const CE={},CEP={};let CEOK=true;
+const E_=w=>DICT[w]||(CE[w]?[CE[w][0],CE[w][1],0]:null);
+const shardOf=c=>c.codePointAt(0)%64;
+const idb=()=>new Promise((ok,no)=>{try{const r=indexedDB.open('hanzi-dict',1);r.onupgradeneeded=()=>r.result.createObjectStore('s');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)}catch(e){no(e)}});
+async function idbGet(k){try{const db=await idb();return await new Promise(ok=>{const q=db.transaction('s').objectStore('s').get(k);q.onsuccess=()=>ok(q.result);q.onerror=()=>ok()})}catch{return}}
+async function idbPut(k,v){try{const db=await idb();db.transaction('s','readwrite').objectStore('s').put(v,k)}catch{}}
+const loadShard=n=>CEP[n]||(CEP[n]=(async()=>{const k='cedict-v1-'+n;let d=await idbGet(k);if(!d){try{const r=await fetch('dict/'+String(n).padStart(2,'0')+'.json');if(!r.ok)throw 0;d=await r.json();idbPut(k,d)}catch{CEOK=false;return}}Object.assign(CE,d)})());
+const needDict=t=>Promise.all([...new Set([...t].filter(c=>ZH.test(c)).map(shardOf))].map(loadShard));
+function seg(t){const o=[];let i=0;while(i<t.length){let hit=null;for(let n=Math.min(10,t.length-i);n>0;n--){const w=t.substr(i,n);if(DICT[w]||CE[w]){hit=w;break}}if(hit){o.push(hit);i+=hit.length}else{o.push(t[i]);i++}}return o}
 const zhWords=t=>seg(t).filter(w=>ZH.test(w));
-const pinyinOf=t=>zhWords(t).map(w=>DICT[w]?.[0]||'').join(' ').trim();
-function meaningOf(t){if(DICT[t]?.[1])return DICT[t][1];return zhWords(t).map(w=>(DICT[w]?.[1]||'').split(';')[0]).filter(Boolean).join(' / ')}
-function levelOf(t){let m=0;for(const w of zhWords(t)){const l=DICT[w]?.[2];if(!l)return 0;m=Math.max(m,l)}return m}
+const pinyinOf=t=>zhWords(t).map(w=>E_(w)?.[0]||'').join(' ').trim();
+function meaningOf(t){if(E_(t)?.[1])return E_(t)[1];return zhWords(t).map(w=>(E_(w)?.[1]||'').split(';')[0]).filter(Boolean).join(' / ')}
+function levelOf(t){let m=0;for(const w of zhWords(t)){const l=E_(w)?.[2];if(!l)return 0;m=Math.max(m,l)}return m}
 /* ---------- bank ---------- */
 function addWord(c,p,e,x,ctx,tag){if(S.vocab.some(v=>v.c===c)){toast('Already in your bank');return false}S.vocab.push({c,p:p||pinyinOf(c),e:e||meaningOf(c),x:x||'',ctx:ctx||'',tag:tag||'',lv:levelOf(c),t:Date.now()});save();return true}
 /* ---------- rendering helpers ---------- */
@@ -101,7 +110,7 @@ routes.paper1=()=>`<h1>Timed Paper 1 mini-set</h1><p class="dim">A short practic
 routes.saved=()=>{const items=S.marks.map(k=>{const[t,id]=k.split(':');if(t==='q'){const q=SPK.qs.find(x=>x.id===id);return q?`<section><a href="#speaking/${q.th}/${q.id}"><b>${q.id}</b> <span lang="zh">${esc(q.zh)}</span></a><br><small>${esc(q.en)}</small></section>`:''}const s=ST.find(x=>x.id==id);return s?`<section><a href="#stories/${s.id}"><b>${esc(s.en)}</b> <span lang="zh" class="dim">${esc(s.title)}</span></a></section>`:''}).join('');
 return `<h1>Saved</h1><h2>Bookmarks</h2>${items||'<p>Tap ☆ next to a question or story to keep it here.</p>'}<h2>Favourite passages</h2>${S.passages.map((p,i)=>`<section><p lang="zh">${esc(p.t)}</p><small>${esc(p.ctx||'')}</small> <button class="btn small" data-delp="${i}">Remove</button></section>`).join('')||'<p>Highlight Chinese and choose Save passage.</p>'}`};
 routes.account=()=>hub('Account',[['vocab','Vocabulary bank',S.vocab.length+' words. Edit, export to Anki, back up.'],['cards','Flashcards','Review your saved words.'],['saved','Bookmarks and passages',S.marks.length+' bookmarks, '+S.passages.length+' passages.'],['settings','Settings','Pinyin, English and your data.'],['resources','Resources and credits','Official documents and data sources.']],'<section><b>Guest mode</b><p class="dim">Sign-in is not set up yet. Everything is saved in this browser only.</p></section>');
-routes.resources=()=>'<h1>Resources</h1><p class="dim">Official Pearson Edexcel documents for A level Chinese (9CN0).</p>'+RESOURCES.map(([u,t])=>`<section><a href="${u}" target="_blank" rel="noopener">${esc(t)} ↗</a></section>`).join('')+'<p class="dim">Dictionary data: adapted from the open-source complete-hsk-vocabulary project, derived from CC-CEDICT (CC BY-SA 4.0). HSK levels show the easier of the 2.0 and 3.0 lists.</p>';
+routes.resources=()=>'<h1>Resources and credits</h1><p class="dim">Official Pearson Edexcel documents for A level Chinese (9CN0).</p>'+RESOURCES.map(([u,t])=>`<section><a href="${u}" target="_blank" rel="noopener">${esc(t)} ↗</a></section>`).join('')+'<h2>Credits</h2><section><p><b>CC-CEDICT</b> supplies the full dictionary used by Translate and Swap. It is published by MDBG and maintained by its community, under the <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">Creative Commons Attribution-ShareAlike 4.0</a> licence. The files in <code>dict/</code> are adapted from it (pinyin converted to tone marks, long entries shortened) and are shared under the same licence.</p><p><b>HSK word lists</b> come from the open-source complete-hsk-vocabulary project. HSK levels show the easier of the 2.0 and 3.0 lists. The licence of that data has not been checked yet.</p><p><b>Swap suggestions</b> are generated by matching English meanings. They are suggestions only, not a guarantee of correct grammar or nuance. The curated swaps are written by hand.</p></section>';
 routes.settings=()=>`<h1>Settings</h1>${tools()}<section><b>Character style</b><p class="dim">Simplified only for now. Traditional will come later.</p></section><section><b>Your data</b><p class="dim">Everything is stored in this browser. Use Back up in the vocabulary bank to move it.</p><button class="btn" data-act="reset">Clear all my data</button></section>`;
 /* ---------- search ---------- */
 function search(q){q=q.trim();if(!q)return route();const L=q.toLowerCase(),out=[];
@@ -131,17 +140,34 @@ let pop=null,cur=null,selT;
 function closePop(){pop?.remove();pop=null;cur=null}
 function sentenceOf(node,t){const el=(node.nodeType===3?node.parentElement:node).closest('p,li,h4,.zh,summary,td,textarea')||node.parentElement;const txt=el.textContent;const parts=txt.match(/[^。！？\n]+[。！？”]?/g)||[txt];return (parts.find(x=>x.includes(t))||txt).trim().slice(0,200)}
 const ctxOf=n=>(n.nodeType===3?n.parentElement:n).closest('[data-ctx]')?.dataset.ctx||'';
-function openPop(text,rect,node,range){closePop();const chip=!!(node.nodeType===3?node.parentElement:node).closest('.chip');cur={text,sent:chip?'':sentenceOf(node,text),ctx:ctxOf(node),range};pop=document.createElement('div');pop.className='pop';
+function openPop(text,rect,node,range){closePop();const chip=!!(node.nodeType===3?node.parentElement:node).closest('.chip');cur={text,sent:chip?'':sentenceOf(node,text),ctx:ctxOf(node),range,tab:'tr'};pop=document.createElement('div');pop.className='pop';
 pop.innerHTML=`<b lang="zh" style="font-size:1.15rem">${esc(text)}</b> <span class="py">${esc(pinyinOf(text))}</span><div class="row"><button class="btn small" data-p="tr">Translate</button><button class="btn small" data-p="sw">Swap for easier</button><button class="btn small red" data-p="add">Add to bank</button><button class="btn small" data-p="save">Save passage</button></div><div class="res"></div>`;
 document.body.append(pop);pop.style.top=rect.bottom+scrollY+8+'px';pop.style.left=Math.max(6,Math.min(rect.left+scrollX,innerWidth+scrollX-pop.offsetWidth-16))+'px';
-pop.addEventListener('mousedown',e=>e.preventDefault());showTr()}
+pop.addEventListener('mousedown',e=>e.preventDefault());showTr();const c0=cur;needDict(text+c0.sent).then(()=>{if(cur!==c0||!pop)return;$('.py',pop).textContent=pinyinOf(text);c0.tab==='sw'?showSw():showTr()})}
 const res=h=>{if(pop)$('.res',pop).innerHTML=h};
-function showTr(){const ws=zhWords(cur.text);let list=ws;if(ws.length>8)list=ws.filter(w=>(DICT[w]?.[2]||9)>=4).slice(0,10);
-let h=(ws.length>8?'<small>Longer selection: showing the harder words.</small>':'')+list.map(w=>{const e=DICT[w];return `<div class="w"><b lang="zh">${w}</b><span><span class="py">${esc(e?e[0]:'')}</span> ${e&&e[1]?esc(e[1]):'<span class="dim">not in the dictionary</span>'} ${e?lvTag(e[2]):''}</span></div>`}).join('');
+const relOf=w=>!!(SPK.gloss[w]||CORE_FLAT[w]);
+const relTag=w=>relOf(w)?'<span class="tag rel">Edexcel theme word</span>':'';
+function showTr(){cur.tab='tr';const ws=zhWords(cur.text);let list=ws;if(ws.length>8)list=ws.filter(w=>(E_(w)?.[2]||9)>=4).slice(0,10);
+let h=(ws.length>8?'<small>Longer selection: showing the harder words.</small>':'')+list.map(w=>{const e=E_(w),more=CE[w]&&!DICT[w]&&CE[w].length>2?`<br><small>also ${esc(CE[w][2])}: ${esc(CE[w][3])}</small>`:'';return `<div class="w"><b lang="zh">${w}</b><span><span class="py">${esc(e?e[0]:'')}</span> ${e&&e[1]?esc(e[1]):'<span class="dim">not found in the dictionary</span>'} ${e?(e[2]?lvTag(e[2]):'<span class="tag">not in HSK</span>'):''} ${relTag(w)}${more}</span></div>`}).join('');
+if(!CEOK)h+='<small>Full dictionary not available here: showing the built-in word list only.</small>';
 if(cur.sent&&cur.sent!==cur.text)h+=`<p class="dim" style="margin:.5rem 0 .2rem">In this sentence:</p><p lang="zh">${esc(cur.sent).replace(esc(cur.text),m=>`<mark class="sel">${m}</mark>`)}</p>`;
 h+=`<a target="_blank" rel="noopener" href="https://translate.google.com/?sl=zh-CN&tl=en&text=${encodeURIComponent(cur.sent||cur.text)}">Translate the full sentence ↗</a>`;res(h)}
-function showSw(){const items=zhWords(cur.text).filter(w=>SW[w]);if(!items.length){res('<p class="dim">No easier alternative stored for these words yet. Check the Translate tab for their HSK levels.</p>');return}
-res(items.map(w=>{const[alts,n]=SW[w],l=DICT[w]?.[2]||0;return `<div class="w"><b lang="zh">${w}</b><span>${lvTag(l)} <small>${esc(n)}</small><br>${alts.map(a=>{const al=levelOf(a);return `<button class="btn small" lang="zh" data-rep="${w}|${a}">${a}</button><small> ${al?lvl(al):''}</small>`}).join(' ')}</span></div>`}).join('')+'<small>Choose one to replace it in the text. Check the grammar still fits.</small>')}
+/* ---- Swap: curated table first, then candidates found by matching English glosses in the HSK word list ---- */
+const STOP=new Set('to a an the of or and sb sth be being one in on for with by as at from into it its is are'.split(' '));
+const senses=en=>String(en||'').toLowerCase().split(';').map(x=>x.replace(/\([^)]*\)/g,'').replace(/\b(sb|sth)\b/g,'').replace(/^\s*to /,'').trim()).filter(Boolean);
+const toks=x=>x.split(/[^a-z]+/).filter(t=>t.length>2&&!STOP.has(t));
+let INV=null;
+function buildInv(){INV={ex:{},tk:{}};for(const w in DICT){const e=DICT[w];if(!e[2]||e[2]>6)continue;const ss=senses(e[1]).slice(0,3);ss.forEach(x=>(INV.ex[x]??=[]).push(w));new Set(ss.flatMap(toks)).forEach(t=>(INV.tk[t]??=[]).push(w))}}
+function candidates(w){if(!INV)buildInv();const e=E_(w);if(!e)return[];const lv=e[2]||0,ss=senses(e[1]).slice(0,3),tk=new Set(ss.flatMap(toks)),verb=/^\s*to /i.test(e[1]);const sc={};
+ss.forEach(x=>(INV.ex[x]||[]).forEach(c=>sc[c]=(sc[c]||0)+3));tk.forEach(t=>(INV.tk[t]||[]).forEach(c=>sc[c]=(sc[c]||0)+1));
+return Object.keys(sc).filter(c=>c!==w&&!c.includes(w)&&!w.includes(c)).map(c=>{const d=DICT[c],cl=d[2];if(lv?cl>lv:cl>6)return null;const ct=new Set(senses(d[1]).slice(0,3).flatMap(toks)),inter=[...tk].filter(t=>ct.has(t)).length,jac=inter/(tk.size+ct.size-inter||1);
+if(sc[c]<3&&jac<.5)return null;const cv=/^\s*to /i.test(d[1]);
+return {c,py:d[0],en:d[1].split(';')[0],lv:cl,rel:relOf(c),r:sc[c]*2+jac*3+(relOf(c)?1.5:0)+(cv===verb?1:-1.5)-Math.abs(c.length-w.length)*.5+(lv?(lv-cl)*.15:0)}}).filter(Boolean).sort((a,b)=>b.r-a.r).slice(0,5)}
+const repBtn=(w,a,py,en,l,rel)=>`<button class="btn small" lang="zh" data-rep="${w}|${a}">${a}</button><small> <span class="py">${esc(py)}</span> ${esc(en)} ${l?lvl(l):''}${rel?' · Edexcel theme':''}</small><br>`;
+function showSw(){cur.tab='sw';const ws=zhWords(cur.text).filter(w=>E_(w)).slice(0,6);let h='';
+for(const w of ws){const cu=SW[w],cd=candidates(w).filter(x=>!cu||!cu[0].includes(x.c)),l=E_(w)[2]||0;
+h+=`<div class="w"><b lang="zh">${w}</b><span>${l?lvTag(l):'<span class="tag">not in HSK</span>'} ${relTag(w)}${cu?`<br><small>Curated: ${esc(cu[1])}</small><br>${cu[0].map(a=>{const d=E_(a);return repBtn(w,a,d?.[0]||'',(d?.[1]||'').split(';')[0],levelOf(a),relOf(a))}).join('')}`:''}${cd.length?`<br><small>Suggestions (matched by English meaning):</small><br>${cd.map(x=>repBtn(w,x.c,x.py,x.en,x.lv,x.rel)).join('')}`:''}${!cu&&!cd.length?'<br><small class="dim">No simpler alternative found.</small>':''}</span></div>`}
+res((h||'<p class="dim">No words found to swap.</p>')+'<small>Suggestions are not guaranteed to fit the grammar or the nuance. Check before you swap.</small>')}
 function doRep(w,a){const r=cur?.range;if(!r||r.startContainer!==r.endContainer||r.startContainer.nodeType!==3){toast('Select just the word in the text to swap it');return}
 const n=r.startContainer,s=n.data.slice(r.startOffset,r.endOffset);if(!s.includes(w))return toast('Select the word itself to swap it');n.data=n.data.slice(0,r.startOffset)+s.replace(w,a)+n.data.slice(r.endOffset);closePop();getSelection().removeAllRanges();toast('Swapped to '+a)}
 document.addEventListener('selectionchange',()=>{clearTimeout(selT);selT=setTimeout(()=>{const s=getSelection();if(!s||s.isCollapsed||!s.rangeCount)return;const t=s.toString().trim();if(!ZH.test(t)||t.length>80||!main.contains(s.anchorNode)||s.anchorNode.parentElement?.closest('textarea,input'))return;const r=s.getRangeAt(0);openPop(t,r.getBoundingClientRect(),s.anchorNode,r.cloneRange())},500)});
@@ -150,7 +176,7 @@ document.addEventListener('click',e=>{const t=e.target,d=t.closest('[data-w],[da
 if(pop&&!pop.contains(t)&&!t.closest('.chip')&&getSelection().isCollapsed)closePop();
 if(!d)return;const D_=d.dataset;
 if(D_.w){const r=d.getBoundingClientRect();openPop(D_.w,r,d,null)}
-if(D_.p==='tr')showTr();if(D_.p==='sw')showSw();
+if(D_.p==='tr')showTr();if(D_.p==='sw'){showSw();needDict(cur.text).then(()=>cur&&cur.tab==='sw'&&showSw())}
 if(D_.p==='add'){if(addWord(cur.text,'','',cur.sent,cur.ctx))toast('Added “'+cur.text+'” to your bank')}
 if(D_.p==='save'){S.passages.push({t:cur.text,ctx:cur.ctx});save();toast('Passage saved')}
 if(D_.rep){const[w,a]=D_.rep.split('|');doRep(w,a)}

@@ -66,3 +66,4 @@ mark.sel{background:rgba(218,165,32,.3);color:inherit;border-radius:3px}
 @media(min-width:641px){.mfind{display:none}}
 @media(max-width:1000px) and (min-width:641px){.dnav a{padding:.35rem .45rem;font-size:.85rem}.logo .wd{display:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important;scroll-behavior:auto!important}.card:hover{transform:none}}
+.tag.rel{color:#8fd4c0;border-color:rgba(143,212,192,.5)}
