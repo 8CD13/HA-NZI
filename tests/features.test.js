@@ -167,9 +167,10 @@ const server = http.createServer((q, r) => {
 
   // --- banks: unsorted by default, selection bar, add to banks, deck banks, study selection
   await G.evaluate(() => { addWord('朋友', 'péngyou', 'friend', '', 'x'); addWord('学习', 'xuéxí', 'study', '', 'x'); route(); }); await G.waitForTimeout(200);
-  ok(await G.evaluate(() => document.querySelector('.bkt').textContent.includes('Unsorted') && S.vocab.every(v => !(v.bk || []).length) && document.getElementById('selbar').hidden), 'banks: new words are unsorted and the selection bar starts hidden');
+  ok(await G.evaluate(() => document.querySelector('.bkt').textContent.includes('Unsorted') && S.vocab.every(v => !(v.bk || []).length) && !document.getElementById('selbar')), 'banks: new words are unsorted and the selection bar starts hidden');
   await G.evaluate(() => { document.querySelectorAll('[data-sel]')[0].click(); document.querySelectorAll('[data-sel]')[1].click(); }); await G.waitForTimeout(150);
   ok(await G.evaluate(() => { const b = document.getElementById('selbar'); return !b.hidden && b.textContent.includes('2 selected') && ['Delete All', 'Add to Bank', 'Export CSV', 'Study'].every(x => b.textContent.includes(x)); }), 'banks: selection bar shows the count and four actions');
+  ok(await G.evaluate(() => { const b = document.getElementById('selbar'), r = b.getBoundingClientRect(); window.scrollTo(0, 0); const r2 = b.getBoundingClientRect(); return b.parentNode === document.body && Math.abs(r.bottom - r2.bottom) < 1 && r.bottom <= innerHeight; }), 'banks: the bar floats at the bottom of the screen, not the page');
   await G.click('[data-act="selbk"]'); await G.fill('#selnew', 'Revision'); await G.click('[data-act="selcreate"]'); await G.waitForTimeout(100);
   ok(await G.evaluate(() => !!document.querySelector('[data-selbk]:checked')), 'banks: create makes a bank and ticks it');
   await G.click('[data-act="selpa"]'); await G.waitForTimeout(200);
@@ -183,7 +184,7 @@ const server = http.createServer((q, r) => {
   ok(await G.evaluate(() => /Studying 1 selected word/i.test(document.querySelector('main').textContent)), 'banks: study session runs on the ticked words');
   await G.evaluate(() => { location.hash = '#account/bank'; }); await G.waitForTimeout(300);
   await G.evaluate(() => { document.querySelectorAll('[data-sel]')[0].click(); }); await G.click('[data-act="seldel"]'); await G.click('[data-ask="ok"]'); await G.waitForTimeout(200);
-  ok(await G.evaluate(() => document.querySelectorAll('[data-sel]').length >= 1 && document.getElementById('selbar').hidden), 'banks: delete all asks first, then removes the ticked words');
+  ok(await G.evaluate(() => document.querySelectorAll('[data-sel]').length >= 1 && !document.getElementById('selbar')), 'banks: delete all asks first, then removes the ticked words');
 
   // --- Anki push (fake AnkiConnect)
   await A.route('http://127.0.0.1:8765/**', r => { const a = JSON.parse(r.request().postData()).action, res = { version: 6, modelNames: [], createModel: {}, createDeck: 1, addNotes: [11, null] }[a]; r.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ result: res, error: null }) }); });
