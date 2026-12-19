@@ -6,7 +6,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const ZH=/[\u4e00-\u9fff]/;
 let S={vocab:[],notes:{},marks:[],passages:[],read:[],time:{},py:true,en:true,pig:'',edit:-1,ts:{},del:{},syncAt:0,sentAt:0,vf:{},ankiMode:'en'};
 try{Object.assign(S,JSON.parse(localStorage.getItem('hanzi3')||'{}'))}catch{}
-S.ts||={};S.del||={};S.vf||={};S.swaps||={};S.srs||={};S.exd||={};S.exw||={};delete S.last;
+S.ts||={};S.del||={};S.hist||={};S.vf||={};S.swaps||={};S.srs||={};S.exd||={};S.exw||={};delete S.last;
 const persist=()=>{try{localStorage.setItem('hanzi3',JSON.stringify(S))}catch{}};
 const save=()=>{persist();queueSync()};
 /* per-item updated_at, used to merge with the cloud copy: S.ts[key] = last change, S.del[key] = deletion time */
@@ -34,7 +34,28 @@ const pinyinOf=t=>zhWords(t).map(w=>E_(w)?.[0]||'').join(' ').trim();
 function meaningOf(t){if(E_(t)?.[1])return E_(t)[1];return zhWords(t).map(w=>(E_(w)?.[1]||'').split(';')[0]).filter(Boolean).join(' / ')}
 function levelOf(t){let m=0;for(const w of zhWords(t)){const l=E_(w)?.[2];if(!l)return 0;m=Math.max(m,l)}return m}
 /* ---------- bank ---------- */
-function addWord(c,p,e,x,ctx,tag,n){if(S.vocab.some(v=>v.c===c)){toast('Already in your bank','#account/bank');return false}S.vocab.push({c,p:p||pinyinOf(c),e:e||meaningOf(c),x:x||'',ctx:ctx||'',tag:tag||'',n:n||'',lv:levelOf(c),t:Date.now()});touch('v:'+c);save();return true}
+/* ---- Bank: one place decides whether a word may go in (bankMatches) and one place inserts it (bankInsert). ----
+   Rules (kept conservative): 'same' = identical characters after trimming spaces/punctuation (pinyin tone marks, spacing and case do not matter,
+   because the characters are what is compared); 'contains' = one entry contains the other, only when the shorter has 2+ characters (学习 vs 学习汉语, never 学 vs 学习);
+   'similar' = identical pinyin (tones kept, spaces/case ignored, 4+ letters) with different characters. */
+const zhNorm=c=>String(c||'').normalize('NFKC').replace(/[\s，。、,.·！？!?]/g,''),pyNorm=p=>String(p||'').normalize('NFKC').toLowerCase().replace(/[\s'’\-·]/g,'');
+function bankMatches(c,p){const nc=zhNorm(c),np=pyNorm(p||pinyinOf(c)),out=[];
+S.vocab.forEach((v,i)=>{const vc=zhNorm(v.c);let k='',sc=0;
+if(vc===nc){k='same';sc=100}else if(Math.min(vc.length,nc.length)>=2&&(vc.includes(nc)||nc.includes(vc))){k='contains';sc=70-Math.abs(vc.length-nc.length)}else if(np.length>=4&&pyNorm(v.p)===np){k='similar';sc=50}
+if(k)out.push({v,i,k,sc})});return out.sort((a,b)=>b.sc-a.sc)}
+const bankHas=c=>bankMatches(c).some(m=>m.k==='same');
+function bankInsert(w){S.vocab.push({c:w.c,p:w.p||pinyinOf(w.c),e:w.e||meaningOf(w.c),x:w.x||'',xe:w.xe||'',ctx:w.ctx||'',tag:w.tag||'',n:w.n||'',lv:w.lv||levelOf(w.c),t:Date.now()});touch('v:'+w.c)}
+function bankReplace(i,w){const o=S.vocab[i];if(!o)return;const nv={...o,c:w.c,p:w.p||pinyinOf(w.c),e:w.e||meaningOf(w.c),x:w.x||o.x||'',ctx:w.ctx||o.ctx||'',tag:w.tag||o.tag||'',n:w.n||o.n||'',lv:levelOf(w.c)};
+if(o.c!==w.c){tomb('v:'+o.c);if(S.srs[o.c]){if(!S.srs[w.c]){S.srs[w.c]=S.srs[o.c];touch('c:'+w.c)}delete S.srs[o.c];tomb('c:'+o.c)}}
+S.vocab[i]=nv;touch('v:'+w.c);save()}
+const kindTxt={same:'the same word',contains:'a word that contains or is part of it',similar:'a word with the same pinyin'};
+let BD=null;
+function bankPrompt(w,ms){BD?.remove();const m=ms[0],o=m.v,rest=ms.slice(1,6);BD=document.createElement('div');BD.className='dlg';BD.innerHTML=`<div class="dlgb" role="dialog" aria-modal="true" aria-labelledby="bdt"><b id="bdt"><span lang="zh">“${esc(w.c)}”</span> is already in your bank as <span lang="zh">“${esc(o.c)}”</span></b><p class="dim">That is ${kindTxt[m.k]}. Meaning saved: ${esc(o.e||'none')}. New meaning: ${esc(w.e||meaningOf(w.c)||'none')}.</p>${rest.length?`<p class="dim">Also similar: ${rest.map(r=>`<span lang="zh">${esc(r.v.c)}</span> (${esc(r.v.e||'')})`).join(', ')}</p>`:''}<div class="fmf"><button class="btn" data-bd="keep">Keep existing</button><button class="btn red" data-bd="rep">Replace</button></div></div>`;
+BD.addEventListener('click',e=>{const b=e.target.closest('[data-bd]');if(!b&&e.target!==BD)return;if(b?.dataset.bd==='rep'){bankReplace(m.i,w);toast('Replaced “'+o.c+'” with “'+w.c+'”','#account/bank');if(/^#account\/bank/.test(location.hash))route()}BD.remove();BD=null});
+document.body.append(BD);$('[data-bd="keep"]',BD).focus()}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&BD){BD.remove();BD=null}});
+/* Single adds (toolbar, + Bank, manual form) ask before adding a match; batch adds skip only exact duplicates. */
+function addWord(c,p,e,x,ctx,tag,n){const w={c,p:p||pinyinOf(c),e:e||meaningOf(c),x,ctx,tag,n},ms=bankMatches(c,w.p);if(ms.length){bankPrompt(w,ms);return false}bankInsert(w);save();return true}
 /* ---------- rendering helpers ---------- */
 const star=k=>`<button class="star" data-star="${k}" aria-label="Bookmark">${S.marks.includes(k)?'★':'☆'}</button>`;
 const note=(k,ph='Your notes')=>`<textarea rows="3" data-note="${esc(k)}" placeholder="${ph}">${esc(S.notes[k]||'')}</textarea>`;
@@ -57,6 +78,16 @@ const structHTML=()=>`<details class="as"><summary>Answer Structures</summary><p
 routes.speaking=(th,qid)=>{if(!th)return hub('Speaking',THEME_INFO.map(([n,d],i)=>['speaking/'+(i+1),n,d+` ${SPK.qs.filter(q=>q.th==i+1).length} questions.`]),'<p class="dim">Pick a theme. Each question has an English answer structure with key Chinese terms, plus a vocabulary bank.</p>','two')+structHTML()+`<p style="margin-top:1rem"><a class="btn" href="#irp">Independent Research Project</a> <a class="btn" href="#grammar">Grammar and Phrases</a></p>`;
 const n=+th,qs=SPK.qs.filter(q=>q.th===n);if(!qs.length)return '<h1>Not found</h1>';
 return `<h1 style="color:${COL[n-1]}">Theme ${n}: ${esc(THEME_INFO[n-1][0])}</h1><p class="dim">${esc(THEME_INFO[n-1][1])} ${qs.length} questions in ${SPK.topics[n].length} topics.</p><div class="fmrow">${fmHTML('sp-show','Show',[['py','Pinyin'],['en','English']],{show:()=>['py','en'].filter(k=>S[k])})}${fmHTML('sp-jump','Jump to Topic',SPK.topics[n].map((t,i)=>['#speaking/'+n,t.name,'tp'+n+'-'+i]),{links:1})}<a class="btn red" href="#exercises/t${n}">Practise This Theme</a></div>`+SPK.topics[n].map((t,i)=>`<h2 id="tp${n}-${i}" style="color:${COL[n-1]}">${esc(t.name)}</h2>`+qs.filter(q=>q.topic===i).map(qHTML).join('')).join('')};
+/* ---------- History: last 15 learning pages. Only the routes in HIST_PAGES are recorded; anything else (home, hubs, account, resources, login) never is. ---------- */
+const HIST_MAX=15,HIST_PAGES={speaking:1,articles:1,infinite:1,pigeon:1,bicycle:1,irp:1,grammar:1,idioms:1,translate:1,listening:1,paper1:1};
+const HIST_TITLE={irp:'Independent Research Project',grammar:'Grammar Patterns',idioms:'Idioms and Four-Character Phrases',translate:'Translation',listening:'Listening',paper1:'Timed Paper 1 Mini-Set'};
+function histEntry(r,a){if(!HIST_PAGES[r])return null;
+if(r==='speaking')return a[0]?{key:'speaking/'+a[0],t:'Theme '+a[0]+': '+(THEME_INFO[a[0]-1]?.[0]||''),k:'lesson',u:'#speaking/'+a[0]}:null;
+if(r==='articles'||r==='infinite'){const id=r==='infinite'?INF.cur:a[0],st=ST.find(x=>x.id==id);return st?{key:'a'+st.id,t:st.en,k:'article',u:'#articles/'+st.id}:null}
+const t=r==='pigeon'?PIGEON.en:r==='bicycle'?BICYCLE.en:HIST_TITLE[r];return t?{key:r,t,k:'lesson',u:'#'+r}:null}
+function recHist(r,a){const e=histEntry(r,a);if(!e)return;const now=Date.now(),o=S.hist[e.key];if(o&&now-o.at<60000)return;S.hist[e.key]={t:e.t,k:e.k,u:e.u,at:now};touch('h:'+e.key);
+Object.entries(S.hist).sort((x,y)=>y[1].at-x[1].at).slice(HIST_MAX).forEach(([k])=>{delete S.hist[k];tomb('h:'+k)});save()}
+const ago=t=>{const m=Math.floor((Date.now()-t)/60000);return m<1?'just now':m<60?m+'m ago':m<1440?Math.floor(m/60)+'h ago':Math.floor(m/1440)+'d ago'};
 /* ---------- stories ---------- */
 /* ---------- FilterMenu: the one filter component (geometry v2). Every control is a real checkbox; nothing ticked = no filter. ---------- */
 const FM={open:'',st:{},meta:{},cb:{}};
@@ -124,7 +155,7 @@ let c=r[zi],p='',e='';const m=c.match(/^([\u4e00-\u9fff，。、·\s]+?)\s+([A-Z
 const rest=r.filter((_,i)=>i!==zi);if(!p&&rest.length>1){p=zi===0?rest[0]:rest[1];e=zi===0?rest[1]:rest[0]}else e=rest[0]||'';
 if(addWordQuiet(c,p,e,'','Imported'))n++;else skip++}
 return [n,skip]}
-function addWordQuiet(c,p,e,x,ctx,tag){if(!c||S.vocab.some(v=>v.c===c))return false;S.vocab.push({c,p:p||pinyinOf(c),e:e||meaningOf(c),x:x||'',ctx:ctx||'',tag:tag||'',n:'',lv:levelOf(c),t:Date.now()});touch('v:'+c);return true}
+function addWordQuiet(c,p,e,x,ctx,tag){if(!c||bankHas(c))return false;bankInsert({c,p,e,x,ctx,tag});return true}
 const vTheme=v=>(/^(?:Speaking|Theme deck) (\d)/.exec(v.ctx||'')||[])[1]||'';
 const lvBand=v=>!v.lv||v.lv>7?'0':v.lv<=2?'1':v.lv<=4?'3':v.lv<=6?'5':'7';
 const bankFiltered=()=>{const f=S.vf,q=(f.q||'').toLowerCase(),th=fmSet('b-th'),lv=fmSet('b-lv'),tg=fmSet('b-tg');return S.vocab.map((v,i)=>[v,i]).filter(([v])=>(!q||(v.c+v.p+v.e+v.x+(v.n||'')+v.tag).toLowerCase().includes(q))&&(!tg.size||tg.has(v.tag))&&(!lv.size||lv.has(lvBand(v)))&&(!th.size||th.has(vTheme(v))))};
@@ -232,7 +263,7 @@ const DK=D.decks||[];
 const inBank=c=>S.vocab.some(v=>v.c===c),deckTag=d=>d.id+' '+d.name;
 let DKOPEN='';
 /* Adds the words that are not in the bank yet. Existing entries and their flashcard progress (S.srs) are never touched. */
-function addDeckWords(d,words){let n=0;for(const w of words){if(inBank(w.c))continue;S.vocab.push({c:w.c,p:w.p,e:w.e,x:w.x||'',xe:w.xe||'',ctx:'Theme deck '+d.id,tag:deckTag(d),n:'',lv:w.lv||levelOf(w.c),t:Date.now()});touch('v:'+w.c);n++}if(n)save();return n}
+function addDeckWords(d,words){let n=0;for(const w of words){if(inBank(w.c))continue;bankInsert({c:w.c,p:w.p,e:w.e,x:w.x,xe:w.xe,ctx:'Theme deck '+d.id,tag:deckTag(d),lv:w.lv});n++}if(n)save();return n}
 function deckHTML(d){const have=d.words.filter(w=>inBank(w.c)).length,c=COL[d.theme-1];
 return `<details class="q deck" id="deck-${d.id}" style="--ac:${c}" ${DKOPEN===d.id?'open':''}><summary><span class="qid">${d.id}</span><span class="zh" style="font-family:var(--lat)">${esc(d.name)}</span><span class="dim" style="grid-column:2">${d.words.length} words · ${have} already in your bank</span></summary><div class="body">
 <div class="tools"><button class="btn red" data-act="deckall" data-id="${d.id}">Add All</button><button class="btn" data-act="decksel" data-id="${d.id}">Add Selected</button><button class="btn" data-act="deckstudy" data-id="${d.id}">Study This Deck</button><button class="btn small" data-act="decktick" data-id="${d.id}">Tick All New</button></div>
@@ -319,9 +350,10 @@ notes:()=>{const l=Object.entries(S.notes).filter(([k,v])=>v&&v.trim());return `
 anki:()=>`<h2>Anki</h2><section><b>Option 1: Push Cards Straight Into Anki (Best)</b><p class="dim">Uses the free AnkiConnect add-on, so new words arrive in Anki with one click and nothing is imported by hand. Anki must be open on the same computer. It works in Chrome, Edge and Firefox (not Safari).</p><ol><li>In Anki: Tools, Add-ons, Get Add-ons, paste the code <b>2055492159</b>, then restart Anki.</li><li>Tools, Add-ons, select AnkiConnect, Config. Add this site to <code>webCorsOriginList</code>:<br><code>"${location.origin}"</code><br>so it reads <code>"webCorsOriginList": ["http://localhost", "${location.origin}"]</code>. Save and restart Anki.</li><li>Keep Anki open and press the button below.</li></ol><button class="btn red" data-act="ankipush">Send ${S.vocab.length} Words to Anki</button> <button class="btn small" data-act="ankitest">Test Connection</button><p id="ankimsg" class="dim" role="status">Words already in Anki are skipped, so you can press this as often as you like. Cards go to the deck “HA-NZI”, note type “HA-NZI Vocab” (Chinese to English and English to Chinese).</p></section>
 <section><b>Option 2: CSV File</b><p class="dim">If Anki is on another device, download a CSV from the <a href="#account/bank">Vocabulary Bank</a> and use File, Import in Anki. Tick words there to export only some. In Anki set the field separator to comma and allow HTML off.</p></section>
 <section><b>Why Not a Browser Extension?</b><p class="dim">This page can already talk to AnkiConnect on your own computer, so an extension would add nothing. Everything stays between your browser and your Anki.</p></section>`,
+recent:()=>{const l=Object.values(S.hist).sort((a,b)=>b.at-a.at).slice(0,HIST_MAX);return `<h2>History</h2><p class="dim">Your last ${HIST_MAX} learning pages, newest first. ${ME?'Synced to your account.':'Saved in this browser; sign in to sync it across devices.'}</p>`+(l.length?`<div class="rows">${l.map(h=>`<a class="row" href="${esc(h.u)}"><span class="rt"><b>${esc(h.t)}</b></span><span class="meta">${h.k==='article'?'Article':'Lesson'} · ${ago(h.at)}</span></a>`).join('')}</div><p><button class="btn" data-act="histclear">Clear history</button></p>`:'<p>Pages you study will be listed here.</p>')},
 history:()=>{const l=ST.filter(s=>S.read.includes(s.id)||S.time[s.id]).sort((a,b)=>(S.time[b.id]||0)-(S.time[a.id]||0));return `<h2>Reading history</h2>`+(l.map(s=>`<section><a href="#articles/${s.id}"><b>${esc(s.en)}</b> <span lang="zh" class="dim">${esc(s.title)}</span></a><br><small>${S.read.includes(s.id)?'Read ✓ · ':''}${Math.round((S.time[s.id]||0)/60)} min spent</small></section>`).join('')||'<p>Articles you open will be listed here.</p>')},
 settings:()=>`<h2>Settings</h2>${tools()}<section><b>Theme</b><p class="dim">Dark only for now.</p><b>Character style</b><p class="dim">Simplified only for now.</p></section><section><b>Your data</b><p class="dim">Everything is stored in this browser${ME?' and synced to your account':''}. Back up and restore in the vocabulary bank.</p><button class="btn" data-act="reset">Clear all my data on this device</button></section>`};
-const ATABS=[['overview','Overview'],['bank','Vocabulary Bank'],['cards','Flashcards'],['anki','Anki'],['bookmarks','Bookmarks'],['notes','Notes'],['history','Reading history'],['settings','Settings']];
+const ATABS=[['overview','Overview'],['bank','Vocabulary Bank'],['cards','Flashcards'],['anki','Anki'],['bookmarks','Bookmarks'],['notes','Notes'],['recent','History'],['history','Reading time'],['settings','Settings']];
 routes.account=(t='overview')=>{if(!ACC[t])t='overview';return `<h1>Account</h1><div class="tools tabs">${ATABS.map(([k,l])=>`<a class="btn small ${k===t?'on':''}" href="#account/${k}">${l}</a>`).join('')}</div>`+ACC[t]()};
 /* ---- header / tab bar profile icon: custom picture, else Google picture, else first letter; generic icon when signed out ---- */
 function renderAcct(){const src=ME&&(ME.avatar||S.gpic),ini=esc(((ME?.name||ME?.username||'?').trim()[0]||'?').toUpperCase());
@@ -338,10 +370,10 @@ async function ankiPush(){if(!S.vocab.length)return ankiMsg('Your bank is empty.
 async function api(path,body){const r=await fetch('/api/'+path,{method:body?'POST':'GET',headers:body?{'content-type':'application/json'}:{},body:body?JSON.stringify(body):undefined,credentials:'same-origin'});const j=await r.json().catch(()=>({}));if(!r.ok)throw Object.assign(new Error(j.error||'Request failed'),{status:r.status});return j}
 async function initAuth(){try{CFG=await api('config');if(CFG.configured){ME=(await api('me')).me;if(ME)queueSync(400)}}catch{CFG={configured:false}}renderAcct();if(location.hash.startsWith('#account'))route()}
 function queueSync(ms=8000){if(!ME)return;clearTimeout(syncT);syncT=setTimeout(doSync,ms)}
-function records(){const o=[];S.vocab.forEach(v=>o.push(['v:'+v.c,v]));Object.entries(S.notes).forEach(([k,v])=>o.push(['n:'+k,v]));S.marks.forEach(k=>o.push(['m:'+k,true]));S.passages.forEach(p=>o.push(['p:'+ph(p),p]));S.read.forEach(i=>o.push(['r:'+i,true]));Object.entries(S.time).forEach(([i,t])=>o.push(['t:'+i,t]));Object.entries(S.swaps).forEach(([k,v])=>o.push(['w:'+k,v]));Object.entries(S.srs).forEach(([k,v])=>o.push(['c:'+k,v]));Object.entries(S.exd).forEach(([k,v])=>o.push(['x:'+k,v]));Object.keys(S.exw).forEach(k=>o.push(['y:'+k,true]));o.push(['s:py',S.py],['s:en',S.en],['s:slow',!!S.slow],['s:ankiMode',S.ankiMode]);if(S.gpic)o.push(['s:gpic',S.gpic]);
+function records(){const o=[];S.vocab.forEach(v=>o.push(['v:'+v.c,v]));Object.entries(S.notes).forEach(([k,v])=>o.push(['n:'+k,v]));S.marks.forEach(k=>o.push(['m:'+k,true]));S.passages.forEach(p=>o.push(['p:'+ph(p),p]));S.read.forEach(i=>o.push(['r:'+i,true]));Object.entries(S.time).forEach(([i,t])=>o.push(['t:'+i,t]));Object.entries(S.swaps).forEach(([k,v])=>o.push(['w:'+k,v]));Object.entries(S.srs).forEach(([k,v])=>o.push(['c:'+k,v]));Object.entries(S.exd).forEach(([k,v])=>o.push(['x:'+k,v]));Object.entries(S.hist).forEach(([k,v])=>o.push(['h:'+k,v]));Object.keys(S.exw).forEach(k=>o.push(['y:'+k,true]));o.push(['s:py',S.py],['s:en',S.en],['s:slow',!!S.slow],['s:ankiMode',S.ankiMode]);if(S.gpic)o.push(['s:gpic',S.gpic]);
 return o.map(([k,d])=>({k,d,u:S.ts[k]||1})).concat(Object.entries(S.del).map(([k,u])=>({k,d:null,u,x:1})))}
 function applyRec(r){const k=r.k,t=k[0],id=k.slice(2);if(r.u<=Math.max(S.ts[k]||0,S.del[k]||0))return false;const del=!!r.x;
-if(t==='v'){S.vocab=S.vocab.filter(v=>v.c!==id);if(!del)S.vocab.push(r.d)}else if(t==='n'){if(del)delete S.notes[id];else S.notes[id]=r.d}else if(t==='m'){S.marks=S.marks.filter(x=>x!==id);if(!del)S.marks.push(id)}else if(t==='p'){S.passages=S.passages.filter(p=>ph(p)!==id);if(!del)S.passages.push(r.d)}else if(t==='r'){S.read=S.read.filter(x=>String(x)!==id);if(!del)S.read.push(+id)}else if(t==='t'){S.time[id]=Math.max(S.time[id]||0,r.d||0)}else if(t==='w'){if(del)delete S.swaps[id];else S.swaps[id]=r.d;$$(`[data-sp="${id}"]`).length&&redrawPara(id)}else if(t==='c'){if(del)delete S.srs[id];else S.srs[id]=r.d}else if(t==='x'){if(del)delete S.exd[id];else S.exd[id]=r.d}else if(t==='y'){if(del)delete S.exw[id];else S.exw[id]=1}else if(t==='s'){S[id]=id==='gpic'?String(r.d||''):id==='ankiMode'?(r.d==='zh'?'zh':'en'):!!r.d}else return false;
+if(t==='v'){S.vocab=S.vocab.filter(v=>v.c!==id);if(!del)S.vocab.push(r.d)}else if(t==='n'){if(del)delete S.notes[id];else S.notes[id]=r.d}else if(t==='m'){S.marks=S.marks.filter(x=>x!==id);if(!del)S.marks.push(id)}else if(t==='p'){S.passages=S.passages.filter(p=>ph(p)!==id);if(!del)S.passages.push(r.d)}else if(t==='r'){S.read=S.read.filter(x=>String(x)!==id);if(!del)S.read.push(+id)}else if(t==='t'){S.time[id]=Math.max(S.time[id]||0,r.d||0)}else if(t==='w'){if(del)delete S.swaps[id];else S.swaps[id]=r.d;$$(`[data-sp="${id}"]`).length&&redrawPara(id)}else if(t==='c'){if(del)delete S.srs[id];else S.srs[id]=r.d}else if(t==='x'){if(del)delete S.exd[id];else S.exd[id]=r.d}else if(t==='y'){if(del)delete S.exw[id];else S.exw[id]=1}else if(t==='h'){if(del)delete S.hist[id];else S.hist[id]=r.d}else if(t==='s'){S[id]=id==='gpic'?String(r.d||''):id==='ankiMode'?(r.d==='zh'?'zh':'en'):!!r.d}else return false;
 if(del){S.del[k]=r.u;delete S.ts[k]}else{S.ts[k]=r.u;delete S.del[k]}return true}
 async function doSync(){if(!ME||syncing||!navigator.onLine)return;syncing=true;let changed=0;try{const start=Date.now(),items=records().filter(r=>r.u>S.sentAt);let since=S.syncAt,res;
 for(let i=0;i===0||i<items.length;i+=200){res=await api('sync',{since,items:items.slice(i,i+200)});res.items.forEach(r=>{if(applyRec(r))changed++})}
@@ -376,18 +408,33 @@ const DECO={home:'汉',speaking:'说',setworks:'书',articles:'读',practice:'�
 $$('.tab a,.ib[data-nav],.menu a').forEach(x=>x.classList.toggle('on',x.dataset.nav===(NAMES[top]?top:'home')));$('#mb,#mb2')&&$$('#mb,#mb2').forEach(b=>b.classList.toggle('on',!!$('.menu a.on')));closeMenu();
 if(r==='account')accountInit();if(r==='grammar'&&a[0]){const e=document.getElementById('g-'+a[0]);if(e){e.classList.add('flash');setTimeout(()=>e.scrollIntoView({block:'center'}),60)}}
 if(r==='speaking'&&a[1]){const d=document.getElementById('q-'+a[1]);if(d){d.open=true;setTimeout(()=>d.scrollIntoView({block:'start'}),50)}}else scrollTo(0,0);
-tcPass(main);placeGlow();document.body.classList.toggle('nopy',!S.py);document.body.classList.toggle('noen',!S.en)}
+tcPass(main);placeGlow();recHist(r,a);document.body.classList.toggle('nopy',!S.py);document.body.classList.toggle('noen',!S.en)}
 let timer;
 /* ---------- selection popup ---------- */
 let pop=null,cur=null,selT;
-function closePop(){pop?.remove();pop=null;cur=null}
+const COARSE=matchMedia('(pointer:coarse)'),MOVED={on:false,x:0,y:0};
+function closePop(keep){pop?.remove();pop=null;cur=null;if(!keep)MOVED.on=false}
 function sentenceOf(node,t){const el=(node.nodeType===3?node.parentElement:node).closest('p,li,h4,.zh,summary,td,textarea')||node.parentElement;const txt=el.textContent;const parts=txt.match(/[^。！？\n]+[。！？”]?/g)||[txt];return (parts.find(x=>x.includes(t))||txt).trim().slice(0,200)}
 const ctxOf=n=>(n.nodeType===3?n.parentElement:n).closest('[data-ctx]')?.dataset.ctx||'';
-function openPop(text,rect,node,range){closePop();const chip=!!(node.nodeType===3?node.parentElement:node).closest('.chip');cur={text,sent:chip?'':sentenceOf(node,text),ctx:ctxOf(node),range,tab:'tr'};pop=document.createElement('div');pop.className='pop';
-pop.innerHTML=`<b lang="zh" style="font-size:1.15rem">${esc(text)}</b> <span class="py">${esc(pinyinOf(text))}</span><div class="row"><button class="btn small" data-p="tr">Translate</button><button class="btn small" data-p="sw">Swap for easier</button><button class="btn small red" data-p="add">Add to bank</button><button class="btn small" data-p="save">Save passage</button></div><div class="res"></div>`;
-document.body.append(pop);tcPass(pop);pop.style.top=rect.bottom+scrollY+8+'px';pop.style.left=Math.max(6,Math.min(rect.left+scrollX,innerWidth+scrollX-pop.offsetWidth-16))+'px';
-pop.addEventListener('mousedown',e=>e.preventDefault());showTr();const c0=cur;needDict(text+c0.sent).then(()=>{if(cur!==c0||!pop)return;$('.py',pop).textContent=pinyinOf(text);c0.tab==='sw'?showSw():showTr()})}
-const res=h=>{if(pop){$('.res',pop).innerHTML=h;tcPass(pop)}};
+const popRect=()=>{const a=cur?.range||cur?.el;if(!a||(cur.range&&!cur.range.startContainer.isConnected))return null;return a.getBoundingClientRect()};
+/* The box is position:fixed. Default: below the selection, or above it when there is no room, never covering it, always inside the viewport. Once dragged it stays where the user put it. */
+function placePop(){if(!pop)return;const W=document.documentElement.clientWidth,H=innerHeight,m=6;pop.style.maxHeight=(H-2*m)+'px';const w=pop.offsetWidth;let h=pop.offsetHeight,x,y;
+if(MOVED.on){x=MOVED.x;y=MOVED.y}else{const r=popRect();if(!r){x=(W-w)/2;y=H-h-m}else{x=r.left;const sb=H-r.bottom-8-m,sa=r.top-8-m;
+if(h<=sb)y=r.bottom+8;else if(h<=sa)y=r.top-h-8;else{const below=sb>=sa,sp=Math.max(sb,sa);if(sp>=180){pop.style.maxHeight=sp+'px';h=pop.offsetHeight;y=below?r.bottom+8:r.top-h-8}else{pop.style.maxHeight=Math.min(h,H*.55)+'px';h=pop.offsetHeight;y=below?H-h-m:m}}}}
+x=Math.max(m,Math.min(x,W-w-m));y=Math.max(m,Math.min(y,H-h-m));if(MOVED.on){MOVED.x=x;MOVED.y=y}pop.style.left=x+'px';pop.style.top=y+'px'}
+function openPop(text,rect,node,range,el){closePop(true);const chip=!!(node.nodeType===3?node.parentElement:node).closest('.chip');cur={text,sent:chip?'':sentenceOf(node,text),ctx:ctxOf(node),range,el:range?null:el||node,tab:'tr'};pop=document.createElement('div');pop.className='pop';
+pop.innerHTML=`<div class="grip" title="Drag to move" aria-label="Drag to move"><i></i></div><b lang="zh" style="font-size:1.15rem">${esc(text)}</b> <span class="py">${esc(pinyinOf(text))}</span><div class="row"><button class="btn small" data-p="sw">Swap for easier</button><button class="btn small red" data-p="add">Add to bank</button><button class="btn small" data-p="save">Save passage</button></div><div class="res"></div>`;
+document.body.append(pop);tcPass(pop);placePop();
+pop.addEventListener('mousedown',e=>{if(!e.target.closest('input,textarea'))e.preventDefault()});
+const g=$('.grip',pop);let dr=null;
+g.addEventListener('pointerdown',e=>{e.preventDefault();g.setPointerCapture(e.pointerId);const b=pop.getBoundingClientRect();dr={dx:e.clientX-b.left,dy:e.clientY-b.top}});
+g.addEventListener('pointermove',e=>{if(!dr)return;e.preventDefault();MOVED.on=true;MOVED.x=e.clientX-dr.dx;MOVED.y=e.clientY-dr.dy;placePop()});
+const end=()=>{dr=null};g.addEventListener('pointerup',end);g.addEventListener('pointercancel',end);
+g.addEventListener('touchstart',e=>e.preventDefault(),{passive:false});g.addEventListener('touchmove',e=>e.preventDefault(),{passive:false});
+showTr();const c0=cur;needDict(text+c0.sent).then(()=>{if(cur!==c0||!pop)return;$('.py',pop).textContent=pinyinOf(text);c0.tab==='sw'?showSw():showTr();placePop()})}
+let pRaf=0;const rePlace=()=>{if(!pop||pRaf)return;pRaf=requestAnimationFrame(()=>{pRaf=0;placePop()})};
+addEventListener('scroll',rePlace,{passive:true});addEventListener('resize',rePlace);addEventListener('orientationchange',()=>setTimeout(rePlace,200));
+const res=h=>{if(pop){$('.res',pop).innerHTML=h;tcPass(pop);placePop()}};
 const relOf=w=>!!(SPK.gloss[w]||CORE_FLAT[w]);
 const relTag=w=>relOf(w)?'<span class="tag rel">Edexcel theme word</span>':'';
 function showTr(){cur.tab='tr';const ws=zhWords(cur.text);let list=ws;if(ws.length>8)list=ws.filter(w=>(E_(w)?.[2]||9)>=4).slice(0,10);
@@ -418,14 +465,24 @@ if(n.parentElement!==P)return toast('That word is already swapped. Click the gol
 const key=P.dataset.sp,at=origOffset(P,n,r.startOffset)+s.indexOf(w);if(at<0)return toast('Could not place the swap');
 (S.swaps[key]||=[]).push([at,w,a]);touch('w:'+key);save();redrawPara(key);closePop();getSelection().removeAllRanges();toast('Swapped to '+a+'. Click the gold word to undo')}
 function undoSwap(el){const k=el.dataset.sw,i=k.lastIndexOf(':'),key=k.slice(0,i),at=+k.slice(i+1),l=(S.swaps[key]||[]).filter(x=>x[0]!==at);if(l.length){S.swaps[key]=l;touch('w:'+key)}else{delete S.swaps[key];tomb('w:'+key)}save();redrawPara(key);toast('Swap undone')}
-document.addEventListener('selectionchange',()=>{clearTimeout(selT);selT=setTimeout(()=>{const s=getSelection();if(!s||s.isCollapsed||!s.rangeCount)return;const t=s.toString().trim();if(!ZH.test(t)||t.length>80||!main.contains(s.anchorNode)||s.anchorNode.parentElement?.closest('textarea,input'))return;const r=s.getRangeAt(0);openPop(t,r.getBoundingClientRect(),s.anchorNode,r.cloneRange())},500)});
+const zhSel=()=>{const s=getSelection();if(!s||s.isCollapsed||!s.rangeCount)return null;const t=s.toString().trim();if(!ZH.test(t)||t.length>80||!main.contains(s.anchorNode)||s.anchorNode.parentElement?.closest('textarea,input,.pop'))return null;return{t,node:s.anchorNode,r:s.getRangeAt(0).cloneRange()}};
+document.addEventListener('selectionchange',()=>{clearTimeout(selT);selT=setTimeout(()=>{const z=zhSel();if(!z)return;if(COARSE.matches&&!pop)return;if(pop&&cur&&cur.text===z.t)return;openPop(z.t,z.r.getBoundingClientRect(),z.node,z.r)},500)});
+/* Touch: the box opens only when the user taps a Chinese word, or taps inside the current selection. The selection is remembered at pointerdown because the tap itself may clear it. */
+let tapSel=null,tapAt=null;
+document.addEventListener('pointerdown',e=>{if(e.pointerType!=='touch')return;tapAt={x:e.clientX,y:e.clientY};const z=pop&&pop.contains(e.target)?null:zhSel();tapSel=z},{passive:true});
+function wordAt(x,y){const cp=document.caretPositionFromPoint?document.caretPositionFromPoint(x,y):(()=>{const r=document.caretRangeFromPoint?.(x,y);return r&&{offsetNode:r.startContainer,offset:r.startOffset}})();if(!cp||cp.offsetNode.nodeType!==3||!main.contains(cp.offsetNode))return null;const n=cp.offsetNode,tx=n.data;let o=Math.min(cp.offset,tx.length-1);if(!ZH.test(tx[o]||'')){if(o>0&&ZH.test(tx[o-1]))o--;else return null}
+let a=o,b=o+1;while(a>0&&ZH.test(tx[a-1]))a--;while(b<tx.length&&ZH.test(tx[b]))b++;const run=tx.slice(a,b);let at=a;for(const w of seg(run)){if(o>=at&&o<at+w.length){const r=document.createRange();r.setStart(n,at);r.setEnd(n,at+w.length);const rc=r.getBoundingClientRect();if(x<rc.left-6||x>rc.right+6||y<rc.top-6||y>rc.bottom+6)return null;return{w,r,n}}at+=w.length}return null}
+document.addEventListener('pointerup',e=>{if(e.pointerType!=='touch'||!tapAt)return;const dx=e.clientX-tapAt.x,dy=e.clientY-tapAt.y,sel=tapSel;tapAt=null;tapSel=null;if(Math.hypot(dx,dy)>10)return;const t=e.target;
+if(t.closest('.pop,button,a,input,textarea,select,summary,.chip,[data-w],.swp,.fm,.dlg'))return;if(!main.contains(t))return;
+if(sel){const rc=sel.r.getBoundingClientRect();if(e.clientX>=rc.left-12&&e.clientX<=rc.right+12&&e.clientY>=rc.top-12&&e.clientY<=rc.bottom+12){openPop(sel.t,rc,sel.node,sel.r);return}}
+needDict(((t.closest('p,li,h4,td,.zh,summary')||t).textContent||'').slice(0,600)).then(()=>{const w=wordAt(e.clientX,e.clientY);if(w)openPop(w.w,w.r.getBoundingClientRect(),w.n,w.r);else if(pop)closePop()})});
 /* ---------- events ---------- */
 document.addEventListener('click',e=>{const t=e.target,d=t.closest('[data-w],[data-p],[data-rep],[data-star],[data-set],[data-done],[data-del],[data-edit],[data-saveedit],[data-act],[data-addt],[data-addall],[data-f],[data-rate],[data-fth],[data-say],[data-tf],[data-lf],[data-delp],[data-jump],[data-inext],[data-gl],[data-il],[data-spd],[data-exmix],[data-exretry],[data-exact],[data-ox]');
 if(pop&&!pop.contains(t)&&!t.closest('.chip')&&getSelection().isCollapsed)closePop();
 const sw=t.closest('.swp');if(sw&&getSelection().isCollapsed){undoSwap(sw);return}
 if(!d)return;const D_=d.dataset;
 if(D_.w){const r=d.getBoundingClientRect();openPop(D_.w,r,d,null)}
-if(D_.p==='tr')showTr();if(D_.p==='sw'){showSw();needDict(cur.text).then(()=>cur&&cur.tab==='sw'&&showSw())}
+if(D_.p==='sw'){if(cur.tab==='sw'){showTr();return}showSw();needDict(cur.text).then(()=>cur&&cur.tab==='sw'&&showSw())}
 if(D_.p==='add'){if(addWord(cur.text,'','',cur.sent,cur.ctx))toast('Added “'+cur.text+'” to your bank','#account/bank')}
 if(D_.p==='save'){const ps={t:cur.text,ctx:cur.ctx};S.passages.push(ps);touch('p:'+ph(ps));save();toast('Passage saved')}
 if(D_.rep){const[w,a]=D_.rep.split('|');doRep(w,a)}
@@ -442,11 +499,12 @@ if(D_.gl!==undefined){GF.lv=+D_.gl;route();return}
 if(D_.il!==undefined){IF.lv=D_.il;route();return}
 if(D_.spd!==undefined){S.slow=D_.spd==='1';touch('s:slow');save();$$('[data-spd]').forEach(b=>b.classList.toggle('on',(b.dataset.spd==='1')===S.slow));return}
 if(d.hasAttribute('data-inext')){infNext();route();return}
+if(D_.act==='histclear'){Object.keys(S.hist).forEach(k=>tomb('h:'+k));S.hist={};save();route();return}
 if(D_.act==='resetread'){S.read.forEach(i=>tomb('r:'+i));S.read=[];INF.shown=new Set();INF.cur=null;save();route();return}
 if(D_.fth!==undefined){F.th=+D_.fth;INF.cur=null;route()}
 if(D_.jump){const n=$('#'+D_.jump);if(n){e.preventDefault();n.scrollIntoView({block:'start'})}}
 if(D_.addt){const[c,src]=D_.addt.split('|');const g=SPK.gloss[c]||(CORE_FLAT[c]);const e1=g?[g[0],g[1]]:[DICT[c]?.[0],DICT[c]?.[1]?.split(';')[0]];if(addWord(c,e1[0],e1[1],'','Speaking '+src))toast('Added “'+c+'”','#account/bank')}
-if(D_.addall){const q=SPK.qs.find(x=>x.id===D_.addall);let n=0;[...q.keys,...q.qw].forEach(c=>{const g=SPK.gloss[c];if(addWord(c,g?g[0]:DICT[c][0],g?g[1]:DICT[c][1].split(';')[0],'','Speaking '+q.id))n++});toast(n+' words added','#account/bank')}
+if(D_.addall){const q=SPK.qs.find(x=>x.id===D_.addall);let n=0;[...q.keys,...q.qw].forEach(c=>{const g=SPK.gloss[c];if(addWordQuiet(c,g?g[0]:DICT[c][0],g?g[1]:DICT[c][1].split(';')[0],'','Speaking '+q.id))n++});toast(n+' words added','#account/bank')}
 if(D_.edit!==undefined){S.edit=+D_.edit;route()}
 if(D_.saveedit!==undefined){const i=+D_.saveedit,old=S.vocab[i].c;$$('[data-ef]').forEach(x=>S.vocab[i][x.dataset.ef]=x.value);if(S.vocab[i].c!==old)tomb('v:'+old);touch('v:'+S.vocab[i].c);S.edit=-1;save();route()}
 if(D_.del){const[v]=S.vocab.splice(+D_.del,1);tomb('v:'+v.c);if(S.srs[v.c]){delete S.srs[v.c];tomb('c:'+v.c)}save();route()}
