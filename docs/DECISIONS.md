@@ -97,3 +97,9 @@ Source: `Downloads/HANZI_handoff_bundle` (teacher-made notes plus exam-board mat
 - Three blurred red/orange splashes (`.sky`) sit behind the page, drift on their own and ease toward the pointer (about half a second to catch up). Reduced motion freezes them. The isometric grid and the big top-right character stay.
 - Cards, sections, bars and popups are translucent "liquid glass" (soft gradient, blur and saturation, light top edge). Long question lists use the gradient without blur for speed.
 - Home has four squares (Speaking, Listening, Reading, Writing; Writing uses the theme 4 yellow-green and links to Set Works). Each has a rotating liquid border in its theme colour plus its corner colour wash.
+
+## Bank folders
+- New words land in "Unsorted" (no bank). Custom banks (`S.banks`, sync key `k:<id>`) are made from the bank page or the selection bar. A word can sit in several banks (`v.bk` is a list of ids, synced with the word). Deleting a bank never deletes words.
+- Ticking words shows a glass selection bar at the bottom: count, Delete All (asks first), Add to Bank (tick banks, or create one), Export CSV, Study (flashcards limited to the ticked words, `CARD.set`). Viewing one bank also offers Study This Bank, Rename and Delete Bank.
+- Adding a theme deck creates (or reuses) a bank named after the deck; words already in the bank are added to it without touching their review progress.
+- `functions/api/sync.js` now accepts the `k` key type.

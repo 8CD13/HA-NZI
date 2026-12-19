@@ -1,7 +1,7 @@
 import { json, fail, currentUser, sameOrigin } from '../_lib.js';
 // Body: { since, items: [{k, d, u, x}] }. k = key (v: vocab, n: note, m: bookmark, p: passage, r: read, t: time, s: setting, c: flashcard schedule, w: word swap, x: exercise set result, y: exercise question answered wrongly, h: history entry),
 // d = data, u = client updated_at (the newer u wins), x = 1 when deleted. Reply: items changed on the server since `since`.
-const KEY = /^[vnmprtscwxyh]:.{1,200}$/s;
+const KEY = /^[vnmprtscwxyhk]:.{1,200}$/s;
 export async function onRequestPost({ request, env }) {
   if (!sameOrigin(request)) return fail('Bad origin', 403);
   const me = await currentUser(request, env);
