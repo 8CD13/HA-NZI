@@ -39,8 +39,10 @@ const F = 'file://' + path.resolve('dist/index.html');
   await M.evaluate(() => { getSelection().removeAllRanges(); document.querySelector('.pop')?.remove(); }); await M.waitForTimeout(100);
   const rp = JSON.parse(await selectIn(M, '.read p', 6, 1)); await M.evaluate(() => getSelection().removeAllRanges());
   await M.touchscreen.tap(rp.left + rp.width / 2, rp.top + rp.height / 2); await M.waitForTimeout(700);
-  ok(await M.evaluate(() => !!document.querySelector('.pop')), 'touch: tapping a word opens the toolbar');
+  ok(await M.evaluate(() => !!document.querySelector('.pop') && document.querySelectorAll('.gbox').length >= 1 && getSelection().isCollapsed), 'touch: tapping a word opens the toolbar and marks the phrase with a gold box (no native highlight)');
+  ok(await M.evaluate(() => { const r = [...document.querySelectorAll('.pop .row .btn')].map(b => Math.round(b.getBoundingClientRect().top)); return r.length === 3 && new Set(r).size === 1 && document.querySelector('.pop').getBoundingClientRect().height < 260; }), 'toolbar buttons share one line and the box stays small');
   await M.touchscreen.tap(187, 8); await M.waitForTimeout(400);
+  ok(await M.evaluate(() => !document.querySelector('.gbox')), 'gold box is removed with the toolbar');
   ok(await M.evaluate(() => !document.querySelector('.pop')), 'touch: tapping elsewhere dismisses it');
 
   // ---- desktop

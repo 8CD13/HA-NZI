@@ -413,7 +413,10 @@ let timer;
 /* ---------- selection popup ---------- */
 let pop=null,cur=null,selT;
 const COARSE=matchMedia('(pointer:coarse)'),MOVED={on:false,x:0,y:0};
-function closePop(keep){pop?.remove();pop=null;cur=null;if(!keep)MOVED.on=false}
+let GB=[],lastPT='';
+function goldBox(range){clearGold();if(!range)return;const sx=scrollX,sy=scrollY;GB=[...range.getClientRects()].filter(r=>r.width>1).map(r=>{const d=document.createElement('div');d.className='gbox';d.style.cssText=`left:${r.left+sx-2}px;top:${r.top+sy-1}px;width:${r.width+4}px;height:${r.height+2}px`;document.body.append(d);return d})}
+const clearGold=()=>{GB.forEach(d=>d.remove());GB=[]};
+function closePop(keep){pop?.remove();pop=null;cur=null;clearGold();if(!keep)MOVED.on=false}
 function sentenceOf(node,t){const el=(node.nodeType===3?node.parentElement:node).closest('p,li,h4,.zh,summary,td,textarea')||node.parentElement;const txt=el.textContent;const parts=txt.match(/[^。！？\n]+[。！？”]?/g)||[txt];return (parts.find(x=>x.includes(t))||txt).trim().slice(0,200)}
 const ctxOf=n=>(n.nodeType===3?n.parentElement:n).closest('[data-ctx]')?.dataset.ctx||'';
 const popRect=()=>{const a=cur?.range||cur?.el;if(!a||(cur.range&&!cur.range.startContainer.isConnected))return null;return a.getBoundingClientRect()};
@@ -422,8 +425,8 @@ function placePop(){if(!pop)return;const W=document.documentElement.clientWidth,
 if(MOVED.on){x=MOVED.x;y=MOVED.y}else{const r=popRect();if(!r){x=(W-w)/2;y=H-h-m}else{x=r.left;const sb=H-r.bottom-8-m,sa=r.top-8-m;
 if(h<=sb)y=r.bottom+8;else if(h<=sa)y=r.top-h-8;else{const below=sb>=sa,sp=Math.max(sb,sa);if(sp>=180){pop.style.maxHeight=sp+'px';h=pop.offsetHeight;y=below?r.bottom+8:r.top-h-8}else{pop.style.maxHeight=Math.min(h,H*.55)+'px';h=pop.offsetHeight;y=below?H-h-m:m}}}}
 x=Math.max(m,Math.min(x,W-w-m));y=Math.max(m,Math.min(y,H-h-m));if(MOVED.on){MOVED.x=x;MOVED.y=y}pop.style.left=x+'px';pop.style.top=y+'px'}
-function openPop(text,rect,node,range,el){closePop(true);const chip=!!(node.nodeType===3?node.parentElement:node).closest('.chip');cur={text,sent:chip?'':sentenceOf(node,text),ctx:ctxOf(node),range,el:range?null:el||node,tab:'tr'};pop=document.createElement('div');pop.className='pop';
-pop.innerHTML=`<div class="grip" title="Drag to move" aria-label="Drag to move"><i></i></div><b lang="zh" style="font-size:1.15rem">${esc(text)}</b> <span class="py">${esc(pinyinOf(text))}</span><div class="row"><button class="btn small" data-p="sw">Swap for easier</button><button class="btn small red" data-p="add">Add to bank</button><button class="btn small" data-p="save">Save passage</button></div><div class="res"></div>`;
+function openPop(text,rect,node,range,el,gold){closePop(true);if(gold&&range)goldBox(range);const chip=!!(node.nodeType===3?node.parentElement:node).closest('.chip');cur={text,sent:chip?'':sentenceOf(node,text),ctx:ctxOf(node),range,el:range?null:el||node,tab:'tr'};pop=document.createElement('div');pop.className='pop';
+pop.innerHTML=`<div class="grip" title="Drag to move" aria-label="Drag to move"><i></i></div><b lang="zh" style="font-size:1.15rem">${esc(text)}</b> <span class="py">${esc(pinyinOf(text))}</span><div class="row"><button class="btn small" data-p="sw" title="Swap for an easier word">Swap</button><button class="btn small red" data-p="add">Add to Bank</button><button class="btn small" data-p="save">Save</button></div><div class="res"></div>`;
 document.body.append(pop);tcPass(pop);placePop();
 pop.addEventListener('mousedown',e=>{if(!e.target.closest('input,textarea'))e.preventDefault()});
 const g=$('.grip',pop);let dr=null;
@@ -440,8 +443,8 @@ const relTag=w=>relOf(w)?'<span class="tag rel">Edexcel theme word</span>':'';
 function showTr(){cur.tab='tr';const ws=zhWords(cur.text);let list=ws;if(ws.length>8)list=ws.filter(w=>(E_(w)?.[2]||9)>=4).slice(0,10);
 let h=(ws.length>8?'<small>Longer selection: showing the harder words.</small>':'')+list.map(w=>{const e=E_(w),more=CE[w]&&!DICT[w]&&CE[w].length>2?`<br><small>also ${esc(CE[w][2])}: ${esc(CE[w][3])}</small>`:'';return `<div class="w"><b lang="zh">${w}</b><span><span class="py">${esc(e?e[0]:'')}</span> ${e&&e[1]?esc(e[1]):'<span class="dim">not found in the dictionary</span>'} ${e?(e[2]?lvTag(e[2]):'<span class="tag">not in HSK</span>'):''} ${relTag(w)}${more}</span></div>`}).join('');
 if(!CEOK)h+='<small>Full dictionary not available here: showing the built-in word list only.</small>';
-if(cur.sent&&cur.sent!==cur.text)h+=`<p class="dim" style="margin:.5rem 0 .2rem">In this sentence:</p><p lang="zh">${esc(cur.sent).replace(esc(cur.text),m=>`<mark class="sel">${m}</mark>`)}</p>`;
-h+=`<a target="_blank" rel="noopener" href="https://translate.google.com/?sl=zh-CN&tl=en&text=${encodeURIComponent(cur.sent||cur.text)}">Translate the full sentence ↗</a>`;res(h)}
+if(ws.length>1&&cur.sent&&cur.sent!==cur.text)h+=`<p class="dim" style="margin:.5rem 0 .2rem">In this sentence:</p><p lang="zh">${esc(cur.sent).replace(esc(cur.text),m=>`<mark class="sel">${m}</mark>`)}</p>`;
+h+=`<a class="gt" target="_blank" rel="noopener" href="https://translate.google.com/?sl=zh-CN&tl=en&text=${encodeURIComponent(cur.sent||cur.text)}">Translate the full sentence ↗</a>`;res(h)}
 /* ---- Swap: curated table first, then candidates found by matching English glosses in the HSK word list ---- */
 const STOP=new Set('to a an the of or and sb sth be being one in on for with by as at from into it its is are'.split(' '));
 const senses=en=>String(en||'').toLowerCase().split(';').map(x=>x.replace(/\([^)]*\)/g,'').replace(/\b(sb|sth)\b/g,'').replace(/^\s*to /,'').trim()).filter(Boolean);
@@ -469,16 +472,16 @@ const zhSel=()=>{const s=getSelection();if(!s||s.isCollapsed||!s.rangeCount)retu
 document.addEventListener('selectionchange',()=>{clearTimeout(selT);selT=setTimeout(()=>{const z=zhSel();if(!z)return;if(COARSE.matches&&!pop)return;if(pop&&cur&&cur.text===z.t)return;openPop(z.t,z.r.getBoundingClientRect(),z.node,z.r)},500)});
 /* Touch: the box opens only when the user taps a Chinese word, or taps inside the current selection. The selection is remembered at pointerdown because the tap itself may clear it. */
 let tapSel=null,tapAt=null;
-document.addEventListener('pointerdown',e=>{if(e.pointerType!=='touch')return;tapAt={x:e.clientX,y:e.clientY};const z=pop&&pop.contains(e.target)?null:zhSel();tapSel=z},{passive:true});
+document.addEventListener('pointerdown',e=>{lastPT=e.pointerType;if(e.pointerType!=='touch')return;tapAt={x:e.clientX,y:e.clientY};const z=pop&&pop.contains(e.target)?null:zhSel();tapSel=z},{passive:true});
 function wordAt(x,y){const cp=document.caretPositionFromPoint?document.caretPositionFromPoint(x,y):(()=>{const r=document.caretRangeFromPoint?.(x,y);return r&&{offsetNode:r.startContainer,offset:r.startOffset}})();if(!cp||cp.offsetNode.nodeType!==3||!main.contains(cp.offsetNode))return null;const n=cp.offsetNode,tx=n.data;let o=Math.min(cp.offset,tx.length-1);if(!ZH.test(tx[o]||'')){if(o>0&&ZH.test(tx[o-1]))o--;else return null}
 let a=o,b=o+1;while(a>0&&ZH.test(tx[a-1]))a--;while(b<tx.length&&ZH.test(tx[b]))b++;const run=tx.slice(a,b);let at=a;for(const w of seg(run)){if(o>=at&&o<at+w.length){const r=document.createRange();r.setStart(n,at);r.setEnd(n,at+w.length);const rc=r.getBoundingClientRect();if(x<rc.left-6||x>rc.right+6||y<rc.top-6||y>rc.bottom+6)return null;return{w,r,n}}at+=w.length}return null}
 document.addEventListener('pointerup',e=>{if(e.pointerType!=='touch'||!tapAt)return;const dx=e.clientX-tapAt.x,dy=e.clientY-tapAt.y,sel=tapSel;tapAt=null;tapSel=null;if(Math.hypot(dx,dy)>10)return;const t=e.target;
 if(t.closest('.pop,button,a,input,textarea,select,summary,.chip,[data-w],.swp,.fm,.dlg'))return;if(!main.contains(t))return;
 if(sel){const rc=sel.r.getBoundingClientRect();if(e.clientX>=rc.left-12&&e.clientX<=rc.right+12&&e.clientY>=rc.top-12&&e.clientY<=rc.bottom+12){openPop(sel.t,rc,sel.node,sel.r);return}}
-needDict(((t.closest('p,li,h4,td,.zh,summary')||t).textContent||'').slice(0,600)).then(()=>{const w=wordAt(e.clientX,e.clientY);if(w)openPop(w.w,w.r.getBoundingClientRect(),w.n,w.r);else if(pop)closePop()})});
+needDict(((t.closest('p,li,h4,td,.zh,summary')||t).textContent||'').slice(0,600)).then(()=>{const w=wordAt(e.clientX,e.clientY);if(w)openPop(w.w,w.r.getBoundingClientRect(),w.n,w.r,null,true);else if(pop)closePop()})});
 /* ---------- events ---------- */
 document.addEventListener('click',e=>{const t=e.target,d=t.closest('[data-w],[data-p],[data-rep],[data-star],[data-set],[data-done],[data-del],[data-edit],[data-saveedit],[data-act],[data-addt],[data-addall],[data-f],[data-rate],[data-fth],[data-say],[data-tf],[data-lf],[data-delp],[data-jump],[data-inext],[data-gl],[data-il],[data-spd],[data-exmix],[data-exretry],[data-exact],[data-ox]');
-if(pop&&!pop.contains(t)&&!t.closest('.chip')&&getSelection().isCollapsed)closePop();
+if(pop&&lastPT!=='touch'&&!pop.contains(t)&&!t.closest('.chip')&&getSelection().isCollapsed)closePop();
 const sw=t.closest('.swp');if(sw&&getSelection().isCollapsed){undoSwap(sw);return}
 if(!d)return;const D_=d.dataset;
 if(D_.w){const r=d.getBoundingClientRect();openPop(D_.w,r,d,null)}

@@ -155,3 +155,11 @@ main>.fmrow{z-index:30}main>.fmbar{z-index:10;position:relative}
 .pop .grip{display:flex;justify-content:center;align-items:center;height:24px;margin:-.3rem 0 .2rem;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}.pop .grip i{width:44px;height:4px;border-radius:2px;background:var(--line2)}.pop .grip:active{cursor:grabbing}
 .dlg{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:16px;background:rgba(0,0,0,.55)}.dlgb{width:min(26rem,100%);padding:16px;border-radius:var(--r-lg);background:rgba(52,50,49,.98);border:1px solid var(--line2);box-shadow:var(--sh2)}.dlgb .fmf{position:static;justify-content:flex-end;gap:8px;border:0;background:none}
 .pop .row .btn{width:auto;flex:1 1 auto;justify-content:center}
+
+/* tapped-phrase marker (gold, from the palette) and compact toolbar */
+.gbox{position:absolute;z-index:55;pointer-events:none;border:1.5px solid var(--gold);background:rgba(218,165,32,.16);border-radius:var(--r-xs)}
+main,.read{-webkit-tap-highlight-color:transparent}
+.pop{padding:.5rem .7rem .6rem}.pop .grip{height:18px;margin:-.2rem 0 0}.pop .row{flex-wrap:nowrap;gap:.3rem;margin:.3rem 0}
+.pop .row .btn{flex:1 1 0;min-width:0;min-height:34px;padding:.2rem .3rem;font-size:.82rem;white-space:nowrap;justify-content:center;margin:0}
+.pop .w{padding:.15rem 0}.pop .gt{display:inline-block;margin-top:.3rem;font-size:.85rem}.pop .res{font-size:.9rem;line-height:1.45}
+.pop .row{flex-direction:row;min-height:0;padding:0;border:0;gap:.3rem}.pop .row:hover{background:none}
