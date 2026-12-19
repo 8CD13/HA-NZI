@@ -426,7 +426,7 @@ if(MOVED.on){x=MOVED.x;y=MOVED.y}else{const r=popRect();if(!r){x=(W-w)/2;y=H-h-m
 if(h<=sb)y=r.bottom+8;else if(h<=sa)y=r.top-h-8;else{const below=sb>=sa,sp=Math.max(sb,sa);if(sp>=180){pop.style.maxHeight=sp+'px';h=pop.offsetHeight;y=below?r.bottom+8:r.top-h-8}else{pop.style.maxHeight=Math.min(h,H*.55)+'px';h=pop.offsetHeight;y=below?H-h-m:m}}}}
 x=Math.max(m,Math.min(x,W-w-m));y=Math.max(m,Math.min(y,H-h-m));if(MOVED.on){MOVED.x=x;MOVED.y=y}pop.style.left=x+'px';pop.style.top=y+'px'}
 function openPop(text,rect,node,range,el,gold){closePop(true);if(gold&&range)goldBox(range);const chip=!!(node.nodeType===3?node.parentElement:node).closest('.chip');cur={text,sent:chip?'':sentenceOf(node,text),ctx:ctxOf(node),range,el:range?null:el||node,tab:'tr'};pop=document.createElement('div');pop.className='pop';
-pop.innerHTML=`<div class="grip" title="Drag to move" aria-label="Drag to move"><i></i></div><b lang="zh" style="font-size:1.15rem">${esc(text)}</b> <span class="py">${esc(pinyinOf(text))}</span><div class="row"><button class="btn small" data-p="sw" title="Swap for an easier word">Swap</button><button class="btn small red" data-p="add">Add to Bank</button><button class="btn small" data-p="save">Save</button></div><div class="res"></div>`;
+pop.innerHTML=`<div class="grip" title="Drag to move" aria-label="Drag to move"><i></i></div><b lang="zh" style="font-size:1.15rem">${esc(text)}</b> <span class="py">${esc(pinyinOf(text))}</span><div class="row"><button class="btn small" data-p="sw" title="Swap for an easier word">Swap</button><button class="btn small red" data-p="add">Add to Bank</button><button class="btn small" data-p="save">Save</button><button class="btn small ext" data-p="ext" title="Add the next word to the phrase" aria-label="Add the next word">+</button></div><div class="res"></div>`;
 document.body.append(pop);tcPass(pop);placePop();
 pop.addEventListener('mousedown',e=>{if(!e.target.closest('input,textarea'))e.preventDefault()});
 const g=$('.grip',pop);let dr=null;
@@ -469,23 +469,31 @@ const key=P.dataset.sp,at=origOffset(P,n,r.startOffset)+s.indexOf(w);if(at<0)ret
 (S.swaps[key]||=[]).push([at,w,a]);touch('w:'+key);save();redrawPara(key);closePop();getSelection().removeAllRanges();toast('Swapped to '+a+'. Click the gold word to undo')}
 function undoSwap(el){const k=el.dataset.sw,i=k.lastIndexOf(':'),key=k.slice(0,i),at=+k.slice(i+1),l=(S.swaps[key]||[]).filter(x=>x[0]!==at);if(l.length){S.swaps[key]=l;touch('w:'+key)}else{delete S.swaps[key];tomb('w:'+key)}save();redrawPara(key);toast('Swap undone')}
 const zhSel=()=>{const s=getSelection();if(!s||s.isCollapsed||!s.rangeCount)return null;const t=s.toString().trim();if(!ZH.test(t)||t.length>80||!main.contains(s.anchorNode)||s.anchorNode.parentElement?.closest('textarea,input,.pop'))return null;return{t,node:s.anchorNode,r:s.getRangeAt(0).cloneRange()}};
-document.addEventListener('selectionchange',()=>{clearTimeout(selT);selT=setTimeout(()=>{const z=zhSel();if(!z)return;if(COARSE.matches&&!pop)return;if(pop&&cur&&cur.text===z.t)return;openPop(z.t,z.r.getBoundingClientRect(),z.node,z.r)},500)});
+document.addEventListener('selectionchange',()=>{clearTimeout(selT);selT=setTimeout(()=>{const z=zhSel();if(!z)return;if(COARSE.matches)return;if(pop&&cur&&cur.text===z.t)return;openPop(z.t,z.r.getBoundingClientRect(),z.node,z.r)},500)});
 /* Touch: the box opens only when the user taps a Chinese word, or taps inside the current selection. The selection is remembered at pointerdown because the tap itself may clear it. */
-let tapSel=null,tapAt=null;
-document.addEventListener('pointerdown',e=>{lastPT=e.pointerType;if(e.pointerType!=='touch')return;tapAt={x:e.clientX,y:e.clientY};const z=pop&&pop.contains(e.target)?null:zhSel();tapSel=z},{passive:true});
-function wordAt(x,y){const cp=document.caretPositionFromPoint?document.caretPositionFromPoint(x,y):(()=>{const r=document.caretRangeFromPoint?.(x,y);return r&&{offsetNode:r.startContainer,offset:r.startOffset}})();if(!cp||cp.offsetNode.nodeType!==3||!main.contains(cp.offsetNode))return null;const n=cp.offsetNode,tx=n.data;let o=Math.min(cp.offset,tx.length-1);if(!ZH.test(tx[o]||'')){if(o>0&&ZH.test(tx[o-1]))o--;else return null}
-let a=o,b=o+1;while(a>0&&ZH.test(tx[a-1]))a--;while(b<tx.length&&ZH.test(tx[b]))b++;const run=tx.slice(a,b);let at=a;for(const w of seg(run)){if(o>=at&&o<at+w.length){const r=document.createRange();r.setStart(n,at);r.setEnd(n,at+w.length);const rc=r.getBoundingClientRect();if(x<rc.left-6||x>rc.right+6||y<rc.top-6||y>rc.bottom+6)return null;return{w,r,n}}at+=w.length}return null}
-document.addEventListener('pointerup',e=>{if(e.pointerType!=='touch'||!tapAt)return;const dx=e.clientX-tapAt.x,dy=e.clientY-tapAt.y,sel=tapSel;tapAt=null;tapSel=null;if(Math.hypot(dx,dy)>10)return;const t=e.target;
-if(t.closest('.pop,button,a,input,textarea,select,summary,.chip,[data-w],.swp,.fm,.dlg'))return;if(!main.contains(t))return;
-if(sel){const rc=sel.r.getBoundingClientRect();if(e.clientX>=rc.left-12&&e.clientX<=rc.right+12&&e.clientY>=rc.top-12&&e.clientY<=rc.bottom+12){openPop(sel.t,rc,sel.node,sel.r);return}}
+let tapAt=null;
+const onZh=t=>!!t.closest('.q>summary .zh');
+document.addEventListener('pointerdown',e=>{lastPT=e.pointerType;tapAt=e.pointerType==='touch'||onZh(e.target)?{x:e.clientX,y:e.clientY}:null},{passive:true});
+function charAt(x,y){const cp=document.caretPositionFromPoint?document.caretPositionFromPoint(x,y):(()=>{const r=document.caretRangeFromPoint?.(x,y);return r&&{offsetNode:r.startContainer,offset:r.startOffset}})();if(!cp||cp.offsetNode.nodeType!==3||!main.contains(cp.offsetNode))return null;const n=cp.offsetNode,tx=n.data;
+for(const o of [cp.offset,cp.offset-1,cp.offset+1]){if(o<0||o>=tx.length||!ZH.test(tx[o]))continue;const r=document.createRange();r.setStart(n,o);r.setEnd(n,o+1);const c=r.getBoundingClientRect();if(x>=c.left-3&&x<=c.right+3&&y>=c.top-4&&y<=c.bottom+4)return{n,o}}return null}
+function wordAt(x,y){const c=charAt(x,y);if(!c)return null;const{n,o}=c,tx=n.data;let a=o,b=o+1;while(a>0&&ZH.test(tx[a-1]))a--;while(b<tx.length&&ZH.test(tx[b]))b++;let at=a;for(const w of seg(tx.slice(a,b))){if(o>=at&&o<at+w.length){const r=document.createRange();r.setStart(n,at);r.setEnd(n,at+w.length);return{w,r,n}}at+=w.length}return null}
+/* Touch has no native text selection in the reading text (see style.css): a tap marks the phrase under the finger with a gold box and opens the toolbar. On speaking question headings a mouse click on the Chinese does the same, and never expands the question. */
+document.addEventListener('pointerup',e=>{if(!tapAt)return;const dx=e.clientX-tapAt.x,dy=e.clientY-tapAt.y;tapAt=null;if(Math.hypot(dx,dy)>10)return;const t=e.target;
+if(e.pointerType!=='touch'&&!onZh(t))return;
+if(t.closest('.pop,.chip,[data-w],.fm,.dlg'))return;
+if(!main.contains(t))return;
+const hit=!t.closest('button,a,input,textarea,select,.swp')&&(!t.closest('summary')||onZh(t));
+if(!hit){if(pop&&e.pointerType==='touch')closePop();return}
 needDict(((t.closest('p,li,h4,td,.zh,summary')||t).textContent||'').slice(0,600)).then(()=>{const w=wordAt(e.clientX,e.clientY);if(w)openPop(w.w,w.r.getBoundingClientRect(),w.n,w.r,null,true);else if(pop)closePop()})});
+function extendPhrase(){const r=cur?.range;if(!r||r.endContainer.nodeType!==3)return;const n=r.endContainer,off=r.endOffset,tx=n.data;if(!ZH.test(tx[off]||''))return toast('End of this passage');let b=off;while(b<tx.length&&ZH.test(tx[b]))b++;const w=seg(tx.slice(off,b))[0];r.setEnd(n,off+w.length);openPop(n.data.slice(r.startOffset,r.endOffset),r.getBoundingClientRect(),n,r,null,true)}
 /* ---------- events ---------- */
 document.addEventListener('click',e=>{const t=e.target,d=t.closest('[data-w],[data-p],[data-rep],[data-star],[data-set],[data-done],[data-del],[data-edit],[data-saveedit],[data-act],[data-addt],[data-addall],[data-f],[data-rate],[data-fth],[data-say],[data-tf],[data-lf],[data-delp],[data-jump],[data-inext],[data-gl],[data-il],[data-spd],[data-exmix],[data-exretry],[data-exact],[data-ox]');
 if(pop&&lastPT!=='touch'&&!pop.contains(t)&&!t.closest('.chip')&&getSelection().isCollapsed)closePop();
+if(onZh(t)&&charAt(e.clientX,e.clientY)){e.preventDefault();return}
 const sw=t.closest('.swp');if(sw&&getSelection().isCollapsed){undoSwap(sw);return}
 if(!d)return;const D_=d.dataset;
 if(D_.w){const r=d.getBoundingClientRect();openPop(D_.w,r,d,null)}
-if(D_.p==='sw'){if(cur.tab==='sw'){showTr();return}showSw();needDict(cur.text).then(()=>cur&&cur.tab==='sw'&&showSw())}
+if(D_.p==='ext'){extendPhrase();return}if(D_.p==='sw'){if(cur.tab==='sw'){showTr();return}showSw();needDict(cur.text).then(()=>cur&&cur.tab==='sw'&&showSw())}
 if(D_.p==='add'){if(addWord(cur.text,'','',cur.sent,cur.ctx))toast('Added “'+cur.text+'” to your bank','#account/bank')}
 if(D_.p==='save'){const ps={t:cur.text,ctx:cur.ctx};S.passages.push(ps);touch('p:'+ph(ps));save();toast('Passage saved')}
 if(D_.rep){const[w,a]=D_.rep.split('|');doRep(w,a)}
