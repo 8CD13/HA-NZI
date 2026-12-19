@@ -103,3 +103,6 @@ Source: `Downloads/HANZI_handoff_bundle` (teacher-made notes plus exam-board mat
 - Ticking words shows a glass selection bar at the bottom: count, Delete All (asks first), Add to Bank (tick banks, or create one), Export CSV, Study (flashcards limited to the ticked words, `CARD.set`). Viewing one bank also offers Study This Bank, Rename and Delete Bank.
 - Adding a theme deck creates (or reuses) a bank named after the deck; words already in the bank are added to it without touching their review progress.
 - `functions/api/sync.js` now accepts the `k` key type.
+
+## Practice filters
+- Translation (topic, level), Listening (theme, level), Grammar and Idioms (level) and Infinite Reading (theme) use the shared FilterMenu checkboxes instead of rows of pills. Results refresh in place so the menu can stay open. Two-option choices (translation direction, playback speed) stay as small segmented toggles.

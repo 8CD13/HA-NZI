@@ -46,7 +46,7 @@ const server = http.createServer((q, r) => {
   await p.click('[data-fmt="a-th"]'); await p.check('[data-fmv="a-th"][value="2"]'); await p.waitForTimeout(150);
   ok(await p.evaluate(() => [...document.querySelectorAll('#alist .row')].every(c => ST.find(s => s.id == c.getAttribute('href').split('/')[1]).edx === 2) && document.querySelector('#sortsel').value === 'short'), 'sort works together with the theme filter');
   // infinite reading: one at a time, random, no repeats, never completed, Next button, scroll to top
-  await p.evaluate(() => { F.th = 0; });
+  await p.evaluate(() => { fmSet('f-th').clear(); });
   await go(p, 'infinite');
   const seen = [], idOf = () => p.evaluate(() => +document.querySelector('.story').dataset.id);
   ok(await p.evaluate(() => document.querySelectorAll('.story').length) === 1 && await p.isVisible('.next-liquid'), 'infinite: one article and a Next Article button');
@@ -68,7 +68,7 @@ const server = http.createServer((q, r) => {
   await p.evaluate(() => (location.hash = 'words')); await p.waitForTimeout(250); ok(await p.evaluate(() => location.hash === '#practice' && !document.body.innerText.includes('Theme Vocabulary')), 'Theme Vocabulary removed');
   await go(p, 'grammar');
   ok(await p.evaluate(() => document.querySelectorAll('.gc').length === D.gram.length && D.gram.length > 190 && D.gram.every(g => g.examples.length >= 1 && g.explanation && g.meaning)), 'grammar: every pattern has a card with explanation and examples (' + await p.evaluate(() => D.gram.length) + ')');
-  await p.click('[data-gl="3"]'); ok(await p.evaluate(() => [...document.querySelectorAll('.gc .tag.hl')].every(t => t.textContent === 'HSK 3') && document.querySelectorAll('.gc').length > 50), 'grammar: HSK level filter');
+  await p.click('[data-fmt="g-lv"]'); await p.click('[data-fmv="g-lv"][value="3"]'); ok(await p.evaluate(() => [...document.querySelectorAll('.gc .tag.hl')].every(t => t.textContent === 'HSK 3') && document.querySelectorAll('.gc').length > 50), 'grammar: HSK level filter');
   await p.fill('#gq', '把'); await p.waitForTimeout(100); ok(await p.evaluate(() => document.querySelectorAll('.gc').length >= 1 && document.querySelectorAll('.gc').length < 15), 'grammar: text filter works with the level filter');
   await go(p, 'idioms');
   ok(await p.evaluate(() => { const d = document.querySelector('details.as'); return d && !d.open && d.querySelector('summary').textContent.startsWith('Beyond HSK 4') && document.querySelectorAll('.gc').length === D.idioms.length; }), 'idioms: core list plus collapsed Beyond HSK 4 group');
@@ -80,8 +80,8 @@ const server = http.createServer((q, r) => {
   ok(await p.evaluate(() => window.__r.length >= 2 && window.__r[window.__r.length-1] < window.__r[0] * 0.7 && window.__r[1] >= 0.4), 'listening: Slow plays clearly slower (rate 0.5 against 0.85)');
   await p.reload(); await p.waitForTimeout(400); ok(await p.evaluate(() => S.slow === true && document.querySelector('[data-spd="1"]').classList.contains('on')), 'listening: choice is remembered');
   ok(await p.evaluate(() => document.querySelectorAll('[data-say^="c:"]').length === D.lis.clips.length && D.lis.clips.length === 420), 'listening: all 420 clips listed');
-  await p.click('[data-lf="th:2"]'); ok(await p.evaluate(() => document.querySelectorAll('[data-say^="c:"]').length === D.lis.clips.filter(c => c.theme === 2).length), 'listening: theme filter');
-  await go(p, 'translate'); await p.click('[data-tf="dir:zh"]'); await p.click('[data-tf="topic:family"]');
+  await p.click('[data-fmt="l-th"]'); await p.click('[data-fmv="l-th"][value="2"]'); ok(await p.evaluate(() => document.querySelectorAll('[data-say^="c:"]').length === D.lis.clips.filter(c => c.theme === 2).length), 'listening: theme filter');
+  await go(p, 'translate'); await p.click('[data-tf="dir:zh"]'); await p.click('[data-fmt="t-tp"]'); await p.click('[data-fmv="t-tp"][value="family"]');
   ok(await p.evaluate(() => document.querySelectorAll('main section').length === D.trn.zh_to_en.filter(x => x.topic === 'family').length), 'translation: direction and topic filters');
   await go(p, 'practice'); ok(await p.evaluate(() => !document.querySelector('.wip[href="#translate"],.wip[href="#listening"]') && document.querySelector('a.card[href="#listening"]') && document.querySelector('a.card[href="#translate"]')), 'practice: Listening and Translation are out of In Development');
   // home heading colours

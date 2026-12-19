@@ -225,3 +225,4 @@ header.top,.tab,.pop,.menu{background:var(--glass),rgba(24,17,15,.62)}
 .selp{display:flex;flex-direction:column;gap:.3rem;padding-bottom:.6rem;margin-bottom:.6rem;border-bottom:1px solid var(--glass-line);max-height:40vh;overflow:auto}.selp label{display:flex;gap:.5rem;align-items:center}
 .selnew{display:flex;gap:.4rem}.selnew input{flex:1;min-width:0}
 @media(max-width:640px){.selbar{bottom:calc(5.4rem + env(safe-area-inset-bottom,0px))}}
+@media(max-width:640px){.fmm{max-height:min(20rem,calc(100dvh - 21rem))}}
