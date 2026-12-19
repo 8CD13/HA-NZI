@@ -191,6 +191,12 @@ const server = http.createServer((q, r) => {
   await G.evaluate(() => { document.querySelectorAll('[data-sel]')[0].click(); }); await G.click('[data-act="seldel"]'); await G.click('[data-ask="ok"]'); await G.waitForTimeout(200);
   ok(await G.evaluate(() => document.querySelectorAll('[data-sel]').length >= 1 && !document.getElementById('selbar')), 'banks: delete all asks first, then removes the ticked words');
 
+  // --- scroll position survives in-page re-renders
+  await G.evaluate(() => { for (let i = 0; i < 30; i++) bankInsert({ c: '测试' + i, p: 'cèshì', e: 'test ' + i, ctx: 'x' }); location.hash = '#account/bank'; route(); }); await G.waitForTimeout(200);
+  await G.evaluate(() => { scrollTo(0, 900); }); await G.waitForTimeout(100); await G.evaluate(() => document.querySelector('[data-act="bkgo"][data-bkid="u"]').click()); await G.waitForTimeout(300);
+  ok(await G.evaluate(() => scrollY > 700), 'scroll: switching bank tab re-renders without jumping to the top (' + await G.evaluate(() => scrollY) + ')');
+  await G.evaluate(() => { location.hash = '#speaking'; }); await G.waitForTimeout(300);
+  ok(await G.evaluate(() => scrollY === 0), 'scroll: going to another page starts at the top');
   // --- Anki push (fake AnkiConnect)
   await A.route('http://127.0.0.1:8765/**', r => { const a = JSON.parse(r.request().postData()).action, res = { version: 6, modelNames: [], createModel: {}, createDeck: 1, addNotes: [11, null] }[a]; r.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ result: res, error: null }) }); });
   await go(A, 'account/anki'); await A.click('[data-act="ankipush"]'); await A.waitForTimeout(500);

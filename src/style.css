@@ -229,3 +229,6 @@ header.top,.tab,.pop,.menu{background:var(--glass),rgba(24,17,15,.62)}
 
 .btn.bkc{border-color:var(--bc);background:color-mix(in srgb,var(--bc) 20%,transparent)}.btn.bkc.on{background:color-mix(in srgb,var(--bc) 62%,#000);color:#fff}
 .bksw{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.7rem 0}.swb{width:2.1rem;height:2.1rem;border-radius:50%;border:2px solid transparent;cursor:pointer;padding:0}.swb.on{border-color:#fff;box-shadow:0 0 0 2px rgba(0,0,0,.5)}
+/* home tiles: wide and condensed instead of square (still 2x2, centred) */
+.sq .card{aspect-ratio:2/1;gap:.5rem;padding:1rem 1.2rem}.sq svg.i{width:28px;height:28px}
+@media(max-width:640px){.sq .card{aspect-ratio:auto;min-height:7.6rem;gap:.35rem;padding:.7rem .8rem}.sq svg.i{width:24px;height:24px}}
