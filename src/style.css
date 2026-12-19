@@ -232,3 +232,5 @@ header.top,.tab,.pop,.menu{background:var(--glass),rgba(24,17,15,.62)}
 /* home tiles: wide and condensed instead of square (still 2x2, centred) */
 .sq .card{aspect-ratio:2/1;gap:.5rem;padding:1rem 1.2rem}.sq svg.i{width:28px;height:28px}
 @media(max-width:640px){.sq .card{aspect-ratio:auto;min-height:7.6rem;gap:.35rem;padding:.7rem .8rem}.sq svg.i{width:24px;height:24px}}
+
+footer a[href^=mailto]{display:inline-block;padding:.5rem .4rem;margin:0;text-decoration:underline;font-weight:700}

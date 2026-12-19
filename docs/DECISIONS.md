@@ -111,3 +111,8 @@ Source: `Downloads/HANZI_handoff_bundle` (teacher-made notes plus exam-board mat
 - Banks carry an optional colour (`col`); empty means auto, a shade of the bank's theme colour (`th` for deck banks, else the commonest theme among its words). Unsorted and All stay glass. The colour picker (swatches plus Auto) is under Colour when a bank is open; Autocolour All resets every bank.
 - The footer shows "Got suggestions? Contact help@learnhanzi.uk".
 - Account: the username box is hidden behind a Change Username button; the 24-hour lock still disables it and shows the lock icon.
+
+## Home phrase, email link, scroll
+- "Phrase to try" picks one of 100 sentences in `content/phrases100.json` per page load (random, never the same as the last visit; last index kept in this browser). The set is our own exam-style sentences across the four themes, argument phrases and set-work phrases.
+- The footer email is a larger tap target and tapping it also copies the address (mail apps are blocked in some previews).
+- Re-rendering the page you are on keeps your scroll position; exercises and Infinite Reading still start at the top.

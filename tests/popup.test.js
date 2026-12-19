@@ -123,6 +123,8 @@ const F = 'file://' + path.resolve('dist/index.html');
   ok(await N.evaluate(() => !document.getElementById('sn-vocab').open && document.getElementById('sn-film').open), 'essay toolkit: a heading folds only its own section');
   await N.goto(F + '#speaking'); await N.waitForTimeout(300);
   ok(await N.evaluate(() => !!document.querySelector('main a[href="#topicnotes"]')), 'speaking page links to Topic Notes');
+  // ---- home phrase rotates between visits
+  { const seen = new Set(); await N.goto(F + '#home'); for (let k = 0; k < 6; k++) { await N.reload(); await N.waitForTimeout(250); seen.add(await N.evaluate(() => document.getElementById('phr').textContent)); } ok(seen.size >= 4 && await N.evaluate(() => PHR[0].length > 3 && D.ph100.length === 100), 'home: a different phrase shows on each visit (' + seen.size + ' of 6 distinct), from a bank of 100'); }
   // ---- the story on the Pigeon page
   await N.goto(F + '#pigeon'); await N.waitForTimeout(400);
   ok(await N.evaluate(() => /From A Pigeon Called Feng by Cao Wenxuan/.test(document.querySelector('main').textContent) && !document.getElementById('pgtext').open), 'pigeon page: credit line shows and the story section starts collapsed');

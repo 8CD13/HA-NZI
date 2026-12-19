@@ -205,13 +205,16 @@ if(!v){const next=Math.min(...Object.values(S.srs).map(c=>c.d)),w=isFinite(next)
 const c=S.srs[v.c]||fresh(),front=CARD.dir==='zh'?`<span lang="zh" style="font-size:2.6rem">${esc(v.c)}</span>`:`<span style="font-size:1.5rem">${esc(v.e)}</span>`,back=CARD.dir==='zh'?`<span class="py" style="font-size:1rem">${esc(v.p)}</span><br>${esc(v.e)}`:`<span lang="zh" style="font-size:2rem">${esc(v.c)}</span><br><span class="py" style="font-size:1rem">${esc(v.p)}</span>`;
 return stat+`<section class="fc" style="text-align:center;padding:2rem"><p>${front}</p>${CARD.flip?`<p>${back}</p>${v.x?`<p class="dim" lang="zh">${esc(v.x)}</p>`:''}`:''}</section>`+(CARD.flip?`<div class="tools rate">${[[1,'Again'],[2,'Hard'],[3,'Good'],[4,'Easy']].map(([g,l])=>`<button class="btn ${g===3?'red':''}" data-rate="${g}">${l}<small>${ivLabel(nextInterval(c,g))}</small></button>`).join('')}</div><small class="dim">Keys: 1 Again, 2 Hard, 3 Good, 4 Easy</small>`:`<button class="btn red" data-f="flip">Show Answer</button> <small class="dim">Space to flip</small>`)}
 /* ---------- other pages ---------- */
+/* One phrase per visit: random, never the same as last time (the last index is remembered in this browser). */
+const HOMEPH=D.ph100||[['随着科技的发展，人们的生活方式发生了很大的变化。','With the development of technology, the way people live has changed greatly.']];
+const PHR=(()=>{let last=-1;try{last=+localStorage.getItem('hzPh')}catch{}let i=Math.floor(Math.random()*HOMEPH.length);if(HOMEPH.length>1&&i===last)i=(i+1+Math.floor(Math.random()*(HOMEPH.length-1)))%HOMEPH.length;try{localStorage.setItem('hzPh',i)}catch{}return HOMEPH[i]})();
 routes.home=()=>{const mins=Math.round(Object.values(S.time).reduce((a,b)=>a+b,0)/60);
 return `<div class="hero"><h1>Aim for the <span class="gd">A*</span>, one sentence at a time.</h1><p>Practice for <span class="rd">A-Level Chinese</span>: speaking questions with answer structures, graded reading and your own word bank. <span class="rd">Highlight any Chinese</span> to translate it, swap it or save it.</p></div>
 <div class="sq">${sq('speaking','Speaking','158 questions with answer plans.',COL[0])}${sq('listening','Listening','Clips with English questions.',COL[1],'listening')}${sq('reading','Reading','Articles and comprehension.',COL[2],'articles')}${sq('setworks','Writing','Set works, notes and essay help.',COL[3],'setworks')}</div>
 <h2>Your progress</h2><section class="stats"><span><b>${S.read.length}</b> of ${ST.length} articles read</span><span><b>${mins}</b> minutes reading</span><span><b>${S.vocab.length}</b> words in your bank</span><span><b>${S.marks.length}</b> bookmarks</span></section>
 <h2>The four themes</h2><div class="cards two">${THEME_INFO.map(([n,d],i)=>card('speaking/'+(i+1),n,d,COL[i])).join('')}</div>
-<h2>Set works</h2><div class="cards">${card('pigeon',PIGEON.en,`<span lang="zh">《${PIGEON.zh}》</span> by Cao Wenxuan`,COL[2])}${card('bicycle',BICYCLE.en,`<span lang="zh">《${BICYCLE.zh}》</span>, film by Wang Xiaoshuai`,COL[3])}</div>
-<h2>Phrase to try</h2><section>${zhp('随着科技的发展，人们的生活方式发生了很大的变化。')}<p class="dim">With the development of technology, the way people live has changed greatly.</p></section>`};
+<h2>Set works</h2><div class="cards">${card('pigeon',PIGEON.en,`<span lang="zh">《${PIGEON.zh}》</span><br>Novel by Cao Wenxuan`,COL[2])}${card('bicycle',BICYCLE.en,`<span lang="zh">《${BICYCLE.zh}》</span><br>Film by Wang Xiaoshuai`,COL[3])}</div>
+<h2>Phrase to try</h2><section id="phr">${zhp(PHR[0])}<p class="dim">${esc(PHR[1])}</p></section>`};
 const ESS_SW=[PIGEON,BICYCLE];
 routes.setworks=()=>`<h1>Set Works</h1><p class="dim">Notes in my own words, plus the story, exam questions and quotations for the novel.</p><div class="cards two">${card('pigeon',PIGEON.en,'Study page for the set work.',COL[2])}${card('bicycle',BICYCLE.en,'Study page for the set film.',COL[3])}</div>`;
 const trBlock=(k,t)=>`<h2>${t}</h2>`+TR[k].map(([a,b],i)=>`<section><p ${k==='zh'?'lang="zh"':''}>${a}</p>${note('tr:'+k+i,'Your translation')}<details><summary>Model answer</summary><p ${k==='en'?'lang="zh"':''}>${b}</p></details></section>`).join('');
@@ -542,6 +545,7 @@ document.addEventListener('click',e=>{const t=e.target,d=t.closest('[data-w],[da
 if(pop&&lastPT!=='touch'&&!pop.contains(t)&&!t.closest('.chip')&&getSelection().isCollapsed)closePop();
 if(onZh(t)&&charAt(e.clientX,e.clientY)){e.preventDefault();return}
 const qt=t.closest('.qt');if(qt){const en=qt.parentNode.querySelector('.qten');en.hidden=!en.hidden;qt.classList.toggle('on',!en.hidden);return}
+const ml=t.closest('a[href^="mailto:"]');if(ml){navigator.clipboard?.writeText(ml.getAttribute('href').slice(7)).then(()=>toast('Email address copied'),()=>{});return}
 const ql=t.closest('[data-qwl]');if(ql){const q=ql.closest('.qtw').querySelector('.qt'),r=document.createRange();r.selectNodeContents(q);openPop(q.textContent,r.getBoundingClientRect(),q.firstChild,r);return}
 const ps=t.closest('.ps');if(ps&&getSelection().isCollapsed){pgPick(ps);return}
 if(t.closest('[data-pgx]')){$$('.ps.on').forEach(x=>x.classList.remove('on'));$('#pgtr')?.remove();PGB=-1;return}
