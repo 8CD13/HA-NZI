@@ -92,3 +92,8 @@ Source: `Downloads/HANZI_handoff_bundle` (teacher-made notes plus exam-board mat
 - `content/pigeon-text.json`: the full story (Chinese in 7 numbered sections, English by sentence pair), embedded as `D.pigeon`. Never abridge or alter it; it is only split into sentences for display. The credit line and translation notice always show on the page. Sentences were paired automatically (length and name matching), so a few pairs in fast dialogue may sit a line off.
 - `content/pigeon-questions.json`: past Section B Question 2 titles (2021 to 2025, from the published papers; the 2019 and 2020 series were not available), 10 predicted titles, and a bank of 25 quotations (stored as story line numbers, so the Chinese and the published English are read from the story text). Each question lists five quotations, reused across questions. English renderings of the question titles are our own.
 - UI: "Exam Questions" and "Read the Story" fold away. Clicking a sentence or quotation marks it in the gold box style and shows the English.
+
+## Retheme: warm splashes and liquid glass (requested)
+- Three blurred red/orange splashes (`.sky`) sit behind the page, drift on their own and ease toward the pointer (about half a second to catch up). Reduced motion freezes them. The isometric grid and the big top-right character stay.
+- Cards, sections, bars and popups are translucent "liquid glass" (soft gradient, blur and saturation, light top edge). Long question lists use the gradient without blur for speed.
+- Home has four squares (Speaking, Listening, Reading, Writing; Writing uses the theme 4 yellow-green and links to Set Works). Each has a rotating liquid border in its theme colour plus its corner colour wash.

@@ -187,7 +187,7 @@ return stat+`<section class="fc" style="text-align:center;padding:2rem"><p>${fro
 /* ---------- other pages ---------- */
 routes.home=()=>{const mins=Math.round(Object.values(S.time).reduce((a,b)=>a+b,0)/60);
 return `<div class="hero"><h1>Aim for the <span class="gd">A*</span>, one sentence at a time.</h1><p>Practice for <span class="rd">A-Level Chinese</span>: speaking questions with answer structures, graded reading and your own word bank. <span class="rd">Highlight any Chinese</span> to translate it, swap it or save it.</p></div>
-<div class="sq">${sq('speaking','Speaking','158 questions with answer plans.',COL[0])}${sq('listening','Listening','Clips with English questions.',COL[1],'listening')}${sq('reading','Reading','Articles and comprehension.',COL[2],'articles')}</div>
+<div class="sq">${sq('speaking','Speaking','158 questions with answer plans.',COL[0])}${sq('listening','Listening','Clips with English questions.',COL[1],'listening')}${sq('reading','Reading','Articles and comprehension.',COL[2],'articles')}${sq('setworks','Writing','Set works, notes and essay help.',COL[3],'setworks')}</div>
 <h2>Your progress</h2><section class="stats"><span><b>${S.read.length}</b> of ${ST.length} articles read</span><span><b>${mins}</b> minutes reading</span><span><b>${S.vocab.length}</b> words in your bank</span><span><b>${S.marks.length}</b> bookmarks</span></section>
 <h2>The four themes</h2><div class="cards two">${THEME_INFO.map(([n,d],i)=>card('speaking/'+(i+1),n,d,COL[i])).join('')}</div>
 <h2>Set works</h2><div class="cards">${card('pigeon',PIGEON.en,`<span lang="zh">《${PIGEON.zh}》</span> by Cao Wenxuan`,COL[2])}${card('bicycle',BICYCLE.en,`<span lang="zh">《${BICYCLE.zh}》</span>, film by Wang Xiaoshuai`,COL[3])}</div>
@@ -629,3 +629,8 @@ document.addEventListener('dragstart',e=>{const b=e.target.closest?.('[data-ox]'
 document.addEventListener('dragover',e=>{if(e.target.closest?.('[data-zone]')&&EXS?.kind==='order'){e.preventDefault();e.dataTransfer.dropEffect='move'}});
 document.addEventListener('drop',e=>{const z=e.target.closest?.('[data-zone]');if(!z||EXS?.kind!=='order')return;e.preventDefault();const[from,i]=(e.dataTransfer.getData('text/plain')||'').split(':'),n=+i;if(isNaN(n))return;
 EXS.placed=EXS.placed.filter(x=>x!==n);if(z.dataset.zone==='ans'){const t=e.target.closest('[data-pos]'),pos=t?Math.min(+t.dataset.pos,EXS.placed.length):EXS.placed.length;EXS.placed.splice(pos,0,n)}exDraw()});
+/* Colour wash behind the page: three blurred splashes drift on their own and ease toward the pointer at a medium pace. */
+(()=>{const o=[...document.querySelectorAll('.sky i')];if(!o.length)return;const base=[[-6,-10],[56,6],[26,56]],sp=[[.00031,.00022],[.00025,.00034],[.00036,.0002]],k=[.05,.034,.024],m={x:.5,y:.5},p=o.map(()=>({x:.5,y:.5}));
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){o.forEach((e,i)=>e.style.transform=`translate(${base[i][0]}vw,${base[i][1]}vh)`);return}
+addEventListener('pointermove',e=>{m.x=e.clientX/innerWidth;m.y=e.clientY/innerHeight},{passive:true});
+(function f(t){o.forEach((e,i)=>{p[i].x+=(m.x-p[i].x)*k[i];p[i].y+=(m.y-p[i].y)*k[i];const x=base[i][0]+Math.sin(t*sp[i][0]+i*2)*7+(p[i].x-.5)*60,y=base[i][1]+Math.cos(t*sp[i][1]+i)*7+(p[i].y-.5)*60;e.style.transform=`translate(${x}vw,${y}vh)`});requestAnimationFrame(f)})(0)})();
