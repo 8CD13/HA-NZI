@@ -90,7 +90,7 @@ const server = http.createServer((q, r) => {
   // exercises: gap fill and sentence ordering
   await go(p, 'exercises');
   ok(await p.evaluate(() => document.querySelectorAll('.setc').length === GFS.length + SOS.length && GFS.length === 60 && D.ex.reorderings.length === 100), 'exercises: 60 gap-fill sets and all 100 orderings listed');
-  await p.click('[data-exf="s1A"]'); await p.click('[data-exf="d1"]'); ok(await p.evaluate(() => [...document.querySelectorAll('.setc')].every(c => /^1A /.test(c.textContent)) && document.querySelectorAll('.setc').length >= 1), 'exercises: sub-theme and difficulty filters');
+  await p.click('[data-fmt="e-sub"]'); await p.check('[data-fmv="e-sub"][value="1A"]'); await p.click('[data-fmt="e-df"]'); await p.check('[data-fmv="e-df"][value="1"]'); await p.waitForTimeout(150); ok(await p.evaluate(() => [...document.querySelectorAll('.setc')].every(c => /^1A /.test(c.textContent)) && document.querySelectorAll('.setc').length >= 1), 'exercises: sub-theme and difficulty filters');
   await go(p, 'exercise/gap/gf-001');
   const q1 = await p.evaluate(() => EXS.items[0].accepted[0]);
   await p.fill('#gin', 'x'); await p.click('[data-exact="check"]'); ok(await p.evaluate(() => /Not Quite/.test(document.querySelector('.res-h').textContent) && !!document.querySelector('.py') && /Grammar:/.test(document.querySelector('.exq').textContent)), 'gap fill: wrong answer shows correct answer, pinyin, sentence and grammar');

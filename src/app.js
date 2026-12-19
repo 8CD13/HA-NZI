@@ -78,7 +78,7 @@ if(FM.open&&(t.closest('.fmm a')||!t.closest('.fm')))fmClose(false)});
 document.addEventListener('change',e=>{const c=e.target.closest?.('[data-fmv]');if(!c)return;const id=c.dataset.fmv,m=FM.meta[id];
 if(m?.show){S[c.value]=c.checked;touch('s:'+c.value);save();document.body.classList.toggle('nopy',!S.py);document.body.classList.toggle('noen',!S.en)}else{c.checked?fmSet(id).add(c.value):fmSet(id).delete(c.value)}fmChanged(id)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&FM.open)fmClose(true)});
-document.addEventListener('click',e=>{if(e.target.closest('[data-aclear]')){clearAllFm(['a-th','a-lv','a-ty']);artRefresh()}});
+document.addEventListener('click',e=>{if(e.target.closest('[data-exclear]')){clearAllFm(EXG);exRefresh()}if(e.target.closest('[data-aclear]')){clearAllFm(['a-th','a-lv','a-ty']);artRefresh()}});
 const clearAllFm=ids=>{ids.forEach(id=>{fmSet(id).clear();$$(`[data-fmv="${id}"]`).forEach(c=>c.checked=false);fmPaint(id)})};
 let F={th:0,sort:'new'};
 const lvNum=x=>{const m=String(x.level||'').match(/\d/g);return m?+m[0]+(m[1]?(+m[1]-+m[0])*.1:0):9},minsOf=x=>parseInt(x.mins)||0;
@@ -173,11 +173,11 @@ D.ex.reorderings.forEach(r=>(by[r.subTheme||'mix']??=[]).push({...r,difficulty:d
 Object.entries(by).forEach(([k,l])=>{l.sort((a,b)=>len(a)-len(b));for(let i=0;i<l.length;i+=6){const items=l.slice(i,i+6);out.push({id:'so-'+k+'-'+(i/6+1),kind:'order',subTheme:k==='mix'?null:k,topicEn:items[0].topicEn,topicZh:items[0].topicZh,setNumber:i/6+1,difficulty:Math.round(items.reduce((a,x)=>a+x.difficulty,0)/items.length),items})}});return out})();
 const EXI={};[...GFS,...SOS].forEach(st=>st.items.forEach(it=>EXI[it.id]={it,kind:st.kind,set:st}));
 const exSets=k=>k==='gap'?GFS:SOS;
-let EX={t:0,s:'',d:0},EXS=null;
+let EXS=null;const EXG=['e-th','e-sub','e-df'];
 const nz=t=>String(t).normalize('NFKC').replace(/\s+/g,'').toLowerCase();
 const gapOk=(it,v)=>nz(v)!==''&&it.accepted.some(a=>nz(a)===nz(v));
 const ordOk=(r,ids)=>{const j=nz(ids.map(i=>r.chunks[i]).join(''));return r.accepted.some(a=>nz(a.join(''))===j)};
-const exFilter=k=>exSets(k).filter(st=>(!EX.s||(EX.s==='mixed'?!st.subTheme:st.subTheme===EX.s))&&(!EX.t||(st.subTheme&&st.subTheme[0]==EX.t))&&(!EX.d||st.difficulty===EX.d));
+const exFilter=k=>{const th=fmSet('e-th'),sb=fmSet('e-sub'),df=fmSet('e-df');return exSets(k).filter(st=>(!sb.size||sb.has(st.subTheme||'mixed'))&&(!th.size||(st.subTheme&&th.has(st.subTheme[0])))&&(!df.size||df.has(String(st.difficulty))))};
 const exWrong=k=>Object.keys(S.exw).filter(id=>EXI[id]&&EXI[id].kind===k);
 const exStat=k=>{const sets=exSets(k),done=sets.filter(x=>S.exd[x.id]).length;return `<small>${done} of ${sets.length} sets done.</small>`};
 /* link a grammar tag to its card in the Grammar Patterns reference */
@@ -187,18 +187,20 @@ function gramLink(tag){if(!GLM){GLM=[];D.gram.forEach(g=>String(g.pattern).split
 const k=gn(tag);if(!k)return null;const ex=GLM.find(x=>x[0]===k);if(ex)return ex[1];
 let best=null,bl=0;for(const[x,id]of GLM){const L=x.replace(/…/g,'').length;if(L<2)continue;const parts=x.split('…').filter(Boolean),hit=parts.length>1?parts.every(q=>k.includes(q)):k.split('…').includes(x)||(L>1&&k.includes(x));if(hit&&L>bl){bl=L;best=id}}return best}
 const gramLine=tag=>{const id=gramLink(tag);return `<p class="dim">Grammar: <b>${esc(tag)}</b>${id?` · <a href="#grammar/${id}">View Pattern</a>`:''}</p>`};
-function exParse(kind,f){if(!f)return;if(f==='all'){EX={t:0,s:'',d:0}}else if(/^t[1-4]$/.test(f)){EX.t=+f[1];EX.s=''}else if(/^[1-4][AB]$/i.test(f)){EX.s=f.toUpperCase();EX.t=0}else if(f==='mixed'){EX.s='mixed';EX.t=0}}
+function exParse(kind,f){if(!f)return;const set=(id,v)=>{clearAllFm(EXG);v&&fmSet(id).add(v)};if(f==='all')set();else if(/^t[1-4]$/.test(f))set('e-th',f[1]);else if(/^[1-4][AB]$/i.test(f))set('e-sub',f.toUpperCase());else if(f==='mixed')set('e-sub','mixed')}
 const stars=n=>'●'.repeat(n)+'○'.repeat(3-n);
 const setCard=st=>{const r=S.exd[st.id];return `<a class="card setc" style="--c:${st.kind==='gap'?COL[0]:COL[1]}" href="#exercise/${st.kind}/${st.id}"><b>${st.subTheme?st.subTheme+' · ':''}${esc(st.topicEn)} · Set ${st.setNumber}</b><span class="tag" title="Difficulty ${st.difficulty} of 3">Level ${st.difficulty}</span><span class="tag">${st.items.length} Questions</span>${r?`<span class="tag ok">Best ${r.s}/${r.t}</span>`:''}</a>`};
-routes.exercises=(kind,f)=>{exParse(kind,f);const kinds=kind==='gap'||kind==='order'?[kind]:['gap','order'];
-const subs=[...new Set([...GFS,...SOS].map(x=>x.subTheme||'mixed'))].sort((a,b)=>a==='mixed'?1:b==='mixed'?-1:a<b?-1:1).filter(k=>!EX.t||(k!=='mixed'&&k[0]==EX.t));
-const lab=k=>k==='mixed'?'Mixed Grammar':k+' '+(([...GFS,...SOS].find(x=>x.subTheme===k)||{}).topicEn||'');
+let EXK=['gap','order'];
+const exSubs=()=>[...new Set([...GFS,...SOS].map(x=>x.subTheme||'mixed'))].sort((a,b)=>a==='mixed'?1:b==='mixed'?-1:a<b?-1:1);
+const exLab=k=>k==='mixed'?'Mixed Grammar':k+' '+(([...GFS,...SOS].find(x=>x.subTheme===k)||{}).topicEn||'');
+const exResults=()=>EXK.map(k=>{const sets=exFilter(k),w=exWrong(k).length,pool=sets.flatMap(x=>x.items).length;return `<h2>${k==='gap'?'Gap Fill':'Sentence Ordering'}</h2><div class="tools"><button class="btn red" data-exmix="${k}" ${pool?'':'disabled'}>Random Mix (${Math.min(10,pool)})</button><button class="btn" data-exretry="${k}" ${w?'':'disabled'}>Retry Mistakes (${w})</button></div><div class="cards">${sets.map(setCard).join('')||'<p class="dim">No sets match these filters.</p>'}</div>`}).join('');
+function exRefresh(){const r=$('#exres');if(!r)return;r.innerHTML=exResults();tcPass(r);$('#exclear').hidden=!EXG.some(i=>fmSet(i).size)}
+EXG.forEach(i=>FM.cb[i]=exRefresh);
+routes.exercises=(kind,f)=>{exParse(kind,f);FM.open='';EXK=kind==='gap'||kind==='order'?[kind]:['gap','order'];
 return `<h1>Exercises</h1><p class="dim">Short sets of five or six questions. Your scores and mistakes are saved${ME?' to your account':' in this browser'}.</p>
-<div class="tools"><a class="btn small ${kind?'':'on'}" href="#exercises">Both</a><a class="btn small ${kind==='gap'?'on':''}" href="#exercises/gap">Gap Fill</a><a class="btn small ${kind==='order'?'on':''}" href="#exercises/order">Sentence Ordering</a></div>
-<h4>Theme</h4><div class="tools"><button class="btn small ${EX.t||EX.s?'':'on'}" data-exf="t0">All Themes</button>${[1,2,3,4].map(n=>`<button class="btn small ${EX.t==n?'on':''}" data-exf="t${n}">Theme ${n}</button>`).join('')}</div>
-<h4>Sub-Theme and Topic</h4><div class="tools"><button class="btn small ${EX.s?'':'on'}" data-exf="s">Any</button>${subs.map(k=>`<button class="btn small ${EX.s===k?'on':''}" data-exf="s${k}">${esc(lab(k))}</button>`).join('')}</div>
-<h4>Difficulty</h4><div class="tools"><button class="btn small ${EX.d?'':'on'}" data-exf="d0">Any</button>${[1,2,3].map(n=>`<button class="btn small ${EX.d===n?'on':''}" data-exf="d${n}">Level ${n} ${n===1?'(Easier)':n===3?'(Harder)':''}</button>`).join('')}</div>`
-+kinds.map(k=>{const sets=exFilter(k),w=exWrong(k).length,pool=sets.flatMap(x=>x.items).length;return `<h2>${k==='gap'?'Gap Fill':'Sentence Ordering'}</h2><div class="tools"><button class="btn red" data-exmix="${k}" ${pool?'':'disabled'}>Random Mix (${Math.min(10,pool)})</button><button class="btn" data-exretry="${k}" ${w?'':'disabled'}>Retry Mistakes (${w})</button></div><div class="cards">${sets.map(setCard).join('')||'<p class="dim">No sets match these filters.</p>'}</div>`}).join('')};
+<div class="fmrow"><a class="btn ${kind?'':'red'}" href="#exercises">Both</a><a class="btn ${kind==='gap'?'red':''}" href="#exercises/gap">Gap Fill</a><a class="btn ${kind==='order'?'red':''}" href="#exercises/order">Sentence Ordering</a></div>
+<div class="fmrow">${fmHTML('e-th','Theme',[1,2,3,4].map(n=>[n,'Theme '+n,COL[n-1]]),{tint:1})}${fmHTML('e-sub','Topic',exSubs().map(k=>[k,exLab(k)]))}${fmHTML('e-df','Difficulty',[[1,'Level 1 (Easier)'],[2,'Level 2'],[3,'Level 3 (Harder)']])}<button type="button" class="lnk" id="exclear" data-exclear ${EXG.some(i=>fmSet(i).size)?'':'hidden'}>Clear All</button></div>
+<div id="exres">${exResults()}</div>`};
 function exStart(kind,id,items,title){EXS={kind,id,title,items,i:0,score:0,log:[],state:'ask',placed:[],val:'',last:null}}
 routes.exercise=(kind,id)=>{if(!['gap','order'].includes(kind)){location.replace('#exercises');return ''}
 if(id==='mix'||id==='retry'){if(!EXS||EXS.kind!==kind||EXS.id!==id){location.replace('#exercises/'+kind);return ''}}
@@ -418,7 +420,7 @@ const key=P.dataset.sp,at=origOffset(P,n,r.startOffset)+s.indexOf(w);if(at<0)ret
 function undoSwap(el){const k=el.dataset.sw,i=k.lastIndexOf(':'),key=k.slice(0,i),at=+k.slice(i+1),l=(S.swaps[key]||[]).filter(x=>x[0]!==at);if(l.length){S.swaps[key]=l;touch('w:'+key)}else{delete S.swaps[key];tomb('w:'+key)}save();redrawPara(key);toast('Swap undone')}
 document.addEventListener('selectionchange',()=>{clearTimeout(selT);selT=setTimeout(()=>{const s=getSelection();if(!s||s.isCollapsed||!s.rangeCount)return;const t=s.toString().trim();if(!ZH.test(t)||t.length>80||!main.contains(s.anchorNode)||s.anchorNode.parentElement?.closest('textarea,input'))return;const r=s.getRangeAt(0);openPop(t,r.getBoundingClientRect(),s.anchorNode,r.cloneRange())},500)});
 /* ---------- events ---------- */
-document.addEventListener('click',e=>{const t=e.target,d=t.closest('[data-w],[data-p],[data-rep],[data-star],[data-set],[data-done],[data-del],[data-edit],[data-saveedit],[data-act],[data-addt],[data-addall],[data-f],[data-rate],[data-fth],[data-say],[data-tf],[data-lf],[data-delp],[data-jump],[data-inext],[data-gl],[data-il],[data-spd],[data-exf],[data-exmix],[data-exretry],[data-exact],[data-ox]');
+document.addEventListener('click',e=>{const t=e.target,d=t.closest('[data-w],[data-p],[data-rep],[data-star],[data-set],[data-done],[data-del],[data-edit],[data-saveedit],[data-act],[data-addt],[data-addall],[data-f],[data-rate],[data-fth],[data-say],[data-tf],[data-lf],[data-delp],[data-jump],[data-inext],[data-gl],[data-il],[data-spd],[data-exmix],[data-exretry],[data-exact],[data-ox]');
 if(pop&&!pop.contains(t)&&!t.closest('.chip')&&getSelection().isCollapsed)closePop();
 const sw=t.closest('.swp');if(sw&&getSelection().isCollapsed){undoSwap(sw);return}
 if(!d)return;const D_=d.dataset;
@@ -430,7 +432,6 @@ if(D_.rep){const[w,a]=D_.rep.split('|');doRep(w,a)}
 if(D_.star){e.preventDefault();const k=D_.star;S.marks=S.marks.includes(k)?S.marks.filter(x=>x!==k):[...S.marks,k];S.marks.includes(k)?touch('m:'+k):tomb('m:'+k);save();$$(`[data-star="${k}"]`).forEach(b=>b.textContent=S.marks.includes(k)?'★':'☆')}
 if(D_.set){S[D_.set]=!S[D_.set];touch('s:'+D_.set);save();route()}
 if(D_.done){const id=+D_.done;S.read=S.read.includes(id)?S.read.filter(x=>x!==id):[...S.read,id];S.read.includes(id)?touch('r:'+id):tomb('r:'+id);save();$$(`[data-done="${id}"]`).forEach(b=>{const on=S.read.includes(id);b.textContent=on?'Read ✓':'Mark as Read';b.classList.toggle('on',on)})}
-if(D_.exf!==undefined){const v=D_.exf;if(v==='t0'){EX={...EX,t:0,s:''}}else if(v[0]==='t'){EX.t=+v[1];EX.s=''}else if(v==='s'){EX.s=''}else if(v[0]==='s'){EX.s=v.slice(1);EX.t=0}else if(v[0]==='d'){EX.d=+v[1]}route();return}
 if(D_.exmix){const k=D_.exmix,pool=exFilter(k).flatMap(x=>x.items);exStart(k,'mix',shuffle(pool).slice(0,10),'Random Mix');location.hash='exercise/'+k+'/mix';return}
 if(D_.exretry){const k=D_.exretry;exStart(k,'retry',shuffle(exWrong(k)).slice(0,20).map(id=>EXI[id].it),'Retry Mistakes');location.hash='exercise/'+k+'/retry';return}
 if(D_.exact&&EXS){const a=D_.exact;if(a==='check')exCheck();else if(a==='next')exNext();else if(a==='reset'){EXS.placed=[];exDraw()}else if(a==='again'){const st=exSets(EXS.kind).find(x=>x.id===EXS.id);const k=EXS.kind,id=EXS.id,ti=EXS.title;exStart(k,id,st?st.items.slice():EXS.items,ti);route()}else if(a==='retrythis'){const k=EXS.kind,w=EXS.log.filter(x=>!x.ok).map(x=>EXI[x.id].it);exStart(k,'retry',w,'Retry Mistakes');location.hash='exercise/'+k+'/retry';route()}return}
