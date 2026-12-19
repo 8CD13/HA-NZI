@@ -177,3 +177,5 @@ main,.read{-webkit-tap-highlight-color:transparent}
 details.sec{margin:1rem 0}details.sec>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;min-height:44px}details.sec>summary::-webkit-details-marker{display:none}details.sec>summary h2{margin:0;flex:1}details.sec>summary:after{content:'';width:10px;height:10px;border:solid var(--dim);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .15s;margin-right:4px}details.sec[open]>summary:after{transform:rotate(-135deg)}
 
 .bl li .gl{margin:0;padding:0;display:block}
+
+.kwb.picked,.kwb.picked:hover{background:var(--gold);border-color:var(--gold);color:#202020}

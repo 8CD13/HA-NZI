@@ -921,7 +921,7 @@
    "zh": "教育",
    "rows": [
     {
-     "name": "男女分校 / 同校",
+     "name": "男女同校",
      "a": [
       [
        "互相帮助：男生擅长数理化，女生擅长音体美",
@@ -960,9 +960,10 @@
      ],
      "kind": "contrast",
      "labels": [
-      "Why a single-sex school helps",
-      "Problems with it"
-     ]
+      "Advantages of mixed-sex schools",
+      "Disadvantages of mixed-sex schools"
+     ],
+     "en": "Mixed-sex or single-sex schools"
     },
     {
      "name": "学汉语",
@@ -995,9 +996,10 @@
      "b": [],
      "kind": "pros",
      "labels": [
-      "Why",
+      "Why learn Chinese",
       ""
-     ]
+     ],
+     "en": "Learning Chinese"
     },
     {
      "name": "上大学的必要",
@@ -1026,9 +1028,10 @@
      "b": [],
      "kind": "pros",
      "labels": [
-      "Why",
+      "Why go to university",
       ""
-     ]
+     ],
+     "en": "Is university necessary?"
     },
     {
      "name": "中英教育观念不同",
@@ -1082,9 +1085,10 @@
      ],
      "kind": "contrast",
      "labels": [
-      "China",
-      "UK"
-     ]
+      "Education in China",
+      "Education in the UK"
+     ],
+     "en": "Education ideas in China and the UK"
     },
     {
      "name": "中英师生关系",
@@ -1118,9 +1122,10 @@
      ],
      "kind": "contrast",
      "labels": [
-      "China",
-      "UK"
-     ]
+      "Teachers and students in China",
+      "Teachers and students in the UK"
+     ],
+     "en": "Teacher–student relationships"
     },
     {
      "name": "中英教育制度",
@@ -1166,9 +1171,10 @@
      ],
      "kind": "contrast",
      "labels": [
-      "China",
-      "UK"
-     ]
+      "The Chinese system",
+      "The UK system"
+     ],
+     "en": "The two education systems compared"
     },
     {
      "name": "校际交流",
@@ -1218,9 +1224,10 @@
      ],
      "kind": "pros",
      "labels": [
-      "Advantages",
-      "Disadvantages"
-     ]
+      "Advantages of school exchanges",
+      "Disadvantages of school exchanges"
+     ],
+     "en": "School exchanges"
     }
    ]
   },
@@ -1272,9 +1279,10 @@
      ],
      "kind": "pros",
      "labels": [
-      "Advantages",
-      "Disadvantages"
-     ]
+      "Advantages of being an only child",
+      "Disadvantages of being an only child"
+     ],
+     "en": "Only children"
     },
     {
      "name": "大家庭和小家庭",
@@ -1304,9 +1312,10 @@
      ],
      "kind": "pros",
      "labels": [
-      "Big family",
-      "Drawbacks of a big family"
-     ]
+      "Advantages of a big family",
+      "Disadvantages of a big family"
+     ],
+     "en": "Big and small families"
     }
    ]
   }

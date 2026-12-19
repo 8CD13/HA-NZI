@@ -302,9 +302,9 @@ const jumpMenu=(id,l)=>`<div class="fmrow">${fmHTML(id,'Jump to Section',l.map((
 routes.phrases=()=>{FM.open='';const secs=[['ph-core','Core Phrases'],...SN.phraseGroups.map((g,i)=>['ph-'+i,g.title]),['ph-frames','Frames for Answers']];
 return '<h1>Useful Phrases</h1><p class="dim">Grouped by purpose. Tap any Chinese word to translate it or add it to your bank.</p>'+jumpMenu('phrases-j',secs)+`<div data-ctx="Phrase bank"><h2 id="ph-core">Core Phrases</h2>`+PHRASES.map(([t,l])=>`<section><h3>${t}</h3>${l.map(([z,e])=>`<p><span lang="zh" style="font-size:1.15rem">${z}</span> <span class="gl">${e}</span></p>`).join('')}</section>`).join('')+SN.phraseGroups.map((g,i)=>`<h2 id="ph-${i}">${esc(g.title)}</h2><p class="dim">${esc(g.intro)}</p>`+g.groups.map(gr=>`<section><h3>${esc(gr.title)}</h3>${gr.items.map(pairRow).join('')}</section>`).join('')).join('')+`<h2 id="ph-frames">Frames for Answers</h2>`+SN.frames.map(frameHTML).join('')+'</div>'};
 const lst=a=>a&&a.length?`<ul class="bl">${a.map(([z,e,p])=>`<li><span lang="zh">${esc(z)}</span><span class="py">${esc(p||'')}</span><span class="gl">${esc(e)}</span></li>`).join('')}</ul>`:'';
-routes.topicnotes=()=>{FM.open='';const secs=[['tn-0','Education'],['tn-1','Family'],['tn-map','Topic Map'],['tn-models','Model Answers']];
+routes.topicnotes=()=>{FM.open='';const secs=[['tn-exp','Topic Explanations'],['tn-map','Topic Map'],['tn-models','Model Answers']];
 return '<h1>Topic Notes</h1><p class="dim">Teacher notes for the education and family topics, a map of topic keywords and model answers. Each point has pinyin and an English translation. Tap any Chinese to translate it, or tap a topic-map box to look it up.</p>'+jumpMenu('topicnotes-j',secs)+'<div data-ctx="Topic notes">'
-+'<h2>Topic Explanations</h2>'+SN.topics.map((t,i)=>`<h3 id="tn-${i}">${esc(t.title)} <span lang="zh" class="dim">${t.zh}</span></h3>`+t.rows.map(r=>`<section><h4 lang="zh">${esc(r.name)}</h4><p class="lab">${esc(r.labels[0])}</p>${lst(r.a)}${r.b.length?`<p class="lab">${esc(r.labels[1])}</p>${lst(r.b)}`:''}</section>`).join('')).join('')
++'<h2 id="tn-exp">Topic Explanations</h2>'+SN.topics.flatMap(t=>t.rows).map(r=>`<section><h4>${esc(r.en)} <span lang="zh" class="dim">${esc(r.name)}</span></h4><p class="lab">${esc(r.labels[0])}</p>${lst(r.a)}${r.b.length?`<p class="lab">${esc(r.labels[1])}</p>${lst(r.b)}`:''}</section>`).join('')
 +`<h2 id="tn-map">Topic Map</h2><p class="dim">Keywords from the teacher revision mind-map. Tap a box to see its meaning. Pick three or four per topic and be ready to explain each in one sentence.</p>`+SN.mindmap.map(([t,w])=>`<section><h3>${esc(t)}</h3><p lang="zh" class="kw">${w.map(x=>`<button type="button" class="tag kwb" data-w="${esc(x)}">${esc(x)}</button>`).join(' ')}</p></section>`).join('')
 +`<h2 id="tn-models">Model Answers</h2>`+SN.models.map(m=>`<details class="as"><summary>${esc(m.title)}</summary>${m.paras.map(zhp).join('')}</details>`).join('')+'</div>'};
 const pairTable=a=>`<section>${a.map(pairRow).join('')}</section>`;
@@ -435,7 +435,7 @@ let pop=null,cur=null,selT;
 const COARSE=matchMedia('(pointer:coarse)'),MOVED={on:false,x:0,y:0};
 let GB=[],lastPT='';
 function goldBox(range){clearGold();if(!range)return;const sx=scrollX,sy=scrollY;GB=[...range.getClientRects()].filter(r=>r.width>1).map(r=>{const d=document.createElement('div');d.className='gbox';d.style.cssText=`left:${r.left+sx-2}px;top:${r.top+sy-1}px;width:${r.width+4}px;height:${r.height+2}px`;document.body.append(d);return d})}
-const clearGold=()=>{GB.forEach(d=>d.remove());GB=[]};
+let PICKED=null;const clearGold=()=>{GB.forEach(d=>d.remove());GB=[];PICKED?.classList.remove('picked');PICKED=null};
 function closePop(keep){pop?.remove();pop=null;cur=null;clearGold();if(!keep)MOVED.on=false}
 function sentenceOf(node,t){const el=(node.nodeType===3?node.parentElement:node).closest('p,li,h4,.zh,summary,td,textarea')||node.parentElement;const txt=el.textContent;const parts=txt.match(/[^。！？\n]+[。！？”]?/g)||[txt];return (parts.find(x=>x.includes(t))||txt).trim().slice(0,200)}
 const ctxOf=n=>(n.nodeType===3?n.parentElement:n).closest('[data-ctx]')?.dataset.ctx||'';
@@ -512,7 +512,7 @@ if(pop&&lastPT!=='touch'&&!pop.contains(t)&&!t.closest('.chip')&&getSelection().
 if(onZh(t)&&charAt(e.clientX,e.clientY)){e.preventDefault();return}
 const sw=t.closest('.swp');if(sw&&getSelection().isCollapsed){undoSwap(sw);return}
 if(!d)return;const D_=d.dataset;
-if(D_.w){const r=d.getBoundingClientRect();if(d.classList.contains('kwb')){const rg=document.createRange();rg.selectNodeContents(d);openPop(D_.w,r,d,rg,null,true)}else openPop(D_.w,r,d,null)}
+if(D_.w){const r=d.getBoundingClientRect();openPop(D_.w,r,d,null);if(d.classList.contains('kwb')){d.classList.add('picked');PICKED=d}}
 if(D_.p==='ext'){extendPhrase();return}if(D_.p==='sw'){if(cur.tab==='sw'){showTr();return}showSw();needDict(cur.text).then(()=>cur&&cur.tab==='sw'&&showSw())}
 if(D_.p==='add'){if(addWord(cur.text,'','',cur.sent,cur.ctx))toast('Added “'+cur.text+'” to your bank','#account/bank')}
 if(D_.p==='save'){const ps={t:cur.text,ctx:cur.ctx};S.passages.push(ps);touch('p:'+ph(ps));save();toast('Passage saved')}
