@@ -923,16 +923,40 @@
     {
      "name": "男女分校 / 同校",
      "a": [
-      "互相帮助/ 男生擅长数理化/女生擅长音体美/生活问题- 与人沟通",
-      "和异性相处/早恋/接触/了解怎么和异性相处",
-      "发展不同的兴趣爱好/生活丰富多彩",
-      "理解不同的看法/在课上"
+      [
+       "互相帮助：男生擅长数理化，女生擅长音体美",
+       "They help each other: boys are strong at maths and science, girls at music, sport and art"
+      ],
+      [
+       "学会和人沟通，了解怎么和异性相处",
+       "Learn to communicate and to get on with the opposite sex"
+      ],
+      [
+       "发展不同的兴趣爱好，生活丰富多彩",
+       "Develop different interests, so life is more varied"
+      ],
+      [
+       "在课上理解不同的看法",
+       "Understand different views in class"
+      ]
      ],
      "b": [
-      "用同一种教学方式不合适 - 体质特征不同/心理和行为不同- 很难安排在一起上体育课",
-      "互相干扰- 在课堂上/爱说话/容易分心/听不清老师讲话",
-      "早恋- 浪费时间/失去兴趣/越来越不重视学习-成绩不理想",
-      "4 男生和女生的各种能力发展的时间不同- 男生的于都能力不女生的晚；"
+      [
+       "用同一种教学方式不合适：体质特征不同，心理和行为不同，很难安排在一起上体育课",
+       "One teaching style does not suit everyone: bodies, minds and behaviour differ, and PE is hard to run together"
+      ],
+      [
+       "互相干扰：在课堂上爱说话，容易分心，听不清老师讲话",
+       "They distract each other: chatting in class, losing focus and not hearing the teacher"
+      ],
+      [
+       "早恋：浪费时间，失去兴趣，越来越不重视学习，成绩不理想",
+       "Early romance: it wastes time, kills interest, and results suffer as study matters less"
+      ],
+      [
+       "男生和女生各种能力发展的时间不同：男生的语言能力比女生的晚",
+       "Boys and girls develop skills at different times: boys’ language skills come later than girls’"
+      ]
      ],
      "kind": "contrast",
      "labels": [
@@ -943,12 +967,30 @@
     {
      "name": "学汉语",
      "a": [
-      "帮助我得到一个更好的工作，",
-      "提供给我很多工作机会，因为汉语是世界上重要的语言之一",
-      "语法不难，也不会花很多时间",
-      "美丽的语言，我对。。。方面很喜欢，",
-      "可以交到志同道合的朋友和老师",
-      "遇到不少困难-听说读写-多听/多读"
+      [
+       "帮助我得到一个更好的工作",
+       "It helps me get a better job"
+      ],
+      [
+       "提供给我很多工作机会，因为汉语是世界上重要的语言之一",
+       "It gives me many job opportunities, because Chinese is one of the world’s important languages"
+      ],
+      [
+       "语法不难，也不会花很多时间",
+       "The grammar is not hard and does not take much time"
+      ],
+      [
+       "汉语是美丽的语言，我对……方面很喜欢",
+       "Chinese is a beautiful language and I especially like … (aspect)"
+      ],
+      [
+       "可以交到志同道合的朋友和老师",
+       "I can make friends and find teachers who share my interests"
+      ],
+      [
+       "遇到不少困难（听说读写）：多听，多读",
+       "There are difficulties (listening, speaking, reading, writing): listen and read more"
+      ]
      ],
      "b": [],
      "kind": "pros",
@@ -960,11 +1002,26 @@
     {
      "name": "上大学的必要",
      "a": [
-      "帮助我得到一个更好的工作，",
-      "提供给我很多工作机会",
-      "可以交到志同道合的朋友和老师",
-      "最喜欢的事情- 学习专业的知识，",
-      "重要的学习社交的过程，因为我要遇到从四面八方来的同学和老师。从他们那里学到很多书本上没有的东西。"
+      [
+       "帮助我得到一个更好的工作",
+       "It helps me get a better job"
+      ],
+      [
+       "提供给我很多工作机会",
+       "It gives me many job opportunities"
+      ],
+      [
+       "可以交到志同道合的朋友和老师",
+       "I can meet like-minded friends and teachers"
+      ],
+      [
+       "我最喜欢的事情是学习专业知识",
+       "What I like most is studying specialist knowledge"
+      ],
+      [
+       "学习社交是重要的过程，因为我要遇到从四面八方来的同学和老师，从他们那里学到很多书本上没有的东西",
+       "Learning to socialise matters: I meet classmates and teachers from everywhere and learn much that is not in books"
+      ]
      ],
      "b": [],
      "kind": "pros",
@@ -976,21 +1033,52 @@
     {
      "name": "中英教育观念不同",
      "a": [
-      "中国",
-      "9年义务教育",
-      "小学/初中和高中",
-      "更重视应试教育",
-      "考考考，老师的法宝。",
-      "父母和家庭都有望子成龙的观念，有很大的期望"
+      [
+       "九年义务教育",
+       "Nine years of compulsory education"
+      ],
+      [
+       "小学、初中和高中",
+       "Primary school, junior high and senior high"
+      ],
+      [
+       "更重视应试教育",
+       "More emphasis on exam-oriented education"
+      ],
+      [
+       "“考考考”是老师的法宝",
+       "“Test, test, test” is the teacher’s magic weapon"
+      ],
+      [
+       "父母和家庭都有望子成龙的观念，有很大的期望",
+       "Parents and families hope their child will excel and expect a great deal"
+      ]
      ],
      "b": [
-      "英国",
-      "13个小时免费教育",
-      "小学/中学/大学",
-      "既有应试教育，也有素质教育",
-      "有更多选择 （想不想去大学）",
-      "父母只给建议，不做选择。",
-      "无论孩子做什么选择，他们都会支持"
+      [
+       "十三年免费教育",
+       "Thirteen years of free education"
+      ],
+      [
+       "小学、中学、大学",
+       "Primary, secondary and university"
+      ],
+      [
+       "既有应试教育，也有素质教育",
+       "Both exam-oriented and all-round education"
+      ],
+      [
+       "有更多选择（想不想去大学）",
+       "More choice (whether or not to go to university)"
+      ],
+      [
+       "父母只给建议，不做选择",
+       "Parents only advise; they do not decide"
+      ],
+      [
+       "无论孩子做什么选择，他们都会支持",
+       "Whatever the child chooses, they will support it"
+      ]
      ],
      "kind": "contrast",
      "labels": [
@@ -1001,14 +1089,32 @@
     {
      "name": "中英师生关系",
      "a": [
-      "尊敬的长辈",
-      "学生听老师讲课，没有太多的讨论",
-      "老师就像家长，可以有学生的个人信息。"
+      [
+       "老师是受尊敬的长辈",
+       "The teacher is a respected elder"
+      ],
+      [
+       "学生听老师讲课，没有太多的讨论",
+       "Students listen to the lesson without much discussion"
+      ],
+      [
+       "老师就像家长，可以了解学生的个人情况",
+       "The teacher is like a parent and can know about the student’s personal life"
+      ]
      ],
      "b": [
-      "像朋友",
-      "可以在课堂上讨论问题，有不一样的观点",
-      "要遵守校规，不能有个人的联系"
+      [
+       "老师像朋友",
+       "The teacher is like a friend"
+      ],
+      [
+       "可以在课堂上讨论问题，有不一样的观点",
+       "Questions can be discussed in class and different views are allowed"
+      ],
+      [
+       "要遵守校规，不能有个人联系",
+       "School rules must be followed, with no personal contact"
+      ]
      ],
      "kind": "contrast",
      "labels": [
@@ -1019,18 +1125,44 @@
     {
      "name": "中英教育制度",
      "a": [
-      "基本上都是应试教育- 课外活动少，没有",
-      "看重考试成绩-家长期望望子成龙/用空闲时间学习",
-      "不只是家长，学校，社会和大家庭/亲戚也都有很大期望",
-      "非常尊重老师",
-      "对学生要过高",
-      "家长和学生都很遵守纪律和规定"
+      [
+       "基本上都是应试教育，课外活动少",
+       "Mostly exam-oriented, with few extra-curricular activities"
+      ],
+      [
+       "看重考试成绩：家长望子成龙，学生用空闲时间学习",
+       "Exam results matter: parents want their child to excel and students study in their spare time"
+      ],
+      [
+       "不只是家长，学校、社会和大家庭的亲戚也有很大期望",
+       "Not only parents but schools, society and relatives expect a lot"
+      ],
+      [
+       "非常尊重老师",
+       "Teachers are greatly respected"
+      ],
+      [
+       "对学生的要求过高",
+       "Demands on students are too high"
+      ],
+      [
+       "家长和学生都很遵守纪律和规定",
+       "Parents and students follow discipline and rules closely"
+      ]
      ],
      "b": [
-      "素质教育为主- 各种各样的课外活动",
-      "以培养学生的想象力，创造力，批判思维能力，独立思考能力，与人沟通能力",
-      "老师是帮助",
-      "家长"
+      [
+       "素质教育为主：各种各样的课外活动",
+       "Mainly all-round education, with all kinds of extra-curricular activities"
+      ],
+      [
+       "培养学生的想象力、创造力、批判思维能力、独立思考能力和与人沟通的能力",
+       "It builds imagination, creativity, critical thinking, independent thinking and communication skills"
+      ],
+      [
+       "老师是帮助学生的人……",
+       "The teacher is there to help (the source note stops here)"
+      ]
      ],
      "kind": "contrast",
      "labels": [
@@ -1041,18 +1173,48 @@
     {
      "name": "校际交流",
      "a": [
-      "有助于练习我们的口语",
-      "建立更多对不同国家教育的理解",
-      "有助于交到志同道合的朋友",
-      "增强沟通交流的技能",
-      "了解当地的文化和习俗",
-      "真珍惜和享受目前的教育制度"
+      [
+       "有助于练习我们的口语",
+       "It helps us practise speaking"
+      ],
+      [
+       "建立更多对不同国家教育的理解",
+       "It builds understanding of education in other countries"
+      ],
+      [
+       "有助于交到志同道合的朋友",
+       "It helps us make like-minded friends"
+      ],
+      [
+       "增强沟通交流的技能",
+       "It strengthens communication skills"
+      ],
+      [
+       "了解当地的文化和习俗",
+       "We learn about local culture and customs"
+      ],
+      [
+       "更加珍惜和享受目前的教育制度",
+       "We value and enjoy our own education system more"
+      ]
      ],
      "b": [
-      "虽然交际交流的活动有的时候会很贵，。。很值得。",
-      "不可能完全理解每个人的看法和想法",
-      "体会不同的文化，虽然会有点难，和不理解",
-      "有的时候，出差太长时间会想家/会不舒服/有的生活习惯和饮食很难适应"
+      [
+       "交流活动有的时候会很贵，但是很值得",
+       "Exchanges can be expensive, but they are worth it"
+      ],
+      [
+       "不可能完全理解每个人的看法和想法",
+       "You cannot fully understand everyone’s views and ideas"
+      ],
+      [
+       "体会不同的文化，虽然会有点难，也会不理解",
+       "Experiencing another culture can be hard and confusing"
+      ],
+      [
+       "有的时候出差太久会想家、不舒服，有的生活习惯和饮食很难适应",
+       "Being away too long brings homesickness and discomfort, and some habits and foods are hard to get used to"
+      ]
      ],
      "kind": "pros",
      "labels": [
@@ -1069,17 +1231,44 @@
     {
      "name": "独生子女",
      "a": [
-      "经济负担会轻一些。 -  家长可以让孩子去更好的学校，比如私立学校，",
-      "父母会花更多时间去照顾和关心这个孩子",
-      "他是父母生活的中心‘小皇帝，小公主’，",
-      "对国家有贡献"
+      [
+       "经济负担会轻一些：家长可以让孩子去更好的学校，比如私立学校",
+       "The financial burden is lighter: parents can send the child to a better school, such as a private one"
+      ],
+      [
+       "父母会花更多时间去照顾和关心这个孩子",
+       "Parents spend more time caring for the child"
+      ],
+      [
+       "他是父母生活的中心，像“小皇帝”“小公主”",
+       "The child is the centre of the parents’ lives, a “little emperor” or “little princess”"
+      ],
+      [
+       "对国家有贡献",
+       "It contributes to the country"
+      ]
      ],
      "b": [
-      "他们都会常常很孤独- 没有兄弟姐妹/ 在困难的时候，没有人帮助他们",
-      "独生子女长大以后，要照顾更多老人，会有很大的经济压力",
-      "家庭没有自由选择的权力",
-      "有的家庭还重男轻女",
-      "有很大学习和工作的压力，因为父母和长辈有很大的期望"
+      [
+       "他们常常很孤独：没有兄弟姐妹，在困难的时候没有人帮助他们",
+       "They are often lonely: no siblings, and nobody to help in hard times"
+      ],
+      [
+       "独生子女长大以后，要照顾更多老人，会有很大的经济压力",
+       "Grown-up only children must look after more elderly relatives, which is a heavy financial pressure"
+      ],
+      [
+       "家庭没有自由选择的权利",
+       "The family has no freedom of choice"
+      ],
+      [
+       "有的家庭还重男轻女",
+       "Some families still prefer sons to daughters"
+      ],
+      [
+       "学习和工作的压力很大，因为父母和长辈有很大的期望",
+       "Study and work pressure is high, because parents and elders expect a lot"
+      ]
      ],
      "kind": "pros",
      "labels": [
@@ -1090,13 +1279,28 @@
     {
      "name": "大家庭和小家庭",
      "a": [
-      "家人可以互相照顾- 长辈照顾晚辈，晚辈关心长辈，尊老爱幼",
-      "小孩子和爷爷奶奶有很好的关系- 常常沟通，住在一起，做事情；",
-      "减少经济上的负担"
+      [
+       "家人可以互相照顾：长辈照顾晚辈，晚辈关心长辈，尊老爱幼",
+       "Family members look after each other: elders care for the young, the young care for elders"
+      ],
+      [
+       "小孩子和爷爷奶奶有很好的关系：常常沟通，住在一起，一起做事情",
+       "Children bond with grandparents: they talk often, live together and do things together"
+      ],
+      [
+       "减少经济上的负担",
+       "It eases the financial burden"
+      ]
      ],
      "b": [
-      "在有不同的看法的时候- 互相会不舒服/紧张",
-      "家里总是太吵，因为人太多了，没有安静的地方"
+      [
+       "有不同的看法的时候，互相会不舒服、紧张",
+       "When views differ, people feel uncomfortable and tense"
+      ],
+      [
+       "家里总是太吵，因为人太多了，没有安静的地方",
+       "The house is always noisy and there is nowhere quiet, because there are so many people"
+      ]
      ],
      "kind": "pros",
      "labels": [
@@ -1211,34 +1415,6 @@
     "广告影响生活和选择，有利有弊。",
     "好处：帮助选择买什么，尤其是有选择的时候，可以建议适合你的东西。",
     "坏处：尤其是在网上，太多的广告总是跳出来，不停地打扰我们的阅读。商家认为广告可以提高声誉，其实对有些人来说没有用。明星代言可能误导大众。"
-   ]
-  }
- ],
- "questions": [
-  {
-   "title": "Media and technology",
-   "items": [
-    "手机／电子产品的好处和坏处",
-    "学校不支持在课堂上用手机，你同意吗？",
-    "请你给沉迷于电脑游戏的学生什么样的建议？",
-    "明星对年轻人有哪些正面和负面的影响？",
-    "你赞成名人做广告吗？",
-    "年轻人如何平衡生活和学习？",
-    "有人说网络媒体正在取代报纸和电视，你怎么看？",
-    "因为现在越来越多的人关注影视明星或者体育明星的私生活，所以出现了不少“狗仔队”。你认为明星作为公众人物，是不是应该公开他们的生活？",
-    "我们的生活需要广告吗？",
-    "你对明星做广告怎么看？"
-   ]
-  },
-  {
-   "title": "Work and leisure",
-   "items": [
-    "你认为工作和休闲应该如何平衡？",
-    "现在人们的工作时间和方式越来越灵活，有些人甚至可以在家里工作，你觉得现代人的工作压力是越来越大，还是越来越小？为什么？",
-    "英国政府鼓励妇女生了孩子后继续工作，你认为妇女应该留在家里照顾家庭，还是应该和男人一样出去工作？",
-    "在中国，现在有些年轻人放弃大城市的工作和生活，去边远的山区做自愿者，无偿地为孩子们当老师。你赞成他们的决定吗？",
-    "最近在英国，有人向政府提出把工作时间改成每周工作四天。你认为这样的提议好不好？",
-    "现代科学技术的出现对我们处理工作和休闲的关系有什么影响？"
    ]
   }
  ],

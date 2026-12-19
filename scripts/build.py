@@ -120,6 +120,9 @@ def load_notes():
             return {k: (add(v) if k in ('items', 'groups', 'vocab', 'film', 'phraseGroups') else v) for k, v in x.items()}
         return x
     n['phraseGroups'] = add(n['phraseGroups'])
+    for t in n['topics']:
+        for r in t['rows']:
+            r['a'] = add(r['a']); r['b'] = add(r['b'])
     n['toolkit']['vocab'] = add(n['toolkit']['vocab']); n['toolkit']['film'] = add(n['toolkit']['film'])
     return n
 

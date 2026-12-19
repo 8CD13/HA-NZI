@@ -100,7 +100,7 @@ const F = 'file://' + path.resolve('dist/index.html');
   // ---- Study notes pages
   const N = await mk({ viewport: { width: 390, height: 800 }, hasTouch: true, isMobile: true });
   const errs = []; N.on('pageerror', e => errs.push(e.message));
-  for (const [h, re] of [['phrases', /Linking words by purpose[\s\S]*Frames for Answers/], ['topicnotes', /Topic Map[\s\S]*Practice Questions/], ['setnotes', /Essay Vocabulary[\s\S]*Film Vocabulary/], ['speaking/irp', /Starter Topics/], ['irp', /Starter Topics/]]) {
+  for (const [h, re] of [['phrases', /Linking words by purpose[\s\S]*Frames for Answers/], ['topicnotes', /Topic Explanations[\s\S]*Topic Map[\s\S]*Model Answers/], ['setnotes', /Essay Vocabulary[\s\S]*Film Vocabulary/], ['speaking/irp', /Starter Topics/], ['irp', /Starter Topics/]]) {
     await N.goto(F + '#' + h); await N.waitForTimeout(400);
     if (h === 'speaking/irp') continue;
     ok(await N.evaluate(re => re.test(document.querySelector('main').textContent) || re.test(document.querySelector('main').innerText), re) , 'page #' + h + ' renders its sections');
@@ -111,6 +111,16 @@ const F = 'file://' + path.resolve('dist/index.html');
   await N.goto(F + '#practice'); await N.waitForTimeout(300);
   ok(await N.evaluate(() => ['topicnotes', 'setnotes', 'phrases'].every(h => document.querySelector(`a.card[href="#${h}"]`))), 'Practice > Reference links to the new pages');
   ok(await N.evaluate(() => !document.querySelector('.menu a[href="#topicnotes"]') && !document.querySelector('.sq a[href="#topicnotes"]')), 'new pages are not in the hamburger menu or on the home page');
+  await N.goto(F + '#topicnotes'); await N.waitForTimeout(400);
+  ok(await N.evaluate(() => !/Practice Questions/.test(document.querySelector('main').textContent) && document.querySelectorAll('.bl li .py').length > 40 && document.querySelectorAll('.bl li .gl').length > 40), 'topic notes: practice questions gone, bullets have pinyin and English');
+  const kw = await N.evaluate(() => { const r = document.querySelector('.kwb').getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; });
+  await N.evaluate(() => document.querySelector('.kwb').scrollIntoView({ block: 'center' })); const kw2 = await N.evaluate(() => { const r = document.querySelector('.kwb').getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; });
+  await N.touchscreen.tap(kw2.x, kw2.y); await N.waitForTimeout(600);
+  ok(await N.evaluate(() => !!document.querySelector('.pop') && document.querySelectorAll('.gbox').length >= 1), 'topic map: tapping a box opens the toolbar with a gold box');
+  await N.goto(F + '#setnotes'); await N.waitForTimeout(300); await N.click('#sn-vocab>summary'); await N.waitForTimeout(200);
+  ok(await N.evaluate(() => !document.getElementById('sn-vocab').open && document.getElementById('sn-film').open), 'essay toolkit: a heading folds only its own section');
+  await N.goto(F + '#speaking'); await N.waitForTimeout(300);
+  ok(await N.evaluate(() => !!document.querySelector('main a[href="#topicnotes"]')), 'speaking page links to Topic Notes');
   ok(errs.length === 0, 'no page errors on the new pages');
   await b.close();
   if (fails.length) { console.log('\nFAILED:\n' + fails.join('\n')); process.exit(1); } console.log('\nALL PASSED');
