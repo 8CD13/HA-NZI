@@ -1,0 +1,1606 @@
+{
+ "phraseGroups": [
+  {
+   "title": "Linking words by purpose",
+   "intro": "From the teacher connectives table. Use a few of these in every paragraph; examiners reward connectives for abstract argument.",
+   "groups": [
+    {
+     "title": "Adding an idea",
+     "items": [
+      [
+       "和",
+       "And"
+      ],
+      [
+       "另外",
+       "besides"
+      ],
+      [
+       "还有",
+       "further"
+      ],
+      [
+       "此外/而且",
+       "furthermore"
+      ],
+      [
+       "同等重要的是",
+       "of equal importance"
+      ],
+      [
+       "此外",
+       "another"
+      ]
+     ]
+    },
+    {
+     "title": "Time and sequence of events",
+     "items": [
+      [
+       "下次/下一个",
+       "Next"
+      ],
+      [
+       "后来/以后",
+       "afterward"
+      ],
+      [
+       "最后",
+       "finally"
+      ],
+      [
+       "后来",
+       "later"
+      ],
+      [
+       "最后的",
+       "lastly"
+      ],
+      [
+       "最终",
+       "at last"
+      ],
+      [
+       "目前",
+       "now"
+      ],
+      [
+       "随后/后来",
+       "subsequently"
+      ],
+      [
+       "后来/然后",
+       "then"
+      ],
+      [
+       "的时候",
+       "when"
+      ],
+      [
+       "很快",
+       "soon"
+      ],
+      [
+       "从那时以后/此后",
+       "thereafter"
+      ],
+      [
+       "片刻以后",
+       "after a short time"
+      ],
+      [
+       "下个月",
+       "the next week (month, day, etc.)"
+      ],
+      [
+       "一分钟以后",
+       "a minute later"
+      ],
+      [
+       "当时/同时/在此时刻",
+       "in the meantime"
+      ],
+      [
+       "同时",
+       "meanwhile"
+      ],
+      [
+       "终于",
+       "at length"
+      ],
+      [
+       "最后/最终",
+       "ultimately"
+      ],
+      [
+       "不久/目前",
+       "presently"
+      ]
+     ]
+    },
+    {
+     "title": "Order and sequence",
+     "items": [
+      [
+       "第一",
+       "First"
+      ],
+      [
+       "最后",
+       "finally"
+      ],
+      [
+       "因此",
+       "hence"
+      ],
+      [
+       "下一点",
+       "next"
+      ],
+      [
+       "然后",
+       "then"
+      ],
+      [
+       "此后",
+       "from here on"
+      ],
+      [
+       "首先",
+       "to begin with"
+      ],
+      [
+       "以前",
+       "before"
+      ],
+      [
+       "一就",
+       "as soon as"
+      ],
+      [
+       "逐渐地",
+       "gradually"
+      ]
+     ]
+    },
+    {
+     "title": "Giving an example",
+     "items": [
+      [
+       "例如",
+       "for example"
+      ],
+      [
+       "比如",
+       "for instance"
+      ],
+      [
+       "具体地说",
+       "to be specific"
+      ],
+      [
+       "譬如",
+       "such as"
+      ],
+      [
+       "此外",
+       "moreover"
+      ],
+      [
+       "就像",
+       "just as important"
+      ],
+      [
+       "类似于",
+       "similarly"
+      ],
+      [
+       "以相同的方式",
+       "in the same way"
+      ]
+     ]
+    },
+    {
+     "title": "Results",
+     "items": [
+      [
+       "结果",
+       "as a result"
+      ],
+      [
+       "因此",
+       "hence"
+      ],
+      [
+       "于是/因此",
+       "accordingly"
+      ],
+      [
+       "因此/既然",
+       "since"
+      ],
+      [
+       "所以/因此",
+       "therefore"
+      ],
+      [
+       "为此",
+       "for this reason"
+      ],
+      [
+       "由于/因为",
+       "because of this"
+      ]
+     ]
+    },
+    {
+     "title": "Purpose",
+     "items": [
+      [
+       "为此",
+       "to this end"
+      ],
+      [
+       "由此",
+       "for this purpose"
+      ],
+      [
+       "考虑到这一点",
+       "with this in mind"
+      ],
+      [
+       "由此原因",
+       "for this reason(s)"
+      ]
+     ]
+    },
+    {
+     "title": "Comparing",
+     "items": [
+      [
+       "像",
+       "Like"
+      ],
+      [
+       "于此相同",
+       "in the same manner (way)"
+      ],
+      [
+       "随着。。也就",
+       "as so"
+      ],
+      [
+       "相同的",
+       "similarly"
+      ]
+     ]
+    },
+    {
+     "title": "Contrast",
+     "items": [
+      [
+       "但是",
+       "But"
+      ],
+      [
+       "相比之下",
+       "in contrast"
+      ],
+      [
+       "相反的",
+       "conversely"
+      ],
+      [
+       "然而",
+       "however"
+      ],
+      [
+       "仍旧",
+       "still"
+      ],
+      [
+       "尽管",
+       "nevertheless"
+      ],
+      [
+       "可是/然而",
+       "and yet"
+      ],
+      [
+       "另外",
+       "on the other hand"
+      ],
+      [
+       "或者",
+       "or"
+      ],
+      [
+       "除此以外",
+       "in spite of this"
+      ],
+      [
+       "事实上",
+       "actually"
+      ],
+      [
+       "实际上/事实上",
+       "in fact"
+      ]
+     ]
+    },
+    {
+     "title": "Summing up",
+     "items": [
+      [
+       "综上所述",
+       "in summary"
+      ],
+      [
+       "总而言之",
+       "to sum up"
+      ],
+      [
+       "再者",
+       "to repeat"
+      ],
+      [
+       "简要说明/简言之",
+       "briefly"
+      ],
+      [
+       "总之/简言之",
+       "in short"
+      ],
+      [
+       "最后",
+       "finally"
+      ],
+      [
+       "总的来说",
+       "on the whole"
+      ],
+      [
+       "因此",
+       "therefore"
+      ],
+      [
+       "总之",
+       "in conclusion"
+      ],
+      [
+       "就像我已经谈到的",
+       "as I have said"
+      ],
+      [
+       "正如你看到的",
+       "as you can see"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Essay and discussion phrases",
+   "intro": "Forty-five phrases for essays and extended speaking answers.",
+   "groups": [
+    {
+     "title": "Phrases",
+     "items": [
+      [
+       "x的一个重要的方面是",
+       "an important aspect of X is …"
+      ],
+      [
+       "一方面",
+       "on the one hand"
+      ],
+      [
+       "一般",
+       "in general"
+      ],
+      [
+       "不可相信的是",
+       "unbelievably"
+      ],
+      [
+       "不管怎样 / 无论如何",
+       "in any case"
+      ],
+      [
+       "人们必须要提到",
+       "one must mention that …"
+      ],
+      [
+       "从根本上",
+       "fundamentally"
+      ],
+      [
+       "估计 / 大概 / 可能",
+       "presumably"
+      ],
+      [
+       "其实",
+       "in reality"
+      ],
+      [
+       "原则上 / 大体上 / 基本上",
+       "in principle"
+      ],
+      [
+       "另一方面",
+       "on the other hand"
+      ],
+      [
+       "另外 / 并且",
+       "besides / moreover"
+      ],
+      [
+       "可能",
+       "possibly"
+      ],
+      [
+       "可能的",
+       "likely"
+      ],
+      [
+       "同时",
+       "at the same time"
+      ],
+      [
+       "和……一样重要",
+       "just as important as this is …"
+      ],
+      [
+       "和……比起来",
+       "in comparison to …"
+      ],
+      [
+       "和……相比",
+       "in contrast to …"
+      ],
+      [
+       "基本上",
+       "basically"
+      ],
+      [
+       "大概",
+       "supposedly"
+      ],
+      [
+       "尽管如此 / 不过",
+       "nevertheless"
+      ],
+      [
+       "平均",
+       "on average"
+      ],
+      [
+       "很可能 / 十之八九",
+       "in all probability"
+      ],
+      [
+       "总之",
+       "in short"
+      ],
+      [
+       "总之，可以说",
+       "in conclusion one can say …"
+      ],
+      [
+       "无疑的",
+       "doubtless"
+      ],
+      [
+       "既然这样",
+       "in this case"
+      ],
+      [
+       "显然的",
+       "obviously"
+      ],
+      [
+       "最重要的是",
+       "the most important thing is"
+      ],
+      [
+       "毫无疑问",
+       "without a doubt"
+      ],
+      [
+       "然而",
+       "however"
+      ],
+      [
+       "目前",
+       "nowadays"
+      ],
+      [
+       "相对的",
+       "relatively"
+      ],
+      [
+       "真的",
+       "really"
+      ],
+      [
+       "确实",
+       "indeed"
+      ],
+      [
+       "第一，第二，第三",
+       "firstly / secondly / thirdly"
+      ],
+      [
+       "结果 / 因此",
+       "as a result of this"
+      ],
+      [
+       "获悉 / 认识到",
+       "understandably"
+      ],
+      [
+       "表面上",
+       "apparently"
+      ],
+      [
+       "要考虑到……",
+       "one needs to take … into consideration"
+      ],
+      [
+       "这个例子体现了……",
+       "this example illustrates …"
+      ],
+      [
+       "这个活动表明了……",
+       "this event makes it clear that …"
+      ],
+      [
+       "这个现象说明了……",
+       "this phenomenon shows that …"
+      ],
+      [
+       "这看起来",
+       "it seems that"
+      ],
+      [
+       "除此以外",
+       "otherwise"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Conversation phrases for Paper 3",
+   "intro": "Short phrases for keeping a conversation going, buying thinking time and asking the examiner for an opinion.",
+   "groups": [
+    {
+     "title": "Conversation and prompts",
+     "items": [
+      [
+       "比如说",
+       "For example"
+      ],
+      [
+       "请再重复一遍",
+       "Please repeat one more time"
+      ],
+      [
+       "我看",
+       "In my opinion; I think"
+      ],
+      [
+       "请再说一遍",
+       "Please repeat one more time"
+      ],
+      [
+       "可以这么说",
+       "so to say that"
+      ],
+      [
+       "我没听懂",
+       "I didn’t understand"
+      ],
+      [
+       "这是为什么",
+       "why ?"
+      ],
+      [
+       "我没有听见",
+       "I didn’t hear"
+      ],
+      [
+       "当然不是",
+       "of course not"
+      ],
+      [
+       "要不",
+       "Otherwise"
+      ],
+      [
+       "我也是这样想的",
+       "I also agree"
+      ],
+      [
+       "一般说来",
+       "Generally speaking"
+      ],
+      [
+       "人们常说",
+       "people often say"
+      ],
+      [
+       "简单的说",
+       "Simply to say"
+      ],
+      [
+       "不知道怎么样",
+       "don’t know how it is"
+      ],
+      [
+       "最重要是",
+       "The most important is"
+      ],
+      [
+       "请多提意见",
+       "your suggestions will be highly appreciated"
+      ],
+      [
+       "早在",
+       "As early as"
+      ],
+      [
+       "像。。一样",
+       "The same as.."
+      ],
+      [
+       "少说也有",
+       "There are at least"
+      ],
+      [
+       "别提了",
+       "Don’t talk about it again"
+      ],
+      [
+       "大概",
+       "Probably"
+      ],
+      [
+       "很久很久以前",
+       "Long long ago"
+      ],
+      [
+       "不算好",
+       "Not so good"
+      ],
+      [
+       "连。。都",
+       "Even"
+      ],
+      [
+       "这得看",
+       "It depends"
+      ],
+      [
+       "do什么都行",
+       "..(do whatever)is fine"
+      ],
+      [
+       "还行",
+       "Not bad"
+      ],
+      [
+       "怎么回事儿",
+       "What’s going on?"
+      ],
+      [
+       "。。什么的",
+       "..and so on"
+      ],
+      [
+       "我怎么也不明白",
+       "I just don’t understand"
+      ],
+      [
+       "看得出来",
+       "One can tell that"
+      ],
+      [
+       "说到。。",
+       "If we talk about"
+      ],
+      [
+       "想不到",
+       "It’s unexpected that"
+      ],
+      [
+       "我是说",
+       "What I am saying is"
+      ],
+      [
+       "你说的很对",
+       "You are absolutely right"
+      ],
+      [
+       "请你谈谈有关……的问题",
+       "Please talk about … (examiner prompt)"
+      ],
+      [
+       "你觉得……怎么样？",
+       "What do you think of …?"
+      ],
+      [
+       "请你说说为什么……",
+       "Please say why …"
+      ],
+      [
+       "简述一下……",
+       "Briefly outline …"
+      ],
+      [
+       "对于……你有什么看法？",
+       "What is your view on …?"
+      ],
+      [
+       "你说你赞同……，为什么？",
+       "You say you agree with …; why?"
+      ],
+      [
+       "下面一个问题是……",
+       "The next question is …"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "title": "The five common speaking questions",
+   "intro": "Most Task 1 stimulus questions fall into one of five types. Pick the matching frame, then add a reason and an example.",
+   "rows": [
+    {
+     "q": "State what the above article is referring to…",
+     "frames": [
+      "这篇文章主要说的是",
+      "这篇文章主要介绍的是…….",
+      "这是一篇关于……的文章.",
+      "我认为这篇文章谈到的是…….",
+      "这篇文章基本谈到了…….",
+      "从这篇文章，我可以看出"
+     ]
+    },
+    {
+     "q": "Are you interested in..(hobbies, job, tourist places, festivals)? Why? · Do you eat..? Why? · Would you like to visit…? Why? · Do you like…? Why?",
+     "frames": [
+      "我偏爱……尤其是……",
+      "对我来说， 我对……最感兴趣……。",
+      "自从……以来， 我觉得人们更。。",
+      "对于大多数的年青人来说……",
+      "从很小的时候， 我就梦想……"
+     ]
+    },
+    {
+     "q": "what are the advantage and disadvantage",
+     "frames": [
+      "人们总会有不的观点，有相同的地方，也有不同的地方。先说相同的地方：第一是…；然后是…；最后是…….  。",
+      "我赞同/不太赞同…….的观点， 因为……所以…….",
+      "我很欣赏这篇文章的观点，因为它说的是…….",
+      "我很同情…….的状况，我也经历过…….",
+      "我还有不一样的想法,因为…，我还可以…….",
+      "我认为好的方面是……不好的方面是……"
+     ]
+    },
+    {
+     "q": "What should you do if …? · Have you ever done..? When? Where? · What are your suggestions? · In your opinions, what should people…? · How do you prepare for the exam..?",
+     "frames": [
+      "在我看来，……",
+      "虽然大家都说……但是我赞同……",
+      "根据……的报道，",
+      "有人说……",
+      "中国人常说，……"
+     ]
+    },
+    {
+     "q": "What are you planning to do after…? · What is your ideal job? · What do you do to ..(article content)? · What is your favourite..? · Where would you kiek to travel? · What are your suggestions to people…?",
+     "frames": [
+      "以上的观点，我觉得不仅对……有很大益处，还给……带",
+      "来方便。只有……，才能,",
+      "总而言之(zǒng ér yán zhī, to sum up)…….",
+      "我个人的看法是…….",
+      "如果让我选择…….,我会/不会…….",
+      "根据以上的观点和事实,我得出下面的结论……."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Writing and speaking frames",
+   "intro": "Frames from the Year 12 writing support sheet, grouped by what you are doing.",
+   "rows": [
+    {
+     "q": "How to start",
+     "frames": [
+      "这篇文章主要说的是／介绍的是……",
+      "这是一篇关于……的文章。",
+      "我认为这篇文章谈到的是……",
+      "这篇文章基本谈到了……",
+      "本文基本上说的是……",
+      "从这篇文章，我可以看出……",
+      "我很欣赏这篇文章的观点，因为它说的是……",
+      "比较这两个观点，我们可以知道……"
+     ]
+    },
+    {
+     "q": "Quoting what people say",
+     "frames": [
+      "人们常说……",
+      "人人都说：……",
+      "中国有句老话说：……",
+      "根据……报道，世界上的年青人都喜欢……",
+      "众所周知……",
+      "据说……",
+      "“……”是大家都听过的。可是我觉得……",
+      "现代的年青人认为……"
+     ]
+    },
+    {
+     "q": "Agreeing and disagreeing",
+     "frames": [
+      "我赞同／不太赞同……的观点，因为……所以……",
+      "虽然……支持这个观点，但是我觉得……",
+      "虽然我也同意……，可是我不能接受……的后果。因此……",
+      "世界上每件事情都有正反两面，我虽然也同意文章里所说的观点，但是我更觉得……",
+      "我还有不一样的想法，因为……",
+      "由于……原因，我并不认为……",
+      "我很同情……的状况，我也经历过……"
+     ]
+    },
+    {
+     "q": "Giving reasons in order",
+     "frames": [
+      "首先……，然后……，再有……",
+      "原因之一是……，不但……，而且……。除了……以外，我又觉得……",
+      "原因之二是……，不管……还是……，我总认为……",
+      "原因之三是……，最后，我还想强调……",
+      "首先，我要说……，接下来，我要谈……，最后，我想说……，总之，我认为……"
+     ]
+    },
+    {
+     "q": "Comparing",
+     "frames": [
+      "人们总会有不同的观点，有相同的地方，也有不同的地方。先说相同的地方：第一是……；然后是……；最后是……",
+      "再说不同的地方：首先是……，第二是……",
+      "虽然……和……有很多不同之处，可是我认为……",
+      "这个地方和……有一个相同／不同之处，那就是……"
+     ]
+    },
+    {
+     "q": "Advantages and disadvantages",
+     "frames": [
+      "我认为好的方面是……，不好的方面是……",
+      "利大于弊／弊大于利",
+      "……不但带来……，并且加剧……",
+      "如果……就会导致……",
+      "只有……，才能……",
+      "假如……，无论是……，我都会……，因为这不仅……"
+     ]
+    },
+    {
+     "q": "Summing up",
+     "frames": [
+      "根据以上的观点和事实，我得出下面的结论……",
+      "综上所述，要是……，就……",
+      "总之，……既促进了……，又提高了……，还加强了……",
+      "总而言之……",
+      "我个人的看法是……",
+      "如果让我选择……，我会／不会……",
+      "我之所以选择……，是因为……"
+     ]
+    },
+    {
+     "q": "Advice and replies (travel, letters)",
+     "frames": [
+      "听说你下个月要去……，我正好对……有点了解，我想和你分享，或许对你有帮助。",
+      "去……一定别忘记带……，因为……",
+      "……有很多名胜古迹，比如……，其中……最有名。",
+      "我认为……最值得一去。",
+      "在……，一定要……，千万不要……",
+      "祝你在……玩得开心！",
+      "我在……上看到你的征游伴广告，真是高兴极了！",
+      "我是一个很容易相处的人，为人健谈，和我一起旅游，你一定不会感到寂寞。",
+      "盼望你的回信！"
+     ]
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "title": "Education",
+   "zh": "教育",
+   "rows": [
+    {
+     "name": "男女分校 / 同校",
+     "a": [
+      "互相帮助/ 男生擅长数理化/女生擅长音体美/生活问题- 与人沟通",
+      "和异性相处/早恋/接触/了解怎么和异性相处",
+      "发展不同的兴趣爱好/生活丰富多彩",
+      "理解不同的看法/在课上"
+     ],
+     "b": [
+      "用同一种教学方式不合适 - 体质特征不同/心理和行为不同- 很难安排在一起上体育课",
+      "互相干扰- 在课堂上/爱说话/容易分心/听不清老师讲话",
+      "早恋- 浪费时间/失去兴趣/越来越不重视学习-成绩不理想",
+      "4 男生和女生的各种能力发展的时间不同- 男生的于都能力不女生的晚；"
+     ],
+     "kind": "contrast",
+     "labels": [
+      "Why a single-sex school helps",
+      "Problems with it"
+     ]
+    },
+    {
+     "name": "学汉语",
+     "a": [
+      "帮助我得到一个更好的工作，",
+      "提供给我很多工作机会，因为汉语是世界上重要的语言之一",
+      "语法不难，也不会花很多时间",
+      "美丽的语言，我对。。。方面很喜欢，",
+      "可以交到志同道合的朋友和老师",
+      "遇到不少困难-听说读写-多听/多读"
+     ],
+     "b": [],
+     "kind": "pros",
+     "labels": [
+      "Why",
+      ""
+     ]
+    },
+    {
+     "name": "上大学的必要",
+     "a": [
+      "帮助我得到一个更好的工作，",
+      "提供给我很多工作机会",
+      "可以交到志同道合的朋友和老师",
+      "最喜欢的事情- 学习专业的知识，",
+      "重要的学习社交的过程，因为我要遇到从四面八方来的同学和老师。从他们那里学到很多书本上没有的东西。"
+     ],
+     "b": [],
+     "kind": "pros",
+     "labels": [
+      "Why",
+      ""
+     ]
+    },
+    {
+     "name": "中英教育观念不同",
+     "a": [
+      "中国",
+      "9年义务教育",
+      "小学/初中和高中",
+      "更重视应试教育",
+      "考考考，老师的法宝。",
+      "父母和家庭都有望子成龙的观念，有很大的期望"
+     ],
+     "b": [
+      "英国",
+      "13个小时免费教育",
+      "小学/中学/大学",
+      "既有应试教育，也有素质教育",
+      "有更多选择 （想不想去大学）",
+      "父母只给建议，不做选择。",
+      "无论孩子做什么选择，他们都会支持"
+     ],
+     "kind": "contrast",
+     "labels": [
+      "China",
+      "UK"
+     ]
+    },
+    {
+     "name": "中英师生关系",
+     "a": [
+      "尊敬的长辈",
+      "学生听老师讲课，没有太多的讨论",
+      "老师就像家长，可以有学生的个人信息。"
+     ],
+     "b": [
+      "像朋友",
+      "可以在课堂上讨论问题，有不一样的观点",
+      "要遵守校规，不能有个人的联系"
+     ],
+     "kind": "contrast",
+     "labels": [
+      "China",
+      "UK"
+     ]
+    },
+    {
+     "name": "中英教育制度",
+     "a": [
+      "基本上都是应试教育- 课外活动少，没有",
+      "看重考试成绩-家长期望望子成龙/用空闲时间学习",
+      "不只是家长，学校，社会和大家庭/亲戚也都有很大期望",
+      "非常尊重老师",
+      "对学生要过高",
+      "家长和学生都很遵守纪律和规定"
+     ],
+     "b": [
+      "素质教育为主- 各种各样的课外活动",
+      "以培养学生的想象力，创造力，批判思维能力，独立思考能力，与人沟通能力",
+      "老师是帮助",
+      "家长"
+     ],
+     "kind": "contrast",
+     "labels": [
+      "China",
+      "UK"
+     ]
+    },
+    {
+     "name": "校际交流",
+     "a": [
+      "有助于练习我们的口语",
+      "建立更多对不同国家教育的理解",
+      "有助于交到志同道合的朋友",
+      "增强沟通交流的技能",
+      "了解当地的文化和习俗",
+      "真珍惜和享受目前的教育制度"
+     ],
+     "b": [
+      "虽然交际交流的活动有的时候会很贵，。。很值得。",
+      "不可能完全理解每个人的看法和想法",
+      "体会不同的文化，虽然会有点难，和不理解",
+      "有的时候，出差太长时间会想家/会不舒服/有的生活习惯和饮食很难适应"
+     ],
+     "kind": "pros",
+     "labels": [
+      "Advantages",
+      "Disadvantages"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Family",
+   "zh": "家庭",
+   "rows": [
+    {
+     "name": "独生子女",
+     "a": [
+      "经济负担会轻一些。 -  家长可以让孩子去更好的学校，比如私立学校，",
+      "父母会花更多时间去照顾和关心这个孩子",
+      "他是父母生活的中心‘小皇帝，小公主’，",
+      "对国家有贡献"
+     ],
+     "b": [
+      "他们都会常常很孤独- 没有兄弟姐妹/ 在困难的时候，没有人帮助他们",
+      "独生子女长大以后，要照顾更多老人，会有很大的经济压力",
+      "家庭没有自由选择的权力",
+      "有的家庭还重男轻女",
+      "有很大学习和工作的压力，因为父母和长辈有很大的期望"
+     ],
+     "kind": "pros",
+     "labels": [
+      "Advantages",
+      "Disadvantages"
+     ]
+    },
+    {
+     "name": "大家庭和小家庭",
+     "a": [
+      "家人可以互相照顾- 长辈照顾晚辈，晚辈关心长辈，尊老爱幼",
+      "小孩子和爷爷奶奶有很好的关系- 常常沟通，住在一起，做事情；",
+      "减少经济上的负担"
+     ],
+     "b": [
+      "在有不同的看法的时候- 互相会不舒服/紧张",
+      "家里总是太吵，因为人太多了，没有安静的地方"
+     ],
+     "kind": "pros",
+     "labels": [
+      "Big family",
+      "Drawbacks of a big family"
+     ]
+    }
+   ]
+  }
+ ],
+ "mindmap": [
+  [
+   "Family 家庭",
+   [
+    "妇女的地位",
+    "三世同堂",
+    "丁克家庭",
+    "单亲家庭",
+    "二孩、三孩政策",
+    "独生子女",
+    "长辈和晚辈的关系",
+    "多子多福",
+    "养儿防老",
+    "贫富差距",
+    "中英家庭观念",
+    "计划生育"
+   ]
+  ],
+  [
+   "Education 教育",
+   [
+    "中英教育制度",
+    "师生关系",
+    "孔子 / 因材施教",
+    "传统教学与多媒体教学",
+    "中英家长的不同期望",
+    "义务教育",
+    "应试教育",
+    "素质教育",
+    "调节学习和生活节奏",
+    "高中生谈恋爱",
+    "上大学的必要",
+    "男女分校",
+    "学校互访",
+    "望子成龙",
+    "海外留学"
+   ]
+  ],
+  [
+   "Media 媒体",
+   [
+    "手机",
+    "电子产品",
+    "报纸",
+    "电视",
+    "广告",
+    "电影",
+    "对青少年的影响"
+   ]
+  ],
+  [
+   "Equal opportunity 机会平等",
+   [
+    "受教育机会",
+    "社会上的歧视",
+    "工作机会",
+    "贫富差距",
+    "工资平等",
+    "就业机会",
+    "妇女地位"
+   ]
+  ],
+  [
+   "Also on the teacher map",
+   [
+    "青年人",
+    "申请工作",
+    "环境"
+   ]
+  ]
+ ],
+ "models": [
+  {
+   "title": "Model answer: mobile phones, benefits outweigh harm",
+   "paras": [
+    "显然的，手机有很多的好处，还有很多的坏处。现代的生活中，人们都离不开手机，不可缺少。在我看来，我认为手机给人们的生活带来的利大于弊。",
+    "第一个好处是，基本上无论如何，学生可以用手机做作业。譬如，我用手机查中文资料，我能得到更好的考试成绩。",
+    "其次，毫无疑问，最重要的是，手机也给我们的生活带来极大的方便。我用手机随时随地发短信给我的朋友，订足球比赛的门票，给家人打电话；我们可以用谷歌地图找任何地方，非常容易。这个现象说明了，手机……",
+    "总之，所有的事情都有它的好处和坏处。手机给现代的生活带来了巨大的变化，不可否认，它带给人们的好处多多，所以，我觉得虽然有的时候会浪费时间，但是它改善了我们的生活，带来巨大的快乐。"
+   ]
+  },
+  {
+   "title": "Model answer: mobile phones, harm outweighs benefits",
+   "paras": [
+    "显然的，手机有很多的好处，还有很多的坏处。现代的生活中，人们都离不开手机，不可缺少。在我看来，我认为手机给人们的生活带来的弊大于利。",
+    "第一个坏处是，基本上无论如何，很多学生在手机上浪费了大量时间。譬如，他们用手机随时随地玩游戏，影响了考试成绩，还让家长担心。",
+    "其次，毫无疑问，最重要的是，手机虽然给我们的生活带来极大的方便，也带来危险。学生可以从手机上查到各种各样的信息，有的信息很不健康，会对年轻人有很坏的影响。很多人现在越来越担心交到不好的网友。",
+    "总之，所有的事情都有它的好处和坏处。手机给现代的生活带来了巨大的变化，所以我觉得它的坏处更值得我们注意。"
+   ]
+  },
+  {
+   "title": "Idea notes: should celebrities share their private lives?",
+   "paras": [
+    "每个人有不同的选择。公开生活有利有弊。",
+    "好处：可以谈生活上的困难，解决生活上的问题；有机会帮助别人的生活。",
+    "坏处：每个人有不同的生活，如果他们公开生活，有的时候对年轻人有不好的影响，比如高消费、不好的生活习惯、误导。"
+   ]
+  },
+  {
+   "title": "Idea notes: do we need advertising?",
+   "paras": [
+    "广告影响生活和选择，有利有弊。",
+    "好处：帮助选择买什么，尤其是有选择的时候，可以建议适合你的东西。",
+    "坏处：尤其是在网上，太多的广告总是跳出来，不停地打扰我们的阅读。商家认为广告可以提高声誉，其实对有些人来说没有用。明星代言可能误导大众。"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "title": "Media and technology",
+   "items": [
+    "手机／电子产品的好处和坏处",
+    "学校不支持在课堂上用手机，你同意吗？",
+    "请你给沉迷于电脑游戏的学生什么样的建议？",
+    "明星对年轻人有哪些正面和负面的影响？",
+    "你赞成名人做广告吗？",
+    "年轻人如何平衡生活和学习？",
+    "有人说网络媒体正在取代报纸和电视，你怎么看？",
+    "因为现在越来越多的人关注影视明星或者体育明星的私生活，所以出现了不少“狗仔队”。你认为明星作为公众人物，是不是应该公开他们的生活？",
+    "我们的生活需要广告吗？",
+    "你对明星做广告怎么看？"
+   ]
+  },
+  {
+   "title": "Work and leisure",
+   "items": [
+    "你认为工作和休闲应该如何平衡？",
+    "现在人们的工作时间和方式越来越灵活，有些人甚至可以在家里工作，你觉得现代人的工作压力是越来越大，还是越来越小？为什么？",
+    "英国政府鼓励妇女生了孩子后继续工作，你认为妇女应该留在家里照顾家庭，还是应该和男人一样出去工作？",
+    "在中国，现在有些年轻人放弃大城市的工作和生活，去边远的山区做自愿者，无偿地为孩子们当老师。你赞成他们的决定吗？",
+    "最近在英国，有人向政府提出把工作时间改成每周工作四天。你认为这样的提议好不好？",
+    "现代科学技术的出现对我们处理工作和休闲的关系有什么影响？"
+   ]
+  }
+ ],
+ "research": [
+  {
+   "title": "Food, diet and health",
+   "items": [
+    "How many main cuisines are there in China? Can you name them?",
+    "What are your favourite Chinese dishes, and what are their Chinese names?",
+    "What is the polite, traditional way to sit around the table in a Chinese family, and how does it change with age?",
+    "What is a famous saying in China about keeping healthy?",
+    "What do people in China do or eat to stay healthy and live long?",
+    "Which traditional Chinese medical treatments are popular around the world?",
+    "How does the modern Chinese healthcare system work?"
+   ]
+  },
+  {
+   "title": "Travel, transport and tourism",
+   "items": [
+    "Name five famous tourist cities, regions or provinces in China. Where else would you like to go?",
+    "What makes those places famous: architecture, food, customs, climate, way of life, a different culture?"
+   ]
+  }
+ ],
+ "toolkit": {
+  "vocab": [
+   [
+    "小说人物",
+    "characters of the novel"
+   ],
+   [
+    "主要内容",
+    "main content"
+   ],
+   [
+    "读者",
+    "reader"
+   ],
+   [
+    "悲剧人物",
+    "tragic figure"
+   ],
+   [
+    "艺术表现上主要采用",
+    "in artistic expression it mainly uses"
+   ],
+   [
+    "作品主题",
+    "theme of the work"
+   ],
+   [
+    "人物性格",
+    "a character’s personality"
+   ],
+   [
+    "言语和行动",
+    "words and actions"
+   ],
+   [
+    "角色",
+    "role"
+   ],
+   [
+    "形象",
+    "image, portrayal"
+   ],
+   [
+    "描写手法",
+    "techniques of description"
+   ],
+   [
+    "叙述",
+    "narration, to narrate"
+   ],
+   [
+    "反复出现",
+    "to recur"
+   ],
+   [
+    "表现上",
+    "in terms of expression"
+   ],
+   [
+    "采用",
+    "to adopt, to use"
+   ],
+   [
+    "通过人物的……",
+    "through the character’s …"
+   ],
+   [
+    "勾勒",
+    "to sketch, outline"
+   ],
+   [
+    "刻画",
+    "to portray"
+   ],
+   [
+    "讲述了",
+    "tells of"
+   ],
+   [
+    "塑造",
+    "to create (a character)"
+   ]
+  ],
+  "film": [
+   [
+    "导演",
+    "director"
+   ],
+   [
+    "摄影",
+    "cinematography"
+   ],
+   [
+    "灯光",
+    "lighting"
+   ],
+   [
+    "光影",
+    "light and shadow"
+   ],
+   [
+    "服装",
+    "costume"
+   ],
+   [
+    "化妆",
+    "make-up"
+   ],
+   [
+    "道具",
+    "props"
+   ],
+   [
+    "服化道",
+    "costume, make-up and props"
+   ],
+   [
+    "制片",
+    "producer"
+   ],
+   [
+    "录音",
+    "sound recording"
+   ],
+   [
+    "电影音乐／配乐",
+    "film music, soundtrack"
+   ],
+   [
+    "画内音乐",
+    "music from inside the scene"
+   ],
+   [
+    "画外音乐",
+    "music added over the scene"
+   ],
+   [
+    "镜头",
+    "shot"
+   ],
+   [
+    "长镜头",
+    "long take"
+   ],
+   [
+    "景别",
+    "shot scale"
+   ],
+   [
+    "远景",
+    "long shot"
+   ],
+   [
+    "全景",
+    "full shot"
+   ],
+   [
+    "中景",
+    "medium shot"
+   ],
+   [
+    "近景",
+    "medium close-up"
+   ],
+   [
+    "特写",
+    "close-up"
+   ],
+   [
+    "拍摄角度",
+    "camera angle"
+   ],
+   [
+    "平视",
+    "eye-level angle"
+   ],
+   [
+    "仰拍",
+    "low angle"
+   ],
+   [
+    "俯拍",
+    "high angle"
+   ],
+   [
+    "镜头运动",
+    "camera movement"
+   ],
+   [
+    "摇",
+    "pan"
+   ],
+   [
+    "推",
+    "push in"
+   ],
+   [
+    "拉",
+    "pull back"
+   ],
+   [
+    "移",
+    "track"
+   ],
+   [
+    "跟",
+    "follow"
+   ],
+   [
+    "构图",
+    "composition"
+   ],
+   [
+    "蒙太奇",
+    "montage"
+   ],
+   [
+    "场景",
+    "scene, setting"
+   ],
+   [
+    "场景设计",
+    "set design"
+   ],
+   [
+    "象征",
+    "symbol, symbolism"
+   ],
+   [
+    "对比",
+    "contrast"
+   ],
+   [
+    "伏笔",
+    "foreshadowing"
+   ],
+   [
+    "插叙",
+    "insertion of a flashback"
+   ],
+   [
+    "叙述者",
+    "narrator"
+   ],
+   [
+    "情感基调",
+    "emotional tone"
+   ],
+   [
+    "纪录片风格",
+    "documentary style"
+   ],
+   [
+    "第六代导演",
+    "Sixth Generation director"
+   ],
+   [
+    "城乡二元",
+    "urban–rural divide"
+   ],
+   [
+    "农民工",
+    "migrant worker"
+   ],
+   [
+    "攀比",
+    "to compete in showing off"
+   ],
+   [
+    "尊严",
+    "dignity"
+   ],
+   [
+    "边缘人物",
+    "marginal figures"
+   ]
+  ],
+  "method": [
+   "Know the question word first: 分析 (analyse), 探讨 (explore), 如何 (how) all ask for technique plus effect, not retelling.",
+   "A character has outer features (look, job, habits) and inner features (mind, values). Cover both, with a quote or scene for each.",
+   "Name the technique used to show the character: speech, action, thought, appearance, detail, or the plot itself.",
+   "Link the character to time and place. The story world explains why they act as they do.",
+   "Use words from the work for character traits where you can. Choose each trait word with care, and do not exaggerate.",
+   "Template 1, one sentence: X 是一个……（性格）的……（身份）。 Template 2, listed: X 的性格特点：第一，……；第二，……；第三，……。",
+   "Writing for Paper 2: thesis, then two or three points each with evidence, technique and effect, then a conclusion that answers the question."
+  ],
+  "pigeonQs": [
+   "分析故事中哪些人物的行为反映了什么中国的传统家庭观念？",
+   "作品中如何呈现秋虎的性格？",
+   "作品的结局体现了什么样的精神意义？",
+   "分析邱叔在夏望和秋虎关系中起的作用。",
+   "分析家庭变故对夏望的成长有什么影响。",
+   "分析凤对秋虎的成长有什么影响。",
+   "分析作者选择墓园场景的意义。",
+   "作者用了很大的篇幅描述得到鸽子的过程，为什么？",
+   "探讨作品主题。",
+   "从作品中选择一个人物，并分析作者运用了怎样的语言表现人物的特点。"
+  ],
+  "pigeonPast": [
+   [
+    "2021",
+    "分析夏望对秋虎在态度上和感情上的转变"
+   ],
+   [
+    "2020",
+    "探讨鸽子凤对秋虎的象征意义"
+   ]
+  ],
+  "sample": {
+   "q": "分析小说如何表达秋虎对家人的感情",
+   "paras": [
+    "小说通过各种生动的描写和不同的手法运用表现了秋虎对家人复杂的感情。",
+    "首先，小说通过场景描写、心理描写、动作描写表达了秋虎对爸爸的厌恶、怨恨和愤怒。例如：别的孩子早已经回家了，秋虎却在阴森的墓园不想回家；爸爸不知道在哪儿正赌博呢；秋虎觉得墓地并不比家差。作者通过别的孩子和秋虎的对比以及墓地和家的比较说明了秋虎厌恶赌徒爸爸，父子之间的关系冷漠。当爸爸把秋虎的鸽子卖掉时，作者通过秋虎砸东西的动作描写突出了秋虎对父亲的怨恨和愤怒。",
+    "其次，作者通过插叙，交代了秋虎对妈妈和妹妹的思念。秋虎在墓地等待鸽子的时候，作者插入了秋虎的回忆。当“凤”丢失以后，秋虎又一次想念妈妈和妹妹，和前面的叙述相互照应，突出了秋虎对她们的眷恋之情。",
+    "最后，小说也使用了暗示的手法，通过鸽妈妈离开导致一只鸽子死亡来暗示秋虎对妈妈离开和家庭破碎的伤心和难过。秋虎给自己心爱的鸽子用妹妹的名字“凤”来命名，也暗示着妹妹是秋虎最心爱的人，同时表达了他对妹妹的惦记和牵挂。"
+   ],
+   "why": [
+    "Names the techniques (scene, psychological and action description; flashback; hint) and ties each to a feeling.",
+    "Each point has evidence, a technique and an effect, in that order.",
+    "Uses contrast (the other children against Qiu Hu, the graveyard against home) to carry the argument."
+   ]
+  },
+  "bicycle": [
+   "Facts for context: released 2001, directed by Wang Xiaoshuai (a Sixth Generation director), 113 minutes, Mandarin. It won the Silver Bear (Jury Grand Prize) at the Berlin Film Festival.",
+   "The bicycle is a tool of work for Gui and a mark of status for Jian. Say what it means to each boy and why.",
+   "Their first appearances are framed differently: Gui is picked out in a plain centred frame among other workers, and the shots of the two boys use different shot scales to show country against city.",
+   "The argument between Jian and his father pulls most of the main characters into one scene, so many tensions show at once.",
+   "The camera likes long takes and keeps its distance, almost like a documentary. This gives a cool, detached tone and leaves judgement to the viewer.",
+   "The theme music returns at key moments: when Gui gets his job, when the bike is stolen and at the end, when he carries the broken bike. Use it to talk about mood.",
+   "Hongqin is not needed for the main plot but adds depth to the world around the boys.",
+   "Courtship scenes use actions and stunts more than talk. Link this to Jian’s need to be seen and respected.",
+   "Themes to link: migration and the urban–rural gap, equality and dignity, peer pressure, and the people the city overlooks."
+  ],
+  "links": [
+   [
+    "Leeds University Writing Chinese book club page on 《一只叫凤的鸽子》",
+    "https://writingchinese.leeds.ac.uk/book-club/september-cao-wenxuan-%E6%9B%B9%E6%96%87%E8%BD%A9/%E4%B8%80%E5%8F%AA%E5%8F%AB%E5%87%A4%E7%9A%84%E9%B8%BD%E5%AD%90/"
+   ]
+  ]
+ }
+}

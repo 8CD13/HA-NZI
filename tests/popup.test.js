@@ -97,6 +97,21 @@ const F = 'file://' + path.resolve('dist/index.html');
   await B.evaluate(() => { document.querySelectorAll('.dlg').forEach(d => d.remove()); addWord('电视', '', 'television', '', ''); }); await B.waitForTimeout(50);
   ok(await B.evaluate(() => S.vocab.some(v => v.c === '电视')), 'unrelated words are added normally');
   ok(await B.evaluate(() => { const n = S.vocab.length; return addWordQuiet('电视') === false && S.vocab.length === n; }), 'batch/import path skips an exact duplicate');
+  // ---- Study notes pages
+  const N = await mk({ viewport: { width: 390, height: 800 }, hasTouch: true, isMobile: true });
+  const errs = []; N.on('pageerror', e => errs.push(e.message));
+  for (const [h, re] of [['phrases', /Linking words by purpose[\s\S]*Frames for Answers/], ['topicnotes', /Topic Map[\s\S]*Practice Questions/], ['setnotes', /Essay Vocabulary[\s\S]*Film Vocabulary/], ['speaking/irp', /Starter Topics/], ['irp', /Starter Topics/]]) {
+    await N.goto(F + '#' + h); await N.waitForTimeout(400);
+    if (h === 'speaking/irp') continue;
+    ok(await N.evaluate(re => re.test(document.querySelector('main').textContent) || re.test(document.querySelector('main').innerText), re) , 'page #' + h + ' renders its sections');
+    ok(await N.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'page #' + h + ' does not overflow at 390px');
+  }
+  await N.goto(F + '#phrases'); await N.waitForTimeout(300); await N.click('[data-fmt="phrases-j"]'); await N.click('#fm-phrases-j a:nth-child(3)'); await N.waitForTimeout(300);
+  ok(await N.evaluate(() => scrollY > 300), 'jump menu scrolls to the section');
+  await N.goto(F + '#practice'); await N.waitForTimeout(300);
+  ok(await N.evaluate(() => ['topicnotes', 'setnotes', 'phrases'].every(h => document.querySelector(`a.card[href="#${h}"]`))), 'Practice > Reference links to the new pages');
+  ok(await N.evaluate(() => !document.querySelector('.menu a[href="#topicnotes"]') && !document.querySelector('.sq a[href="#topicnotes"]')), 'new pages are not in the hamburger menu or on the home page');
+  ok(errs.length === 0, 'no page errors on the new pages');
   await b.close();
   if (fails.length) { console.log('\nFAILED:\n' + fails.join('\n')); process.exit(1); } console.log('\nALL PASSED');
 })();

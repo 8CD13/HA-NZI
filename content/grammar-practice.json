@@ -1,0 +1,2277 @@
+{
+ "note": "Gap-fill sets made from the teacher Edexcel grammar list practice booklet. Only the booklet answer is accepted. The word choices (where the booklet gave them) are printed after each sentence.",
+ "sets": [
+  {
+   "id": "gl-001",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Collective Nouns",
+   "setNumber": 1,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "学校组织了一场精彩的演出，吸引了许多__前来观看。",
+     "answer": "师生",
+     "accepted": [
+      "师生"
+     ],
+     "answerPinyin": "shī shēng",
+     "fullSentence": "学校组织了一场精彩的演出，吸引了许多师生前来观看。",
+     "english": "",
+     "grammar": "Collective Nouns",
+     "id": "gl-001-1"
+    },
+    {
+     "prompt": "这对__感情非常好，结婚三十年依然相敬如宾。",
+     "answer": "夫妻",
+     "accepted": [
+      "夫妻"
+     ],
+     "answerPinyin": "fū qī",
+     "fullSentence": "这对夫妻感情非常好，结婚三十年依然相敬如宾。",
+     "english": "",
+     "grammar": "Collective Nouns",
+     "id": "gl-001-2"
+    },
+    {
+     "prompt": "班级里的__共同努力，一起为即将到来的考试做准备。",
+     "answer": "师生",
+     "accepted": [
+      "师生"
+     ],
+     "answerPinyin": "shī shēng",
+     "fullSentence": "班级里的师生共同努力，一起为即将到来的考试做准备。",
+     "english": "",
+     "grammar": "Collective Nouns",
+     "id": "gl-001-3"
+    },
+    {
+     "prompt": "为了孩子的教育问题，__俩经常讨论到深夜。",
+     "answer": "夫妻",
+     "accepted": [
+      "夫妻"
+     ],
+     "answerPinyin": "fū qī",
+     "fullSentence": "为了孩子的教育问题，夫妻俩经常讨论到深夜。",
+     "english": "",
+     "grammar": "Collective Nouns",
+     "id": "gl-001-4"
+    },
+    {
+     "prompt": "这家饭馆的菜品很受欢迎，每天都坐满了前来用餐的__顾客。",
+     "answer": "中外",
+     "accepted": [
+      "中外"
+     ],
+     "answerPinyin": "zhōng wài",
+     "fullSentence": "这家饭馆的菜品很受欢迎，每天都坐满了前来用餐的中外顾客。",
+     "english": "",
+     "grammar": "Collective Nouns",
+     "id": "gl-001-5"
+    },
+    {
+     "prompt": "他家有三个__，两个哥哥，一个妹妹。",
+     "answer": "兄弟",
+     "accepted": [
+      "兄弟"
+     ],
+     "answerPinyin": "xiōng dì",
+     "fullSentence": "他家有三个兄弟，两个哥哥，一个妹妹。",
+     "english": "",
+     "grammar": "Collective Nouns",
+     "id": "gl-001-6"
+    }
+   ]
+  },
+  {
+   "id": "gl-002",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Collective Nouns",
+   "setNumber": 2,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "现代社会，很多__成年后都会外出工作，独立生活。",
+     "answer": "子女",
+     "accepted": [
+      "子女"
+     ],
+     "answerPinyin": "zǐ nǚ",
+     "fullSentence": "现代社会，很多子女成年后都会外出工作，独立生活。",
+     "english": "",
+     "grammar": "Collective Nouns",
+     "id": "gl-002-1"
+    },
+    {
+     "prompt": "博物馆里陈列着许多精美的艺术品，体现了__文化的交流与融合。",
+     "answer": "中外",
+     "accepted": [
+      "中外"
+     ],
+     "answerPinyin": "zhōng wài",
+     "fullSentence": "博物馆里陈列着许多精美的艺术品，体现了中外文化的交流与融合。",
+     "english": "",
+     "grammar": "Collective Nouns",
+     "id": "gl-002-2"
+    },
+    {
+     "prompt": "台风过后，港口停靠的许多__都受到了不同程度的损坏。",
+     "answer": "船只",
+     "accepted": [
+      "船只"
+     ],
+     "answerPinyin": "chuán zhī",
+     "fullSentence": "台风过后，港口停靠的许多船只都受到了不同程度的损坏。",
+     "english": "",
+     "grammar": "Collective Nouns",
+     "id": "gl-002-3"
+    },
+    {
+     "prompt": "发生火灾时，请迅速撤离，不要贪恋个人__，生命安全最重要。",
+     "answer": "财物",
+     "accepted": [
+      "财物"
+     ],
+     "answerPinyin": "cái wù",
+     "fullSentence": "发生火灾时，请迅速撤离，不要贪恋个人财物，生命安全最重要。",
+     "english": "",
+     "grammar": "Collective Nouns",
+     "id": "gl-002-4"
+    },
+    {
+     "prompt": "仓库里堆满了准备出口的优质__，包括棉布、丝绸等。",
+     "answer": "布匹",
+     "accepted": [
+      "布匹"
+     ],
+     "answerPinyin": "bù pǐ",
+     "fullSentence": "仓库里堆满了准备出口的优质布匹，包括棉布、丝绸等。",
+     "english": "",
+     "grammar": "Collective Nouns",
+     "id": "gl-002-5"
+    },
+    {
+     "prompt": "这个路口经常堵车，因为来往的__实在太多了。",
+     "answer": "车辆",
+     "accepted": [
+      "车辆"
+     ],
+     "answerPinyin": "chē liàng",
+     "fullSentence": "这个路口经常堵车，因为来往的车辆实在太多了。",
+     "english": "",
+     "grammar": "Collective Nouns",
+     "id": "gl-002-6"
+    }
+   ]
+  },
+  {
+   "id": "gl-003",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Collective Nouns",
+   "setNumber": 3,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "会议室里的__摆放得整整齐齐，为会议做好了准备。",
+     "answer": "桌椅",
+     "accepted": [
+      "桌椅"
+     ],
+     "answerPinyin": "zhuō yǐ",
+     "fullSentence": "会议室里的桌椅摆放得整整齐齐，为会议做好了准备。",
+     "english": "",
+     "grammar": "Collective Nouns",
+     "id": "gl-003-1"
+    },
+    {
+     "prompt": "办公室应该节约使用__，尽量双面打印，减少浪费。",
+     "answer": "纸张",
+     "accepted": [
+      "纸张"
+     ],
+     "answerPinyin": "zhǐ zhāng",
+     "fullSentence": "办公室应该节约使用纸张，尽量双面打印，减少浪费。",
+     "english": "",
+     "grammar": "Collective Nouns",
+     "id": "gl-003-2"
+    },
+    {
+     "prompt": "__关系不只是教书和读书，更多的是一种情感的交流。",
+     "answer": "师生",
+     "accepted": [
+      "师生"
+     ],
+     "answerPinyin": "shī shēng",
+     "fullSentence": "师生关系不只是教书和读书，更多的是一种情感的交流。",
+     "english": "",
+     "grammar": "Collective Nouns",
+     "id": "gl-003-3"
+    },
+    {
+     "prompt": "一个国家的长远发展，最重要的资源不是石油，而是高素质的__。",
+     "answer": "人才",
+     "accepted": [
+      "人才"
+     ],
+     "answerPinyin": "rén cái",
+     "fullSentence": "一个国家的长远发展，最重要的资源不是石油，而是高素质的人才。",
+     "english": "",
+     "grammar": "Collective Nouns",
+     "id": "gl-003-4"
+    },
+    {
+     "prompt": "许多优秀的运动员都把自己的成功归功于__从小对他们的教育。",
+     "answer": "父母",
+     "accepted": [
+      "父母"
+     ],
+     "answerPinyin": "fù mǔ",
+     "fullSentence": "许多优秀的运动员都把自己的成功归功于父母从小对他们的教育。",
+     "english": "",
+     "grammar": "Collective Nouns",
+     "id": "gl-003-5"
+    },
+    {
+     "prompt": "这里的图书馆很大，各类__和杂志摆放得整整齐齐。",
+     "answer": "书籍",
+     "accepted": [
+      "书籍"
+     ],
+     "answerPinyin": "shū jí",
+     "fullSentence": "这里的图书馆很大，各类书籍和杂志摆放得整整齐齐。",
+     "english": "",
+     "grammar": "Collective Nouns",
+     "id": "gl-003-6"
+    }
+   ]
+  },
+  {
+   "id": "gl-004",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Noun Suffixes",
+   "setNumber": 1,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "学习汉语很__。",
+     "answer": "重要",
+     "accepted": [
+      "重要"
+     ],
+     "answerPinyin": "zhòng yào",
+     "fullSentence": "学习汉语很重要。",
+     "english": "",
+     "grammar": "Noun Suffixes",
+     "id": "gl-004-1"
+    },
+    {
+     "prompt": "这是__的房子。",
+     "answer": "现代化",
+     "accepted": [
+      "现代化"
+     ],
+     "answerPinyin": "xiàn dài huà",
+     "fullSentence": "这是现代化的房子。",
+     "english": "",
+     "grammar": "Noun Suffixes",
+     "id": "gl-004-2"
+    },
+    {
+     "prompt": "老师说了学习汉语的__。",
+     "answer": "重要性",
+     "accepted": [
+      "重要性"
+     ],
+     "answerPinyin": "zhòng yào xìng",
+     "fullSentence": "老师说了学习汉语的重要性。",
+     "english": "",
+     "grammar": "Noun Suffixes",
+     "id": "gl-004-3"
+    },
+    {
+     "prompt": "中国正在进行__建设。",
+     "answer": "现代化",
+     "accepted": [
+      "现代化"
+     ],
+     "answerPinyin": "xiàn dài huà",
+     "fullSentence": "中国正在进行现代化建设。",
+     "english": "",
+     "grammar": "Noun Suffixes",
+     "id": "gl-004-4"
+    },
+    {
+     "prompt": "学生要学习__新东西。",
+     "answer": "创造",
+     "accepted": [
+      "创造"
+     ],
+     "answerPinyin": "chuàng zào",
+     "fullSentence": "学生要学习创造新东西。",
+     "english": "",
+     "grammar": "Noun Suffixes",
+     "id": "gl-004-5"
+    },
+    {
+     "prompt": "这个工作需要__的思维。",
+     "answer": "创造性",
+     "accepted": [
+      "创造性"
+     ],
+     "answerPinyin": "chuàng zào xìng",
+     "fullSentence": "这个工作需要创造性的思维。",
+     "english": "",
+     "grammar": "Noun Suffixes",
+     "id": "gl-004-6"
+    }
+   ]
+  },
+  {
+   "id": "gl-005",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Noun Suffixes",
+   "setNumber": 2,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "保护环境是__的问题，需要每个国家共同努力。",
+     "answer": "全球",
+     "accepted": [
+      "全球"
+     ],
+     "answerPinyin": "quán qiú",
+     "fullSentence": "保护环境是全球的问题，需要每个国家共同努力。",
+     "english": "",
+     "grammar": "Noun Suffixes",
+     "id": "gl-005-1"
+    },
+    {
+     "prompt": "互联网的发展加速了经济__的进程。",
+     "answer": "全球化",
+     "accepted": [
+      "全球化"
+     ],
+     "answerPinyin": "quán qiú huà",
+     "fullSentence": "互联网的发展加速了经济全球化的进程。",
+     "english": "",
+     "grammar": "Noun Suffixes",
+     "id": "gl-005-2"
+    },
+    {
+     "prompt": "我们可以在商店买到来自__不同地方的商品。",
+     "answer": "全球",
+     "accepted": [
+      "全球"
+     ],
+     "answerPinyin": "quán qiú",
+     "fullSentence": "我们可以在商店买到来自全球不同地方的商品。",
+     "english": "",
+     "grammar": "Noun Suffixes",
+     "id": "gl-005-3"
+    },
+    {
+     "prompt": "这个国家在过去几十年里完成了快速__。",
+     "answer": "工业化",
+     "accepted": [
+      "工业化"
+     ],
+     "answerPinyin": "gōng yè huà",
+     "fullSentence": "这个国家在过去几十年里完成了快速工业化。",
+     "english": "",
+     "grammar": "Noun Suffixes",
+     "id": "gl-005-4"
+    },
+    {
+     "prompt": "发展高新技术__是未来的方向。",
+     "answer": "工业",
+     "accepted": [
+      "工业"
+     ],
+     "answerPinyin": "gōng yè",
+     "fullSentence": "发展高新技术工业是未来的方向。",
+     "english": "",
+     "grammar": "Noun Suffixes",
+     "id": "gl-005-5"
+    },
+    {
+     "prompt": "这个城市有很多大__工厂。",
+     "answer": "工业化",
+     "accepted": [
+      "工业化"
+     ],
+     "answerPinyin": "gōng yè huà",
+     "fullSentence": "这个城市有很多大工业化工厂。",
+     "english": "",
+     "grammar": "Noun Suffixes",
+     "id": "gl-005-6"
+    }
+   ]
+  },
+  {
+   "id": "gl-006",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Noun Suffixes",
+   "setNumber": 3,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "glass cup__         tomorrow's class 明天的课",
+     "answer": "水杯子",
+     "accepted": [
+      "水杯子"
+     ],
+     "answerPinyin": "shuǐ bēi zi",
+     "fullSentence": "glass cup水杯子         tomorrow's class 明天的课",
+     "english": "",
+     "grammar": "Noun Suffixes",
+     "id": "gl-006-1"
+    },
+    {
+     "prompt": "roast duck (Fixed term) __",
+     "answer": "烤鸭",
+     "accepted": [
+      "烤鸭"
+     ],
+     "answerPinyin": "kǎo yā",
+     "fullSentence": "roast duck (Fixed term) 烤鸭",
+     "english": "",
+     "grammar": "Noun Suffixes",
+     "id": "gl-006-2"
+    },
+    {
+     "prompt": "written characters (Result) __",
+     "answer": "写汉字",
+     "accepted": [
+      "写汉字"
+     ],
+     "answerPinyin": "xiě hàn zì",
+     "fullSentence": "written characters (Result) 写汉字",
+     "english": "",
+     "grammar": "Noun Suffixes",
+     "id": "gl-006-3"
+    },
+    {
+     "prompt": "a very new design__",
+     "answer": "新设计",
+     "accepted": [
+      "新设计"
+     ],
+     "answerPinyin": "xīn shè jì",
+     "fullSentence": "a very new design新设计",
+     "english": "",
+     "grammar": "Noun Suffixes",
+     "id": "gl-006-4"
+    }
+   ]
+  },
+  {
+   "id": "gl-007",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Adjective Reduplication",
+   "setNumber": 1,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "妈妈把房间收拾得__(clean)，一尘不染。",
+     "answer": "干干净净",
+     "accepted": [
+      "干干净净"
+     ],
+     "answerPinyin": "gān gān jìng jìng",
+     "fullSentence": "妈妈把房间收拾得干干净净(clean)，一尘不染。",
+     "english": "",
+     "grammar": "Adjective Reduplication",
+     "id": "gl-007-1"
+    },
+    {
+     "prompt": "老师要求学生把字写得__(clear)，不能潦草。",
+     "answer": "清清楚楚",
+     "accepted": [
+      "清清楚楚"
+     ],
+     "answerPinyin": "qīng qīng chǔ chǔ",
+     "fullSentence": "老师要求学生把字写得清清楚楚(clear)，不能潦草。",
+     "english": "",
+     "grammar": "Adjective Reduplication",
+     "id": "gl-007-2"
+    },
+    {
+     "prompt": "春节到了，村子里到处都__(happy)的，充满了节日气氛。",
+     "answer": "开开心心",
+     "accepted": [
+      "开开心心"
+     ],
+     "answerPinyin": "kāi kāi xīn xīn",
+     "fullSentence": "春节到了，村子里到处都开开心心(happy)的，充满了节日气氛。",
+     "english": "",
+     "grammar": "Adjective Reduplication",
+     "id": "gl-007-3"
+    },
+    {
+     "prompt": "他做事总是__(careless)，所以经常犯小错误。",
+     "answer": "马马虎虎",
+     "accepted": [
+      "马马虎虎"
+     ],
+     "answerPinyin": "mǎ mǎ hǔ hǔ",
+     "fullSentence": "他做事总是马马虎虎(careless)，所以经常犯小错误。",
+     "english": "",
+     "grammar": "Adjective Reduplication",
+     "id": "gl-007-4"
+    },
+    {
+     "prompt": "放学后，教室里变得__(quiet)，一个人都没有了。",
+     "answer": "安安静静",
+     "accepted": [
+      "安安静静"
+     ],
+     "answerPinyin": "ān ān jìng jìng",
+     "fullSentence": "放学后，教室里变得安安静静(quiet)，一个人都没有了。",
+     "english": "",
+     "grammar": "Adjective Reduplication",
+     "id": "gl-007-5"
+    },
+    {
+     "prompt": "经过治疗，病人终于__(safely)地出院了。",
+     "answer": "安安全全",
+     "accepted": [
+      "安安全全"
+     ],
+     "answerPinyin": "ān ān quán quán",
+     "fullSentence": "经过治疗，病人终于安安全全(safely)地出院了。",
+     "english": "",
+     "grammar": "Adjective Reduplication",
+     "id": "gl-007-6"
+    },
+    {
+     "prompt": "小女孩穿上新裙子，打扮得__(pretty)，准备去参加舞会。",
+     "answer": "漂漂亮亮",
+     "accepted": [
+      "漂漂亮亮"
+     ],
+     "answerPinyin": "piāo piāo liàng liàng",
+     "fullSentence": "小女孩穿上新裙子，打扮得漂漂亮亮(pretty)，准备去参加舞会。",
+     "english": "",
+     "grammar": "Adjective Reduplication",
+     "id": "gl-007-7"
+    },
+    {
+     "prompt": "虽然他没有直接说，但我心里__(clear)，知道他是什么意思。",
+     "answer": "清清楚楚",
+     "accepted": [
+      "清清楚楚"
+     ],
+     "answerPinyin": "qīng qīng chǔ chǔ",
+     "fullSentence": "虽然他没有直接说，但我心里清清楚楚(clear)，知道他是什么意思。",
+     "english": "",
+     "grammar": "Adjective Reduplication",
+     "id": "gl-007-8"
+    }
+   ]
+  },
+  {
+   "id": "gl-008",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Adjective Collocations",
+   "setNumber": 1,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "老师对学生的要求非常__，希望他们能取得好成绩。（严格 / 严肃 / 严重）",
+     "answer": "严格",
+     "accepted": [
+      "严格"
+     ],
+     "answerPinyin": "yán gé",
+     "fullSentence": "老师对学生的要求非常严格，希望他们能取得好成绩。",
+     "english": "",
+     "grammar": "Adjective Collocations",
+     "id": "gl-008-1"
+    },
+    {
+     "prompt": "开会时，大家的表情都很__，因为会议的主题很重要。（严格 / 严肃 / 严重）",
+     "answer": "严肃",
+     "accepted": [
+      "严肃"
+     ],
+     "answerPinyin": "yán sù",
+     "fullSentence": "开会时，大家的表情都很严肃，因为会议的主题很重要。",
+     "english": "",
+     "grammar": "Adjective Collocations",
+     "id": "gl-008-2"
+    },
+    {
+     "prompt": "他犯了一个__的错误，需要承担后果。（严格 / 严肃 / 严重）",
+     "answer": "严重",
+     "accepted": [
+      "严重"
+     ],
+     "answerPinyin": "yán zhòng",
+     "fullSentence": "他犯了一个严重的错误，需要承担后果。",
+     "english": "",
+     "grammar": "Adjective Collocations",
+     "id": "gl-008-3"
+    },
+    {
+     "prompt": "医生告诉他，他的病情很__，需要马上住院治疗。（严格 / 严肃 / 严重）",
+     "answer": "严重",
+     "accepted": [
+      "严重"
+     ],
+     "answerPinyin": "yán zhòng",
+     "fullSentence": "医生告诉他，他的病情很严重，需要马上住院治疗。",
+     "english": "",
+     "grammar": "Adjective Collocations",
+     "id": "gl-008-4"
+    },
+    {
+     "prompt": "军队的纪律非常__，每个人都必须遵守。（严格 / 严肃 / 严重）",
+     "answer": "严格",
+     "accepted": [
+      "严格"
+     ],
+     "answerPinyin": "yán gé",
+     "fullSentence": "军队的纪律非常严格，每个人都必须遵守。",
+     "english": "",
+     "grammar": "Adjective Collocations",
+     "id": "gl-008-5"
+    },
+    {
+     "prompt": "请大家保持__的态度，不要在课堂上开玩笑。（严格 / 严肃 / 严重）",
+     "answer": "严肃",
+     "accepted": [
+      "严肃"
+     ],
+     "answerPinyin": "yán sù",
+     "fullSentence": "请大家保持严肃的态度，不要在课堂上开玩笑。",
+     "english": "",
+     "grammar": "Adjective Collocations",
+     "id": "gl-008-6"
+    }
+   ]
+  },
+  {
+   "id": "gl-009",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Referential Adverbs",
+   "setNumber": 1,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "今天的电影晚上八点开始，他七点__到了电影院。",
+     "answer": "就",
+     "accepted": [
+      "就"
+     ],
+     "answerPinyin": "jiù",
+     "fullSentence": "今天的电影晚上八点开始，他七点就到了电影院。",
+     "english": "",
+     "grammar": "Referential Adverbs",
+     "id": "gl-009-1"
+    },
+    {
+     "prompt": "昨天我买了三本书，今天我__买了两本。",
+     "answer": "又",
+     "accepted": [
+      "又"
+     ],
+     "answerPinyin": "yòu",
+     "fullSentence": "昨天我买了三本书，今天我又买了两本。",
+     "english": "",
+     "grammar": "Referential Adverbs",
+     "id": "gl-009-2"
+    },
+    {
+     "prompt": "爸爸和妈妈__是医生，他们在同一家医院工作。",
+     "answer": "都",
+     "accepted": [
+      "都"
+     ],
+     "answerPinyin": "dōu",
+     "fullSentence": "爸爸和妈妈都是医生，他们在同一家医院工作。",
+     "english": "",
+     "grammar": "Referential Adverbs",
+     "id": "gl-009-3"
+    },
+    {
+     "prompt": "虽然这个包裹很重，他__一个人把它搬上了楼。",
+     "answer": "却",
+     "accepted": [
+      "却"
+     ],
+     "answerPinyin": "què",
+     "fullSentence": "虽然这个包裹很重，他却一个人把它搬上了楼。",
+     "english": "",
+     "grammar": "Referential Adverbs",
+     "id": "gl-009-4"
+    },
+    {
+     "prompt": "老师刚才说的话你听懂了吗？如果没有，请他__说一遍。",
+     "answer": "再",
+     "accepted": [
+      "再"
+     ],
+     "answerPinyin": "zài",
+     "fullSentence": "老师刚才说的话你听懂了吗？如果没有，请他再说一遍。",
+     "english": "",
+     "grammar": "Referential Adverbs",
+     "id": "gl-009-5"
+    },
+    {
+     "prompt": "昨晚的作业太难了，我写到深夜十二点__写完。",
+     "answer": "才",
+     "accepted": [
+      "才"
+     ],
+     "answerPinyin": "cái",
+     "fullSentence": "昨晚的作业太难了，我写到深夜十二点才写完。",
+     "english": "",
+     "grammar": "Referential Adverbs",
+     "id": "gl-009-6"
+    }
+   ]
+  },
+  {
+   "id": "gl-010",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Referential Adverbs",
+   "setNumber": 2,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "他两点半__来了。",
+     "answer": "就",
+     "accepted": [
+      "就"
+     ],
+     "answerPinyin": "jiù",
+     "fullSentence": "他两点半就来了。",
+     "english": "",
+     "grammar": "Referential Adverbs",
+     "id": "gl-010-1"
+    },
+    {
+     "prompt": "今天的天气很冷，__下起了大雨。",
+     "answer": "还",
+     "accepted": [
+      "还"
+     ],
+     "answerPinyin": "hái",
+     "fullSentence": "今天的天气很冷，还下起了大雨。",
+     "english": "",
+     "grammar": "Referential Adverbs",
+     "id": "gl-010-2"
+    },
+    {
+     "prompt": "我喜欢吃水果，苹果、香蕉、西瓜我__爱吃。",
+     "answer": "也",
+     "accepted": [
+      "也"
+     ],
+     "answerPinyin": "yě",
+     "fullSentence": "我喜欢吃水果，苹果、香蕉、西瓜我也爱吃。",
+     "english": "",
+     "grammar": "Referential Adverbs",
+     "id": "gl-010-3"
+    },
+    {
+     "prompt": "我请他帮忙，他__不肯，真是小气。",
+     "answer": "却",
+     "accepted": [
+      "却"
+     ],
+     "answerPinyin": "què",
+     "fullSentence": "我请他帮忙，他却不肯，真是小气。",
+     "english": "",
+     "grammar": "Referential Adverbs",
+     "id": "gl-010-4"
+    },
+    {
+     "prompt": "昨天我看了一本书，今天想__看一遍。",
+     "answer": "再",
+     "accepted": [
+      "再"
+     ],
+     "answerPinyin": "zài",
+     "fullSentence": "昨天我看了一本书，今天想再看一遍。",
+     "english": "",
+     "grammar": "Referential Adverbs",
+     "id": "gl-010-5"
+    },
+    {
+     "prompt": "我没去过北京，他__没去过。",
+     "answer": "也",
+     "accepted": [
+      "也"
+     ],
+     "answerPinyin": "yě",
+     "fullSentence": "我没去过北京，他也没去过。",
+     "english": "",
+     "grammar": "Referential Adverbs",
+     "id": "gl-010-6"
+    }
+   ]
+  },
+  {
+   "id": "gl-011",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Referential Adverbs",
+   "setNumber": 3,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "他说了很多，我__听懂了一点点。",
+     "answer": "只",
+     "accepted": [
+      "只"
+     ],
+     "answerPinyin": "zhǐ",
+     "fullSentence": "他说了很多，我只听懂了一点点。",
+     "english": "",
+     "grammar": "Referential Adverbs",
+     "id": "gl-011-1"
+    },
+    {
+     "prompt": "虽然工作很忙，他__坚持每天锻炼身体。",
+     "answer": "还",
+     "accepted": [
+      "还"
+     ],
+     "answerPinyin": "hái",
+     "fullSentence": "虽然工作很忙，他还坚持每天锻炼身体。",
+     "english": "",
+     "grammar": "Referential Adverbs",
+     "id": "gl-011-2"
+    },
+    {
+     "prompt": "你先吃饭，吃完饭__洗澡。",
+     "answer": "再",
+     "accepted": [
+      "再"
+     ],
+     "answerPinyin": "zài",
+     "fullSentence": "你先吃饭，吃完饭再洗澡。",
+     "english": "",
+     "grammar": "Referential Adverbs",
+     "id": "gl-011-3"
+    }
+   ]
+  },
+  {
+   "id": "gl-012",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Degree Adverbs",
+   "setNumber": 1,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "北京的冬天__冷，你应该多穿点衣服。",
+     "answer": "真/特别/太/很",
+     "accepted": [
+      "真/特别/太/很"
+     ],
+     "answerPinyin": "zhēn / tè bié / tài / hěn",
+     "fullSentence": "北京的冬天真/特别/太/很冷，你应该多穿点衣服。",
+     "english": "",
+     "grammar": "Degree Adverbs",
+     "id": "gl-012-1"
+    },
+    {
+     "prompt": "昨天的电影很好看，今天的电影__好看。",
+     "answer": "不太",
+     "accepted": [
+      "不太"
+     ],
+     "answerPinyin": "bù tài",
+     "fullSentence": "昨天的电影很好看，今天的电影不太好看。",
+     "english": "",
+     "grammar": "Degree Adverbs",
+     "id": "gl-012-2"
+    },
+    {
+     "prompt": "你做得__好！老师一定会表扬你的。",
+     "answer": "真",
+     "accepted": [
+      "真"
+     ],
+     "answerPinyin": "zhēn",
+     "fullSentence": "你做得真好！老师一定会表扬你的。",
+     "english": "",
+     "grammar": "Degree Adverbs",
+     "id": "gl-012-3"
+    },
+    {
+     "prompt": "妹妹比姐姐跳舞跳得__好。",
+     "answer": "更",
+     "accepted": [
+      "更"
+     ],
+     "answerPinyin": "gèng",
+     "fullSentence": "妹妹比姐姐跳舞跳得更好。",
+     "english": "",
+     "grammar": "Degree Adverbs",
+     "id": "gl-012-4"
+    },
+    {
+     "prompt": "这条裙子__漂亮了，我很喜欢！",
+     "answer": "太",
+     "accepted": [
+      "太"
+     ],
+     "answerPinyin": "tài",
+     "fullSentence": "这条裙子太漂亮了，我很喜欢！",
+     "english": "",
+     "grammar": "Degree Adverbs",
+     "id": "gl-012-5"
+    },
+    {
+     "prompt": "听说自己获得了第一名，他感到__激动。",
+     "answer": "无比/极其",
+     "accepted": [
+      "无比/极其"
+     ],
+     "answerPinyin": "wú bǐ / jí qí",
+     "fullSentence": "听说自己获得了第一名，他感到无比/极其激动。",
+     "english": "",
+     "grammar": "Degree Adverbs",
+     "id": "gl-012-6"
+    }
+   ]
+  },
+  {
+   "id": "gl-013",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Degree Adverbs",
+   "setNumber": 2,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "这部电影的情节__复杂，我看了两遍才完全明白。",
+     "answer": "极其/相当/比较",
+     "accepted": [
+      "极其/相当/比较"
+     ],
+     "answerPinyin": "jí qí / xiāng dāng / bǐ jiào",
+     "fullSentence": "这部电影的情节极其/相当/比较复杂，我看了两遍才完全明白。",
+     "english": "",
+     "grammar": "Degree Adverbs",
+     "id": "gl-013-1"
+    },
+    {
+     "prompt": "这个任务__简单，我一个人就能完成。",
+     "answer": "极其/相当/比较",
+     "accepted": [
+      "极其/相当/比较"
+     ],
+     "answerPinyin": "jí qí / xiāng dāng / bǐ jiào",
+     "fullSentence": "这个任务极其/相当/比较简单，我一个人就能完成。",
+     "english": "",
+     "grammar": "Degree Adverbs",
+     "id": "gl-013-2"
+    },
+    {
+     "prompt": "这几天天气__寒冷，出门一定要注意保暖。",
+     "answer": "比较",
+     "accepted": [
+      "比较"
+     ],
+     "answerPinyin": "bǐ jiào",
+     "fullSentence": "这几天天气比较寒冷，出门一定要注意保暖。",
+     "english": "",
+     "grammar": "Degree Adverbs",
+     "id": "gl-013-3"
+    },
+    {
+     "prompt": "他的工作能力__强，老板很信任他。",
+     "answer": "相当/比较",
+     "accepted": [
+      "相当/比较"
+     ],
+     "answerPinyin": "xiāng dāng / bǐ jiào",
+     "fullSentence": "他的工作能力相当/比较强，老板很信任他。",
+     "english": "",
+     "grammar": "Degree Adverbs",
+     "id": "gl-013-4"
+    },
+    {
+     "prompt": "看到祖国日益强大，我们感到__自豪。",
+     "answer": "无比/极其/相当",
+     "accepted": [
+      "无比/极其/相当"
+     ],
+     "answerPinyin": "wú bǐ / jí qí / xiāng dāng",
+     "fullSentence": "看到祖国日益强大，我们感到无比/极其/相当自豪。",
+     "english": "",
+     "grammar": "Degree Adverbs",
+     "id": "gl-013-5"
+    }
+   ]
+  },
+  {
+   "id": "gl-014",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Prepositions",
+   "setNumber": 1,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "他上大学的专业__是医学，但毕业后却成了一名老师。（本来 / 原来 / 后来 / 即将）",
+     "answer": "本来",
+     "accepted": [
+      "本来"
+     ],
+     "answerPinyin": "běn lái",
+     "fullSentence": "他上大学的专业本来是医学，但毕业后却成了一名老师。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-014-1"
+    },
+    {
+     "prompt": "火车__发车，请各位旅客拿好行李准备上车。（本来 / 原来 / 后来 / 即将）",
+     "answer": "即将",
+     "accepted": [
+      "即将"
+     ],
+     "answerPinyin": "jí jiāng",
+     "fullSentence": "火车即将发车，请各位旅客拿好行李准备上车。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-014-2"
+    },
+    {
+     "prompt": "我们约定下午见面，__他有事来不了了。（本来 / 原来 / 后来 / 即将）",
+     "answer": "后来",
+     "accepted": [
+      "后来"
+     ],
+     "answerPinyin": "hòu lái",
+     "fullSentence": "我们约定下午见面，后来他有事来不了了。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-014-3"
+    },
+    {
+     "prompt": "看完那封信，我才发现，__他早就知道了真相。（本来 / 原来 / 后来 / 即将）",
+     "answer": "原来",
+     "accepted": [
+      "原来"
+     ],
+     "answerPinyin": "yuán lái",
+     "fullSentence": "看完那封信，我才发现，原来他早就知道了真相。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-014-4"
+    },
+    {
+     "prompt": "飞机__上海起飞，飞往伦敦。（从 / 在 / 到 / 于 / 自 / 至）",
+     "answer": "从",
+     "accepted": [
+      "从"
+     ],
+     "answerPinyin": "cóng",
+     "fullSentence": "飞机从上海起飞，飞往伦敦。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-014-5"
+    },
+    {
+     "prompt": "这场会议将从早上九点持续__下午五点。（从 / 在 / 到 / 于 / 自 / 至）",
+     "answer": "到",
+     "accepted": [
+      "到"
+     ],
+     "answerPinyin": "dào",
+     "fullSentence": "这场会议将从早上九点持续到下午五点。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-014-6"
+    }
+   ]
+  },
+  {
+   "id": "gl-015",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Prepositions",
+   "setNumber": 2,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "__古以来，中国人就很重视家庭。（从 / 在 / 到 / 于 / 自 / 至）",
+     "answer": "自",
+     "accepted": [
+      "自"
+     ],
+     "answerPinyin": "zì",
+     "fullSentence": "自古以来，中国人就很重视家庭。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-015-1"
+    },
+    {
+     "prompt": "这个故事发生__很久以前的一个小村庄。（从 / 在 / 到 / 于 / 自 / 至）",
+     "answer": "在",
+     "accepted": [
+      "在"
+     ],
+     "answerPinyin": "zài",
+     "fullSentence": "这个故事发生在很久以前的一个小村庄。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-015-2"
+    },
+    {
+     "prompt": "请把书翻__第 50 页。（从 / 在 / 到 / 于 / 自 / 至）",
+     "answer": "到",
+     "accepted": [
+      "到"
+     ],
+     "answerPinyin": "dào",
+     "fullSentence": "请把书翻到第 50 页。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-015-3"
+    },
+    {
+     "prompt": "妈妈每天都__全家人做晚饭。（当 / 给 / 为 / 为了 / 替）",
+     "answer": "给",
+     "accepted": [
+      "给"
+     ],
+     "answerPinyin": "gěi",
+     "fullSentence": "妈妈每天都给全家人做晚饭。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-015-4"
+    },
+    {
+     "prompt": "小王今天生病请假了，所以我__他去开会。（当 / 给 / 为 / 为了 / 替）",
+     "answer": "替",
+     "accepted": [
+      "替"
+     ],
+     "answerPinyin": "tì",
+     "fullSentence": "小王今天生病请假了，所以我替他去开会。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-015-5"
+    },
+    {
+     "prompt": "__学好汉语，他每天早上六点就起床读课文。（当 / 给 / 为 / 为了 / 替）",
+     "answer": "为了",
+     "accepted": [
+      "为了"
+     ],
+     "answerPinyin": "wèi le",
+     "fullSentence": "为了学好汉语，他每天早上六点就起床读课文。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-015-6"
+    }
+   ]
+  },
+  {
+   "id": "gl-016",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Prepositions",
+   "setNumber": 3,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "__我还是个孩子的时候，我经常在河边玩耍。（当 / 给 / 为 / 为了 / 替）",
+     "answer": "当",
+     "accepted": [
+      "当"
+     ],
+     "answerPinyin": "dāng",
+     "fullSentence": "当我还是个孩子的时候，我经常在河边玩耍。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-016-1"
+    },
+    {
+     "prompt": "请你把这封信__王老师送过去。（当 / 给 / 为 / 为了 / 替）",
+     "answer": "给",
+     "accepted": [
+      "给"
+     ],
+     "answerPinyin": "gěi",
+     "fullSentence": "请你把这封信给王老师送过去。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-016-2"
+    },
+    {
+     "prompt": "__气象预报说，明天可能会下大雨。（用 / 靠 / 据 / 按）",
+     "answer": "据",
+     "accepted": [
+      "据"
+     ],
+     "answerPinyin": "jù",
+     "fullSentence": "据气象预报说，明天可能会下大雨。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-016-3"
+    },
+    {
+     "prompt": "中国人习惯__筷子吃饭。（用 / 靠 / 据 / 按）",
+     "answer": "用",
+     "accepted": [
+      "用"
+     ],
+     "answerPinyin": "yòng",
+     "fullSentence": "中国人习惯用筷子吃饭。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-016-4"
+    },
+    {
+     "prompt": "他家住在海边，平时主要__打鱼生活。（用 / 靠 / 据 / 按）",
+     "answer": "靠",
+     "accepted": [
+      "靠"
+     ],
+     "answerPinyin": "kào",
+     "fullSentence": "他家住在海边，平时主要靠打鱼生活。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-016-5"
+    },
+    {
+     "prompt": "别担心，我们会__计划进行的，不会出错。（用 / 靠 / 据 / 按）",
+     "answer": "按",
+     "accepted": [
+      "按"
+     ],
+     "answerPinyin": "àn",
+     "fullSentence": "别担心，我们会按计划进行的，不会出错。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-016-6"
+    }
+   ]
+  },
+  {
+   "id": "gl-017",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Prepositions",
+   "setNumber": 4,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "这种感冒药__感冒很有效果。",
+     "answer": "对",
+     "accepted": [
+      "对"
+     ],
+     "answerPinyin": "duì",
+     "fullSentence": "这种感冒药对感冒很有效果。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-017-1"
+    },
+    {
+     "prompt": "我明天想__朋友一起去爬山。",
+     "answer": "跟",
+     "accepted": [
+      "跟"
+     ],
+     "answerPinyin": "gēn",
+     "fullSentence": "我明天想跟朋友一起去爬山。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-017-2"
+    },
+    {
+     "prompt": "老师__班里的每个学生都非常负责。",
+     "answer": "对",
+     "accepted": [
+      "对"
+     ],
+     "answerPinyin": "duì",
+     "fullSentence": "老师对班里的每个学生都非常负责。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-017-3"
+    },
+    {
+     "prompt": "别生气了，快去__妈妈认个错。",
+     "answer": "跟",
+     "accepted": [
+      "跟"
+     ],
+     "answerPinyin": "gēn",
+     "fullSentence": "别生气了，快去跟妈妈认个错。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-017-4"
+    },
+    {
+     "prompt": "他__这种新出的电子产品非常感兴趣。",
+     "answer": "对",
+     "accepted": [
+      "对"
+     ],
+     "answerPinyin": "duì",
+     "fullSentence": "他对这种新出的电子产品非常感兴趣。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-017-5"
+    },
+    {
+     "prompt": "__春天来到，花儿都开了。（随着 / 可见 / 要么）",
+     "answer": "随着",
+     "accepted": [
+      "随着"
+     ],
+     "answerPinyin": "suí zhe",
+     "fullSentence": "随着春天来到，花儿都开了。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-017-6"
+    }
+   ]
+  },
+  {
+   "id": "gl-018",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Prepositions",
+   "setNumber": 5,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "他今天没吃饭，__他一点儿都不饿。（随着 / 可见 / 要么）",
+     "answer": "可见",
+     "accepted": [
+      "可见"
+     ],
+     "answerPinyin": "kě jiàn",
+     "fullSentence": "他今天没吃饭，可见他一点儿都不饿。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-018-1"
+    },
+    {
+     "prompt": "__小明长大了，他变得越来越懂事。（随着 / 可见 / 要么）",
+     "answer": "随着",
+     "accepted": [
+      "随着"
+     ],
+     "answerPinyin": "suí zhe",
+     "fullSentence": "随着小明长大了，他变得越来越懂事。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-018-2"
+    },
+    {
+     "prompt": "他已经三天没说话了，__他心情很不好。（随着 / 可见 / 要么）",
+     "answer": "可见",
+     "accepted": [
+      "可见"
+     ],
+     "answerPinyin": "kě jiàn",
+     "fullSentence": "他已经三天没说话了，可见他心情很不好。",
+     "english": "",
+     "grammar": "Prepositions",
+     "id": "gl-018-3"
+    }
+   ]
+  },
+  {
+   "id": "gl-019",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Frequency",
+   "setNumber": 1,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "他__要求我保守这个秘密，让我觉得事情不简单。",
+     "answer": "再三",
+     "accepted": [
+      "再三"
+     ],
+     "answerPinyin": "zài sān",
+     "fullSentence": "他再三要求我保守这个秘密，让我觉得事情不简单。",
+     "english": "",
+     "grammar": "Frequency",
+     "id": "gl-019-1"
+    },
+    {
+     "prompt": "近几年，来中国旅游的外国游客__增加。",
+     "answer": "不断",
+     "accepted": [
+      "不断"
+     ],
+     "answerPinyin": "bù duàn",
+     "fullSentence": "近几年，来中国旅游的外国游客不断增加。",
+     "english": "",
+     "grammar": "Frequency",
+     "id": "gl-019-2"
+    },
+    {
+     "prompt": "这个项目出了问题，他__几天加班到深夜。",
+     "answer": "一连",
+     "accepted": [
+      "一连"
+     ],
+     "answerPinyin": "yī lián",
+     "fullSentence": "这个项目出了问题，他一连几天加班到深夜。",
+     "english": "",
+     "grammar": "Frequency",
+     "id": "gl-019-3"
+    },
+    {
+     "prompt": "我平时工作很忙，__才有空去听音乐会。",
+     "answer": "偶尔",
+     "accepted": [
+      "偶尔"
+     ],
+     "answerPinyin": "ǒu ěr",
+     "fullSentence": "我平时工作很忙，偶尔才有空去听音乐会。",
+     "english": "",
+     "grammar": "Frequency",
+     "id": "gl-019-4"
+    },
+    {
+     "prompt": "在成长的过程中，我们要__学习新知识。",
+     "answer": "不断",
+     "accepted": [
+      "不断"
+     ],
+     "answerPinyin": "bù duàn",
+     "fullSentence": "在成长的过程中，我们要不断学习新知识。",
+     "english": "",
+     "grammar": "Frequency",
+     "id": "gl-019-5"
+    },
+    {
+     "prompt": "虽然住得很近，但我们__才会见一次面。",
+     "answer": "偶尔",
+     "accepted": [
+      "偶尔"
+     ],
+     "answerPinyin": "ǒu ěr",
+     "fullSentence": "虽然住得很近，但我们偶尔才会见一次面。",
+     "english": "",
+     "grammar": "Frequency",
+     "id": "gl-019-6"
+    }
+   ]
+  },
+  {
+   "id": "gl-020",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Frequency",
+   "setNumber": 2,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "他__生病，身体看起来很虚弱。",
+     "answer": "不断",
+     "accepted": [
+      "不断"
+     ],
+     "answerPinyin": "bù duàn",
+     "fullSentence": "他不断生病，身体看起来很虚弱。",
+     "english": "",
+     "grammar": "Frequency",
+     "id": "gl-020-1"
+    },
+    {
+     "prompt": "老师__强调安全的重要性，大家一定要记在心里。",
+     "answer": "再三",
+     "accepted": [
+      "再三"
+     ],
+     "answerPinyin": "zài sān",
+     "fullSentence": "老师再三强调安全的重要性，大家一定要记在心里。",
+     "english": "",
+     "grammar": "Frequency",
+     "id": "gl-020-2"
+    },
+    {
+     "prompt": "这首歌太好听了，我听了三__。",
+     "answer": "遍",
+     "accepted": [
+      "遍"
+     ],
+     "answerPinyin": "biàn",
+     "fullSentence": "这首歌太好听了，我听了三遍。",
+     "english": "",
+     "grammar": "Frequency",
+     "id": "gl-020-3"
+    },
+    {
+     "prompt": "老师，请您把这个问题再讲一__，我刚才没听懂。",
+     "answer": "遍",
+     "accepted": [
+      "遍"
+     ],
+     "answerPinyin": "biàn",
+     "fullSentence": "老师，请您把这个问题再讲一遍，我刚才没听懂。",
+     "english": "",
+     "grammar": "Frequency",
+     "id": "gl-020-4"
+    },
+    {
+     "prompt": "他去过三__北京，对那里很熟悉。",
+     "answer": "次",
+     "accepted": [
+      "次"
+     ],
+     "answerPinyin": "cì",
+     "fullSentence": "他去过三次北京，对那里很熟悉。",
+     "english": "",
+     "grammar": "Frequency",
+     "id": "gl-020-5"
+    },
+    {
+     "prompt": "这本小说我读了五__，每一页都看得很仔细。",
+     "answer": "遍",
+     "accepted": [
+      "遍"
+     ],
+     "answerPinyin": "biàn",
+     "fullSentence": "这本小说我读了五遍，每一页都看得很仔细。",
+     "english": "",
+     "grammar": "Frequency",
+     "id": "gl-020-6"
+    },
+    {
+     "prompt": "我们每年都要见好几__面。",
+     "answer": "次",
+     "accepted": [
+      "次"
+     ],
+     "answerPinyin": "cì",
+     "fullSentence": "我们每年都要见好几次面。",
+     "english": "",
+     "grammar": "Frequency",
+     "id": "gl-020-7"
+    }
+   ]
+  },
+  {
+   "id": "gl-021",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Emphasis",
+   "setNumber": 1,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "这个房间太乱了，__像个垃圾堆。",
+     "answer": "几乎",
+     "accepted": [
+      "几乎"
+     ],
+     "answerPinyin": "jī hū",
+     "fullSentence": "这个房间太乱了，几乎像个垃圾堆。",
+     "english": "",
+     "grammar": "Emphasis",
+     "id": "gl-021-1"
+    },
+    {
+     "prompt": "他__知道真相，却假装不知道。",
+     "answer": "明明",
+     "accepted": [
+      "明明"
+     ],
+     "answerPinyin": "míng míng",
+     "fullSentence": "他明明知道真相，却假装不知道。",
+     "english": "",
+     "grammar": "Emphasis",
+     "id": "gl-021-2"
+    },
+    {
+     "prompt": "我喜欢吃水果，__喜欢吃西瓜。",
+     "answer": "尤其",
+     "accepted": [
+      "尤其"
+     ],
+     "answerPinyin": "yóu qí",
+     "fullSentence": "我喜欢吃水果，尤其喜欢吃西瓜。",
+     "english": "",
+     "grammar": "Emphasis",
+     "id": "gl-021-3"
+    },
+    {
+     "prompt": "我已经__完成了所有任务，只剩下最后一点了。",
+     "answer": "几乎",
+     "accepted": [
+      "几乎"
+     ],
+     "answerPinyin": "jī hū",
+     "fullSentence": "我已经几乎完成了所有任务，只剩下最后一点了。",
+     "english": "",
+     "grammar": "Emphasis",
+     "id": "gl-021-4"
+    },
+    {
+     "prompt": "他上课老是睡觉，成绩差__是肯定的。",
+     "answer": "几乎",
+     "accepted": [
+      "几乎"
+     ],
+     "answerPinyin": "jī hū",
+     "fullSentence": "他上课老是睡觉，成绩差几乎是肯定的。",
+     "english": "",
+     "grammar": "Emphasis",
+     "id": "gl-021-5"
+    },
+    {
+     "prompt": "今天的交通堵塞__让人无法忍受。",
+     "answer": "简直",
+     "accepted": [
+      "简直"
+     ],
+     "answerPinyin": "jiǎn zhí",
+     "fullSentence": "今天的交通堵塞简直让人无法忍受。",
+     "english": "",
+     "grammar": "Emphasis",
+     "id": "gl-021-6"
+    }
+   ]
+  },
+  {
+   "id": "gl-022",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Emphasis",
+   "setNumber": 2,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "他对谁都很好，__是对小孩子特别有耐心。",
+     "answer": "尤其",
+     "accepted": [
+      "尤其"
+     ],
+     "answerPinyin": "yóu qí",
+     "fullSentence": "他对谁都很好，尤其是对小孩子特别有耐心。",
+     "english": "",
+     "grammar": "Emphasis",
+     "id": "gl-022-1"
+    },
+    {
+     "prompt": "天气太热了，我__要中暑了。",
+     "answer": "简直",
+     "accepted": [
+      "简直"
+     ],
+     "answerPinyin": "jiǎn zhí",
+     "fullSentence": "天气太热了，我简直要中暑了。",
+     "english": "",
+     "grammar": "Emphasis",
+     "id": "gl-022-2"
+    },
+    {
+     "prompt": "1.他的汉语水平进步很快，现在说__非常流利。",
+     "answer": "得",
+     "accepted": [
+      "得"
+     ],
+     "answerPinyin": "dé",
+     "fullSentence": "1.他的汉语水平进步很快，现在说得非常流利。",
+     "english": "",
+     "grammar": "Emphasis",
+     "id": "gl-022-3"
+    },
+    {
+     "prompt": "2.虽然已经晚上十一点了，但我一点儿也不困，还睡__着。",
+     "answer": "不",
+     "accepted": [
+      "不"
+     ],
+     "answerPinyin": "bù",
+     "fullSentence": "2.虽然已经晚上十一点了，但我一点儿也不困，还睡不着。",
+     "english": "",
+     "grammar": "Emphasis",
+     "id": "gl-022-4"
+    },
+    {
+     "prompt": "3.这本书的内容太深了，我看了三遍还是看__懂。",
+     "answer": "不",
+     "accepted": [
+      "不"
+     ],
+     "answerPinyin": "bù",
+     "fullSentence": "3.这本书的内容太深了，我看了三遍还是看不懂。",
+     "english": "",
+     "grammar": "Emphasis",
+     "id": "gl-022-5"
+    },
+    {
+     "prompt": "4.王老师教书教__特别认真，学生们都很喜欢她。",
+     "answer": "得",
+     "accepted": [
+      "得"
+     ],
+     "answerPinyin": "dé",
+     "fullSentence": "4.王老师教书教得特别认真，学生们都很喜欢她。",
+     "english": "",
+     "grammar": "Emphasis",
+     "id": "gl-022-6"
+    }
+   ]
+  },
+  {
+   "id": "gl-023",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Time Conjunctions",
+   "setNumber": 1,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "睡觉__，我习惯听一会儿音乐。",
+     "answer": "的时候",
+     "accepted": [
+      "的时候"
+     ],
+     "answerPinyin": "de shí hòu",
+     "fullSentence": "睡觉的时候，我习惯听一会儿音乐。",
+     "english": "",
+     "grammar": "Time Conjunctions",
+     "id": "gl-023-1"
+    },
+    {
+     "prompt": "我打算大学毕业__，去中国旅游。",
+     "answer": "以后",
+     "accepted": [
+      "以后"
+     ],
+     "answerPinyin": "yǐ hòu",
+     "fullSentence": "我打算大学毕业以后，去中国旅游。",
+     "english": "",
+     "grammar": "Time Conjunctions",
+     "id": "gl-023-2"
+    },
+    {
+     "prompt": "我上课__，手机突然响了。",
+     "answer": "的时候",
+     "accepted": [
+      "的时候"
+     ],
+     "answerPinyin": "de shí hòu",
+     "fullSentence": "我上课的时候，手机突然响了。",
+     "english": "",
+     "grammar": "Time Conjunctions",
+     "id": "gl-023-3"
+    },
+    {
+     "prompt": "十年__，这里还是一片农田，现在到处都是高楼。",
+     "answer": "以前",
+     "accepted": [
+      "以前"
+     ],
+     "answerPinyin": "yǐ qián",
+     "fullSentence": "十年以前，这里还是一片农田，现在到处都是高楼。",
+     "english": "",
+     "grammar": "Time Conjunctions",
+     "id": "gl-023-4"
+    },
+    {
+     "prompt": "等你到了家__，记得给我打个电话。",
+     "answer": "的时候/以后",
+     "accepted": [
+      "的时候/以后"
+     ],
+     "answerPinyin": "de shí hòu / yǐ hòu",
+     "fullSentence": "等你到了家的时候/以后，记得给我打个电话。",
+     "english": "",
+     "grammar": "Time Conjunctions",
+     "id": "gl-023-5"
+    },
+    {
+     "prompt": "我生病__，爸爸一直照顾我。",
+     "answer": "的时候",
+     "accepted": [
+      "的时候"
+     ],
+     "answerPinyin": "de shí hòu",
+     "fullSentence": "我生病的时候，爸爸一直照顾我。",
+     "english": "",
+     "grammar": "Time Conjunctions",
+     "id": "gl-023-6"
+    }
+   ]
+  },
+  {
+   "id": "gl-024",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Alternative Questions",
+   "setNumber": 1,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "你想喝咖啡__喝茶？",
+     "answer": "还是",
+     "accepted": [
+      "还是"
+     ],
+     "answerPinyin": "hái shì",
+     "fullSentence": "你想喝咖啡还是喝茶？",
+     "english": "",
+     "grammar": "Alternative Questions",
+     "id": "gl-024-1"
+    },
+    {
+     "prompt": "周末我喜欢在家里睡觉，__去公园走走。",
+     "answer": "或者",
+     "accepted": [
+      "或者"
+     ],
+     "answerPinyin": "huò zhě",
+     "fullSentence": "周末我喜欢在家里睡觉，或者去公园走走。",
+     "english": "",
+     "grammar": "Alternative Questions",
+     "id": "gl-024-2"
+    },
+    {
+     "prompt": "我不知道明天是晴天__阴天。",
+     "answer": "还是",
+     "accepted": [
+      "还是"
+     ],
+     "answerPinyin": "hái shì",
+     "fullSentence": "我不知道明天是晴天还是阴天。",
+     "english": "",
+     "grammar": "Alternative Questions",
+     "id": "gl-024-3"
+    },
+    {
+     "prompt": "下班以后，我打算去健身房，__去超市买点东西。",
+     "answer": "或者",
+     "accepted": [
+      "或者"
+     ],
+     "answerPinyin": "huò zhě",
+     "fullSentence": "下班以后，我打算去健身房，或者去超市买点东西。",
+     "english": "",
+     "grammar": "Alternative Questions",
+     "id": "gl-024-4"
+    },
+    {
+     "prompt": "我们是现在出发，__等一会儿再走？",
+     "answer": "还是",
+     "accepted": [
+      "还是"
+     ],
+     "answerPinyin": "hái shì",
+     "fullSentence": "我们是现在出发，还是等一会儿再走？",
+     "english": "",
+     "grammar": "Alternative Questions",
+     "id": "gl-024-5"
+    },
+    {
+     "prompt": "你__他，总有一个人得去参加这个会议。",
+     "answer": "或者",
+     "accepted": [
+      "或者"
+     ],
+     "answerPinyin": "huò zhě",
+     "fullSentence": "你或者他，总有一个人得去参加这个会议。",
+     "english": "",
+     "grammar": "Alternative Questions",
+     "id": "gl-024-6"
+    }
+   ]
+  },
+  {
+   "id": "gl-025",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Aspect Markers",
+   "setNumber": 1,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "你看！外边下__大雨呢，别出去了。（在 / 着 / 了 / 过）",
+     "answer": "着",
+     "accepted": [
+      "着"
+     ],
+     "answerPinyin": "zhe",
+     "fullSentence": "你看！外边下着大雨呢，别出去了。",
+     "english": "",
+     "grammar": "Aspect Markers",
+     "id": "gl-025-1"
+    },
+    {
+     "prompt": "我以前去__北京，那里很大。（在 / 着 / 了 / 过）",
+     "answer": "过",
+     "accepted": [
+      "过"
+     ],
+     "answerPinyin": "guò",
+     "fullSentence": "我以前去过北京，那里很大。",
+     "english": "",
+     "grammar": "Aspect Markers",
+     "id": "gl-025-2"
+    },
+    {
+     "prompt": "他已经吃__午饭，现在不饿。（在 / 着 / 了 / 过）",
+     "answer": "过",
+     "accepted": [
+      "过"
+     ],
+     "answerPinyin": "guò",
+     "fullSentence": "他已经吃过午饭，现在不饿。",
+     "english": "",
+     "grammar": "Aspect Markers",
+     "id": "gl-025-3"
+    },
+    {
+     "prompt": "门开__，你可以直接进去。（在 / 着 / 了 / 过）",
+     "answer": "了",
+     "accepted": [
+      "了"
+     ],
+     "answerPinyin": "le",
+     "fullSentence": "门开了，你可以直接进去。",
+     "english": "",
+     "grammar": "Aspect Markers",
+     "id": "gl-025-4"
+    },
+    {
+     "prompt": "别吵，爸爸__书房工作。（在 / 着 / 了 / 过）",
+     "answer": "正在",
+     "accepted": [
+      "正在"
+     ],
+     "answerPinyin": "zhèng zài",
+     "fullSentence": "别吵，爸爸正在书房工作。",
+     "english": "",
+     "grammar": "Aspect Markers",
+     "id": "gl-025-5"
+    },
+    {
+     "prompt": "你看__那个电影吗？听说很好看。（在 / 着 / 了 / 过）",
+     "answer": "过",
+     "accepted": [
+      "过"
+     ],
+     "answerPinyin": "guò",
+     "fullSentence": "你看过那个电影吗？听说很好看。",
+     "english": "",
+     "grammar": "Aspect Markers",
+     "id": "gl-025-6"
+    },
+    {
+     "prompt": "老师手里拿__一本书走进了教室。（在 / 着 / 了 / 过）",
+     "answer": "着",
+     "accepted": [
+      "着"
+     ],
+     "answerPinyin": "zhe",
+     "fullSentence": "老师手里拿着一本书走进了教室。",
+     "english": "",
+     "grammar": "Aspect Markers",
+     "id": "gl-025-7"
+    }
+   ]
+  },
+  {
+   "id": "gl-026",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Passive and Active Verbs",
+   "setNumber": 1,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "弟弟不小心__杯子打破了。",
+     "answer": "把",
+     "accepted": [
+      "把"
+     ],
+     "answerPinyin": "bǎ",
+     "fullSentence": "弟弟不小心把杯子打破了。",
+     "english": "",
+     "grammar": "Passive and Active Verbs",
+     "id": "gl-026-1"
+    },
+    {
+     "prompt": "我的自行车__人偷走了。",
+     "answer": "叫被让",
+     "accepted": [
+      "叫被让"
+     ],
+     "answerPinyin": "jiào bèi ràng",
+     "fullSentence": "我的自行车叫被让人偷走了。",
+     "english": "",
+     "grammar": "Passive and Active Verbs",
+     "id": "gl-026-2"
+    },
+    {
+     "prompt": "请你__窗户关上，外面风很大。",
+     "answer": "把",
+     "accepted": [
+      "把"
+     ],
+     "answerPinyin": "bǎ",
+     "fullSentence": "请你把窗户关上，外面风很大。",
+     "english": "",
+     "grammar": "Passive and Active Verbs",
+     "id": "gl-026-3"
+    },
+    {
+     "prompt": "太阳出来了，地上的水__晒干了。",
+     "answer": "被",
+     "accepted": [
+      "被"
+     ],
+     "answerPinyin": "bèi",
+     "fullSentence": "太阳出来了，地上的水被晒干了。",
+     "english": "",
+     "grammar": "Passive and Active Verbs",
+     "id": "gl-026-4"
+    },
+    {
+     "prompt": "他由于迟到，__老师批评了一顿。",
+     "answer": "被",
+     "accepted": [
+      "被"
+     ],
+     "answerPinyin": "bèi",
+     "fullSentence": "他由于迟到，被老师批评了一顿。",
+     "english": "",
+     "grammar": "Passive and Active Verbs",
+     "id": "gl-026-5"
+    },
+    {
+     "prompt": "快__这些垃圾扔到外面去。",
+     "answer": "把",
+     "accepted": [
+      "把"
+     ],
+     "answerPinyin": "bǎ",
+     "fullSentence": "快把这些垃圾扔到外面去。",
+     "english": "",
+     "grammar": "Passive and Active Verbs",
+     "id": "gl-026-6"
+    },
+    {
+     "prompt": "小猫把鱼吃了。换一种说法：鱼__小猫吃了。",
+     "answer": "被",
+     "accepted": [
+      "被"
+     ],
+     "answerPinyin": "bèi",
+     "fullSentence": "小猫把鱼吃了。换一种说法：鱼被小猫吃了。",
+     "english": "",
+     "grammar": "Passive and Active Verbs",
+     "id": "gl-026-7"
+    },
+    {
+     "prompt": "刚才在那儿工作的工人__这台机器弄坏了。",
+     "answer": "把",
+     "accepted": [
+      "把"
+     ],
+     "answerPinyin": "bǎ",
+     "fullSentence": "刚才在那儿工作的工人把这台机器弄坏了。",
+     "english": "",
+     "grammar": "Passive and Active Verbs",
+     "id": "gl-026-8"
+    }
+   ]
+  },
+  {
+   "id": "gl-027",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Discourse Markers",
+   "setNumber": 1,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "这里的风景很美，交通也很方便。__，这儿的人也非常热情。（由此可见 / 直到 / 此外 / 从 / 其实）",
+     "answer": "此外",
+     "accepted": [
+      "此外"
+     ],
+     "answerPinyin": "cǐ wài",
+     "fullSentence": "这里的风景很美，交通也很方便。此外，这儿的人也非常热情。",
+     "english": "",
+     "grammar": "Discourse Markers",
+     "id": "gl-027-1"
+    },
+    {
+     "prompt": "他表面上看起来很凶，__他是一个心肠很软的人。（由此可见 / 直到 / 此外 / 从 / 其实）",
+     "answer": "其实",
+     "accepted": [
+      "其实"
+     ],
+     "answerPinyin": "qí shí",
+     "fullSentence": "他表面上看起来很凶，其实他是一个心肠很软的人。",
+     "english": "",
+     "grammar": "Discourse Markers",
+     "id": "gl-027-2"
+    },
+    {
+     "prompt": "这里的灯都黑了，门也锁着。__，公司里已经没人了。（由此可见 / 直到 / 此外 / 从 / 其实）",
+     "answer": "由此可见",
+     "accepted": [
+      "由此可见"
+     ],
+     "answerPinyin": "yóu cǐ kě jiàn",
+     "fullSentence": "这里的灯都黑了，门也锁着。由此可见，公司里已经没人了。",
+     "english": "",
+     "grammar": "Discourse Markers",
+     "id": "gl-027-3"
+    },
+    {
+     "prompt": "爷爷经常说，我们要__小养成节约的好习惯。（由此可见 / 直到 / 此外 / 从 / 其实）",
+     "answer": "从",
+     "accepted": [
+      "从"
+     ],
+     "answerPinyin": "cóng",
+     "fullSentence": "爷爷经常说，我们要从小养成节约的好习惯。",
+     "english": "",
+     "grammar": "Discourse Markers",
+     "id": "gl-027-4"
+    },
+    {
+     "prompt": "他一直努力工作__深夜，就是为了能早点完成任务。（由此可见 / 直到 / 此外 / 从 / 其实）",
+     "answer": "直到",
+     "accepted": [
+      "直到"
+     ],
+     "answerPinyin": "zhí dào",
+     "fullSentence": "他一直努力工作直到深夜，就是为了能早点完成任务。",
+     "english": "",
+     "grammar": "Discourse Markers",
+     "id": "gl-027-5"
+    },
+    {
+     "prompt": "他通过少吃饭、多跑步，__变瘦了。（与此相反 / 反面 / 结果 / 竟然 / 从而 / 而）",
+     "answer": "结果",
+     "accepted": [
+      "结果"
+     ],
+     "answerPinyin": "jié guǒ",
+     "fullSentence": "他通过少吃饭、多跑步，结果变瘦了。",
+     "english": "",
+     "grammar": "Discourse Markers",
+     "id": "gl-027-6"
+    }
+   ]
+  },
+  {
+   "id": "gl-028",
+   "subTheme": "GL",
+   "topicZh": "",
+   "topicEn": "Discourse Markers",
+   "setNumber": 2,
+   "difficulty": 2,
+   "items": [
+    {
+     "prompt": "我以为今天会下雨，__天气非常晴朗。（与此相反 / 反面 / 结果 / 竟然 / 从而 / 而）",
+     "answer": "竟然",
+     "accepted": [
+      "竟然"
+     ],
+     "answerPinyin": "jìng rán",
+     "fullSentence": "我以为今天会下雨，竟然天气非常晴朗。",
+     "english": "",
+     "grammar": "Discourse Markers",
+     "id": "gl-028-1"
+    },
+    {
+     "prompt": "哥哥喜欢打球，__弟弟喜欢看书。（与此相反 / 反面 / 结果 / 竟然 / 从而 / 而）",
+     "answer": "而",
+     "accepted": [
+      "而"
+     ],
+     "answerPinyin": "ér",
+     "fullSentence": "哥哥喜欢打球，而弟弟喜欢看书。",
+     "english": "",
+     "grammar": "Discourse Markers",
+     "id": "gl-028-2"
+    },
+    {
+     "prompt": "这张纸正面是红色的，__是白色的。（与此相反 / 反面 / 结果 / 竟然 / 从而 / 而）",
+     "answer": "反面",
+     "accepted": [
+      "反面"
+     ],
+     "answerPinyin": "fǎn miàn",
+     "fullSentence": "这张纸正面是红色的，反面是白色的。",
+     "english": "",
+     "grammar": "Discourse Markers",
+     "id": "gl-028-3"
+    },
+    {
+     "prompt": "刚才还是大太阳，现在__下雪了！（与此相反 / 反面 / 结果 / 竟然 / 从而 / 而）",
+     "answer": "竟然",
+     "accepted": [
+      "竟然"
+     ],
+     "answerPinyin": "jìng rán",
+     "fullSentence": "刚才还是大太阳，现在竟然下雪了！",
+     "english": "",
+     "grammar": "Discourse Markers",
+     "id": "gl-028-4"
+    },
+    {
+     "prompt": "他天天不写作业，__考试没及格。（与此相反 / 反面 / 结果 / 竟然 / 从而 / 而）",
+     "answer": "结果",
+     "accepted": [
+      "结果"
+     ],
+     "answerPinyin": "jié guǒ",
+     "fullSentence": "他天天不写作业，结果考试没及格。",
+     "english": "",
+     "grammar": "Discourse Markers",
+     "id": "gl-028-5"
+    },
+    {
+     "prompt": "这道题这么简单，你__不会做？（与此相反 / 反面 / 结果 / 竟然 / 从而 / 而）",
+     "answer": "竟然",
+     "accepted": [
+      "竟然"
+     ],
+     "answerPinyin": "jìng rán",
+     "fullSentence": "这道题这么简单，你竟然不会做？",
+     "english": "",
+     "grammar": "Discourse Markers",
+     "id": "gl-028-6"
+    },
+    {
+     "prompt": "多运动可以强健身体，__让你更有精神。（与此相反 / 反面 / 结果 / 竟然 / 从而 / 而）",
+     "answer": "从而",
+     "accepted": [
+      "从而"
+     ],
+     "answerPinyin": "cóng ér",
+     "fullSentence": "多运动可以强健身体，从而让你更有精神。",
+     "english": "",
+     "grammar": "Discourse Markers",
+     "id": "gl-028-7"
+    }
+   ]
+  }
+ ]
+}

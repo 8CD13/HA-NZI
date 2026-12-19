@@ -89,7 +89,7 @@ const server = http.createServer((q, r) => {
   ok(await p.evaluate(() => { const c = q => getComputedStyle(document.querySelector(q)).color; return c('h1 .gd') === 'rgb(218, 165, 32)' && !document.querySelector('.hero p').textContent.includes('Edexcel') && document.querySelectorAll('.hero .rd').length === 2 && [...document.querySelectorAll('.hero .rd')].map(x => x.textContent).join() === 'A-Level Chinese,Highlight any Chinese'; }), 'home: gold A*, red A-Level Chinese and Highlight any Chinese, no "Edexcel"');
   // exercises: gap fill and sentence ordering
   await go(p, 'exercises');
-  ok(await p.evaluate(() => document.querySelectorAll('.setc').length === GFS.length + SOS.length && GFS.length === 60 && D.ex.reorderings.length === 100), 'exercises: 60 gap-fill sets and all 100 orderings listed');
+  ok(await p.evaluate(() => document.querySelectorAll('.setc').length === GFS.length + SOS.length && GFS.length === 60 + 28 && D.ex.reorderings.length === 100), 'exercises: 60 gap-fill sets and all 100 orderings listed');
   await p.click('[data-fmt="e-sub"]'); await p.check('[data-fmv="e-sub"][value="1A"]'); await p.click('[data-fmt="e-df"]'); await p.check('[data-fmv="e-df"][value="1"]'); await p.waitForTimeout(150); ok(await p.evaluate(() => [...document.querySelectorAll('.setc')].every(c => /^1A /.test(c.textContent)) && document.querySelectorAll('.setc').length >= 1), 'exercises: sub-theme and difficulty filters');
   await go(p, 'exercise/gap/gf-001');
   const q1 = await p.evaluate(() => EXS.items[0].accepted[0]);

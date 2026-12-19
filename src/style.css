@@ -169,3 +169,5 @@ main,.read{-webkit-tap-highlight-color:transparent}
 @media (pointer:fine){.pop .ext{display:none}}
 .pop .row .ext{flex:0 0 38px}
 .q>summary .zh{cursor:text}
+
+.kw{display:flex;flex-wrap:wrap;gap:6px}.kw .tag{font-size:1rem;padding:2px 8px}

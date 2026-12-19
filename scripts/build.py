@@ -102,13 +102,35 @@ def build_swaps():
     return sw
 
 
+def load_ex():
+    ex = js('content/exercises.json')
+    gp = js('content/grammar-practice.json')
+    ex['gapFillSets'] = ex['gapFillSets'] + gp['sets']
+    return ex
+
+
+def load_notes():
+    n = js('content/studynotes.json')
+    def add(x):
+        if isinstance(x, list):
+            if len(x) == 2 and all(isinstance(i, str) for i in x) and ZH.search(x[0]):
+                return [x[0], x[1], py(re.sub(r'[／/]', ' ', x[0]).replace('……', '…'))]
+            return [add(i) for i in x]
+        if isinstance(x, dict):
+            return {k: (add(v) if k in ('items', 'groups', 'vocab', 'film', 'phraseGroups') else v) for k, v in x.items()}
+        return x
+    n['phraseGroups'] = add(n['phraseGroups'])
+    n['toolkit']['vocab'] = add(n['toolkit']['vocab']); n['toolkit']['film'] = add(n['toolkit']['film'])
+    return n
+
+
 def main():
     quiet = '--quiet' in sys.argv
     stories = load_stories()
     spk = js('content/speaking.json')
     D = build_dict(stories, spk)
     slim = [{k: v for k, v in s.items() if k not in ('glossary', 'source', 'notes')} for s in stories]
-    blob = json.dumps(dict(dict=D, swaps=build_swaps(), spk=spk, stories=slim, struct=js('content/answer-structures.json'), gram=js('content/grammar.json'), idioms=js('content/idioms.json'), ex=js('content/exercises.json'), lis=js('content/listenings.json'), trn=js('content/translations.json'), decks=js('content/decks.json')['decks']), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    blob = json.dumps(dict(dict=D, swaps=build_swaps(), spk=spk, stories=slim, struct=js('content/answer-structures.json'), gram=js('content/grammar.json'), idioms=js('content/idioms.json'), ex=load_ex(), lis=js('content/listenings.json'), trn=js('content/translations.json'), decks=js('content/decks.json')['decks'], notes=load_notes()), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     app = rd('src/app.js')
     icons = re.search(r"const ICON=\{(.*?)\};", app).group(1)
     ICON = dict(re.findall(r"(\w+):'([^']+)'", icons))
