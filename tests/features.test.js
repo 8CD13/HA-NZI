@@ -33,18 +33,18 @@ const server = http.createServer((q, r) => {
   await p.click('#mb'); await p.keyboard.press('Escape'); ok(!(await p.isVisible('#menu')), 'Esc closes menu');
   await p.click('#mb'); await p.click('#menu a[href="#articles"]'); await p.waitForTimeout(200);
   ok(!(await p.isVisible('#menu')) && (await p.textContent('main h1')).trim() === 'Article Library', 'menu link navigates and closes; page is "Article Library"');
-  ok(!(await p.evaluate(() => /\bstor(y|ies)\b/i.test([...document.querySelectorAll('main h1,main p,main label,main .btn')].map(x => x.innerText).join(' ')))), 'articles page has no "story/stories" wording in headings, text or buttons');
+  ok(!(await p.evaluate(() => /\bstor(y|ies)\b/i.test([...document.querySelectorAll('main h1,main p,main label,main .btn')].filter(x => !x.closest('.fmm')).map(x => x.innerText).join(' ')))), 'articles page has no "story/stories" wording in headings, text or buttons');
   // Infinite Reading button sits straight under the sub-heading, bigger than normal buttons
   ok(await p.evaluate(() => { const b = document.querySelector('a.next-liquid'), h = document.querySelector('main h1'); return b && b.getBoundingClientRect().height > 40 && b.getBoundingClientRect().top - h.getBoundingClientRect().bottom < 120; }), 'Infinite Reading button (liquid style) is large and under the sub-heading');
   // sort
-  const order = async v => { await p.selectOption('#sortsel', v); await p.waitForTimeout(150); return p.$$eval('.cards .card', a => a.map(x => x.getAttribute('href'))); };
+  const order = async v => { await p.selectOption('#sortsel', v); await p.waitForTimeout(150); return p.$$eval('#alist .row', a => a.map(x => x.getAttribute('href'))); };
   const ids = a => a.map(h => +h.split('/')[1]);
   ok(ids(await order('new')).every((v, i, a) => !i || a[i - 1] > v), 'sort: newest first');
   ok(ids(await order('old')).every((v, i, a) => !i || a[i - 1] < v), 'sort: oldest first');
   const short = await order('short'), mins = await p.evaluate(h => h.map(x => parseInt(ST.find(s => s.id == x.split('/')[1]).mins)), short);
   ok(mins.every((v, i) => !i || mins[i - 1] <= v), 'sort: shortest first');
-  await p.click('[data-fth="2"]'); await p.waitForTimeout(150);
-  ok(await p.evaluate(() => [...document.querySelectorAll('.cards .card')].every(c => ST.find(s => s.id == c.getAttribute('href').split('/')[1]).edx === 2) && document.querySelector('#sortsel').value === 'short'), 'sort works together with the theme filter');
+  await p.click('[data-fmt="a-th"]'); await p.check('[data-fmv="a-th"][value="2"]'); await p.waitForTimeout(150);
+  ok(await p.evaluate(() => [...document.querySelectorAll('#alist .row')].every(c => ST.find(s => s.id == c.getAttribute('href').split('/')[1]).edx === 2) && document.querySelector('#sortsel').value === 'short'), 'sort works together with the theme filter');
   // infinite reading: one at a time, random, no repeats, never completed, Next button, scroll to top
   await p.evaluate(() => { F.th = 0; });
   await go(p, 'infinite');

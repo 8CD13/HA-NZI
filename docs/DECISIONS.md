@@ -71,3 +71,6 @@
 - Sync: set results are `x:<setId>` and mistakes `y:<questionId>` records (server key regex now `[vnmprtscwxy]`). Signed-out users keep them in localStorage.
 - Header shows the A icon only (links home); favicons, Apple icon and manifest icons are cut from the gold tile.
 - Slow listening: Chrome's network Chinese voices ignore `rate`, so say() now prefers an on-device zh voice, uses rate 0.5 (against 0.85), and speaks Slow clause by clause.
+
+## Geometry v2 (19 Dec 2026)
+Colour and liquid glass unchanged. Shape follows role: capsule only for the nav bar and avatar; radius tokens `--r-xs/sm/md/lg/full` (4/8/12/16/999), control height 40px. Filters are one component, `FilterMenu` in `src/app.js` (`fmHTML`): trigger plus checkbox menu, nothing ticked means no filter, Escape closes. Used on Articles (Theme, Level, Type), the Speaking theme page (Show, Jump to Topic) and the vocab bank. Articles are single-column rows with hairlines and one muted metadata line. Not yet moved over: the Exercises, Listening and Translation pill rows, and Resources (not wired into the app yet). Brief: `Downloads/design-geometry-v2.md`.
