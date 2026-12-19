@@ -630,7 +630,7 @@ document.addEventListener('dragover',e=>{if(e.target.closest?.('[data-zone]')&&E
 document.addEventListener('drop',e=>{const z=e.target.closest?.('[data-zone]');if(!z||EXS?.kind!=='order')return;e.preventDefault();const[from,i]=(e.dataTransfer.getData('text/plain')||'').split(':'),n=+i;if(isNaN(n))return;
 EXS.placed=EXS.placed.filter(x=>x!==n);if(z.dataset.zone==='ans'){const t=e.target.closest('[data-pos]'),pos=t?Math.min(+t.dataset.pos,EXS.placed.length):EXS.placed.length;EXS.placed.splice(pos,0,n)}exDraw()});
 /* Colour wash behind the page: three blurred splashes drift on their own and ease toward the pointer at a medium pace. */
-(()=>{const o=[...document.querySelectorAll('.sky i')];if(!o.length)return;const base=[[-6,-10],[56,6],[26,56]],sp=[[.00031,.00022],[.00025,.00034],[.00036,.0002]],k=[.05,.034,.024],m={x:.5,y:.5},p=o.map(()=>({x:.5,y:.5}));
+(()=>{const o=[...document.querySelectorAll('.sky i')];if(!o.length)return;const base=[[-6,-10],[56,6],[26,56]],sp=[[.00031,.00022],[.00025,.00034],[.00036,.0002]],k=[.011,.007,.005],m={x:.5,y:.5},p=o.map(()=>({x:.5,y:.5}));
 if(matchMedia('(prefers-reduced-motion:reduce)').matches){o.forEach((e,i)=>e.style.transform=`translate(${base[i][0]}vw,${base[i][1]}vh)`);return}
 addEventListener('pointermove',e=>{m.x=e.clientX/innerWidth;m.y=e.clientY/innerHeight},{passive:true});
-(function f(t){o.forEach((e,i)=>{p[i].x+=(m.x-p[i].x)*k[i];p[i].y+=(m.y-p[i].y)*k[i];const x=base[i][0]+Math.sin(t*sp[i][0]+i*2)*7+(p[i].x-.5)*60,y=base[i][1]+Math.cos(t*sp[i][1]+i)*7+(p[i].y-.5)*60;e.style.transform=`translate(${x}vw,${y}vh)`});requestAnimationFrame(f)})(0)})();
+(function f(t){o.forEach((e,i)=>{p[i].x+=(m.x-p[i].x)*k[i];p[i].y+=(m.y-p[i].y)*k[i];const x=base[i][0]+Math.sin(t*sp[i][0]+i*2)*7+(p[i].x-.5)*26,y=base[i][1]+Math.cos(t*sp[i][1]+i)*7+(p[i].y-.5)*26;e.style.transform=`translate(${x}vw,${y}vh)`});requestAnimationFrame(f)})(0)})();

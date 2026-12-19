@@ -212,3 +212,8 @@ header.top,.tab,.pop,.menu{background:var(--glass),rgba(24,17,15,.62)}
 .sq .card:before{display:block;content:'';position:absolute;inset:0;border-radius:inherit;padding:2px;pointer-events:none;background:conic-gradient(from var(--ang),var(--c),color-mix(in srgb,var(--c) 40%,#fff) 20%,var(--c) 40%,color-mix(in srgb,var(--c) 45%,#000) 60%,color-mix(in srgb,var(--c) 55%,#fff) 80%,var(--c));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:liq 6s linear infinite}
 @media(prefers-reduced-motion:reduce){.sq .card:before{animation:none}}
 .btn{background:rgba(255,236,220,.07);border-color:var(--glass-line);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}.btn.on,.btn.red{background:var(--red)}
+
+.sky i{opacity:.34}.sky i:nth-child(1){background:#b3321f}.sky i:nth-child(2){background:#c2362c;opacity:.28}.sky i:nth-child(3){background:#AB2330;opacity:.34}
+.sq{margin-left:auto;margin-right:auto}
+.sq .card{box-shadow:0 0 30px color-mix(in srgb,var(--c) 32%,transparent),inset 0 1px 0 rgba(255,240,225,.14)}
+.sq .card:before{padding:3px;filter:saturate(1.5) brightness(1.25);background:conic-gradient(from var(--ang),color-mix(in srgb,var(--c) 85%,#fff),#fff 14%,var(--c) 32%,color-mix(in srgb,var(--c) 70%,#000) 55%,color-mix(in srgb,var(--c) 70%,#fff) 78%,color-mix(in srgb,var(--c) 85%,#fff))}
