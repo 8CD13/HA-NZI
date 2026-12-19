@@ -125,7 +125,7 @@ const F = 'file://' + path.resolve('dist/index.html');
   ok(await N.evaluate(() => !!document.querySelector('main a[href="#topicnotes"]')), 'speaking page links to Topic Notes');
   // ---- the story on the Pigeon page
   await N.goto(F + '#pigeon'); await N.waitForTimeout(400);
-  ok(await N.evaluate(() => /Used with permission of the author/.test(document.querySelector('main').textContent) && !document.getElementById('pgtext').open), 'pigeon page: credit line shows and the story section starts collapsed');
+  ok(await N.evaluate(() => /From A Pigeon Called Feng by Cao Wenxuan/.test(document.querySelector('main').textContent) && !document.getElementById('pgtext').open), 'pigeon page: credit line shows and the story section starts collapsed');
   await N.click('#pgtext>summary'); await N.waitForTimeout(200);
   ok(await N.evaluate(() => document.querySelectorAll('.ps').length > 400), 'pigeon page: the whole story is there, one span per sentence');
   const ps = await N.evaluate(() => { const e = document.querySelectorAll('.ps')[3]; e.scrollIntoView({ block: 'center' }); const r = e.getBoundingClientRect(); return { x: r.left + 10, y: r.top + r.height / 2 }; });
@@ -137,7 +137,7 @@ const F = 'file://' + path.resolve('dist/index.html');
   ok(await N.evaluate(() => !document.querySelector('.ps.on') && !document.getElementById('pgtr')), 'story: Close clears the marker and the English');
   await N.click('#pgq>summary'); await N.waitForTimeout(200);
   ok(await N.evaluate(() => document.querySelectorAll('#pgq .qcard').length === 15 && [...document.querySelectorAll('#pgq .qcard')].every(c => c.querySelectorAll('.qt').length === 5)), 'pigeon page: 5 past and 10 predicted questions, five quotes each');
-  ok(await N.evaluate(() => document.querySelectorAll('main > section .qtw').length === 25 && document.querySelectorAll('.qt').length >= 25), 'pigeon page: the quotation section holds 25 quotes');
+  ok(await N.evaluate(() => document.querySelectorAll('#pgqt .qtw').length === 25 && document.querySelectorAll('.qt').length >= 25), 'pigeon page: the quotation section holds 25 quotes');
   await N.evaluate(() => document.querySelector('#pgq .qt').scrollIntoView({ block: 'center' })); await N.click('#pgq .qt'); await N.waitForTimeout(200);
   ok(await N.evaluate(() => { const q = document.querySelector('#pgq .qt.on'); return !!q && !q.parentNode.querySelector('.qten').hidden && /Xiawang/.test(q.parentNode.querySelector('.qten').textContent) && !document.querySelector('.pop'); }), 'quotes: clicking one marks it gold and shows the published English');
   ok(await N.evaluate(() => !/agreement|permission agreement/i.test(document.querySelector('main').textContent) && !/Copyright_Permission/i.test(document.documentElement.innerHTML)), 'the page text does not mention any agreement');
