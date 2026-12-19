@@ -86,6 +86,20 @@ if rf.exists():
                 if k not in it: E_(f'resources: "{it.get("title")}" missing {k}')
             if not it.get('url', '').startswith('https://'): E_(f'resources: {it.get("title")} url must be https')
 
+# ---------------- theme decks
+dk = ROOT / 'content/decks.json'
+if dk.exists():
+    for d in json.loads(dk.read_text(encoding='utf-8'))['decks']:
+        n = len(d.get('words', [])); seen = set()
+        if not 40 <= n <= 60: E_(f'decks: {d.get("id")} has {n} words (need 40-60)')
+        for w in d.get('words', []):
+            for k in ('c', 'p', 'e', 'x', 'xe'):
+                if not w.get(k): E_(f'decks: {d.get("id")} {w.get("c")} missing {k}')
+            if 'lv' not in w: E_(f'decks: {d.get("id")} {w.get("c")} missing lv')
+            if w.get('c') in seen: E_(f'decks: {d.get("id")} duplicate {w.get("c")}')
+            seen.add(w.get('c'))
+            if w.get('lv') == 1: W_(f'decks: {d.get("id")} {w["c"]} is HSK 1 (basic word)')
+            if w.get('c') and w['c'] not in (w.get('x') or ''): E_(f'decks: {d.get("id")} example for {w["c"]} does not contain the word')
 print(f'{len(ids)} stories, {len(spk["qs"])} questions')
 for u, ws in unknown_all.items():
     W_(f'{u}: {len(ws)} words with no English meaning: ' + ' '.join(sorted(ws)))

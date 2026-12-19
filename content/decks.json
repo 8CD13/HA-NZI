@@ -1,0 +1,2845 @@
+{
+ "_about": "Ready-made theme decks, one per sub-theme. Edit this file by hand. Fields: c Chinese, p pinyin, e meaning, lv HSK level (null if not in HSK), x example sentence, xe its English. Run npm run validate after editing.",
+ "decks": [
+  {
+   "id": "1A",
+   "name": "Family",
+   "theme": 1,
+   "words": [
+    {
+     "c": "赡养",
+     "p": "shànyǎng",
+     "e": "to support (elderly parents)",
+     "lv": 7,
+     "x": "子女有责任赡养年老的父母。",
+     "xe": "Children have a duty to support their elderly parents."
+    },
+    {
+     "c": "孝顺",
+     "p": "xiàoshùn",
+     "e": "filial; dutiful to one's parents",
+     "lv": 5,
+     "x": "他很孝顺，每个周末都回家看望父母。",
+     "xe": "He is very filial and visits his parents every weekend."
+    },
+    {
+     "c": "老龄化",
+     "p": "lǎolínghuà",
+     "e": "ageing (of a population)",
+     "lv": null,
+     "x": "中国正面临人口老龄化的问题。",
+     "xe": "China is facing the problem of an ageing population."
+    },
+    {
+     "c": "养老",
+     "p": "yǎnglǎo",
+     "e": "to provide for the elderly; retirement care",
+     "lv": 6,
+     "x": "很多老人更愿意在家养老。",
+     "xe": "Many older people prefer to be looked after at home."
+    },
+    {
+     "c": "养老院",
+     "p": "yǎnglǎoyuàn",
+     "e": "care home",
+     "lv": 7,
+     "x": "奶奶住在一家离家不远的养老院里。",
+     "xe": "Grandma lives in a care home not far from our house."
+    },
+    {
+     "c": "养老保险",
+     "p": "yǎnglǎo bǎoxiǎn",
+     "e": "pension insurance",
+     "lv": null,
+     "x": "农村也开始推广养老保险。",
+     "xe": "Pension insurance is also being introduced in the countryside."
+    },
+    {
+     "c": "退休",
+     "p": "tuìxiū",
+     "e": "to retire",
+     "lv": 3,
+     "x": "爷爷退休以后，每天早上都去公园锻炼。",
+     "xe": "Since retiring, Grandad exercises in the park every morning."
+    },
+    {
+     "c": "空巢老人",
+     "p": "kōngcháo lǎorén",
+     "e": "empty-nest elderly person",
+     "lv": null,
+     "x": "很多空巢老人每天只能一个人吃饭。",
+     "xe": "Many empty-nest elderly people have to eat alone every day."
+    },
+    {
+     "c": "孤独",
+     "p": "gūdú",
+     "e": "lonely; loneliness",
+     "lv": 6,
+     "x": "老人最怕的不是生病，而是孤独。",
+     "xe": "What the elderly fear most is not illness but loneliness."
+    },
+    {
+     "c": "陪伴",
+     "p": "péibàn",
+     "e": "to keep (someone) company",
+     "lv": 7,
+     "x": "孩子的成长需要父母的陪伴。",
+     "xe": "A child's growth needs the company of their parents."
+    },
+    {
+     "c": "独生子女",
+     "p": "dúshēng zǐnǚ",
+     "e": "only child",
+     "lv": null,
+     "x": "我是独生子女，没有兄弟姐妹。",
+     "xe": "I am an only child and have no brothers or sisters."
+    },
+    {
+     "c": "独生子女政策",
+     "p": "dúshēng zǐnǚ zhèngcè",
+     "e": "one-child policy",
+     "lv": null,
+     "x": "独生子女政策改变了中国的家庭结构。",
+     "xe": "The one-child policy changed the structure of Chinese families."
+    },
+    {
+     "c": "生育率",
+     "p": "shēngyùlǜ",
+     "e": "birth rate; fertility rate",
+     "lv": null,
+     "x": "生育率下降，意味着年轻人越来越少。",
+     "xe": "A falling birth rate means there are fewer and fewer young people."
+    },
+    {
+     "c": "抚养",
+     "p": "fǔyǎng",
+     "e": "to bring up (a child)",
+     "lv": 6,
+     "x": "抚养一个孩子需要很多时间和金钱。",
+     "xe": "Bringing up a child takes a lot of time and money."
+    },
+    {
+     "c": "大家庭",
+     "p": "dàjiātíng",
+     "e": "extended family",
+     "lv": 7,
+     "x": "过去，几代人常常住在一个大家庭里。",
+     "xe": "In the past, several generations often lived in one extended family."
+    },
+    {
+     "c": "核心家庭",
+     "p": "héxīn jiātíng",
+     "e": "nuclear family",
+     "lv": null,
+     "x": "现在城市里的核心家庭越来越多。",
+     "xe": "There are more and more nuclear families in cities now."
+    },
+    {
+     "c": "单亲家庭",
+     "p": "dānqīn jiātíng",
+     "e": "single-parent family",
+     "lv": null,
+     "x": "在单亲家庭长大的孩子往往更早独立。",
+     "xe": "Children from single-parent families often become independent earlier."
+    },
+    {
+     "c": "留守儿童",
+     "p": "liúshǒu értóng",
+     "e": "left-behind child",
+     "lv": null,
+     "x": "留守儿童常常一年只能见到父母一两次。",
+     "xe": "Left-behind children may see their parents only once or twice a year."
+    },
+    {
+     "c": "农民工",
+     "p": "nóngmíngōng",
+     "e": "migrant worker",
+     "lv": 7,
+     "x": "许多农民工为了赚钱离开家乡去城市打工。",
+     "xe": "Many migrant workers leave home to earn money in the cities."
+    },
+    {
+     "c": "团圆",
+     "p": "tuányuán",
+     "e": "reunion; to be reunited",
+     "lv": 6,
+     "x": "春节是全家团圆的日子。",
+     "xe": "Spring Festival is a day for the whole family to be reunited."
+    },
+    {
+     "c": "代沟",
+     "p": "dàigōu",
+     "e": "generation gap",
+     "lv": null,
+     "x": "爸爸和我之间有很深的代沟。",
+     "xe": "There is a deep generation gap between my dad and me."
+    },
+    {
+     "c": "沟通",
+     "p": "gōutōng",
+     "e": "to communicate",
+     "lv": 5,
+     "x": "父母和孩子需要多沟通。",
+     "xe": "Parents and children need to communicate more."
+    },
+    {
+     "c": "矛盾",
+     "p": "máodùn",
+     "e": "conflict; contradiction",
+     "lv": 5,
+     "x": "婆媳之间常常会有矛盾。",
+     "xe": "There is often conflict between a mother-in-law and daughter-in-law."
+    },
+    {
+     "c": "理解",
+     "p": "lǐjiě",
+     "e": "to understand; understanding",
+     "lv": 3,
+     "x": "只有互相理解，家庭才会幸福。",
+     "xe": "A family can only be happy if people understand each other."
+    },
+    {
+     "c": "尊重",
+     "p": "zūnzhòng",
+     "e": "to respect",
+     "lv": 4,
+     "x": "父母应该尊重孩子的选择。",
+     "xe": "Parents should respect their children's choices."
+    },
+    {
+     "c": "传统观念",
+     "p": "chuántǒng guānniàn",
+     "e": "traditional attitudes",
+     "lv": null,
+     "x": "传统观念认为男人应该养家。",
+     "xe": "Traditional attitudes hold that men should support the family."
+    },
+    {
+     "c": "家庭观念",
+     "p": "jiātíng guānniàn",
+     "e": "family values",
+     "lv": null,
+     "x": "中国人的家庭观念很强。",
+     "xe": "Chinese people have strong family values."
+    },
+    {
+     "c": "责任",
+     "p": "zérèn",
+     "e": "responsibility",
+     "lv": 3,
+     "x": "照顾老人是每个人的责任。",
+     "xe": "Looking after the elderly is everyone's responsibility."
+    },
+    {
+     "c": "负担",
+     "p": "fùdān",
+     "e": "burden; to bear a cost",
+     "lv": 4,
+     "x": "养老给年轻夫妻带来了很大的负担。",
+     "xe": "Supporting elderly parents places a heavy burden on young couples."
+    },
+    {
+     "c": "分担",
+     "p": "fēndān",
+     "e": "to share (a load)",
+     "lv": 7,
+     "x": "夫妻应该一起分担家务。",
+     "xe": "Husbands and wives should share the housework."
+    },
+    {
+     "c": "家务",
+     "p": "jiāwù",
+     "e": "housework",
+     "lv": 4,
+     "x": "他每天下班回家还要做家务。",
+     "xe": "He still has to do housework when he gets home from work every day."
+    },
+    {
+     "c": "平等",
+     "p": "píngděng",
+     "e": "equal; equality",
+     "lv": 2,
+     "x": "现在，男女在家里越来越平等。",
+     "xe": "Nowadays men and women are becoming more equal at home."
+    },
+    {
+     "c": "独立",
+     "p": "dúlì",
+     "e": "independent; to be independent",
+     "lv": 4,
+     "x": "孩子上大学以后就应该学会独立。",
+     "xe": "Children should learn to be independent once they go to university."
+    },
+    {
+     "c": "婚姻",
+     "p": "hūnyīn",
+     "e": "marriage",
+     "lv": 5,
+     "x": "婚姻需要双方一起努力。",
+     "xe": "A marriage needs effort from both sides."
+    },
+    {
+     "c": "晚婚",
+     "p": "wǎnhūn",
+     "e": "late marriage",
+     "lv": null,
+     "x": "大城市里晚婚的人越来越多。",
+     "xe": "More and more people in big cities marry late."
+    },
+    {
+     "c": "不婚",
+     "p": "bùhūn",
+     "e": "choosing not to marry",
+     "lv": null,
+     "x": "有些年轻人选择不婚，因为他们更看重自由。",
+     "xe": "Some young people choose not to marry because they value freedom more."
+    },
+    {
+     "c": "催婚",
+     "p": "cuīhūn",
+     "e": "pressure to marry",
+     "lv": null,
+     "x": "每到春节，很多单身青年都害怕被催婚。",
+     "xe": "Every Spring Festival, many single young people dread being pressured to marry."
+    },
+    {
+     "c": "相亲",
+     "p": "xiāngqīn",
+     "e": "blind date (arranged by family)",
+     "lv": null,
+     "x": "她今年已经去相亲十几次了。",
+     "xe": "She has already been on a dozen or so blind dates this year."
+    },
+    {
+     "c": "单身",
+     "p": "dānshēn",
+     "e": "single; unattached",
+     "lv": 7,
+     "x": "他三十岁了，还是单身。",
+     "xe": "He is thirty and still single."
+    },
+    {
+     "c": "彩礼",
+     "p": "cǎilǐ",
+     "e": "bride price",
+     "lv": null,
+     "x": "在一些地方，高额彩礼给年轻人带来压力。",
+     "xe": "In some places, high bride prices put pressure on young people."
+    },
+    {
+     "c": "离婚",
+     "p": "líhūn",
+     "e": "to divorce",
+     "lv": 3,
+     "x": "他们结婚五年后离婚了。",
+     "xe": "They divorced after five years of marriage."
+    },
+    {
+     "c": "离婚率",
+     "p": "líhūnlǜ",
+     "e": "divorce rate",
+     "lv": null,
+     "x": "这些年，城市的离婚率一直在上升。",
+     "xe": "The divorce rate in cities has kept rising in recent years."
+    },
+    {
+     "c": "隔代教育",
+     "p": "gédài jiàoyù",
+     "e": "upbringing by grandparents",
+     "lv": null,
+     "x": "隔代教育容易让孩子太依赖老人。",
+     "xe": "Being raised by grandparents can make children too dependent on them."
+    },
+    {
+     "c": "抚育",
+     "p": "fǔyù",
+     "e": "to nurture; to raise",
+     "lv": null,
+     "x": "祖父母常常帮忙抚育孙子孙女。",
+     "xe": "Grandparents often help to raise their grandchildren."
+    }
+   ]
+  },
+  {
+   "id": "1B",
+   "name": "Education and Work",
+   "theme": 1,
+   "words": [
+    {
+     "c": "高考",
+     "p": "gāokǎo",
+     "e": "national university entrance exam (gaokao)",
+     "lv": 6,
+     "x": "高考是很多学生一生中最重要的考试。",
+     "xe": "The gaokao is the most important exam of many students' lives."
+    },
+    {
+     "c": "应试教育",
+     "p": "yìngshì jiàoyù",
+     "e": "exam-oriented education",
+     "lv": null,
+     "x": "应试教育让学生把分数看得太重。",
+     "xe": "Exam-oriented education makes students take marks too seriously."
+    },
+    {
+     "c": "素质教育",
+     "p": "sùzhì jiàoyù",
+     "e": "all-round education",
+     "lv": null,
+     "x": "很多家长希望学校多注重素质教育。",
+     "xe": "Many parents hope schools will pay more attention to all-round education."
+    },
+    {
+     "c": "补习班",
+     "p": "bǔxíbān",
+     "e": "tutoring class",
+     "lv": null,
+     "x": "周末他要上三个补习班。",
+     "xe": "He has three tutoring classes at the weekend."
+    },
+    {
+     "c": "减负",
+     "p": "jiǎnfù",
+     "e": "to reduce (students') workload",
+     "lv": null,
+     "x": "政府出台了减负政策。",
+     "xe": "The government introduced a policy to reduce students' workload."
+    },
+    {
+     "c": "升学",
+     "p": "shēngxué",
+     "e": "to go on to higher education",
+     "lv": 6,
+     "x": "升学压力让很多学生睡不好觉。",
+     "xe": "The pressure of getting into the next school stops many students from sleeping well."
+    },
+    {
+     "c": "课外活动",
+     "p": "kèwài huódòng",
+     "e": "extracurricular activity",
+     "lv": null,
+     "x": "参加课外活动能帮助学生放松。",
+     "xe": "Taking part in extracurricular activities helps students relax."
+    },
+    {
+     "c": "学历",
+     "p": "xuélì",
+     "e": "educational qualifications",
+     "lv": 6,
+     "x": "很多公司要求应聘者至少有本科学历。",
+     "xe": "Many companies require applicants to have at least a bachelor's degree."
+    },
+    {
+     "c": "毕业生",
+     "p": "bìyèshēng",
+     "e": "graduate",
+     "lv": 4,
+     "x": "每年有一千多万大学毕业生找工作。",
+     "xe": "Every year over ten million university graduates look for jobs."
+    },
+    {
+     "c": "就业",
+     "p": "jiùyè",
+     "e": "employment; to find work",
+     "lv": 3,
+     "x": "就业形势对年轻人不太乐观。",
+     "xe": "The employment situation is not very optimistic for young people."
+    },
+    {
+     "c": "就业压力",
+     "p": "jiùyè yālì",
+     "e": "pressure to find a job",
+     "lv": null,
+     "x": "就业压力让不少毕业生选择继续读书。",
+     "xe": "Pressure to find a job leads many graduates to carry on studying."
+    },
+    {
+     "c": "竞争",
+     "p": "jìngzhēng",
+     "e": "competition; to compete",
+     "lv": 4,
+     "x": "现在的就业竞争非常激烈。",
+     "xe": "Competition for jobs is very fierce nowadays."
+    },
+    {
+     "c": "实习",
+     "p": "shíxí",
+     "e": "internship; to do an internship",
+     "lv": 2,
+     "x": "暑假他在一家公司实习。",
+     "xe": "He did an internship at a company over the summer."
+    },
+    {
+     "c": "求职",
+     "p": "qiúzhí",
+     "e": "to look for a job",
+     "lv": 6,
+     "x": "她花了三个月求职，终于找到了满意的工作。",
+     "xe": "She spent three months job hunting and finally found a job she liked."
+    },
+    {
+     "c": "应聘",
+     "p": "yìngpìn",
+     "e": "to apply for a job",
+     "lv": 5,
+     "x": "他应聘了一家互联网公司。",
+     "xe": "He applied to an internet company."
+    },
+    {
+     "c": "面试",
+     "p": "miànshì",
+     "e": "interview (for a job)",
+     "lv": 4,
+     "x": "面试前，你最好多了解一下这家公司。",
+     "xe": "Before the interview, you had better find out more about the company."
+    },
+    {
+     "c": "薪水",
+     "p": "xīnshuǐ",
+     "e": "salary",
+     "lv": 6,
+     "x": "这份工作薪水不高，但是很稳定。",
+     "xe": "The salary for this job is not high, but it is stable."
+    },
+    {
+     "c": "稳定",
+     "p": "wěndìng",
+     "e": "stable; stability",
+     "lv": 4,
+     "x": "很多父母希望孩子找一份稳定的工作。",
+     "xe": "Many parents hope their children will find a stable job."
+    },
+    {
+     "c": "铁饭碗",
+     "p": "tiěfànwǎn",
+     "e": "\"iron rice bowl\" (a secure job)",
+     "lv": null,
+     "x": "考公务员被很多人看作铁饭碗。",
+     "xe": "Becoming a civil servant is seen by many as a job for life."
+    },
+    {
+     "c": "加班",
+     "p": "jiābān",
+     "e": "to work overtime",
+     "lv": 4,
+     "x": "在一些公司，加班已经成了习惯。",
+     "xe": "In some companies, working overtime has become a habit."
+    },
+    {
+     "c": "内卷",
+     "p": "nèijuǎn",
+     "e": "involution (pointless fierce competition)",
+     "lv": null,
+     "x": "大家都在内卷，谁也不敢放松。",
+     "xe": "Everyone is caught up in involution and no one dares to relax."
+    },
+    {
+     "c": "躺平",
+     "p": "tǎngpíng",
+     "e": "\"lying flat\" (opting out of the rat race)",
+     "lv": null,
+     "x": "有些年轻人选择躺平，不再拼命工作。",
+     "xe": "Some young people choose to lie flat and stop working so hard."
+    },
+    {
+     "c": "奋斗",
+     "p": "fèndòu",
+     "e": "to strive; to struggle",
+     "lv": 4,
+     "x": "年轻人应该为自己的理想奋斗。",
+     "xe": "Young people should strive for their dreams."
+    },
+    {
+     "c": "工作压力",
+     "p": "gōngzuò yālì",
+     "e": "work pressure",
+     "lv": null,
+     "x": "长期的工作压力会影响健康。",
+     "xe": "Long-term work pressure can harm your health."
+    },
+    {
+     "c": "平衡",
+     "p": "pínghéng",
+     "e": "balance; to balance",
+     "lv": 5,
+     "x": "她很难平衡工作和家庭。",
+     "xe": "She finds it hard to balance work and family."
+    },
+    {
+     "c": "工作生活平衡",
+     "p": "gōngzuò shēnghuó pínghéng",
+     "e": "work-life balance",
+     "lv": null,
+     "x": "越来越多的年轻人重视工作生活平衡。",
+     "xe": "More and more young people value work-life balance."
+    },
+    {
+     "c": "兼职",
+     "p": "jiānzhí",
+     "e": "part-time job; to work part-time",
+     "lv": 6,
+     "x": "大学生可以做兼职来赚生活费。",
+     "xe": "University students can do part-time jobs to earn living expenses."
+    },
+    {
+     "c": "零工经济",
+     "p": "línggōng jīngjì",
+     "e": "gig economy",
+     "lv": null,
+     "x": "零工经济让工作时间变得更灵活。",
+     "xe": "The gig economy makes working hours more flexible."
+    },
+    {
+     "c": "创业",
+     "p": "chuàngyè",
+     "e": "to start a business",
+     "lv": 3,
+     "x": "他毕业后决定自己创业。",
+     "xe": "After graduating he decided to start his own business."
+    },
+    {
+     "c": "回乡创业",
+     "p": "huíxiāng chuàngyè",
+     "e": "to return home to start a business",
+     "lv": null,
+     "x": "很多年轻人选择回乡创业。",
+     "xe": "Many young people choose to return to their home towns to start businesses."
+    },
+    {
+     "c": "一线城市",
+     "p": "yīxiàn chéngshì",
+     "e": "tier-1 city",
+     "lv": null,
+     "x": "一线城市的房价高得让人吃惊。",
+     "xe": "House prices in tier-1 cities are shockingly high."
+    },
+    {
+     "c": "户口",
+     "p": "hùkǒu",
+     "e": "household registration (hukou)",
+     "lv": null,
+     "x": "没有本地户口，孩子上学会遇到困难。",
+     "xe": "Without a local hukou, children face difficulties getting into school."
+    },
+    {
+     "c": "歧视",
+     "p": "qíshì",
+     "e": "discrimination; to discriminate against",
+     "lv": 6,
+     "x": "求职时，年龄歧视和性别歧视仍然存在。",
+     "xe": "Age and gender discrimination still exist when looking for work."
+    },
+    {
+     "c": "人才",
+     "p": "réncái",
+     "e": "talent; skilled people",
+     "lv": 3,
+     "x": "很多城市出台政策来吸引人才。",
+     "xe": "Many cities have introduced policies to attract talent."
+    },
+    {
+     "c": "技能",
+     "p": "jìnéng",
+     "e": "skill",
+     "lv": 5,
+     "x": "学习新技能能让你更有竞争力。",
+     "xe": "Learning new skills can make you more competitive."
+    },
+    {
+     "c": "培训",
+     "p": "péixùn",
+     "e": "training; to train",
+     "lv": 4,
+     "x": "公司给新员工提供了两周的培训。",
+     "xe": "The company gave new employees two weeks of training."
+    },
+    {
+     "c": "晋升",
+     "p": "jìnshēng",
+     "e": "to be promoted",
+     "lv": 6,
+     "x": "他工作努力，今年终于得到了晋升。",
+     "xe": "He worked hard and was finally promoted this year."
+    },
+    {
+     "c": "辞职",
+     "p": "cízhí",
+     "e": "to resign",
+     "lv": 5,
+     "x": "她辞职后去国外旅行了一年。",
+     "xe": "After resigning she travelled abroad for a year."
+    },
+    {
+     "c": "失业",
+     "p": "shīyè",
+     "e": "to lose one's job; unemployment",
+     "lv": 4,
+     "x": "疫情期间，不少人失业了。",
+     "xe": "During the pandemic quite a few people lost their jobs."
+    },
+    {
+     "c": "灵活",
+     "p": "línghuó",
+     "e": "flexible",
+     "lv": 5,
+     "x": "远程办公让工作时间更灵活。",
+     "xe": "Working from home makes working hours more flexible."
+    },
+    {
+     "c": "学费",
+     "p": "xuéfèi",
+     "e": "tuition fees",
+     "lv": 3,
+     "x": "对一些家庭来说，学费是很大的负担。",
+     "xe": "For some families, tuition fees are a heavy burden."
+    },
+    {
+     "c": "考试压力",
+     "p": "kǎoshì yālì",
+     "e": "exam pressure",
+     "lv": null,
+     "x": "考试压力太大会影响学生的心理健康。",
+     "xe": "Too much exam pressure can harm students' mental health."
+    },
+    {
+     "c": "心理健康",
+     "p": "xīnlǐ jiànkāng",
+     "e": "mental health",
+     "lv": null,
+     "x": "学校应该更关心学生的心理健康。",
+     "xe": "Schools should care more about students' mental health."
+    }
+   ]
+  },
+  {
+   "id": "2A",
+   "name": "Traditions",
+   "theme": 2,
+   "words": [
+    {
+     "c": "春节",
+     "p": "Chūn Jié",
+     "e": "Spring Festival (Chinese New Year)",
+     "lv": 2,
+     "x": "春节是中国最重要的传统节日。",
+     "xe": "Spring Festival is China's most important traditional festival."
+    },
+    {
+     "c": "春运",
+     "p": "chūnyùn",
+     "e": "Spring Festival travel rush",
+     "lv": null,
+     "x": "春运期间，火车票特别难买。",
+     "xe": "During the Spring Festival travel rush, train tickets are especially hard to get."
+    },
+    {
+     "c": "团圆饭",
+     "p": "tuányuán fàn",
+     "e": "reunion dinner",
+     "lv": null,
+     "x": "除夕晚上，全家人围在一起吃团圆饭。",
+     "xe": "On New Year's Eve the whole family sits together for the reunion dinner."
+    },
+    {
+     "c": "红包",
+     "p": "hóngbāo",
+     "e": "red packet (gift money)",
+     "lv": 4,
+     "x": "长辈会给孩子红包，祝他们健康成长。",
+     "xe": "Elders give children red packets to wish them healthy growth."
+    },
+    {
+     "c": "电子红包",
+     "p": "diànzǐ hóngbāo",
+     "e": "electronic red packet",
+     "lv": null,
+     "x": "现在很多人在手机上发电子红包。",
+     "xe": "Nowadays many people send electronic red packets on their phones."
+    },
+    {
+     "c": "祝福",
+     "p": "zhùfú",
+     "e": "blessing; to wish well",
+     "lv": 4,
+     "x": "朋友们互相发短信表示新年的祝福。",
+     "xe": "Friends text each other their New Year blessings."
+    },
+    {
+     "c": "吉祥",
+     "p": "jíxiáng",
+     "e": "auspicious; lucky",
+     "lv": 6,
+     "x": "红色在中国文化里代表吉祥。",
+     "xe": "In Chinese culture red stands for good luck."
+    },
+    {
+     "c": "喜庆",
+     "p": "xǐqìng",
+     "e": "festive; joyous",
+     "lv": 7,
+     "x": "街上挂满了红灯笼，气氛非常喜庆。",
+     "xe": "The streets were hung with red lanterns and the atmosphere was very festive."
+    },
+    {
+     "c": "鞭炮",
+     "p": "biānpào",
+     "e": "firecracker",
+     "lv": 5,
+     "x": "很多城市为了安全禁止放鞭炮。",
+     "xe": "Many cities ban firecrackers for safety."
+    },
+    {
+     "c": "灯笼",
+     "p": "dēnglóng",
+     "e": "lantern",
+     "lv": 6,
+     "x": "元宵节的晚上，家家户户都挂起了灯笼。",
+     "xe": "On the night of the Lantern Festival every home hangs up lanterns."
+    },
+    {
+     "c": "元宵节",
+     "p": "Yuánxiāo Jié",
+     "e": "Lantern Festival",
+     "lv": 6,
+     "x": "元宵节那天，大家一起吃汤圆。",
+     "xe": "On the Lantern Festival everyone eats tangyuan together."
+    },
+    {
+     "c": "清明节",
+     "p": "Qīngmíng Jié",
+     "e": "Qingming Festival (tomb-sweeping)",
+     "lv": 6,
+     "x": "清明节，人们回家乡祭拜祖先。",
+     "xe": "At Qingming people go back to their home towns to honour their ancestors."
+    },
+    {
+     "c": "祭拜",
+     "p": "jìbài",
+     "e": "to pay respects (to ancestors)",
+     "lv": null,
+     "x": "每年他都和家人一起去祭拜祖先。",
+     "xe": "Every year he goes with his family to pay respects to their ancestors."
+    },
+    {
+     "c": "祖先",
+     "p": "zǔxiān",
+     "e": "ancestor",
+     "lv": 5,
+     "x": "中国人很重视对祖先的尊敬。",
+     "xe": "Chinese people place great importance on respecting their ancestors."
+    },
+    {
+     "c": "端午节",
+     "p": "Duānwǔ Jié",
+     "e": "Dragon Boat Festival",
+     "lv": 6,
+     "x": "端午节的时候，人们划龙舟、吃粽子。",
+     "xe": "At the Dragon Boat Festival people race dragon boats and eat zongzi."
+    },
+    {
+     "c": "龙舟",
+     "p": "lóngzhōu",
+     "e": "dragon boat",
+     "lv": 7,
+     "x": "龙舟比赛吸引了很多游客。",
+     "xe": "The dragon boat races attracted many tourists."
+    },
+    {
+     "c": "粽子",
+     "p": "zòngzi",
+     "e": "zongzi (sticky rice dumpling)",
+     "lv": 7,
+     "x": "我最喜欢吃肉粽子。",
+     "xe": "I like meat zongzi best."
+    },
+    {
+     "c": "中秋节",
+     "p": "Zhōngqiū Jié",
+     "e": "Mid-Autumn Festival",
+     "lv": 5,
+     "x": "中秋节是一家人团聚的节日。",
+     "xe": "The Mid-Autumn Festival is a festival for family to get together."
+    },
+    {
+     "c": "月饼",
+     "p": "yuèbǐng",
+     "e": "mooncake",
+     "lv": 5,
+     "x": "中秋节送月饼是一种传统。",
+     "xe": "Giving mooncakes at Mid-Autumn is a tradition."
+    },
+    {
+     "c": "团聚",
+     "p": "tuánjù",
+     "e": "to reunite; to get together",
+     "lv": 7,
+     "x": "节日让分隔两地的家人有机会团聚。",
+     "xe": "Festivals give families living apart a chance to get together."
+    },
+    {
+     "c": "传统",
+     "p": "chuántǒng",
+     "e": "tradition; traditional",
+     "lv": 4,
+     "x": "很多传统正在慢慢消失。",
+     "xe": "Many traditions are slowly disappearing."
+    },
+    {
+     "c": "传统文化",
+     "p": "chuántǒng wénhuà",
+     "e": "traditional culture",
+     "lv": null,
+     "x": "学校应该多教学生了解传统文化。",
+     "xe": "Schools should teach students more about traditional culture."
+    },
+    {
+     "c": "传承",
+     "p": "chuánchéng",
+     "e": "to pass down; to inherit",
+     "lv": 7,
+     "x": "传承传统文化需要年轻人的参与。",
+     "xe": "Passing on traditional culture needs the involvement of young people."
+    },
+    {
+     "c": "习俗",
+     "p": "xísú",
+     "e": "custom",
+     "lv": 6,
+     "x": "每个地方过节的习俗都不一样。",
+     "xe": "Every place has different customs for celebrating festivals."
+    },
+    {
+     "c": "风俗",
+     "p": "fēngsú",
+     "e": "custom; local practice",
+     "lv": 4,
+     "x": "北方和南方的风俗有很多不同。",
+     "xe": "Northern and southern customs differ in many ways."
+    },
+    {
+     "c": "饮食",
+     "p": "yǐnshí",
+     "e": "food and drink; diet",
+     "lv": 5,
+     "x": "中国的饮食文化丰富多彩。",
+     "xe": "Chinese food culture is rich and varied."
+    },
+    {
+     "c": "饺子",
+     "p": "jiǎozi",
+     "e": "dumpling (jiaozi)",
+     "lv": 2,
+     "x": "北方人过年一定要吃饺子。",
+     "xe": "People in the north always eat dumplings at New Year."
+    },
+    {
+     "c": "书法",
+     "p": "shūfǎ",
+     "e": "calligraphy",
+     "lv": 5,
+     "x": "爷爷每天早上都练习书法。",
+     "xe": "Grandad practises calligraphy every morning."
+    },
+    {
+     "c": "京剧",
+     "p": "jīngjù",
+     "e": "Peking opera",
+     "lv": 3,
+     "x": "京剧是中国传统艺术的代表。",
+     "xe": "Peking opera is a symbol of traditional Chinese art."
+    },
+    {
+     "c": "剪纸",
+     "p": "jiǎnzhǐ",
+     "e": "paper cutting",
+     "lv": null,
+     "x": "奶奶会剪各种各样的剪纸。",
+     "xe": "Grandma can cut all kinds of paper cuttings."
+    },
+    {
+     "c": "对联",
+     "p": "duìlián",
+     "e": "couplet (hung at New Year)",
+     "lv": 6,
+     "x": "春节前，家家户户都贴对联。",
+     "xe": "Before Spring Festival every household puts up couplets."
+    },
+    {
+     "c": "民间",
+     "p": "mínjiān",
+     "e": "folk; among the people",
+     "lv": 3,
+     "x": "这个民间故事已经流传了上千年。",
+     "xe": "This folk story has been passed down for over a thousand years."
+    },
+    {
+     "c": "节日气氛",
+     "p": "jiérì qìfēn",
+     "e": "festive atmosphere",
+     "lv": null,
+     "x": "商场里到处都是节日气氛。",
+     "xe": "There is a festive atmosphere everywhere in the shopping centres."
+    },
+    {
+     "c": "年味",
+     "p": "niánwèi",
+     "e": "flavour of the New Year",
+     "lv": null,
+     "x": "很多人觉得现在的年味变淡了。",
+     "xe": "Many people feel the New Year has lost some of its flavour."
+    },
+    {
+     "c": "商业化",
+     "p": "shāngyèhuà",
+     "e": "commercialisation",
+     "lv": null,
+     "x": "过度商业化让节日失去了原来的意义。",
+     "xe": "Over-commercialisation makes festivals lose their original meaning."
+    },
+    {
+     "c": "文化自信",
+     "p": "wénhuà zìxìn",
+     "e": "cultural confidence",
+     "lv": null,
+     "x": "年轻人对传统文化越来越有文化自信。",
+     "xe": "Young people have more and more cultural confidence in traditional culture."
+    },
+    {
+     "c": "国潮",
+     "p": "guócháo",
+     "e": "\"guochao\" (trend for Chinese-style brands)",
+     "lv": null,
+     "x": "国潮产品受到年轻人的欢迎。",
+     "xe": "Guochao products are popular with young people."
+    },
+    {
+     "c": "全球化",
+     "p": "quánqiúhuà",
+     "e": "globalisation",
+     "lv": null,
+     "x": "全球化让西方节日在中国越来越流行。",
+     "xe": "Globalisation has made Western festivals more and more popular in China."
+    },
+    {
+     "c": "圣诞节",
+     "p": "Shèngdàn Jié",
+     "e": "Christmas",
+     "lv": 6,
+     "x": "越来越多的中国年轻人也过圣诞节。",
+     "xe": "More and more young Chinese people celebrate Christmas too."
+    },
+    {
+     "c": "意义",
+     "p": "yìyì",
+     "e": "meaning; significance",
+     "lv": 3,
+     "x": "我们应该了解节日背后的意义。",
+     "xe": "We should understand the meaning behind festivals."
+    },
+    {
+     "c": "保护",
+     "p": "bǎohù",
+     "e": "to protect",
+     "lv": 3,
+     "x": "政府很重视保护传统文化。",
+     "xe": "The government attaches great importance to protecting traditional culture."
+    },
+    {
+     "c": "遗产",
+     "p": "yíchǎn",
+     "e": "heritage; legacy",
+     "lv": 4,
+     "x": "这座古城被列为世界文化遗产。",
+     "xe": "This ancient city is listed as a World Cultural Heritage site."
+    },
+    {
+     "c": "非物质文化遗产",
+     "p": "fēiwùzhì wénhuà yíchǎn",
+     "e": "intangible cultural heritage",
+     "lv": null,
+     "x": "剪纸是一种非物质文化遗产。",
+     "xe": "Paper cutting is a kind of intangible cultural heritage."
+    },
+    {
+     "c": "庙会",
+     "p": "miàohuì",
+     "e": "temple fair",
+     "lv": 7,
+     "x": "春节期间，庙会上人山人海。",
+     "xe": "During Spring Festival the temple fair is packed with people."
+    }
+   ]
+  },
+  {
+   "id": "2B",
+   "name": "Cultural Activities",
+   "theme": 2,
+   "words": [
+    {
+     "c": "电视剧",
+     "p": "diànshìjù",
+     "e": "TV drama",
+     "lv": 3,
+     "x": "她每天晚上都追电视剧。",
+     "xe": "She follows a TV drama every evening."
+    },
+    {
+     "c": "综艺",
+     "p": "zōngyì",
+     "e": "variety show",
+     "lv": null,
+     "x": "综艺节目让观众在周末放松心情。",
+     "xe": "Variety shows let viewers relax at the weekend."
+    },
+    {
+     "c": "纪录片",
+     "p": "jìlùpiàn",
+     "e": "documentary",
+     "lv": 7,
+     "x": "这部纪录片介绍了中国的传统手工艺。",
+     "xe": "This documentary introduces China's traditional handicrafts."
+    },
+    {
+     "c": "功夫片",
+     "p": "gōngfūpiàn",
+     "e": "kung fu film",
+     "lv": null,
+     "x": "成龙的功夫片在世界上很有名。",
+     "xe": "Jackie Chan's kung fu films are famous around the world."
+    },
+    {
+     "c": "观众",
+     "p": "guānzhòng",
+     "e": "audience; viewer",
+     "lv": 3,
+     "x": "这部电影吸引了很多年轻观众。",
+     "xe": "This film attracted many young viewers."
+    },
+    {
+     "c": "演员",
+     "p": "yǎnyuán",
+     "e": "actor; actress",
+     "lv": 3,
+     "x": "她从小就梦想成为一名演员。",
+     "xe": "Since childhood she dreamed of becoming an actress."
+    },
+    {
+     "c": "导演",
+     "p": "dǎoyǎn",
+     "e": "director",
+     "lv": 3,
+     "x": "这位导演拍过很多获奖的电影。",
+     "xe": "This director has made many award-winning films."
+    },
+    {
+     "c": "情节",
+     "p": "qíngjié",
+     "e": "plot",
+     "lv": 5,
+     "x": "这部小说的情节非常吸引人。",
+     "xe": "The plot of this novel is very gripping."
+    },
+    {
+     "c": "主题",
+     "p": "zhǔtí",
+     "e": "theme; subject",
+     "lv": 4,
+     "x": "这部电影的主题是家庭和责任。",
+     "xe": "The theme of this film is family and responsibility."
+    },
+    {
+     "c": "票房",
+     "p": "piàofáng",
+     "e": "box office",
+     "lv": 7,
+     "x": "这部电影的票房超过了十亿。",
+     "xe": "This film's box office takings passed a billion."
+    },
+    {
+     "c": "偶像",
+     "p": "ǒuxiàng",
+     "e": "idol",
+     "lv": 5,
+     "x": "她的偶像是一位年轻的歌手。",
+     "xe": "Her idol is a young singer."
+    },
+    {
+     "c": "追星",
+     "p": "zhuīxīng",
+     "e": "idol-chasing; to be a fan",
+     "lv": null,
+     "x": "有些粉丝为了追星花掉了所有的积蓄。",
+     "xe": "Some fans spent all their savings on chasing their idols."
+    },
+    {
+     "c": "粉丝",
+     "p": "fěnsī",
+     "e": "fan",
+     "lv": 7,
+     "x": "这位歌手有几千万粉丝。",
+     "xe": "This singer has tens of millions of fans."
+    },
+    {
+     "c": "歌手",
+     "p": "gēshǒu",
+     "e": "singer",
+     "lv": 3,
+     "x": "他是我最喜欢的歌手。",
+     "xe": "He is my favourite singer."
+    },
+    {
+     "c": "演唱会",
+     "p": "yǎnchànghuì",
+     "e": "concert",
+     "lv": 3,
+     "x": "演唱会的门票一下子就卖完了。",
+     "xe": "The concert tickets sold out in an instant."
+    },
+    {
+     "c": "流行音乐",
+     "p": "liúxíng yīnyuè",
+     "e": "pop music",
+     "lv": null,
+     "x": "流行音乐受到年轻人的喜爱。",
+     "xe": "Pop music is loved by young people."
+    },
+    {
+     "c": "传统音乐",
+     "p": "chuántǒng yīnyuè",
+     "e": "traditional music",
+     "lv": null,
+     "x": "我想学一种传统音乐，比如古筝。",
+     "xe": "I would like to learn a kind of traditional music, such as the guzheng."
+    },
+    {
+     "c": "乐器",
+     "p": "yuèqì",
+     "e": "musical instrument",
+     "lv": 7,
+     "x": "他会演奏好几种乐器。",
+     "xe": "He can play several musical instruments."
+    },
+    {
+     "c": "网红",
+     "p": "wǎnghóng",
+     "e": "internet celebrity",
+     "lv": null,
+     "x": "很多网红靠直播赚钱。",
+     "xe": "Many internet celebrities make money through live streaming."
+    },
+    {
+     "c": "网红经济",
+     "p": "wǎnghóng jīngjì",
+     "e": "influencer economy",
+     "lv": null,
+     "x": "网红经济改变了人们的消费习惯。",
+     "xe": "The influencer economy has changed people's spending habits."
+    },
+    {
+     "c": "直播",
+     "p": "zhíbō",
+     "e": "live stream",
+     "lv": 3,
+     "x": "她每天晚上在网上直播唱歌。",
+     "xe": "Every evening she sings in a live stream online."
+    },
+    {
+     "c": "直播带货",
+     "p": "zhíbō dàihuò",
+     "e": "live-stream selling",
+     "lv": null,
+     "x": "直播带货让不少农民卖出了农产品。",
+     "xe": "Live-stream selling has helped quite a few farmers sell their produce."
+    },
+    {
+     "c": "短视频",
+     "p": "duǎn shìpín",
+     "e": "short video",
+     "lv": null,
+     "x": "很多人睡前喜欢刷短视频。",
+     "xe": "Many people like to scroll through short videos before bed."
+    },
+    {
+     "c": "影响",
+     "p": "yǐngxiǎng",
+     "e": "influence; to affect",
+     "lv": 2,
+     "x": "明星对青少年有很大的影响。",
+     "xe": "Celebrities have a great influence on teenagers."
+    },
+    {
+     "c": "榜样",
+     "p": "bǎngyàng",
+     "e": "role model",
+     "lv": 6,
+     "x": "运动员应该成为年轻人的好榜样。",
+     "xe": "Athletes should be good role models for young people."
+    },
+    {
+     "c": "文学",
+     "p": "wénxué",
+     "e": "literature",
+     "lv": 3,
+     "x": "他从小就对中国文学很感兴趣。",
+     "xe": "He has been interested in Chinese literature since childhood."
+    },
+    {
+     "c": "作家",
+     "p": "zuòjiā",
+     "e": "writer",
+     "lv": 2,
+     "x": "这位作家写过很多关于农村生活的书。",
+     "xe": "This writer has written many books about rural life."
+    },
+    {
+     "c": "小说",
+     "p": "xiǎoshuō",
+     "e": "novel; fiction",
+     "lv": 2,
+     "x": "她一个晚上就读完了一本小说。",
+     "xe": "She finished a novel in a single evening."
+    },
+    {
+     "c": "诗歌",
+     "p": "shīgē",
+     "e": "poetry",
+     "lv": 5,
+     "x": "唐代是中国诗歌最繁荣的时代。",
+     "xe": "The Tang dynasty was the golden age of Chinese poetry."
+    },
+    {
+     "c": "阅读",
+     "p": "yuèdú",
+     "e": "reading; to read",
+     "lv": 4,
+     "x": "全民阅读活动鼓励大家多读书。",
+     "xe": "The national reading campaign encourages everyone to read more."
+    },
+    {
+     "c": "全民阅读",
+     "p": "quánmín yuèdú",
+     "e": "national reading campaign",
+     "lv": null,
+     "x": "学校和图书馆都积极参加全民阅读活动。",
+     "xe": "Schools and libraries actively take part in the national reading campaign."
+    },
+    {
+     "c": "电子书",
+     "p": "diànzǐshū",
+     "e": "e-book",
+     "lv": null,
+     "x": "我更喜欢纸质书，不太喜欢电子书。",
+     "xe": "I prefer paper books to e-books."
+    },
+    {
+     "c": "博物馆",
+     "p": "bówùguǎn",
+     "e": "museum",
+     "lv": 5,
+     "x": "这座博物馆里有很多珍贵的文物。",
+     "xe": "This museum has many precious cultural relics."
+    },
+    {
+     "c": "文物",
+     "p": "wénwù",
+     "e": "cultural relic",
+     "lv": 6,
+     "x": "这件文物已经有两千年的历史了。",
+     "xe": "This cultural relic is two thousand years old."
+    },
+    {
+     "c": "展览",
+     "p": "zhǎnlǎn",
+     "e": "exhibition",
+     "lv": 5,
+     "x": "这个周末市里有一场艺术展览。",
+     "xe": "There is an art exhibition in the city this weekend."
+    },
+    {
+     "c": "艺术",
+     "p": "yìshù",
+     "e": "art",
+     "lv": 3,
+     "x": "她从小就喜欢艺术。",
+     "xe": "She has loved art since she was little."
+    },
+    {
+     "c": "兴趣",
+     "p": "xìngqù",
+     "e": "interest",
+     "lv": 3,
+     "x": "培养兴趣对孩子的成长很重要。",
+     "xe": "Developing interests is important for a child's growth."
+    },
+    {
+     "c": "欣赏",
+     "p": "xīnshǎng",
+     "e": "to appreciate; to enjoy",
+     "lv": 5,
+     "x": "他喜欢欣赏中国山水画。",
+     "xe": "He likes to appreciate Chinese landscape paintings."
+    },
+    {
+     "c": "放松",
+     "p": "fàngsōng",
+     "e": "to relax",
+     "lv": 4,
+     "x": "听音乐能让人放松心情。",
+     "xe": "Listening to music helps people relax."
+    },
+    {
+     "c": "文化活动",
+     "p": "wénhuà huódòng",
+     "e": "cultural activity",
+     "lv": null,
+     "x": "社区经常组织各种文化活动。",
+     "xe": "The community often organises all kinds of cultural activities."
+    }
+   ]
+  },
+  {
+   "id": "3A",
+   "name": "Communication and Technology",
+   "theme": 3,
+   "words": [
+    {
+     "c": "智能手机",
+     "p": "zhìnéng shǒujī",
+     "e": "smartphone",
+     "lv": null,
+     "x": "现在几乎每个人都有一部智能手机。",
+     "xe": "Nowadays almost everyone has a smartphone."
+    },
+    {
+     "c": "社交媒体",
+     "p": "shèjiāo méitǐ",
+     "e": "social media",
+     "lv": null,
+     "x": "社交媒体让人们更容易保持联系。",
+     "xe": "Social media makes it easier for people to stay in touch."
+    },
+    {
+     "c": "微信",
+     "p": "wēixìn",
+     "e": "WeChat",
+     "lv": 4,
+     "x": "我每天都用微信和朋友聊天。",
+     "xe": "I chat with friends on WeChat every day."
+    },
+    {
+     "c": "网络",
+     "p": "wǎngluò",
+     "e": "the internet; network",
+     "lv": 4,
+     "x": "网络给我们的生活带来了很多方便。",
+     "xe": "The internet has brought us a lot of convenience."
+    },
+    {
+     "c": "依赖",
+     "p": "yīlài",
+     "e": "to rely on; dependence",
+     "lv": 6,
+     "x": "我们越来越依赖手机。",
+     "xe": "We rely on our phones more and more."
+    },
+    {
+     "c": "上瘾",
+     "p": "shàngyǐn",
+     "e": "to be addicted",
+     "lv": 6,
+     "x": "不少青少年对手机游戏上瘾。",
+     "xe": "Quite a few teenagers are addicted to mobile games."
+    },
+    {
+     "c": "沉迷",
+     "p": "chénmí",
+     "e": "to be absorbed in; hooked on",
+     "lv": 7,
+     "x": "他沉迷于网络游戏，成绩下降了。",
+     "xe": "He got hooked on online games and his grades fell."
+    },
+    {
+     "c": "低头族",
+     "p": "dītóuzú",
+     "e": "\"heads-down\" phone users",
+     "lv": null,
+     "x": "地铁里到处都是低头族。",
+     "xe": "The metro is full of people with their heads buried in their phones."
+    },
+    {
+     "c": "隐私",
+     "p": "yǐnsī",
+     "e": "privacy",
+     "lv": 6,
+     "x": "网上购物时要注意保护个人隐私。",
+     "xe": "When shopping online you should take care to protect your privacy."
+    },
+    {
+     "c": "泄露",
+     "p": "xièlòu",
+     "e": "to leak; to disclose",
+     "lv": 6,
+     "x": "个人信息被泄露可能带来很大的麻烦。",
+     "xe": "Having personal information leaked can cause a lot of trouble."
+    },
+    {
+     "c": "安全",
+     "p": "ānquán",
+     "e": "safe; security",
+     "lv": 2,
+     "x": "网络安全越来越受到重视。",
+     "xe": "Internet security is receiving more and more attention."
+    },
+    {
+     "c": "诈骗",
+     "p": "zhàpiàn",
+     "e": "fraud; to swindle",
+     "lv": 6,
+     "x": "老年人容易成为网络诈骗的受害者。",
+     "xe": "Elderly people easily become victims of online fraud."
+    },
+    {
+     "c": "假消息",
+     "p": "jiǎ xiāoxi",
+     "e": "fake news",
+     "lv": null,
+     "x": "社交媒体上的假消息传播得很快。",
+     "xe": "Fake news spreads quickly on social media."
+    },
+    {
+     "c": "网络暴力",
+     "p": "wǎngluò bàolì",
+     "e": "cyberbullying",
+     "lv": null,
+     "x": "网络暴力对受害者的伤害很大。",
+     "xe": "Cyberbullying does great harm to its victims."
+    },
+    {
+     "c": "网购",
+     "p": "wǎnggòu",
+     "e": "online shopping",
+     "lv": null,
+     "x": "网购让购物变得又快又方便。",
+     "xe": "Online shopping makes buying things quick and convenient."
+    },
+    {
+     "c": "网上购物",
+     "p": "wǎngshàng gòuwù",
+     "e": "to shop online",
+     "lv": null,
+     "x": "网上购物时，要注意看评价。",
+     "xe": "When shopping online, pay attention to the reviews."
+    },
+    {
+     "c": "快递",
+     "p": "kuàidì",
+     "e": "express delivery; courier",
+     "lv": 4,
+     "x": "我的快递明天就能送到。",
+     "xe": "My parcel will arrive tomorrow."
+    },
+    {
+     "c": "外卖",
+     "p": "wàimài",
+     "e": "takeaway (food delivery)",
+     "lv": 2,
+     "x": "忙的时候，他常常点外卖。",
+     "xe": "When he is busy he often orders takeaway."
+    },
+    {
+     "c": "便捷",
+     "p": "biànjié",
+     "e": "convenient; quick and easy",
+     "lv": 7,
+     "x": "移动支付非常便捷。",
+     "xe": "Mobile payment is very convenient."
+    },
+    {
+     "c": "方便",
+     "p": "fāngbiàn",
+     "e": "convenient",
+     "lv": 2,
+     "x": "在手机上订票很方便。",
+     "xe": "It is very convenient to book tickets on your phone."
+    },
+    {
+     "c": "移动支付",
+     "p": "yídòng zhīfù",
+     "e": "mobile payment",
+     "lv": null,
+     "x": "在中国，移动支付已经很普及了。",
+     "xe": "In China mobile payment is already very common."
+    },
+    {
+     "c": "支付宝",
+     "p": "zhīfùbǎo",
+     "e": "Alipay",
+     "lv": null,
+     "x": "很多小摊也可以用支付宝付款。",
+     "xe": "Many small stalls also accept Alipay."
+    },
+    {
+     "c": "现金",
+     "p": "xiànjīn",
+     "e": "cash",
+     "lv": 3,
+     "x": "现在很少有人随身带现金了。",
+     "xe": "Few people carry cash with them these days."
+    },
+    {
+     "c": "电子产品",
+     "p": "diànzǐ chǎnpǐn",
+     "e": "electronic product",
+     "lv": null,
+     "x": "孩子不应该花太多时间在电子产品上。",
+     "xe": "Children should not spend too much time on electronic devices."
+    },
+    {
+     "c": "屏幕",
+     "p": "píngmù",
+     "e": "screen",
+     "lv": 6,
+     "x": "长时间看屏幕对眼睛不好。",
+     "xe": "Looking at a screen for a long time is bad for your eyes."
+    },
+    {
+     "c": "视频",
+     "p": "shìpín",
+     "e": "video",
+     "lv": 5,
+     "x": "我常常在网上看学习视频。",
+     "xe": "I often watch study videos online."
+    },
+    {
+     "c": "视频通话",
+     "p": "shìpín tōnghuà",
+     "e": "video call",
+     "lv": null,
+     "x": "他每个星期都和远方的父母视频通话。",
+     "xe": "He has a video call with his distant parents every week."
+    },
+    {
+     "c": "联系",
+     "p": "liánxì",
+     "e": "to contact; contact",
+     "lv": 3,
+     "x": "我们很久没有联系了。",
+     "xe": "We have not been in contact for a long time."
+    },
+    {
+     "c": "交流",
+     "p": "jiāoliú",
+     "e": "to exchange; communication",
+     "lv": 3,
+     "x": "网络让不同国家的人更容易交流。",
+     "xe": "The internet makes it easier for people from different countries to communicate."
+    },
+    {
+     "c": "沟通",
+     "p": "gōutōng",
+     "e": "to communicate",
+     "lv": 5,
+     "x": "有时候，发短信不如面对面沟通。",
+     "xe": "Sometimes texting is not as good as talking face to face."
+    },
+    {
+     "c": "面对面",
+     "p": "miàn duì miàn",
+     "e": "face to face",
+     "lv": 6,
+     "x": "面对面的交流更容易建立信任。",
+     "xe": "Face-to-face communication makes it easier to build trust."
+    },
+    {
+     "c": "信息",
+     "p": "xìnxī",
+     "e": "information",
+     "lv": 2,
+     "x": "我们每天都会收到大量的信息。",
+     "xe": "We receive a huge amount of information every day."
+    },
+    {
+     "c": "获取",
+     "p": "huòqǔ",
+     "e": "to obtain; to access",
+     "lv": 4,
+     "x": "学生可以通过网络获取各种学习资料。",
+     "xe": "Students can get all kinds of study materials through the internet."
+    },
+    {
+     "c": "资料",
+     "p": "zīliào",
+     "e": "material; data",
+     "lv": 4,
+     "x": "我在网上查了很多资料。",
+     "xe": "I looked up a lot of material online."
+    },
+    {
+     "c": "人工智能",
+     "p": "réngōng zhìnéng",
+     "e": "artificial intelligence",
+     "lv": 7,
+     "x": "人工智能正在改变我们的工作方式。",
+     "xe": "Artificial intelligence is changing the way we work."
+    },
+    {
+     "c": "科技",
+     "p": "kējì",
+     "e": "science and technology",
+     "lv": 3,
+     "x": "科技的发展让生活变得更方便。",
+     "xe": "The development of technology makes life more convenient."
+    },
+    {
+     "c": "发展",
+     "p": "fāzhǎn",
+     "e": "to develop; development",
+     "lv": 3,
+     "x": "互联网的发展速度非常快。",
+     "xe": "The internet has developed extremely quickly."
+    },
+    {
+     "c": "远程办公",
+     "p": "yuǎnchéng bàngōng",
+     "e": "remote working",
+     "lv": null,
+     "x": "疫情期间，很多公司开始远程办公。",
+     "xe": "During the pandemic many companies began remote working."
+    },
+    {
+     "c": "网课",
+     "p": "wǎngkè",
+     "e": "online class",
+     "lv": null,
+     "x": "疫情期间，学生们在家上网课。",
+     "xe": "During the pandemic students had online classes at home."
+    },
+    {
+     "c": "在线学习",
+     "p": "zàixiàn xuéxí",
+     "e": "online learning",
+     "lv": null,
+     "x": "在线学习让偏远地区的孩子也能听到好老师的课。",
+     "xe": "Online learning lets children in remote areas hear good teachers' lessons."
+    },
+    {
+     "c": "数字化",
+     "p": "shùzìhuà",
+     "e": "digitalisation",
+     "lv": null,
+     "x": "学校的数字化给学生带来了新的学习方式。",
+     "xe": "The digitalisation of schools gives students new ways to learn."
+    },
+    {
+     "c": "网速",
+     "p": "wǎngsù",
+     "e": "internet speed",
+     "lv": null,
+     "x": "农村的网速比以前快多了。",
+     "xe": "Internet speeds in the countryside are much faster than before."
+    },
+    {
+     "c": "更新",
+     "p": "gēngxīn",
+     "e": "to update; an update",
+     "lv": 5,
+     "x": "手机每次更新都需要一段时间。",
+     "xe": "Every phone update takes a while."
+    },
+    {
+     "c": "软件",
+     "p": "ruǎnjiàn",
+     "e": "software; app",
+     "lv": 5,
+     "x": "这款软件可以帮助你学习汉字。",
+     "xe": "This app can help you learn Chinese characters."
+    },
+    {
+     "c": "下载",
+     "p": "xiàzài",
+     "e": "to download",
+     "lv": 4,
+     "x": "你可以在应用商店下载这个软件。",
+     "xe": "You can download this app from the app store."
+    }
+   ]
+  },
+  {
+   "id": "3B",
+   "name": "Economy and Environment",
+   "theme": 3,
+   "words": [
+    {
+     "c": "经济",
+     "p": "jīngjì",
+     "e": "economy; economic",
+     "lv": 3,
+     "x": "中国的经济在过去几十年里增长很快。",
+     "xe": "China's economy grew rapidly over the past few decades."
+    },
+    {
+     "c": "经济发展",
+     "p": "jīngjì fāzhǎn",
+     "e": "economic development",
+     "lv": null,
+     "x": "经济发展给人们带来了更好的生活。",
+     "xe": "Economic development has brought people a better life."
+    },
+    {
+     "c": "增长",
+     "p": "zēngzhǎng",
+     "e": "to grow; growth",
+     "lv": 3,
+     "x": "今年的出口增长了很多。",
+     "xe": "Exports grew a lot this year."
+    },
+    {
+     "c": "收入",
+     "p": "shōurù",
+     "e": "income",
+     "lv": 2,
+     "x": "农村居民的收入比以前提高了。",
+     "xe": "The income of rural residents is higher than before."
+    },
+    {
+     "c": "消费",
+     "p": "xiāofèi",
+     "e": "to consume; consumption",
+     "lv": 3,
+     "x": "年轻人的消费方式和父母很不一样。",
+     "xe": "Young people spend money very differently from their parents."
+    },
+    {
+     "c": "生活水平",
+     "p": "shēnghuó shuǐpíng",
+     "e": "standard of living",
+     "lv": null,
+     "x": "人们的生活水平提高了很多。",
+     "xe": "People's standard of living has risen a lot."
+    },
+    {
+     "c": "物价",
+     "p": "wùjià",
+     "e": "prices (of goods)",
+     "lv": 5,
+     "x": "最近物价上涨得很快。",
+     "xe": "Prices have been rising quickly recently."
+    },
+    {
+     "c": "房价",
+     "p": "fángjià",
+     "e": "house prices",
+     "lv": 6,
+     "x": "大城市的房价让年轻人买不起房。",
+     "xe": "House prices in big cities put home ownership out of reach for young people."
+    },
+    {
+     "c": "贸易",
+     "p": "màoyì",
+     "e": "trade",
+     "lv": 5,
+     "x": "中国和很多国家有贸易往来。",
+     "xe": "China has trade links with many countries."
+    },
+    {
+     "c": "出口",
+     "p": "chūkǒu",
+     "e": "to export; exports",
+     "lv": 2,
+     "x": "中国出口大量的电子产品。",
+     "xe": "China exports a large number of electronic products."
+    },
+    {
+     "c": "工厂",
+     "p": "gōngchǎng",
+     "e": "factory",
+     "lv": 3,
+     "x": "这家工厂雇了几千名工人。",
+     "xe": "This factory employs several thousand workers."
+    },
+    {
+     "c": "制造业",
+     "p": "zhìzàoyè",
+     "e": "manufacturing industry",
+     "lv": null,
+     "x": "制造业为中国创造了大量工作岗位。",
+     "xe": "Manufacturing has created a large number of jobs in China."
+    },
+    {
+     "c": "产业",
+     "p": "chǎnyè",
+     "e": "industry; sector",
+     "lv": 5,
+     "x": "政府大力发展新能源产业。",
+     "xe": "The government is vigorously developing the new energy sector."
+    },
+    {
+     "c": "农业",
+     "p": "nóngyè",
+     "e": "agriculture",
+     "lv": 3,
+     "x": "农业现代化提高了粮食产量。",
+     "xe": "The modernisation of agriculture has raised grain output."
+    },
+    {
+     "c": "污染",
+     "p": "wūrǎn",
+     "e": "pollution; to pollute",
+     "lv": 4,
+     "x": "工厂排放的废气造成了空气污染。",
+     "xe": "The waste gas from factories causes air pollution."
+    },
+    {
+     "c": "空气污染",
+     "p": "kōngqì wūrǎn",
+     "e": "air pollution",
+     "lv": null,
+     "x": "空气污染严重的时候，人们都戴口罩。",
+     "xe": "When air pollution is serious, people all wear masks."
+    },
+    {
+     "c": "雾霾",
+     "p": "wùmái",
+     "e": "smog",
+     "lv": null,
+     "x": "冬天北方的城市常常出现雾霾。",
+     "xe": "Smog often appears in northern cities in winter."
+    },
+    {
+     "c": "环境",
+     "p": "huánjìng",
+     "e": "environment",
+     "lv": 3,
+     "x": "保护环境是每个人的责任。",
+     "xe": "Protecting the environment is everyone's responsibility."
+    },
+    {
+     "c": "环保",
+     "p": "huánbǎo",
+     "e": "environmental protection",
+     "lv": 3,
+     "x": "学校开展了很多环保活动。",
+     "xe": "The school has run many environmental protection activities."
+    },
+    {
+     "c": "保护",
+     "p": "bǎohù",
+     "e": "to protect",
+     "lv": 3,
+     "x": "我们应该保护身边的环境。",
+     "xe": "We should protect the environment around us."
+    },
+    {
+     "c": "垃圾",
+     "p": "lājī",
+     "e": "rubbish",
+     "lv": 4,
+     "x": "垃圾分类能减少污染。",
+     "xe": "Sorting rubbish reduces pollution."
+    },
+    {
+     "c": "垃圾分类",
+     "p": "lājī fēnlèi",
+     "e": "rubbish sorting",
+     "lv": null,
+     "x": "上海从几年前开始实行垃圾分类。",
+     "xe": "Shanghai began sorting rubbish a few years ago."
+    },
+    {
+     "c": "回收",
+     "p": "huíshōu",
+     "e": "to recycle; to collect for reuse",
+     "lv": 5,
+     "x": "废纸和塑料瓶都可以回收。",
+     "xe": "Waste paper and plastic bottles can both be recycled."
+    },
+    {
+     "c": "塑料",
+     "p": "sùliào",
+     "e": "plastic",
+     "lv": 4,
+     "x": "很多超市不再免费提供塑料袋。",
+     "xe": "Many supermarkets no longer give out plastic bags for free."
+    },
+    {
+     "c": "节能",
+     "p": "jiénéng",
+     "e": "to save energy",
+     "lv": 6,
+     "x": "节能灯比普通灯泡省电得多。",
+     "xe": "Energy-saving bulbs use much less electricity than ordinary ones."
+    },
+    {
+     "c": "节约",
+     "p": "jiéyuē",
+     "e": "to save; to economise",
+     "lv": 3,
+     "x": "我们应该节约用水用电。",
+     "xe": "We should save water and electricity."
+    },
+    {
+     "c": "浪费",
+     "p": "làngfèi",
+     "e": "to waste; waste",
+     "lv": 3,
+     "x": "餐馆里的食物浪费很严重。",
+     "xe": "Food waste in restaurants is serious."
+    },
+    {
+     "c": "能源",
+     "p": "néngyuán",
+     "e": "energy resources",
+     "lv": 5,
+     "x": "太阳能是一种清洁的能源。",
+     "xe": "Solar power is a clean source of energy."
+    },
+    {
+     "c": "可持续",
+     "p": "kěchíxù",
+     "e": "sustainable",
+     "lv": null,
+     "x": "发展经济不能忽视可持续发展。",
+     "xe": "Developing the economy cannot ignore sustainable development."
+    },
+    {
+     "c": "可持续发展",
+     "p": "kěchíxù fāzhǎn",
+     "e": "sustainable development",
+     "lv": null,
+     "x": "可持续发展是全球共同的目标。",
+     "xe": "Sustainable development is a shared goal worldwide."
+    },
+    {
+     "c": "新能源汽车",
+     "p": "xīnnéngyuán qìchē",
+     "e": "new energy vehicle",
+     "lv": null,
+     "x": "越来越多的家庭购买新能源汽车。",
+     "xe": "More and more families are buying new energy vehicles."
+    },
+    {
+     "c": "电动车",
+     "p": "diàndòngchē",
+     "e": "electric vehicle",
+     "lv": 4,
+     "x": "电动车不会排放废气。",
+     "xe": "Electric vehicles do not give off exhaust fumes."
+    },
+    {
+     "c": "公共交通",
+     "p": "gōnggòng jiāotōng",
+     "e": "public transport",
+     "lv": null,
+     "x": "政府鼓励人们多坐公共交通。",
+     "xe": "The government encourages people to use public transport more."
+    },
+    {
+     "c": "地铁",
+     "p": "dìtiě",
+     "e": "metro; subway",
+     "lv": 2,
+     "x": "上海的地铁线路非常发达。",
+     "xe": "Shanghai's metro network is very well developed."
+    },
+    {
+     "c": "交通堵塞",
+     "p": "jiāotōng dǔsè",
+     "e": "traffic jam",
+     "lv": null,
+     "x": "交通堵塞是大城市的一大难题。",
+     "xe": "Traffic jams are a major problem in big cities."
+    },
+    {
+     "c": "堵车",
+     "p": "dǔchē",
+     "e": "to be stuck in traffic",
+     "lv": 4,
+     "x": "早上上班的时候经常堵车。",
+     "xe": "There is often a traffic jam on the way to work in the morning."
+    },
+    {
+     "c": "城市化",
+     "p": "chéngshìhuà",
+     "e": "urbanisation",
+     "lv": null,
+     "x": "城市化使许多农村人口搬到了城市。",
+     "xe": "Urbanisation has moved many rural people to the cities."
+    },
+    {
+     "c": "人口",
+     "p": "rénkǒu",
+     "e": "population",
+     "lv": 2,
+     "x": "大城市的人口增加得很快。",
+     "xe": "The population of big cities is growing quickly."
+    },
+    {
+     "c": "绿色",
+     "p": "lǜsè",
+     "e": "green; environmentally friendly",
+     "lv": 2,
+     "x": "越来越多的人选择绿色出行。",
+     "xe": "More and more people choose green ways of travelling."
+    },
+    {
+     "c": "植树",
+     "p": "zhíshù",
+     "e": "to plant trees",
+     "lv": null,
+     "x": "每年春天，学校都会组织学生植树。",
+     "xe": "Every spring the school organises students to plant trees."
+    },
+    {
+     "c": "气候变化",
+     "p": "qìhòu biànhuà",
+     "e": "climate change",
+     "lv": null,
+     "x": "气候变化影响着全世界。",
+     "xe": "Climate change affects the whole world."
+    },
+    {
+     "c": "全球变暖",
+     "p": "quánqiú biànnuǎn",
+     "e": "global warming",
+     "lv": null,
+     "x": "全球变暖使冰川不断融化。",
+     "xe": "Global warming keeps melting the glaciers."
+    },
+    {
+     "c": "资源",
+     "p": "zīyuán",
+     "e": "resources",
+     "lv": 4,
+     "x": "水是一种宝贵的资源。",
+     "xe": "Water is a precious resource."
+    },
+    {
+     "c": "政策",
+     "p": "zhèngcè",
+     "e": "policy",
+     "lv": 5,
+     "x": "政府出台了新的环保政策。",
+     "xe": "The government introduced a new environmental policy."
+    }
+   ]
+  },
+  {
+   "id": "4A",
+   "name": "Changes Since Reform and Opening Up",
+   "theme": 4,
+   "words": [
+    {
+     "c": "改革开放",
+     "p": "gǎigé kāifàng",
+     "e": "reform and opening up",
+     "lv": 7,
+     "x": "改革开放改变了千千万万中国人的生活。",
+     "xe": "Reform and opening up changed the lives of millions of Chinese people."
+    },
+    {
+     "c": "改革",
+     "p": "gǎigé",
+     "e": "reform; to reform",
+     "lv": 5,
+     "x": "经济改革让市场变得更活跃。",
+     "xe": "Economic reform made the market more active."
+    },
+    {
+     "c": "开放",
+     "p": "kāifàng",
+     "e": "to open up; open",
+     "lv": 3,
+     "x": "中国对外开放以后，经济发展得很快。",
+     "xe": "After China opened up to the outside world, its economy developed quickly."
+    },
+    {
+     "c": "变化",
+     "p": "biànhuà",
+     "e": "change; to change",
+     "lv": 3,
+     "x": "这三十年，我的家乡发生了巨大的变化。",
+     "xe": "In the last thirty years my home town has changed enormously."
+    },
+    {
+     "c": "经济特区",
+     "p": "jīngjì tèqū",
+     "e": "special economic zone",
+     "lv": null,
+     "x": "深圳是中国第一批经济特区之一。",
+     "xe": "Shenzhen is one of China's first special economic zones."
+    },
+    {
+     "c": "市场经济",
+     "p": "shìchǎng jīngjì",
+     "e": "market economy",
+     "lv": 7,
+     "x": "市场经济给人们提供了更多机会。",
+     "xe": "The market economy gave people more opportunities."
+    },
+    {
+     "c": "私营企业",
+     "p": "sīyíng qǐyè",
+     "e": "private enterprise",
+     "lv": null,
+     "x": "私营企业创造了大量就业机会。",
+     "xe": "Private enterprises have created a lot of job opportunities."
+    },
+    {
+     "c": "外资",
+     "p": "wàizī",
+     "e": "foreign investment",
+     "lv": 6,
+     "x": "外资企业为中国带来了新技术。",
+     "xe": "Foreign-funded companies brought new technology to China."
+    },
+    {
+     "c": "投资",
+     "p": "tóuzī",
+     "e": "to invest; investment",
+     "lv": 4,
+     "x": "很多外国公司来中国投资。",
+     "xe": "Many foreign companies come to China to invest."
+    },
+    {
+     "c": "贫富差距",
+     "p": "pínfù chājù",
+     "e": "wealth gap",
+     "lv": null,
+     "x": "贫富差距是一个需要解决的社会问题。",
+     "xe": "The wealth gap is a social problem that needs to be solved."
+    },
+    {
+     "c": "城乡差距",
+     "p": "chéngxiāng chājù",
+     "e": "rural-urban gap",
+     "lv": null,
+     "x": "城乡差距让农村孩子的机会少很多。",
+     "xe": "The rural-urban gap gives rural children far fewer opportunities."
+    },
+    {
+     "c": "不平等",
+     "p": "bù píngděng",
+     "e": "inequality; unequal",
+     "lv": null,
+     "x": "教育机会不平等是一个严重的问题。",
+     "xe": "Unequal educational opportunity is a serious problem."
+    },
+    {
+     "c": "脱贫",
+     "p": "tuōpín",
+     "e": "to escape poverty",
+     "lv": null,
+     "x": "这个村子去年已经全部脱贫了。",
+     "xe": "This village completely escaped poverty last year."
+    },
+    {
+     "c": "扶贫",
+     "p": "fúpín",
+     "e": "to help the poor",
+     "lv": null,
+     "x": "政府在偏远地区开展了扶贫工作。",
+     "xe": "The government has carried out poverty relief work in remote areas."
+    },
+    {
+     "c": "农村",
+     "p": "nóngcūn",
+     "e": "countryside; rural area",
+     "lv": 3,
+     "x": "越来越多的农村年轻人去城里工作。",
+     "xe": "More and more young people from rural areas go to work in cities."
+    },
+    {
+     "c": "农民",
+     "p": "nóngmín",
+     "e": "farmer; peasant",
+     "lv": 3,
+     "x": "农民的收入比以前高多了。",
+     "xe": "Farmers' incomes are much higher than before."
+    },
+    {
+     "c": "城市",
+     "p": "chéngshì",
+     "e": "city",
+     "lv": 3,
+     "x": "城市里的生活节奏很快。",
+     "xe": "The pace of life in cities is fast."
+    },
+    {
+     "c": "大城市",
+     "p": "dàchéngshì",
+     "e": "big city",
+     "lv": null,
+     "x": "大城市的机会多，但是压力也大。",
+     "xe": "Big cities have many opportunities but also a lot of pressure."
+    },
+    {
+     "c": "超大城市",
+     "p": "chāodà chéngshì",
+     "e": "megacity",
+     "lv": null,
+     "x": "北京和上海是中国的超大城市。",
+     "xe": "Beijing and Shanghai are China's megacities."
+    },
+    {
+     "c": "农民工",
+     "p": "nóngmíngōng",
+     "e": "migrant worker",
+     "lv": 7,
+     "x": "农民工为城市建设做出了很大的贡献。",
+     "xe": "Migrant workers have made a big contribution to building the cities."
+    },
+    {
+     "c": "流动人口",
+     "p": "liúdòng rénkǒu",
+     "e": "floating population",
+     "lv": null,
+     "x": "大城市里有大量的流动人口。",
+     "xe": "Big cities have a large floating population."
+    },
+    {
+     "c": "移民",
+     "p": "yímín",
+     "e": "to migrate; migrant",
+     "lv": 4,
+     "x": "很多人为了更好的生活移民到大城市。",
+     "xe": "Many people move to big cities for a better life."
+    },
+    {
+     "c": "迁移",
+     "p": "qiānyí",
+     "e": "to relocate; migration",
+     "lv": 7,
+     "x": "人口迁移给城市带来了压力。",
+     "xe": "Population migration puts pressure on cities."
+    },
+    {
+     "c": "户口",
+     "p": "hùkǒu",
+     "e": "household registration (hukou)",
+     "lv": null,
+     "x": "户口制度限制了农民工的权利。",
+     "xe": "The hukou system limits the rights of migrant workers."
+    },
+    {
+     "c": "劳动力",
+     "p": "láodònglì",
+     "e": "labour force",
+     "lv": 7,
+     "x": "农村的劳动力不断流向城市。",
+     "xe": "The rural labour force keeps flowing to the cities."
+    },
+    {
+     "c": "人才",
+     "p": "réncái",
+     "e": "talent; skilled people",
+     "lv": 3,
+     "x": "大城市用优惠政策吸引人才。",
+     "xe": "Big cities use favourable policies to attract talent."
+    },
+    {
+     "c": "就业机会",
+     "p": "jiùyè jīhuì",
+     "e": "job opportunity",
+     "lv": null,
+     "x": "大城市有更多的就业机会。",
+     "xe": "Big cities offer more job opportunities."
+    },
+    {
+     "c": "基础设施",
+     "p": "jīchǔ shèshī",
+     "e": "infrastructure",
+     "lv": null,
+     "x": "农村的基础设施正在不断改善。",
+     "xe": "Infrastructure in the countryside is steadily improving."
+    },
+    {
+     "c": "高铁",
+     "p": "gāotiě",
+     "e": "high-speed rail",
+     "lv": 4,
+     "x": "高铁缩短了城市之间的距离。",
+     "xe": "High-speed rail has shortened the distance between cities."
+    },
+    {
+     "c": "交通",
+     "p": "jiāotōng",
+     "e": "transport; traffic",
+     "lv": 2,
+     "x": "这里的交通非常方便。",
+     "xe": "Transport here is very convenient."
+    },
+    {
+     "c": "住房",
+     "p": "zhùfáng",
+     "e": "housing",
+     "lv": 2,
+     "x": "住房问题是年轻人最担心的事情之一。",
+     "xe": "Housing is one of the things young people worry about most."
+    },
+    {
+     "c": "房价",
+     "p": "fángjià",
+     "e": "house prices",
+     "lv": 6,
+     "x": "房价上涨让很多人买不起房。",
+     "xe": "Rising house prices put home ownership out of many people's reach."
+    },
+    {
+     "c": "租房",
+     "p": "zūfáng",
+     "e": "to rent a flat",
+     "lv": null,
+     "x": "很多年轻人在大城市只能租房住。",
+     "xe": "Many young people in big cities can only rent."
+    },
+    {
+     "c": "创业",
+     "p": "chuàngyè",
+     "e": "to start a business",
+     "lv": 3,
+     "x": "国家鼓励年轻人创业。",
+     "xe": "The country encourages young people to start businesses."
+    },
+    {
+     "c": "回乡",
+     "p": "huíxiāng",
+     "e": "to return to one's home town",
+     "lv": null,
+     "x": "越来越多的年轻人选择回乡工作。",
+     "xe": "More and more young people choose to go back to their home towns to work."
+    },
+    {
+     "c": "返乡",
+     "p": "fǎnxiāng",
+     "e": "to return home (to the countryside)",
+     "lv": null,
+     "x": "很多农民工春节返乡与家人团聚。",
+     "xe": "Many migrant workers return home at Spring Festival to be with their families."
+    },
+    {
+     "c": "机遇",
+     "p": "jīyù",
+     "e": "opportunity; chance",
+     "lv": 4,
+     "x": "改革开放为人们带来了新的机遇。",
+     "xe": "Reform and opening up brought people new opportunities."
+    },
+    {
+     "c": "挑战",
+     "p": "tiǎozhàn",
+     "e": "challenge",
+     "lv": 4,
+     "x": "快速发展也带来了不少挑战。",
+     "xe": "Rapid development has also brought quite a few challenges."
+    },
+    {
+     "c": "面临",
+     "p": "miànlín",
+     "e": "to face; to be confronted with",
+     "lv": 4,
+     "x": "城市面临着交通和污染的问题。",
+     "xe": "Cities face problems of traffic and pollution."
+    },
+    {
+     "c": "压力",
+     "p": "yālì",
+     "e": "pressure",
+     "lv": 3,
+     "x": "大城市的生活压力很大。",
+     "xe": "Life in big cities is under a lot of pressure."
+    },
+    {
+     "c": "生活水平",
+     "p": "shēnghuó shuǐpíng",
+     "e": "standard of living",
+     "lv": null,
+     "x": "改革开放以后，人们的生活水平提高了。",
+     "xe": "Since reform and opening up, people's standard of living has risen."
+    },
+    {
+     "c": "收入差距",
+     "p": "shōurù chājù",
+     "e": "income gap",
+     "lv": null,
+     "x": "地区之间的收入差距仍然很大。",
+     "xe": "The income gap between regions is still large."
+    },
+    {
+     "c": "中产阶级",
+     "p": "zhōngchǎn jiējí",
+     "e": "middle class",
+     "lv": null,
+     "x": "中国的中产阶级正在不断壮大。",
+     "xe": "China's middle class keeps growing."
+    },
+    {
+     "c": "富裕",
+     "p": "fùyù",
+     "e": "prosperous; well-off",
+     "lv": 6,
+     "x": "很多沿海地区变得非常富裕。",
+     "xe": "Many coastal regions have become very prosperous."
+    },
+    {
+     "c": "沿海",
+     "p": "yánhǎi",
+     "e": "coastal",
+     "lv": 6,
+     "x": "沿海城市的发展比内陆快。",
+     "xe": "Coastal cities developed faster than inland ones."
+    },
+    {
+     "c": "内陆",
+     "p": "nèilù",
+     "e": "inland",
+     "lv": null,
+     "x": "政府鼓励企业去内陆地区投资。",
+     "xe": "The government encourages companies to invest in inland areas."
+    },
+    {
+     "c": "发展中国家",
+     "p": "fāzhǎnzhōng guójiā",
+     "e": "developing country",
+     "lv": null,
+     "x": "中国曾经是一个发展中国家。",
+     "xe": "China used to be a developing country."
+    }
+   ]
+  },
+  {
+   "id": "4B",
+   "name": "China and Britain",
+   "theme": 4,
+   "words": [
+    {
+     "c": "中英关系",
+     "p": "Zhōng-Yīng guānxi",
+     "e": "China-UK relations",
+     "lv": null,
+     "x": "中英关系对两国人民都很重要。",
+     "xe": "China-UK relations matter to the people of both countries."
+    },
+    {
+     "c": "合作",
+     "p": "hézuò",
+     "e": "cooperation; to cooperate",
+     "lv": 3,
+     "x": "两国在教育和科技方面有很多合作。",
+     "xe": "The two countries cooperate a lot in education and technology."
+    },
+    {
+     "c": "交流",
+     "p": "jiāoliú",
+     "e": "exchange; to exchange",
+     "lv": 3,
+     "x": "中英两国的文化交流越来越多。",
+     "xe": "Cultural exchange between China and Britain keeps growing."
+    },
+    {
+     "c": "贸易",
+     "p": "màoyì",
+     "e": "trade",
+     "lv": 5,
+     "x": "中英贸易为两国带来了好处。",
+     "xe": "China-UK trade has brought benefits to both countries."
+    },
+    {
+     "c": "进口",
+     "p": "jìnkǒu",
+     "e": "to import; imports",
+     "lv": 4,
+     "x": "英国从中国进口了很多电子产品。",
+     "xe": "Britain imports a lot of electronic products from China."
+    },
+    {
+     "c": "出口",
+     "p": "chūkǒu",
+     "e": "to export; exports",
+     "lv": 2,
+     "x": "英国向中国出口威士忌和汽车。",
+     "xe": "Britain exports whisky and cars to China."
+    },
+    {
+     "c": "经济",
+     "p": "jīngjì",
+     "e": "economy",
+     "lv": 3,
+     "x": "两国的经济联系非常紧密。",
+     "xe": "The economic ties between the two countries are very close."
+    },
+    {
+     "c": "投资",
+     "p": "tóuzī",
+     "e": "to invest; investment",
+     "lv": 4,
+     "x": "中国公司在英国投资了很多项目。",
+     "xe": "Chinese companies have invested in many projects in Britain."
+    },
+    {
+     "c": "企业",
+     "p": "qǐyè",
+     "e": "company; enterprise",
+     "lv": 4,
+     "x": "越来越多的英国企业在中国开设了办公室。",
+     "xe": "More and more British companies have opened offices in China."
+    },
+    {
+     "c": "留学",
+     "p": "liúxué",
+     "e": "to study abroad",
+     "lv": 3,
+     "x": "很多中国学生选择去英国留学。",
+     "xe": "Many Chinese students choose to study in Britain."
+    },
+    {
+     "c": "留学生",
+     "p": "liúxuéshēng",
+     "e": "international student",
+     "lv": 2,
+     "x": "英国的大学里有很多中国留学生。",
+     "xe": "There are many Chinese students at British universities."
+    },
+    {
+     "c": "奖学金",
+     "p": "jiǎngxuéjīn",
+     "e": "scholarship",
+     "lv": 4,
+     "x": "他拿到了一笔去英国读书的奖学金。",
+     "xe": "He received a scholarship to study in Britain."
+    },
+    {
+     "c": "学位",
+     "p": "xuéwèi",
+     "e": "degree",
+     "lv": 5,
+     "x": "她在英国拿到了硕士学位。",
+     "xe": "She got a master's degree in Britain."
+    },
+    {
+     "c": "文化差异",
+     "p": "wénhuà chāyì",
+     "e": "cultural difference",
+     "lv": null,
+     "x": "刚到英国时，他觉得文化差异很大。",
+     "xe": "When he first arrived in Britain he found the cultural differences huge."
+    },
+    {
+     "c": "适应",
+     "p": "shìyìng",
+     "e": "to adapt; to get used to",
+     "lv": 3,
+     "x": "她花了一年时间才适应英国的生活。",
+     "xe": "It took her a year to adapt to life in Britain."
+    },
+    {
+     "c": "语言",
+     "p": "yǔyán",
+     "e": "language",
+     "lv": 2,
+     "x": "语言是文化交流的桥梁。",
+     "xe": "Language is a bridge for cultural exchange."
+    },
+    {
+     "c": "普通话",
+     "p": "pǔtōnghuà",
+     "e": "Mandarin (standard Chinese)",
+     "lv": 2,
+     "x": "他的普通话说得很流利。",
+     "xe": "He speaks Mandarin very fluently."
+    },
+    {
+     "c": "孔子学院",
+     "p": "Kǒngzǐ Xuéyuàn",
+     "e": "Confucius Institute",
+     "lv": null,
+     "x": "这所大学有一个孔子学院。",
+     "xe": "This university has a Confucius Institute."
+    },
+    {
+     "c": "双语",
+     "p": "shuāngyǔ",
+     "e": "bilingual",
+     "lv": null,
+     "x": "双语教育对孩子的成长很有帮助。",
+     "xe": "Bilingual education is very helpful for children's development."
+    },
+    {
+     "c": "翻译",
+     "p": "fānyì",
+     "e": "to translate; translator",
+     "lv": 4,
+     "x": "她的工作是把英文小说翻译成中文。",
+     "xe": "Her job is to translate English novels into Chinese."
+    },
+    {
+     "c": "机会",
+     "p": "jīhuì",
+     "e": "opportunity",
+     "lv": 2,
+     "x": "会说汉语给他带来了更多工作机会。",
+     "xe": "Speaking Chinese brought him more job opportunities."
+    },
+    {
+     "c": "国际化",
+     "p": "guójìhuà",
+     "e": "internationalisation",
+     "lv": null,
+     "x": "大公司越来越重视国际化人才。",
+     "xe": "Big companies increasingly value internationally minded people."
+    },
+    {
+     "c": "海外",
+     "p": "hǎiwài",
+     "e": "overseas",
+     "lv": 6,
+     "x": "他在海外工作了五年。",
+     "xe": "He worked overseas for five years."
+    },
+    {
+     "c": "出国",
+     "p": "chūguó",
+     "e": "to go abroad",
+     "lv": 2,
+     "x": "很多年轻人梦想出国工作。",
+     "xe": "Many young people dream of working abroad."
+    },
+    {
+     "c": "工作经验",
+     "p": "gōngzuò jīngyàn",
+     "e": "work experience",
+     "lv": null,
+     "x": "在国外工作能积累宝贵的工作经验。",
+     "xe": "Working abroad lets you gain valuable work experience."
+    },
+    {
+     "c": "签证",
+     "p": "qiānzhèng",
+     "e": "visa",
+     "lv": 4,
+     "x": "办理签证需要提前准备很多材料。",
+     "xe": "Applying for a visa requires preparing a lot of documents in advance."
+    },
+    {
+     "c": "航班",
+     "p": "hángbān",
+     "e": "flight",
+     "lv": 4,
+     "x": "每周都有很多航班从北京飞往伦敦。",
+     "xe": "Every week many flights go from Beijing to London."
+    },
+    {
+     "c": "旅游",
+     "p": "lǚyóu",
+     "e": "tourism; to travel",
+     "lv": 2,
+     "x": "英国是很受中国游客欢迎的旅游目的地。",
+     "xe": "Britain is a popular holiday destination for Chinese tourists."
+    },
+    {
+     "c": "游客",
+     "p": "yóukè",
+     "e": "tourist",
+     "lv": 2,
+     "x": "每年有几十万中国游客来英国。",
+     "xe": "Every year hundreds of thousands of Chinese tourists come to Britain."
+    },
+    {
+     "c": "运输",
+     "p": "yùnshū",
+     "e": "to transport; transport",
+     "lv": 3,
+     "x": "海运是运输货物最便宜的方式。",
+     "xe": "Shipping is the cheapest way of transporting goods."
+    },
+    {
+     "c": "物流",
+     "p": "wùliú",
+     "e": "logistics",
+     "lv": 7,
+     "x": "电子商务的发展带动了物流行业。",
+     "xe": "The growth of e-commerce has boosted the logistics industry."
+    },
+    {
+     "c": "货物",
+     "p": "huòwù",
+     "e": "goods; cargo",
+     "lv": 7,
+     "x": "这些货物下个月运到伦敦。",
+     "xe": "These goods will be shipped to London next month."
+    },
+    {
+     "c": "全球化",
+     "p": "quánqiúhuà",
+     "e": "globalisation",
+     "lv": null,
+     "x": "全球化让各国之间的联系更加紧密。",
+     "xe": "Globalisation has made ties between countries closer."
+    },
+    {
+     "c": "全球",
+     "p": "quánqiú",
+     "e": "global",
+     "lv": 3,
+     "x": "这是一个全球性的问题。",
+     "xe": "This is a global problem."
+    },
+    {
+     "c": "竞争",
+     "p": "jìngzhēng",
+     "e": "competition; to compete",
+     "lv": 4,
+     "x": "中国和英国的企业在很多领域互相竞争。",
+     "xe": "Chinese and British companies compete in many fields."
+    },
+    {
+     "c": "关系",
+     "p": "guānxi",
+     "e": "relationship",
+     "lv": 3,
+     "x": "两国的关系近年来发生了变化。",
+     "xe": "The relationship between the two countries has changed in recent years."
+    },
+    {
+     "c": "了解",
+     "p": "liǎojiě",
+     "e": "to understand; to find out about",
+     "lv": 3,
+     "x": "通过交流，两国人民更了解彼此。",
+     "xe": "Through exchange the peoples of the two countries understand each other better."
+    },
+    {
+     "c": "误解",
+     "p": "wùjiě",
+     "e": "misunderstanding; to misunderstand",
+     "lv": 5,
+     "x": "了解对方的文化可以减少误解。",
+     "xe": "Understanding the other side's culture reduces misunderstandings."
+    },
+    {
+     "c": "友谊",
+     "p": "yǒuyì",
+     "e": "friendship",
+     "lv": 4,
+     "x": "留学让他交到了很多国际友谊。",
+     "xe": "Studying abroad let him make many international friendships."
+    },
+    {
+     "c": "理解",
+     "p": "lǐjiě",
+     "e": "to understand",
+     "lv": 3,
+     "x": "不同国家的人需要互相理解。",
+     "xe": "People from different countries need to understand each other."
+    },
+    {
+     "c": "教育",
+     "p": "jiàoyù",
+     "e": "education",
+     "lv": 2,
+     "x": "中英两国的教育方式很不一样。",
+     "xe": "The education systems of China and Britain are very different."
+    }
+   ]
+  }
+ ]
+}
