@@ -106,3 +106,8 @@ Source: `Downloads/HANZI_handoff_bundle` (teacher-made notes plus exam-board mat
 
 ## Practice filters
 - Translation (topic, level), Listening (theme, level), Grammar and Idioms (level) and Infinite Reading (theme) use the shared FilterMenu checkboxes instead of rows of pills. Results refresh in place so the menu can stay open. Two-option choices (translation direction, playback speed) stay as small segmented toggles.
+
+## Bank colours, footer, username
+- Banks carry an optional colour (`col`); empty means auto, a shade of the bank's theme colour (`th` for deck banks, else the commonest theme among its words). Unsorted and All stay glass. The colour picker (swatches plus Auto) is under Colour when a bank is open; Autocolour All resets every bank.
+- The footer shows "Got suggestions? Contact help@learnhanzi.uk".
+- Account: the username box is hidden behind a Change Username button; the 24-hour lock still disables it and shows the lock icon.

@@ -179,6 +179,11 @@ const server = http.createServer((q, r) => {
   ok(await G.evaluate(() => document.querySelectorAll('[data-sel]').length === 1), 'banks: the Unsorted tab shows only unbanked words');
   await G.evaluate(() => { const d = DK[0]; addDeckWords(d, d.words.slice(0, 2)); }); 
   ok(await G.evaluate(() => { const d = DK[0], b = Object.values(S.banks).find(x => x.name === d.name); return !!b && S.vocab.filter(v => (v.bk || []).includes(Object.keys(S.banks).find(k => S.banks[k] === b))).length >= 2; }), 'banks: adding a theme deck makes a bank named after it');
+  ok(await G.evaluate(() => { route(); const d = DK[0], id = Object.keys(S.banks).find(k => S.banks[k].name === d.name), tab = document.querySelector('[data-bkid="' + id + '"]'); return S.banks[id].th === d.theme && /color-mix/.test(bkCol(id)) && bkCol(id).includes(COL[d.theme - 1]) && tab.classList.contains('bkc') && !document.querySelector('[data-bkid="u"]').classList.contains('bkc'); }), 'bank colours: auto uses a shade of the deck theme colour, Unsorted stays glass');
+  await G.evaluate(() => { const id = Object.keys(S.banks).find(k => S.banks[k].name === 'Revision'); S.vf.bank = id; route(); }); await G.click('[data-act="bkcol"]'); await G.click('[data-bkcol="#6fa8f0"]'); await G.waitForTimeout(200);
+  ok(await G.evaluate(() => { const id = Object.keys(S.banks).find(k => S.banks[k].name === 'Revision'); return S.banks[id].col === '#6fa8f0' && document.querySelector('[data-bkid="' + id + '"]').style.getPropertyValue('--bc') === '#6fa8f0'; }), 'bank colours: a chosen colour recolours the pillbox');
+  await G.click('[data-act="bkauto"]'); await G.waitForTimeout(200);
+  ok(await G.evaluate(() => Object.values(S.banks).every(b => !b.col)) && (await G.textContent('footer')).includes('Got suggestions? Contact help@learnhanzi.uk'), 'bank colours: Autocolour All resets to auto; footer shows the suggestions line');
   await G.evaluate(() => { document.querySelector('[data-act="bkgo"][data-bkid=""]').click(); }); await G.waitForTimeout(150);
   await G.evaluate(() => { document.querySelectorAll('[data-sel]')[0].click(); }); await G.click('[data-act="selstudy"]'); await G.waitForTimeout(400);
   ok(await G.evaluate(() => /Studying 1 selected word/i.test(document.querySelector('main').textContent)), 'banks: study session runs on the ticked words');
@@ -195,7 +200,7 @@ const server = http.createServer((q, r) => {
   // locked username
   await A.evaluate(() => { ME.usernameNext = Date.now() + 36e5; }); await go(A, 'account'); await A.evaluate(() => { ME = { ...ME, usernameNext: Date.now() + 36e5 }; route(); });
   ok(await A.evaluate(() => !!document.querySelector('.lock[data-tip]') && !document.querySelector('[data-act="saveun"]')), 'username: lock icon replaces Save while locked');
-  await A.evaluate(() => { ME = { ...ME, usernameNext: 0 }; route(); }); ok(await A.evaluate(() => !!document.querySelector('[data-act="saveun"]') && !document.querySelector('.lock')), 'username: Save returns when allowed');
+  await A.evaluate(() => { ME = { ...ME, usernameNext: 0 }; route(); }); ok(await A.evaluate(() => !document.getElementById('un') && !!document.querySelector('[data-act="unedit"]')), 'username: hidden behind a Change Username button'); await A.click('[data-act="unedit"]'); ok(await A.evaluate(() => !!document.querySelector('[data-act="saveun"]') && !document.querySelector('.lock')), 'username: Save returns when allowed');
 
   // --- mobile
   const [M] = await mk({ width: 390, height: 800 }, { isMobile: true, hasTouch: true, deviceScaleFactor: 2 }); await go(M, 'home');
