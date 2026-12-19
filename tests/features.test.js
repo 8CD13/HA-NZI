@@ -125,7 +125,7 @@ const server = http.createServer((q, r) => {
   await p.click('details.as summary'); ok(await p.evaluate(() => document.querySelector('details.as td.zh').textContent.includes('关于这个问题，我个人认为……')), 'structures show the Chinese exactly, with blanks');
   // set works
   await go(p, 'setworks');
-  ok(await p.evaluate(() => document.querySelectorAll('.cards.two .card').length === 2 && document.querySelectorAll('details.q').length >= 2 && document.querySelector('.cards.two').nextElementSibling.tagName === 'H2'), 'set works: 2 boxes then essay plans');
+  ok(await p.evaluate(() => document.querySelectorAll('.cards.two .card').length === 2 && !document.querySelector('details.q') && !/Essay Plans/i.test(document.querySelector('main').innerText)), 'set works: just the 2 boxes, no essay plans');
   ok(!(await p.evaluate(() => document.body.innerText.includes('Essay plans') && document.querySelector('a[href="#essays"]'))), 'no link to the old essay plans page');
   await p.evaluate(() => (location.hash = 'essays')); await p.waitForTimeout(300); ok(await p.evaluate(() => location.hash === '#setworks'), '#essays redirects to Set Works');
   // swap for easier: replaces, gold, undo, persists
