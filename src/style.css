@@ -179,3 +179,10 @@ details.sec{margin:1rem 0}details.sec>summary{cursor:pointer;list-style:none;dis
 .bl li .gl{margin:0;padding:0;display:block}
 
 .kwb.picked,.kwb.picked:hover{background:var(--gold);border-color:var(--gold);color:#202020}
+
+/* the story: sentence marker uses the same gold as the tapped-phrase box */
+.credit{margin:.2rem 0;font-size:.85rem;color:var(--dim)}
+.novel{font-size:1.15rem;line-height:2}.novel p{margin:.6rem 0}.nsec{margin:1.4rem 0 .2rem;color:var(--dim);text-align:center}
+.ps{cursor:pointer;border-radius:var(--r-xs);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:1px 0}.ps:hover{background:rgba(218,165,32,.08)}
+.ps.on{background:rgba(218,165,32,.16);box-shadow:0 0 0 1.5px var(--gold)}
+.pgtr{margin:.4rem 0 .8rem;padding:.6rem .8rem;border-left:3px solid var(--gold);background:var(--s1);border-radius:var(--r-sm);font-size:1rem;line-height:1.55}.pgtr p{margin:0 0 .5rem}
