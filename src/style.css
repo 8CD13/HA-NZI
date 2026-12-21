@@ -242,3 +242,7 @@ footer a[href^=mailto]{display:inline-block;padding:.5rem .4rem;margin:0;text-de
 .pf-top{display:flex;justify-content:space-between;align-items:flex-start;gap:.8rem}.pf-who{display:flex;gap:1rem;align-items:center;min-width:0}.pf-who>div{min-width:0;overflow-wrap:anywhere}.pf-acts{display:flex;flex-direction:column;align-items:flex-end;gap:.1rem;flex:none}
 .pf-foot{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-top:.6rem}
 .btn.redglass,.btn.redglass:hover{background:rgba(171,35,48,.42);border-color:rgba(240,135,144,.5);color:#fff;-webkit-backdrop-filter:blur(12px) saturate(1.4);backdrop-filter:blur(12px) saturate(1.4);box-shadow:inset 0 1px 0 rgba(255,220,220,.18)}.btn.redglass:hover{background:rgba(171,35,48,.62)}
+.sortlnk select[data-ptr],.sortlnk select[data-ptr]:focus,.sortlnk select[data-ptr]:focus-visible{outline:none;box-shadow:none;border:0}
+/* vocabulary bank: sort shares the line with the tick buttons, tight under the filters */
+.fmrow:has(+.bsel){margin-bottom:0}.tools.bsel{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin:.1rem 0 0}.bsel .sortlnk{margin-left:auto}.bsel .sortlnk select{field-sizing:content}
+@media(max-width:640px){.bsel{gap:.25rem;flex-wrap:nowrap}.bsel .btn.small{font-size:.78rem;padding:.15rem .4rem;white-space:nowrap}.bsel .sortlnk{white-space:nowrap;gap:0}.bsel .sortlnk,.bsel .sortlnk select{font-size:.78rem}.bsel .chev{width:13px}}
