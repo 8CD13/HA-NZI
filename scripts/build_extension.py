@@ -5,7 +5,7 @@
 
 Styles, dictionary helpers, swap engine and popup placement are copied out of src/, so the extension matches the site.
 Each copy is found by its opening text; if src/ changes shape this script fails loudly instead of drifting."""
-import json, re, shutil
+import json, re, shutil, zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -26,7 +26,7 @@ def between(a, b):
 
 # rem depends on the host page's root font size, so fix it at the site's 16px.
 style = re.sub(r'(\d*\.?\d+)rem\b', lambda m: f'{float(m[1]) * 16:g}px', css).replace(':root', ':host')
-style += '\n#r{font:500 16px/1.65 var(--lat);color:var(--text);text-align:left;letter-spacing:normal}.toast{bottom:32px}.pop,.toast{z-index:2147483647}.gbox{z-index:2147483646}'
+style += '\n#r{font:500 16px/1.65 var(--lat);color:var(--text);text-align:left;letter-spacing:normal}.toast{bottom:32px}.pop,.toast{z-index:2147483647}.pop{background:var(--glass),rgba(24,17,15,.97)}.gbox{z-index:2147483646}'
 fonts = re.search(r'href="(https://fonts\.googleapis\.com/css2[^"]+)"', rd('src/index.template.html'))[1]
 core = re.search(r'const CORE=', rd('src/content.js'))
 assert core, 'CORE word list not found in src/content.js'
@@ -56,6 +56,13 @@ place = between('const popRect=', 'function openPop(')
 (ROOT / 'extension/dict.json').write_text(json.dumps(
     {'dict': data['dict'], 'swaps': data['swaps'], 'rel': sorted(set(data['spk']['gloss']) | set(core_words))},
     ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-for n in (48, 192):
+for n in (48, 128, 192):
     shutil.copyfile(ROOT / f'assets/brand/favicon-{n}.png', ROOT / f'extension/icon-{n}.png')
 print(f'extension/ ready: {len(data["dict"])} dictionary entries, {len(core_words)} core words')
+# The download on the account page, and the upload for the Chrome Web Store. Fixed timestamps: unchanged files give an unchanged zip.
+(ROOT / 'dist').mkdir(exist_ok=True)
+with zipfile.ZipFile(ROOT / 'hanzi-extension.zip', 'w') as z:
+    for f in sorted((ROOT / 'extension').iterdir()):
+        if f.suffix != '.md':
+            z.writestr(zipfile.ZipInfo(f.name, (2020, 1, 1, 0, 0, 0)), f.read_bytes().replace(b'\r\n', b'\n') if f.suffix != '.png' else f.read_bytes(), zipfile.ZIP_DEFLATED)
+shutil.copyfile(ROOT / 'hanzi-extension.zip', ROOT / 'dist/hanzi-extension.zip')

@@ -11,5 +11,5 @@
     { "matches": ["https://learnhanzi.uk/*"], "js": ["site.js"], "run_at": "document_idle" }
   ],
   "action": { "default_title": "Open your HA*NZI bank" },
-  "icons": { "48": "icon-48.png", "192": "icon-192.png" }
+  "icons": { "48": "icon-48.png", "128": "icon-128.png", "192": "icon-192.png" }
 }

@@ -237,3 +237,8 @@ header.top,.tab,.pop,.menu{background:var(--glass),rgba(24,17,15,.62)}
 @media(max-width:640px){.sq .card{aspect-ratio:auto;min-height:7.6rem;gap:.35rem;padding:.7rem .8rem}.sq svg.i{width:24px;height:24px}}
 
 footer a[href^=mailto]{display:inline-block;padding:.5rem .4rem;margin:0;text-decoration:underline;font-weight:700}
+
+/* account profile card: change buttons top right, sign out bottom right in red glass */
+.pf-top{display:flex;justify-content:space-between;align-items:flex-start;gap:.8rem}.pf-who{display:flex;gap:1rem;align-items:center;min-width:0}.pf-who>div{min-width:0;overflow-wrap:anywhere}.pf-acts{display:flex;flex-direction:column;align-items:flex-end;gap:.1rem;flex:none}
+.pf-foot{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-top:.6rem}
+.btn.redglass,.btn.redglass:hover{background:rgba(171,35,48,.42);border-color:rgba(240,135,144,.5);color:#fff;-webkit-backdrop-filter:blur(12px) saturate(1.4);backdrop-filter:blur(12px) saturate(1.4);box-shadow:inset 0 1px 0 rgba(255,220,220,.18)}.btn.redglass:hover{background:rgba(171,35,48,.62)}

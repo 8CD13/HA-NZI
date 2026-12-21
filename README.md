@@ -2,7 +2,7 @@
 
 Edexcel A-level Chinese (9CN0) revision site: 158 speaking questions with pinyin and answer structures, graded reading with highlight-to-translate / swap / add-to-bank, set-work study pages, grammar, phrases, vocabulary bank with Anki export.
 
-The site is one static page (`index.html`) plus small files in `packs/` that load when needed. `python scripts/build.py --single` puts everything in `dist/single.html`.
+The site is one static page (`index.html`) plus small files in `packs/` that load when needed. `python scripts/build.py --single` puts everything in `dist/single.html`. A desktop browser extension is in [extension/](extension/README.md).
 
 ## Quick start
 ```
