@@ -1,2 +1,24 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), geolocation=(), payment=()
+  Strict-Transport-Security: max-age=31536000
+
+# content-hashed (?v=) or never changing
 /packs/*
   Cache-Control: public, max-age=31536000, immutable
+  X-Robots-Tag: noindex
+
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/site.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/brand/*
+  Cache-Control: public, max-age=86400
+
+/dict/*
+  Cache-Control: public, max-age=86400
+  X-Robots-Tag: noindex
