@@ -118,4 +118,4 @@ Source: `Downloads/HANZI_handoff_bundle` (teacher-made notes plus exam-board mat
 - Re-rendering the page you are on keeps your scroll position; exercises and Infinite Reading still start at the top.
 
 ## Mobile bar position (Dec 2026)
-The mobile bar sits at the top while the page is unscrolled and glides to the bottom once scrolled (more than 8px), returning at the top. The bar itself is unchanged. `html.scrolled` is set by `barPos()` in `src/app.js`; the menu opens below or above the bar to match, and the mobile search box follows it.
+The mobile bar stays at the bottom everywhere except the home page. There it sits at the top while unscrolled and glides to the bottom once scrolled (more than 8px). `html.home` is set by `route()` and `html.scrolled` by `barPos()` in `src/app.js`; the menu and search box follow the bar.

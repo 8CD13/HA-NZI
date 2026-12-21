@@ -226,6 +226,7 @@ const server = http.createServer((q, r) => {
 
   // --- mobile
   const [M] = await mk({ width: 390, height: 800 }, { isMobile: true, hasTouch: true, deviceScaleFactor: 2 }); await go(M, 'home');
+  await go(M, 'speaking'); ok(await M.evaluate(() => document.querySelector('.tab').getBoundingClientRect().bottom > innerHeight - 40), 'mobile: the bar is at the bottom on other pages'); await go(M, 'home');
   await M.tap('#mb2'); ok(await M.evaluate(() => { const m = document.querySelector('#menu').getBoundingClientRect(), t = document.querySelector('.tab').getBoundingClientRect(); return t.top < 40 && m.top >= t.bottom && m.left >= 0 && m.right <= innerWidth; }), 'mobile: bar starts at the top, menu opens below it and fits the screen');
   await M.tap('main h1'); await M.evaluate(() => scrollTo(0, 200)); await M.waitForTimeout(800);
   await M.tap('#mb2'); ok(await M.evaluate(() => { const m = document.querySelector('#menu').getBoundingClientRect(), t = document.querySelector('.tab').getBoundingClientRect(); return t.bottom > innerHeight - 40 && m.bottom <= t.top && m.top >= 0; }), 'mobile: once scrolled the bar is at the bottom and the menu opens above it');
