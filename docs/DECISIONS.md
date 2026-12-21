@@ -116,3 +116,6 @@ Source: `Downloads/HANZI_handoff_bundle` (teacher-made notes plus exam-board mat
 - "Phrase to try" picks one of 100 sentences in `content/phrases100.json` per page load (random, never the same as the last visit; last index kept in this browser). The set is our own exam-style sentences across the four themes, argument phrases and set-work phrases.
 - The footer email is a larger tap target and tapping it also copies the address (mail apps are blocked in some previews).
 - Re-rendering the page you are on keeps your scroll position; exercises and Infinite Reading still start at the top.
+
+## Mobile bar position (Dec 2026)
+The mobile bar sits at the top while the page is unscrolled and glides to the bottom once scrolled (more than 8px), returning at the top. The bar itself is unchanged. `html.scrolled` is set by `barPos()` in `src/app.js`; the menu opens below or above the bar to match, and the mobile search box follows it.

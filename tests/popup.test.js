@@ -39,6 +39,7 @@ const F = 'file://' + path.resolve('dist/index.html');
   ok(await M.evaluate(() => !document.querySelector('.pop') && !document.querySelector('.gbox')), 'touch: tapping elsewhere dismisses the box and the gold marker');
   // speaking: tapping the Chinese must not expand the question; tapping the English must
   await M.goto(F + '#speaking/1'); await M.waitForTimeout(600);
+  await M.evaluate(() => { document.querySelectorAll('.toast').forEach(t => t.remove()); scrollTo(0, 72); }); await M.waitForTimeout(700);
   const qz = await M.evaluate(() => { const z = document.querySelector('.q>summary .zh'), t = z.firstChild, r = document.createRange(); r.setStart(t, 1); r.setEnd(t, 2); const q = r.getBoundingClientRect(); const e = document.querySelector('.q>summary .qen').getBoundingClientRect(); return { x: q.left + q.width / 2, y: q.top + q.height / 2, ex: e.left + 20, ey: e.top + e.height / 2 }; });
   await M.touchscreen.tap(qz.x, qz.y); await M.waitForTimeout(700);
   ok(await M.evaluate(() => !document.querySelector('.q').open && !!document.querySelector('.pop') && document.querySelectorAll('.gbox').length >= 1), 'speaking: tapping the Chinese opens the toolbar with a gold box and does not expand the question');
