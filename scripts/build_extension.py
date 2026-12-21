@@ -27,7 +27,7 @@ def between(a, b):
 # rem depends on the host page's root font size, so fix it at the site's 16px.
 style = re.sub(r'(\d*\.?\d+)rem\b', lambda m: f'{float(m[1]) * 16:g}px', css).replace(':root', ':host')
 style += '\n#r{font:500 16px/1.65 var(--lat);color:var(--text);text-align:left;letter-spacing:normal}.toast{bottom:32px}.pop,.toast{z-index:2147483647}.pop{background:var(--glass),rgba(24,17,15,.97)}.gbox{z-index:2147483646}'
-fonts = re.search(r'href="(https://fonts\.googleapis\.com/css2[^"]+)"', rd('src/index.template.html'))[1]
+fonts = re.search(r'href="(https://fonts\.googleapis\.com/css2[^"]+)"', rd('dist/single.html'))[1]
 core = re.search(r'const CORE=', rd('src/content.js'))
 assert core, 'CORE word list not found in src/content.js'
 

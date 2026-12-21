@@ -210,10 +210,10 @@ const server = http.createServer((q, r) => {
   await A.evaluate(() => { ME = { ...ME, usernameNext: 0 }; route(); }); ok(await A.evaluate(() => !document.getElementById('un') && !!document.querySelector('[data-act="unedit"]')), 'username: hidden behind a Change Username button'); await A.click('[data-act="unedit"]'); ok(await A.evaluate(() => !!document.querySelector('[data-act="saveun"]') && !document.querySelector('.lock')), 'username: Save returns when allowed');
 
   // --- lazy packs (the split build, as deployed)
-  const [Z] = await mk({ width: 1280, height: 900 }); const asked = []; Z.on('request', q => { if (q.url().includes('/packs/')) asked.push(q.url().split('/packs/')[1].split('?')[0]); });
+  const [Z] = await mk({ width: 1280, height: 900 }); const asked = []; Z.on('request', q => { if (q.url().includes('/packs/')) { const n = q.url().split('/packs/')[1].split('?')[0]; if (!/^(data|app)\.js$/.test(n)) asked.push(n); } });
   await go(Z, 'home'); ok(asked.length === 0 && await Z.evaluate(() => !D.lis && !ST.some(s => s.body)), 'lazy: the first page fetches no packs');
   await go(Z, 'articles/1'); ok(asked.join() === 'stories/1.json' && await Z.locator('.read p').count() > 3, 'lazy: opening an article fetches just that article: ' + asked);
-  await go(Z, 'home'); await Z.fill('#q', '图书馆'); await Z.waitForTimeout(900); ok(asked.includes('search.json') && await Z.locator('main small[lang=zh]').count() > 0, 'lazy: search covers article text');
+  await go(Z, 'home'); await Z.fill('#q', '图书馆'); await Z.waitForTimeout(900); ok(asked.includes('search.json') && await Z.locator('main small[lang|=zh]').count() > 0, 'lazy: search covers article text');
   await Z.route('**/packs/listening.json*', r => r.abort()); await go(Z, 'listening'); ok(await Z.isVisible('[data-retry]'), 'lazy: a failed load offers Try Again');
   await Z.unroute('**/packs/listening.json*'); await Z.click('[data-retry]'); await Z.waitForTimeout(600); ok(await Z.locator('[data-say^="c:"]').count() === 420, 'lazy: retry loads all clips');
 

@@ -128,6 +128,21 @@ def load_notes():
     return n
 
 
+GF = 'https://fonts.googleapis.com/css2?family='
+PRECONNECT = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+# one-file build: both families from Google, as it has no folder of its own to hold font files
+FONTS_SINGLE = PRECONNECT + f'<link href="{GF}Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Noto+Sans+SC:wght@500;700&display=swap" rel="stylesheet">'
+LATIN_EXT = 'U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF'
+LATIN = 'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD'
+# web build: the Latin face is self-hosted and preloaded; the (very large) Chinese face stays on Google and never blocks the first paint
+face = lambda n, r: f"@font-face{{font-family:'Bricolage Grotesque';font-style:normal;font-weight:500 800;font-display:swap;src:url(/assets/fonts/bricolage-{n}.woff2) format('woff2');unicode-range:{r}}}"
+NOTO = GF + 'Noto+Sans+SC:wght@500;700&display=swap'
+FONTS_WEB = ('<link rel="preload" href="/assets/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>'
+             + f'<style>{face("latin", LATIN)}{face("latin-ext", LATIN_EXT)}</style>' + PRECONNECT
+             + f'<link rel="stylesheet" href="{NOTO}" media="print" onload="this.media=\'all\'"><noscript><link rel="stylesheet" href="{NOTO}"></noscript>')
+LOAD_FAIL = "document.getElementById('main').insertAdjacentHTML('afterbegin','<p>The app could not load. Check your connection and reload.</p>')"
+
+
 def main():
     quiet, single = '--quiet' in sys.argv, '--single' in sys.argv
     stories = load_stories()
@@ -146,7 +161,7 @@ def main():
         extra['lisH'] = pack('listening.json', lis)
     else:
         extra['lis'] = lis
-    blob = json.dumps(dict(**extra, dict=D, swaps=build_swaps(), spk=spk, stories=slim, struct=js('content/answer-structures.json'), gram=js('content/grammar.json'), idioms=js('content/idioms.json'), ex=load_ex(), trn=js('content/translations.json'), decks=js('content/decks.json')['decks'], notes=load_notes(), pigeon=js('content/pigeon-text.json'), pigq=js('content/pigeon-questions.json'), ph100=js('content/phrases100.json')), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    blob = json.dumps(dict(**extra, dict=D, swaps=build_swaps(), spk=spk, stories=slim, struct=js('content/answer-structures.json'), gram=js('content/grammar.json'), idioms=js('content/idioms.json'), ex=load_ex(), trn=js('content/translations.json'), decks=js('content/decks.json')['decks'], notes=load_notes(), pigeon=js('content/pigeon-text.json'), pigq=js('content/pigeon-questions.json'), ph100=js('content/phrases100.json')), ensure_ascii=False, separators=(',', ':'))
     app = rd('src/app.js')
     icons = re.search(r"const ICON=\{(.*?)\};", app).group(1)
     ICON = dict(re.findall(r"(\w+):'([^']+)'", icons))
@@ -156,8 +171,22 @@ def main():
     NAV = [('speaking', 'Speaking'), ('setworks', 'Set Works'), ('articles', 'Articles'), ('practice', 'Practice')]
     menu = ''.join(f'<a href="#{k}" data-nav="{k}">__{k}__<span>{l}</span></a>' for k, l in NAV)
     html = rd('src/index.template.html')
+    content = rd('src/content.js')
+    if single:
+        fonts = FONTS_SINGLE
+        scripts = '<script id="data" type="application/json">' + blob.replace('</', '<\\/') + '</script>\n<script>\n' + content + '\n' + app + '\n</script>'
+    else:
+        fonts = FONTS_WEB
+        h_data = hashlib.sha1(blob.encode()).hexdigest()[:8]
+        packs['data.js'] = 'window.__D=JSON.parse(' + dump(blob) + ');'
+        code = content + '\n' + app
+        for k in ICON:
+            code = code.replace(f'__{k}__', svg(k))
+        packs['app.js'] = code
+        h_app = hashlib.sha1(code.encode()).hexdigest()[:8]
+        scripts = f'<script defer src="packs/data.js?v={h_data}" onerror="{LOAD_FAIL}"></script><script defer src="packs/app.js?v={h_app}" onerror="{LOAD_FAIL}"></script>'
     for k, v in {'{{LOGO_LOCKUP}}': lock, '{{LOGO_ICON}}': icon, '{{FAVICON}}': fav, '{{STYLE}}': rd('src/style.css'), '{{MENU}}': menu,
-                 '{{DATA}}': blob, '{{CONTENT_JS}}': rd('src/content.js'), '{{APP_JS}}': app}.items():
+                 '{{FONTS}}': fonts, '{{SCRIPTS}}': scripts}.items():
         html = html.replace(k, v)
     for k in ICON:
         html = html.replace(f'__{k}__', svg(k))
@@ -177,6 +206,7 @@ def main():
     # Cloudflare Pages for learnhanzi.uk serves the repo root, so mirror the build there too.
     (ROOT / 'index.html').write_text(html, encoding='utf-8')
     brand = ['favicon-16.png', 'favicon-32.png', 'favicon-48.png', 'favicon-192.png', 'favicon-512.png', 'favicon.ico', 'apple-touch-icon.png', 'maskable-512.png', 'og-image.png', 'lockup-light.png', 'icon-light.png', 'wordmark-light.png']
+    shutil.copytree(ROOT / 'assets/fonts', ROOT / 'dist/assets/fonts', dirs_exist_ok=True)
     manifest = json.dumps({'name': 'HA*NZI', 'short_name': 'HA*NZI', 'description': 'Edexcel A-level Chinese revision', 'start_url': './', 'display': 'standalone', 'background_color': '#202020', 'theme_color': '#202020',
                            'icons': [{'src': 'assets/brand/favicon-192.png', 'sizes': '192x192', 'type': 'image/png'}, {'src': 'assets/brand/favicon-512.png', 'sizes': '512x512', 'type': 'image/png'}, {'src': 'assets/brand/maskable-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'maskable'}]}, indent=2)
     (ROOT / 'manifest.webmanifest').write_text(manifest, encoding='utf-8'); (ROOT / 'dist/manifest.webmanifest').write_text(manifest, encoding='utf-8')
