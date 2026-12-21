@@ -217,6 +217,13 @@ const server = http.createServer((q, r) => {
   await Z.route('**/packs/listening.json*', r => r.abort()); await go(Z, 'listening'); ok(await Z.isVisible('[data-retry]'), 'lazy: a failed load offers Try Again');
   await Z.unroute('**/packs/listening.json*'); await Z.click('[data-retry]'); await Z.waitForTimeout(600); ok(await Z.locator('[data-say^="c:"]').count() === 420, 'lazy: retry loads all clips');
 
+  // --- vocabulary bank sorting
+  await go(Z, 'account/bank');
+  await Z.evaluate(() => { S.vocab = [['乙', 'yǐ', 5, 1], ['啊', 'ā', 0, 2], ['中', 'zhōng', 1, 3]].map(([c, p, lv, t]) => ({ c, p, lv, t, e: 'x', x: '', ctx: '', tag: '', bk: [] })); route(); });
+  const orderOf = async k => { await Z.selectOption('#banksort', k); return Z.evaluate(() => [...document.querySelectorAll('#vlist [data-sel]')].map(b => S.vocab[b.dataset.sel].c).join('')); };
+  ok(await Z.$eval('#banksort', s => s.value) === 'new', 'bank sort: defaults to recent first');
+  for (const [k, want] of [['new', '中啊乙'], ['old', '乙啊中'], ['az', '啊乙中'], ['za', '中乙啊'], ['easy', '中乙啊'], ['hard', '乙中啊']]) { const got = await orderOf(k); ok(got === want, 'bank sort ' + k + ': ' + got); }
+
   // --- mobile
   const [M] = await mk({ width: 390, height: 800 }, { isMobile: true, hasTouch: true, deviceScaleFactor: 2 }); await go(M, 'home');
   await M.tap('#mb2'); ok(await M.evaluate(() => { const m = document.querySelector('#menu').getBoundingClientRect(), t = document.querySelector('.tab').getBoundingClientRect(); return t.top < 40 && m.top >= t.bottom && m.left >= 0 && m.right <= innerWidth; }), 'mobile: bar starts at the top, menu opens below it and fits the screen');
