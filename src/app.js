@@ -552,6 +552,10 @@ const hit=!t.closest('button,a,input,textarea,select,.swp')&&(!t.closest('summar
 if(!hit){if(pop&&e.pointerType==='touch')closePop();return}
 needDict(((t.closest('p,li,h4,td,.zh,summary')||t).textContent||'').slice(0,600)).then(()=>{const w=wordAt(e.clientX,e.clientY);if(w)openPop(w.w,w.r.getBoundingClientRect(),w.n,w.r,null,true);else if(pop)closePop()})});
 function extendPhrase(){const r=cur?.range;if(!r||r.endContainer.nodeType!==3)return;const n=r.endContainer,off=r.endOffset,tx=n.data;if(!ZH.test(tx[off]||''))return toast('End of this passage');let b=off;while(b<tx.length&&ZH.test(tx[b]))b++;const w=seg(tx.slice(off,b))[0];r.setEnd(n,off+w.length);openPop(n.data.slice(r.startOffset,r.endOffset),r.getBoundingClientRect(),n,r,null,true)}
+/* Words and passages queued by the HA*NZI browser extension (extension/site.js). Duplicates are skipped; nothing existing is changed. */
+addEventListener('message',e=>{if(e.source!==window||e.origin!==location.origin||e.data?.hanziExt!=='add'||!Array.isArray(e.data.items))return;let n=0;
+for(const it of e.data.items){if(it.kind==='word'){if(addWordQuiet(String(it.c||''),it.p,it.e,it.x,it.ctx))n++}else if(it.t&&!S.passages.some(p=>p.t===it.t&&p.ctx===it.ctx)){const ps={t:String(it.t),ctx:it.ctx};S.passages.push(ps);touch('p:'+ph(ps));n++}}
+if(n){save();route();toast('Added '+n+' from the extension')}postMessage({hanziExt:'added',ids:e.data.items.map(x=>x.id)},location.origin)});
 /* ---------- events ---------- */
 document.addEventListener('click',e=>{const t=e.target,d=t.closest('[data-w],[data-p],[data-rep],[data-star],[data-set],[data-done],[data-del],[data-edit],[data-saveedit],[data-act],[data-addt],[data-addall],[data-f],[data-rate],[data-fth],[data-say],[data-tf],[data-lf],[data-delp],[data-jump],[data-inext],[data-gl],[data-il],[data-spd],[data-exmix],[data-exretry],[data-exact],[data-ox]');
 if(pop&&lastPT!=='touch'&&!pop.contains(t)&&!t.closest('.chip')&&getSelection().isCollapsed)closePop();

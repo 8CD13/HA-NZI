@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "HA*NZI Highlighter",
+  "version": "1.0.0",
+  "description": "Highlight Chinese on any page to translate it, swap it for an easier word or add it to your HA*NZI bank.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://learnhanzi.uk/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    { "matches": ["<all_urls>"], "exclude_matches": ["https://learnhanzi.uk/*"], "js": ["shared.js", "content.js"], "run_at": "document_idle" },
+    { "matches": ["https://learnhanzi.uk/*"], "js": ["site.js"], "run_at": "document_idle" }
+  ],
+  "action": { "default_title": "Open your HA*NZI bank" },
+  "icons": { "48": "icon-48.png", "192": "icon-192.png" }
+}
