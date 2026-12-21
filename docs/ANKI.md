@@ -1,12 +1,12 @@
 # Anki sync
 
 ## Recommendation
-Push cards straight into Anki with the free **AnkiConnect** add-on. The site (Account, Anki tab) calls AnkiConnect on `http://127.0.0.1:8765` from the browser, so nothing is uploaded anywhere and nothing needs importing by hand. A browser extension would add nothing (the page can already reach localhost), and an Anki add-on that pulls from the user's account would need an API token and a public endpoint, which is out of scope.
+Push cards straight into Anki with the free **AnkiConnect** add-on. The site (Account, Flashcards tab) calls AnkiConnect on `http://127.0.0.1:8765` from the browser, so nothing is uploaded anywhere and nothing needs importing by hand. A browser extension would add nothing (the page can already reach localhost), and an Anki add-on that pulls from the user's account would need an API token and a public endpoint, which is out of scope.
 
 ## Setup for users
 1. Anki: Tools, Add-ons, Get Add-ons, code `2055492159`, restart Anki.
 2. Tools, Add-ons, AnkiConnect, Config. Add the site origin to `webCorsOriginList`, for example `["http://localhost", "https://learnhanzi.uk"]`. Save and restart Anki.
-3. Keep Anki open. Account, Anki, "Send words to Anki".
+3. Keep Anki open. Account, Flashcards, "Send words to Anki".
 
 ## What it does
 - Creates the note type `HA-NZI Vocab` (fields Chinese, Pinyin, English; cards Chinese to English and English to Chinese) and the deck `HA-NZI` if missing.

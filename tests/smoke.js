@@ -19,7 +19,7 @@ const ok = (c, m) => { if (!c) { fails.push(m); console.log('FAIL', m); } else c
 
   // 1. every route renders something
   const routes = ['home','speaking','speaking/1','speaking/2','speaking/3','speaking/4','irp','setworks','account','infinite','articles','articles/3',
-    'pigeon','bicycle','listening','paper1','practice','translate','exercises','grammar','phrases','idioms','account/bank','account/cards','account/bookmarks','account/notes','account/history','account/settings','resources'];
+    'pigeon','bicycle','listening','paper1','practice','translate','exercises','grammar','phrases','idioms','account/bank','account/cards','account/bookmarks','account/notes','account/recent','account/settings','resources'];
   for (const r of routes) {
     await p.evaluate(h => (location.hash = h), r); await p.waitForTimeout(120);
     const n = await p.evaluate(() => document.querySelector('#main').innerText.length);

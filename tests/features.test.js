@@ -199,7 +199,7 @@ const server = http.createServer((q, r) => {
   ok(await G.evaluate(() => scrollY === 0), 'scroll: going to another page starts at the top');
   // --- Anki push (fake AnkiConnect)
   await A.route('http://127.0.0.1:8765/**', r => { const a = JSON.parse(r.request().postData()).action, res = { version: 6, modelNames: [], createModel: {}, createDeck: 1, addNotes: [11, null] }[a]; r.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ result: res, error: null }) }); });
-  await go(A, 'account/anki'); await A.click('[data-act="ankipush"]'); await A.waitForTimeout(500);
+  await go(A, 'account/cards'); await A.click('[data-act="ankipush"]'); await A.waitForTimeout(500);
   ok((await A.textContent('#ankimsg')).startsWith('1 new word sent to Anki, 1 already there'), 'anki: push reports added and skipped: ' + await A.textContent('#ankimsg'));
   await A.unroute('http://127.0.0.1:8765/**'); await A.route('http://127.0.0.1:8765/**', r => r.abort()); await A.click('[data-act="ankitest"]'); await A.waitForTimeout(500);
   ok((await A.textContent('#ankimsg')).includes('Could not reach Anki'), 'anki: clear message when Anki is not reachable');
