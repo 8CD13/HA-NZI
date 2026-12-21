@@ -246,3 +246,4 @@ footer a[href^=mailto]{display:inline-block;padding:.5rem .4rem;margin:0;text-de
 /* vocabulary bank: sort shares the line with the tick buttons, tight under the filters */
 .fmrow:has(+.bsel){margin-bottom:0}.tools.bsel{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin:.1rem 0 0}.bsel .sortlnk{margin-left:auto}.bsel .sortlnk select{field-sizing:content}
 @media(max-width:640px){.bsel{gap:.25rem;flex-wrap:nowrap}.bsel .btn.small{font-size:.78rem;padding:.15rem .4rem;white-space:nowrap}.bsel .sortlnk{white-space:nowrap;gap:0}.bsel .sortlnk,.bsel .sortlnk select{font-size:.78rem}.bsel .chev{width:13px}}
+.next-liquid.start.getext{width:fit-content;max-width:100%;margin:.8rem 0 .5rem;padding:.6rem 1.3rem;font-size:1rem}

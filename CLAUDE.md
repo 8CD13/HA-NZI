@@ -66,6 +66,7 @@ docs/                     ARCHITECTURE, CONTENT_GUIDE, ROADMAP, DEPLOY, STORY_BA
 - In the Claude app preview, downloads, `localStorage` and speech may be blocked - there is a Copy CSV button for that reason. Wrap all storage in try/catch.
 
 ## Definition of done for any change
+Small style or wording changes: build, screenshot and the relevant test only (`npm test -- features`); run everything before bigger pushes.
 1. `npm run all` passes. 2. Looked at screenshots at desktop (1280) and mobile (390, touch) for any UI change. 3. No Chinese in navigation/main English UI. 4. New content passes `npm run validate` with no ERROR and no new glossary WARN. 5. `dist/index.html` rebuilt. 6. Update `docs/` if behaviour or schema changed.
 
 ## Working style the user wants
