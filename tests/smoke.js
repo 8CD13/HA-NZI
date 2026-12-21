@@ -2,7 +2,7 @@
 // Needs: npm i && npx playwright install chromium
 const { chromium } = require('playwright');
 const path = require('path');
-const FILE = 'file://' + path.resolve(process.argv[2] || 'dist/index.html');
+const FILE = 'file://' + path.resolve(process.argv[2] || 'dist/single.html');
 const fails = [];
 const ok = (c, m) => { if (!c) { fails.push(m); console.log('FAIL', m); } else console.log('ok  ', m); };
 

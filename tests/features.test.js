@@ -10,6 +10,7 @@ const server = http.createServer((q, r) => {
   if (url.pathname === '/api/config') return J({ configured: true, clientId: 'test' });
   if (url.pathname === '/api/me') return J({ me: me ? { username: 'tester', name: 'Test User', avatar: null, usernameNext: 0, avatarNext: 0 } : null });
   if (url.pathname === '/api/auth/google') return J({ me: {} }, { 'set-cookie': 'sid=1; Path=/' });
+  if (url.pathname.startsWith('/packs/')) { const f = path.resolve('dist' + url.pathname); if (!fs.existsSync(f)) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'content-type': 'application/json' }); return r.end(fs.readFileSync(f)); }
   if (url.pathname === '/nope.png') { r.writeHead(404); return r.end(); }
   if (url.pathname === '/api/sync') { let b = ''; q.on('data', c => b += c); q.on('end', () => { const body = JSON.parse(b), now = Date.now();
     for (const it of body.items) { const o = items.get(it.k); if (!o || it.u > o.u) items.set(it.k, { d: it.d, u: it.u, x: it.x ? 1 : 0, rev: now }); }
@@ -48,7 +49,7 @@ const server = http.createServer((q, r) => {
   // infinite reading: one at a time, random, no repeats, never completed, Next button, scroll to top
   await p.evaluate(() => { fmSet('f-th').clear(); });
   await go(p, 'infinite');
-  const seen = [], idOf = () => p.evaluate(() => +document.querySelector('.story').dataset.id);
+  const seen = [], idOf = async () => { await p.waitForSelector('.story'); return p.evaluate(() => +document.querySelector('.story').dataset.id); };
   ok(await p.evaluate(() => document.querySelectorAll('.story').length) === 1 && await p.isVisible('.next-liquid'), 'infinite: one article and a Next Article button');
   ok(await p.evaluate(() => getComputedStyle(document.querySelector('.next-liquid'), ':before').animationName === 'liq'), 'infinite: liquid border is animated');
   await p.evaluate(() => { S.read = ST.filter(s => s.id > 6).map(s => s.id); });   // only articles 1-6 (some of them) remain unread
@@ -207,6 +208,14 @@ const server = http.createServer((q, r) => {
   await A.evaluate(() => { ME.usernameNext = Date.now() + 36e5; }); await go(A, 'account'); await A.evaluate(() => { ME = { ...ME, usernameNext: Date.now() + 36e5 }; route(); });
   ok(await A.evaluate(() => !!document.querySelector('.lock[data-tip]') && !document.querySelector('[data-act="saveun"]')), 'username: lock icon replaces Save while locked');
   await A.evaluate(() => { ME = { ...ME, usernameNext: 0 }; route(); }); ok(await A.evaluate(() => !document.getElementById('un') && !!document.querySelector('[data-act="unedit"]')), 'username: hidden behind a Change Username button'); await A.click('[data-act="unedit"]'); ok(await A.evaluate(() => !!document.querySelector('[data-act="saveun"]') && !document.querySelector('.lock')), 'username: Save returns when allowed');
+
+  // --- lazy packs (the split build, as deployed)
+  const [Z] = await mk({ width: 1280, height: 900 }); const asked = []; Z.on('request', q => { if (q.url().includes('/packs/')) asked.push(q.url().split('/packs/')[1].split('?')[0]); });
+  await go(Z, 'home'); ok(asked.length === 0 && await Z.evaluate(() => !D.lis && !ST.some(s => s.body)), 'lazy: the first page fetches no packs');
+  await go(Z, 'articles/1'); ok(asked.join() === 'stories/1.json' && await Z.locator('.read p').count() > 3, 'lazy: opening an article fetches just that article: ' + asked);
+  await go(Z, 'home'); await Z.fill('#q', '图书馆'); await Z.waitForTimeout(900); ok(asked.includes('search.json') && await Z.locator('main small[lang=zh]').count() > 0, 'lazy: search covers article text');
+  await Z.route('**/packs/listening.json*', r => r.abort()); await go(Z, 'listening'); ok(await Z.isVisible('[data-retry]'), 'lazy: a failed load offers Try Again');
+  await Z.unroute('**/packs/listening.json*'); await Z.click('[data-retry]'); await Z.waitForTimeout(600); ok(await Z.locator('[data-say^="c:"]').count() === 420, 'lazy: retry loads all clips');
 
   // --- mobile
   const [M] = await mk({ width: 390, height: 800 }, { isMobile: true, hasTouch: true, deviceScaleFactor: 2 }); await go(M, 'home');

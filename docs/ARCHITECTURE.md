@@ -1,7 +1,7 @@
 # Architecture
 
 ## Build
-`scripts/build.py`: loads `content/stories/*.json`, `content/speaking.json`, HSK base + extra dictionary, `swaps.txt` -> builds the dictionary (rules in CLAUDE.md) -> one JSON blob -> replaces `{{DATA}}`, `{{STYLE}}`, `{{CONTENT_JS}}`, `{{APP_JS}}`, logos in `src/index.template.html` -> writes `dist/index.html`. Icons are inline SVG paths: the `ICON` map in `app.js` is read by the build and `__name__` markers in the template are replaced.
+`scripts/build.py`: loads `content/stories/*.json`, `content/speaking.json`, HSK base + extra dictionary, `swaps.txt` -> builds the dictionary (rules in CLAUDE.md) -> one JSON blob -> replaces `{{DATA}}`, `{{STYLE}}`, `{{CONTENT_JS}}`, `{{APP_JS}}`, logos in `src/index.template.html` -> writes `dist/index.html`. Article bodies and questions go to `packs/stories/<id>.json`, their plain text to `packs/search.json`, and the listening clips to `packs/listening.json`; the app fetches them on demand (`getPack` in `app.js`) with a content hash in the URL, and `_headers` caches them for a year. `--single` inlines them all into `dist/single.html`. Icons are inline SVG paths: the `ICON` map in `app.js` is read by the build and `__name__` markers in the template are replaced.
 Story fields `glossary`, `source`, `notes` are stripped from the shipped blob; `sub` and `edx` are kept.
 
 ## Data schemas

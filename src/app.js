@@ -106,6 +106,13 @@ const t=r==='pigeon'?PIGEON.en:r==='bicycle'?BICYCLE.en:HIST_TITLE[r];return t?{
 function recHist(r,a){const e=histEntry(r,a);if(!e)return;const now=Date.now(),o=S.hist[e.key];if(o&&now-o.at<60000)return;S.hist[e.key]={t:e.t,k:e.k,u:e.u,at:now};touch('h:'+e.key);
 Object.entries(S.hist).sort((x,y)=>y[1].at-x[1].at).slice(HIST_MAX).forEach(([k])=>{delete S.hist[k];tomb('h:'+k)});save()}
 const ago=t=>{const m=Math.floor((Date.now()-t)/60000);return m<1?'just now':m<60?m+'m ago':m<1440?Math.floor(m/60)+'h ago':Math.floor(m/1440)+'d ago'};
+/* ---------- lazy packs: article text and listening clips are separate files (the --single build has them inline) ---------- */
+const PACKS={},getOK=(u,o)=>fetch(u,o).then(r=>{if(!r.ok)throw 0;return r.json()});
+const getPack=(name,h)=>{const u='packs/'+name+'.json?v='+h;return PACKS[u]||(PACKS[u]=getOK(u).catch(()=>getOK(u,{cache:'reload'})).catch(e=>{delete PACKS[u];throw e}))};
+const loadingHTML=key=>`<section data-load="${key}"><p class="dim" role="status">Loading…</p></section>`;
+/* Re-renders when the pack arrives, but only if its placeholder is still on screen. */
+function lazy(key,p,use){p.then(d=>{use(d);if($(`[data-load="${key}"]`))route()},()=>{const e=$(`[data-load="${key}"]`);if(e)e.innerHTML='<p>Could not load this. Check your signal and try again.</p><button class="btn red" data-retry>Try Again</button>'})}
+document.addEventListener('click',e=>{if(e.target.closest('[data-retry]'))route()});
 /* ---------- stories ---------- */
 /* ---------- FilterMenu: the one filter component (geometry v2). Every control is a real checkbox; nothing ticked = no filter. ---------- */
 const FM={open:'',st:{},meta:{},cb:{}};
@@ -137,10 +144,11 @@ const lvLabel=s=>String(s.level||'HSK 3–4').split(/[，,]/)[0];
 const metaLine=s=>`${esc(s.typeEn)} · ${esc(lvLabel(s))} · ${esc(s.mins)}`;
 const storyTags=s=>`<span class="tag">${esc(s.typeEn)}</span><span class="tag lv">${esc(String(s.level||'HSK 3–4').split(/[，,]/)[0])}</span><span class="tag">${esc(s.mins)}</span>${thTag(s.edx)}${s.themeEn.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}`;
 function paraHTML(id,i,x){const sw=(S.swaps[id+':'+i]||[]).slice().sort((a,b)=>a[0]-b[0]);let o='',p=0;for(const[at,w,n]of sw){if(at<p||!x.startsWith(w,at))continue;o+=esc(x.slice(p,at))+`<span class="swp" data-o="${esc(w)}" data-sw="${id}:${i}:${at}" title="Click to undo this swap">${esc(n)}</span>`;p=at+w.length}return o+esc(x.slice(p))}
-const bodyOf=k=>{const[id,i]=k.split(':');return ST.find(x=>x.id==id)?.body[+i]?.[1]||''};
+const bodyOf=k=>{const[id,i]=k.split(':');return ST.find(x=>x.id==id)?.body?.[+i]?.[1]||''};
 const redrawPara=k=>$$(`[data-sp="${k}"]`).forEach(P=>{P.innerHTML=paraHTML(...k.split(':').slice(0,2).map((v,j)=>j?+v:v),bodyOf(k))});
 function origOffset(P,node,off){let t=0;for(const c of P.childNodes){if(c===node)return t+off;t+=c.nodeType===3?c.data.length:(c.dataset?.o||'').length}return -1}
-function storyHTML(s,inf){return `<article class="story" id="s-${s.id}" data-id="${s.id}" data-ctx="Article: ${esc(s.en)}" style="--ac:${COL[s.edx-1]}"><div style="display:flex;justify-content:space-between;gap:.5rem"><h2>${esc(s.en)}</h2>${star('s:'+s.id)}</div><p class="zt" lang="zh">${esc(s.title)}</p><div>${storyTags(s)}</div>
+function storyHTML(s,inf){if(!s.body){lazy('s'+s.id,getPack('stories/'+s.id,s.h),d=>Object.assign(s,d));return `<h2>${esc(s.en)}</h2><p class="zt" lang="zh">${esc(s.title)}</p>`+loadingHTML('s'+s.id)}
+return `<article class="story" id="s-${s.id}" data-id="${s.id}" data-ctx="Article: ${esc(s.en)}" style="--ac:${COL[s.edx-1]}"><div style="display:flex;justify-content:space-between;gap:.5rem"><h2>${esc(s.en)}</h2>${star('s:'+s.id)}</div><p class="zt" lang="zh">${esc(s.title)}</p><div>${storyTags(s)}</div>
 <div class="read" lang="zh">${s.body.map(([t,x],i)=>t==='h'?`<h4>${esc(x)}</h4>`:`<p data-sp="${s.id}:${i}">${paraHTML(s.id,i,x)}</p>`).join('')}</div>
 <div class="tools"><button class="btn small ${S.read.includes(s.id)?'on':''}" data-done="${s.id}">${S.read.includes(s.id)?'Read ✓':'Mark as Read'}</button><a class="btn small" href="#exercises/${s.sub||'t'+s.edx}">Practise This ${s.sub?'Sub-Theme':'Theme'}</a></div>
 <details><summary>Comprehension questions</summary>${s.qa.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</details>${note('s:'+s.id,'Notes on This Article')}
@@ -364,7 +372,7 @@ FM.cb['l-th']=FM.cb['l-lv']=()=>{const r=$('#lres');if(r){r.innerHTML=lisBody();
 const LCL=()=>D.lis.clips;
 const lisBody=()=>{const L=D.lis,th=fmSet('l-th'),lv=fmSet('l-lv'),sel=L.clips.filter(c=>(!th.size||th.has(String(c.theme)))&&(!lv.size||lv.has(String(c.level)))),topics=[];L.themes.forEach(t=>t.topics.forEach(p=>topics.push([t,p])));
 return `<p class="dim">${sel.length} clips shown.</p>`+topics.map(([t,p])=>{const cs=sel.filter(c=>c.topic===p.id);return cs.length?`<h2 style="color:${COL[t.id-1]}">${esc(p.en)}</h2>`+cs.map((c,i)=>`<section><button class="btn" data-say="c:${c.id}">${ic('listening')} Play Clip ${i+1}</button> <span class="tag">Level ${c.level}</span> <span class="tag">${esc(c.skill)}</span><p>${esc(c.question)}</p><details><summary>Answer and transcript</summary><p>${esc(c.answer)}</p>${zhp(c.transcript)}</details></section>`).join(''):''}).join('')+'<p><a class="btn" href="#paper1">Timed Paper 1 mini-set</a></p>'};
-routes.listening=()=>{const L=D.lis;
+routes.listening=()=>{if(!D.lis){lazy('lis',getPack('listening',D.lisH),d=>D.lis=d);return '<h1>Listening</h1>'+loadingHTML('lis')}const L=D.lis;
 return `<h1>Listening</h1><p class="dim">${L.clips.length} short clips. Press play, answer the English question, then reveal the answer and transcript. Audio uses your device's Chinese voice.</p>
 <div class="fmrow">${fmHTML('l-th','Theme',L.themes.map(t=>[t.id,'Theme '+t.id,COL[t.id-1]]),{tint:1})}${fmHTML('l-lv','Level',[[1,'Level 1'],[2,'Level 2'],[3,'Level 3']])}${spd()}</div><div id="lres">${lisBody()}</div>`};
 routes.paper1=()=>`<h1>Timed Paper 1 mini-set</h1><p class="dim">A short practice set, not a full paper.</p><button class="btn red" data-act="timer">Start 10 minutes</button> <b id="clock">10:00</b>
@@ -440,16 +448,21 @@ const url=await new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result
 let unT;
 routes.resources=()=>'<h1>Resources and credits</h1><p class="dim">Official Pearson Edexcel documents for A level Chinese (9CN0).</p>'+RESOURCES.map(([u,t])=>`<section><a href="${u}" target="_blank" rel="noopener">${esc(t)} ↗</a></section>`).join('')+'<h2>Credits</h2><section><p><b>CC-CEDICT</b> supplies the full dictionary used by Translate and Swap. It is published by MDBG and maintained by its community, under the <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">Creative Commons Attribution-ShareAlike 4.0</a> licence. The files in <code>dict/</code> are adapted from it (pinyin converted to tone marks, long entries shortened) and are shared under the same licence.</p><p><b>HSK word lists</b> come from the open-source complete-hsk-vocabulary project. HSK levels show the easier of the 2.0 and 3.0 lists. The licence of that data has not been checked yet.</p><p><b>Swap suggestions</b> are generated by matching English meanings. They are suggestions only, not a guarantee of correct grammar or nuance. The curated swaps are written by hand.</p></section>';
 /* ---------- search ---------- */
+let SX=null;   // article text for search, fetched on the first search
+const storyText=s=>s.body?s.body.map(b=>b[1]).join(''):SX?.[s.id]||'';
 function search(q){q=q.trim();if(!q)return route();const L=q.toLowerCase(),out=[];
 const sec=(t,items)=>items.length?`<h2>${t} (${items.length})</h2>`+items.join(''):'';
 const sp=SPK.qs.filter(x=>(x.zh+x.py+x.en+x.logic).toLowerCase().includes(L)).slice(0,15).map(x=>`<section><a href="#speaking/${x.th}/${x.id}"><b>${x.id}</b> <span lang="zh">${esc(x.zh)}</span></a><br><small>${esc(x.en)}</small></section>`);
-const stt=ST.filter(s=>(s.en+s.title+s.body.map(b=>b[1]).join('')).toLowerCase().includes(L)).slice(0,10).map(s=>{const t=s.body.map(b=>b[1]).join('');const i=t.toLowerCase().indexOf(L);return `<section><a href="#articles/${s.id}"><b>${esc(s.en)}</b> <span lang="zh" class="dim">${esc(s.title)}</span></a>${i>=0?`<br><small lang="zh">…${esc(t.slice(Math.max(0,i-18),i+30))}…</small>`:''}</section>`});
+const stt=ST.filter(s=>(s.en+s.title+storyText(s)).toLowerCase().includes(L)).slice(0,10).map(s=>{const t=storyText(s);const i=t.toLowerCase().indexOf(L);return `<section><a href="#articles/${s.id}"><b>${esc(s.en)}</b> <span lang="zh" class="dim">${esc(s.title)}</span></a>${i>=0?`<br><small lang="zh">…${esc(t.slice(Math.max(0,i-18),i+30))}…</small>`:''}</section>`});
 let dict=[];if(ZH.test(q)){dict=Object.keys(DICT).filter(w=>w.startsWith(q)).slice(0,8)}else{dict=Object.keys(DICT).filter(w=>DICT[w][0].replace(/\s/g,'')===L.replace(/\s/g,'')||DICT[w][1].toLowerCase().includes(L)).slice(0,8)}
 const dc=dict.map(w=>`<section><span lang="zh" style="font-size:1.2rem">${w}</span> <span class="py">${esc(DICT[w][0])}</span> <span class="gl">${esc(DICT[w][1])}</span> ${lvTag(DICT[w][2])} <button class="btn small" data-addt="${w}|Search">+ Bank</button></section>`);
 const vb=S.vocab.filter(v=>(v.c+v.p+v.e+v.x).toLowerCase().includes(L)).map(v=>`<section><span lang="zh">${esc(v.c)}</span> ${esc(v.p)} ${esc(v.e)}</section>`);
 const nt=Object.entries(S.notes).filter(([k,v])=>v.toLowerCase().includes(L)).map(([k,v])=>`<section><small>${esc(k)}</small><br>${esc(v.slice(0,160))}</section>`);
 const gr=D.gram.filter(g=>hit(g,L)).slice(0,15).map(g=>`<section><a href="#grammar" lang="zh">${esc(g.pattern)}</a> ${lvlTag(g.level,'HSK '+g.level)} <span class="dim">${esc(g.meaning)}</span></section>`).concat(D.idioms.filter(i=>hit(i,L)).slice(0,10).map(i=>`<section><a href="#idioms" lang="zh">${esc(i.idiom)}</a> ${lvlTag(i.level,esc(i.list))} <span class="dim">${esc(i.meaning)}</span></section>`));
-main.innerHTML=`<h1>Results for “${esc(q)}”</h1>`+(sec('Speaking questions',sp)+sec('Articles',stt)+sec('Dictionary',dc)+sec('My vocabulary',vb)+sec('My notes',nt)+sec('Grammar and Idioms',gr)||'<p>No matches. Try fewer words, or search in pinyin or English.</p>')}
+const need=!SX&&ST.some(s=>!s.body);
+/* a failure only rewrites the note (re-running the search here would retry for ever); the next search tries again */
+if(need)getPack('search',D.searchH).then(d=>{SX=d;if($('#sxn')&&$$('#q,#mq').some(i=>i.value.trim()===q))search(q)},()=>{const n=$('#sxn');if(n)n.textContent='Article text could not be loaded, so only article titles are searched.'});
+main.innerHTML=`<h1>Results for “${esc(q)}”</h1>`+(need?'<p class="dim" id="sxn" role="status">Searching article text…</p>':'')+(sec('Speaking questions',sp)+sec('Articles',stt)+sec('Dictionary',dc)+sec('My vocabulary',vb)+sec('My notes',nt)+sec('Grammar and Idioms',gr)||'<p>No matches. Try fewer words, or search in pinyin or English.</p>')}
 /* ---------- router ---------- */
 const PARENT={exercises:'practice',exercise:'exercises',pigeon:'setworks',bicycle:'setworks',irp:'speaking',infinite:'articles',grammar:'practice',idioms:'practice',phrases:'practice',topicnotes:'practice',setnotes:'practice',exercises:'practice',translate:'practice',listening:'practice',paper1:'practice',resources:'account'};
 const NAMES={exercises:'Exercises',home:'Home',speaking:'Speaking',setworks:'Set Works',articles:'Articles',practice:'Practice',account:'Account',search:'Search'};

@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Build dist/index.html (one self-contained file) from src/ and content/.
+"""Build the site from src/ and content/.
 
-    python3 scripts/build.py            # build
+    python3 scripts/build.py            # site: index.html + packs/ (article text and listening clips, fetched when needed)
+    python3 scripts/build.py --single   # everything in one file: dist/single.html (Claude preview, offline, file://)
     python3 scripts/build.py --quiet
 
 Pipeline: content/stories/*.json + content/speaking.json + dictionary + swaps
@@ -9,7 +10,7 @@ Pipeline: content/stories/*.json + content/speaking.json + dictionary + swaps
              src/style.css, src/content.js, src/app.js and the logo data URIs.
 Needs: pip install -r requirements.txt   (jieba, pypinyin)
 """
-import base64, json, shutil, re, sys, subprocess
+import base64, hashlib, json, shutil, re, sys, subprocess
 from pathlib import Path
 import jieba
 from pypinyin import lazy_pinyin, Style
@@ -128,12 +129,24 @@ def load_notes():
 
 
 def main():
-    quiet = '--quiet' in sys.argv
+    quiet, single = '--quiet' in sys.argv, '--single' in sys.argv
     stories = load_stories()
     spk = js('content/speaking.json')
     D = build_dict(stories, spk)
     slim = [{k: v for k, v in s.items() if k not in ('glossary', 'source', 'notes')} for s in stories]
-    blob = json.dumps(dict(dict=D, swaps=build_swaps(), spk=spk, stories=slim, struct=js('content/answer-structures.json'), gram=js('content/grammar.json'), idioms=js('content/idioms.json'), ex=load_ex(), lis=js('content/listenings.json'), trn=js('content/translations.json'), decks=js('content/decks.json')['decks'], notes=load_notes(), pigeon=js('content/pigeon-text.json'), pigq=js('content/pigeon-questions.json'), ph100=js('content/phrases100.json')), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    packs, lis, extra = {}, js('content/listenings.json'), {}
+    dump = lambda v: json.dumps(v, ensure_ascii=False, separators=(',', ':'))
+    def pack(name, v):                           # returns a content hash, used as ?v= so packs can be cached for ever
+        packs[name] = dump(v)
+        return hashlib.sha1(packs[name].encode()).hexdigest()[:8]
+    if not single:
+        for s in slim:
+            s['h'] = pack(f"stories/{s['id']}.json", {'body': s.pop('body'), 'qa': s.pop('qa')})
+        extra['searchH'] = pack('search.json', {s['id']: ''.join(t for _, t in s['body']) for s in stories})
+        extra['lisH'] = pack('listening.json', lis)
+    else:
+        extra['lis'] = lis
+    blob = json.dumps(dict(**extra, dict=D, swaps=build_swaps(), spk=spk, stories=slim, struct=js('content/answer-structures.json'), gram=js('content/grammar.json'), idioms=js('content/idioms.json'), ex=load_ex(), trn=js('content/translations.json'), decks=js('content/decks.json')['decks'], notes=load_notes(), pigeon=js('content/pigeon-text.json'), pigq=js('content/pigeon-questions.json'), ph100=js('content/phrases100.json')), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     app = rd('src/app.js')
     icons = re.search(r"const ICON=\{(.*?)\};", app).group(1)
     ICON = dict(re.findall(r"(\w+):'([^']+)'", icons))
@@ -148,9 +161,19 @@ def main():
         html = html.replace(k, v)
     for k in ICON:
         html = html.replace(f'__{k}__', svg(k))
-    out = ROOT / 'dist/index.html'
-    out.parent.mkdir(exist_ok=True)
-    out.write_text(html, encoding='utf-8')
+    (ROOT / 'dist').mkdir(exist_ok=True)
+    if single:
+        (ROOT / 'dist/single.html').write_text(html, encoding='utf-8')
+        if not quiet:
+            print(f'dist/single.html  {len(html.encode())//1024} KB')
+        return
+    (ROOT / 'dist/index.html').write_text(html, encoding='utf-8')
+    for root in (ROOT, ROOT / 'dist'):
+        shutil.rmtree(root / 'packs', ignore_errors=True)
+        (root / 'packs/stories').mkdir(parents=True)
+        for name, text in packs.items():
+            (root / 'packs' / name).write_text(text, encoding='utf-8')
+        (root / '_headers').write_text('/packs/*\n  Cache-Control: public, max-age=31536000, immutable\n', encoding='utf-8')
     # Cloudflare Pages for learnhanzi.uk serves the repo root, so mirror the build there too.
     (ROOT / 'index.html').write_text(html, encoding='utf-8')
     brand = ['favicon-16.png', 'favicon-32.png', 'favicon-48.png', 'favicon-192.png', 'favicon-512.png', 'favicon.ico', 'apple-touch-icon.png', 'maskable-512.png', 'og-image.png', 'lockup-light.png', 'icon-light.png', 'wordmark-light.png']
@@ -161,7 +184,7 @@ def main():
     for f in brand: shutil.copyfile(ROOT / 'assets/brand' / f, ROOT / 'dist/assets/brand' / f)
     if not quiet:
         words = sum(len(''.join(t for _, t in s['body'])) for s in stories)
-        print(f'dist/index.html  {len(html)//1024} KB | {len(stories)} stories ({words} chars) | {len(spk["qs"])} questions | {len(D)} dict entries')
+        print(f'dist/index.html  {len(html.encode())//1024} KB + {len(packs)} packs | {len(stories)} stories ({words} chars) | {len(spk["qs"])} questions | {len(D)} dict entries')
 
 
 if __name__ == '__main__':

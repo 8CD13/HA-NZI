@@ -1,7 +1,7 @@
 // Selection toolbar (touch + desktop), History and bank duplicate checks. Plain file:// page, no API.
 const { chromium } = require('playwright'), path = require('path');
 const fails = []; const ok = (c, m) => { if (!c) { fails.push(m); console.log('FAIL', m); } else console.log('ok  ', m); };
-const F = 'file://' + path.resolve('dist/index.html');
+const F = 'file://' + path.resolve('dist/single.html');
 (async () => {
   const b = await chromium.launch();
   const mk = async (o) => { const c = await b.newContext(o); const p = await c.newPage(); p.on('pageerror', e => fails.push('PAGEERROR ' + e.message)); await p.route('**/fonts.*/**', r => r.abort()); return p; };
