@@ -137,9 +137,14 @@ LATIN = 'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,
 # web build: the Latin face is self-hosted and preloaded; the (very large) Chinese face stays on Google and never blocks the first paint
 face = lambda n, r: f"@font-face{{font-family:'Bricolage Grotesque';font-style:normal;font-weight:500 800;font-display:swap;src:url(/assets/fonts/bricolage-{n}.woff2) format('woff2');unicode-range:{r}}}"
 NOTO = GF + 'Noto+Sans+SC:wght@500;700&display=swap'
+# Arial scaled to Bricolage's width (measured on the home page text), so nothing re-wraps when the real font arrives
+FALLBACK = ("@font-face{font-family:'HZ fallback';font-weight:100 599;size-adjust:105%;src:local('Arial'),local('ArialMT')}"
+            "@font-face{font-family:'HZ fallback';font-weight:600 900;size-adjust:86%;src:local('Arial Bold'),local('Arial-BoldMT')}")
 FONTS_WEB = ('<link rel="preload" href="/assets/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>'
-             + f'<style>{face("latin", LATIN)}{face("latin-ext", LATIN_EXT)}</style>' + PRECONNECT
-             + f'<link rel="stylesheet" href="{NOTO}" media="print" onload="this.media=\'all\'"><noscript><link rel="stylesheet" href="{NOTO}"></noscript>')
+             + f'<style>{face("latin", LATIN)}{face("latin-ext", LATIN_EXT)}{FALLBACK}</style>' + PRECONNECT
+             # asked for only after the page has loaded: it is several hundred KB, and system Chinese fonts stand in until then
+             + f"<script>addEventListener('load',function(){{var l=document.createElement('link');l.rel='stylesheet';l.href='{NOTO}';document.head.appendChild(l)}})</script>"
+             + f'<noscript><link rel="stylesheet" href="{NOTO}"></noscript>')
 LOAD_FAIL = "document.getElementById('main').insertAdjacentHTML('afterbegin','<p>The app could not load. Check your connection and reload.</p>')"
 
 
@@ -174,6 +179,7 @@ def main():
     content = rd('src/content.js')
     if single:
         fonts = FONTS_SINGLE
+        html = html.replace('href="/about/"', 'href="https://learnhanzi.uk/about/"')
         scripts = '<script id="data" type="application/json">' + blob.replace('</', '<\\/') + '</script>\n<script>\n' + content + '\n' + app + '\n</script>'
     else:
         fonts = FONTS_WEB
@@ -202,12 +208,11 @@ def main():
         (root / 'packs/stories').mkdir(parents=True)
         for name, text in packs.items():
             (root / 'packs' / name).write_text(text, encoding='utf-8')
-        (root / '_headers').write_text('/packs/*\n  Cache-Control: public, max-age=31536000, immutable\n', encoding='utf-8')
     # Cloudflare Pages for learnhanzi.uk serves the repo root, so mirror the build there too.
     (ROOT / 'index.html').write_text(html, encoding='utf-8')
     brand = ['favicon-16.png', 'favicon-32.png', 'favicon-48.png', 'favicon-192.png', 'favicon-512.png', 'favicon.ico', 'apple-touch-icon.png', 'maskable-512.png', 'og-image.png', 'lockup-light.png', 'icon-light.png', 'wordmark-light.png']
     shutil.copytree(ROOT / 'assets/fonts', ROOT / 'dist/assets/fonts', dirs_exist_ok=True)
-    manifest = json.dumps({'name': 'HA*NZI', 'short_name': 'HA*NZI', 'description': 'Edexcel A-level Chinese revision', 'start_url': './', 'display': 'standalone', 'background_color': '#202020', 'theme_color': '#202020',
+    manifest = json.dumps({'id': './', 'lang': 'en-GB', 'name': 'HA*NZI', 'short_name': 'HA*NZI', 'description': 'Edexcel A-level Chinese revision', 'start_url': './', 'display': 'standalone', 'background_color': '#202020', 'theme_color': '#202020',
                            'icons': [{'src': 'assets/brand/favicon-192.png', 'sizes': '192x192', 'type': 'image/png'}, {'src': 'assets/brand/favicon-512.png', 'sizes': '512x512', 'type': 'image/png'}, {'src': 'assets/brand/maskable-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'maskable'}]}, indent=2)
     (ROOT / 'manifest.webmanifest').write_text(manifest, encoding='utf-8'); (ROOT / 'dist/manifest.webmanifest').write_text(manifest, encoding='utf-8')
     (ROOT / 'dist/assets/brand').mkdir(parents=True, exist_ok=True)

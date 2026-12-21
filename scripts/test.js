@@ -2,7 +2,7 @@
 //   npm test                 all of them
 //   npm test -- popup smoke  only those whose name contains a given word (quick check)
 const { spawn } = require('child_process');
-const all = ['tests/smoke.js', 'tests/api.test.mjs', 'tests/features.test.js', 'tests/popup.test.js', 'tests/extension.test.js'];
+const all = ['tests/smoke.js', 'tests/api.test.mjs', 'tests/features.test.js', 'tests/popup.test.js', 'tests/extension.test.js', 'tests/seo.test.js'];
 const want = process.argv.slice(2), files = want.length ? all.filter(f => want.some(w => f.includes(w))) : all;
 if (!files.length) { console.error('No test matches: ' + want.join(' ')); process.exit(1); }
 const t0 = Date.now(), secs = () => Math.round((Date.now() - t0) / 1000) + 's';
