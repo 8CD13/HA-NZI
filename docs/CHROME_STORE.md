@@ -4,7 +4,7 @@
 2. Accept the developer agreement and pay the one-off US$5 registration fee.
 3. Turn on 2-Step Verification on that Google account (required), and under **Account** add and verify a contact email.
 4. **Add new item**, then upload `hanzi-extension.zip` from the project folder.
-5. **Store listing** tab: category Education, language English (UK), the description below, the 128px icon (`extension/icon-128.png`) and at least one 1280×800 screenshot of the popup on a Chinese web page.
+5. **Store listing** tab: category Education, language English (UK), the description below, the 128px icon (`extension/icon-128.png`) and a 1280×800 screenshot (`docs/store-screenshot.png` is ready to use).
 6. **Privacy** tab: paste the answers below. Privacy policy URL: `https://learnhanzi.uk/extension-privacy.html`.
 7. **Distribution** tab: free; Public, or Unlisted if only people with the link should find it.
 8. **Submit for review.** Reviews usually take a few days; access to all sites can make it longer.
