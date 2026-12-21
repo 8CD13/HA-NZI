@@ -39,7 +39,7 @@ const server = http.createServer((q, r) => {
   for (const p of Object.keys(info)) ok(map.includes(p), 'linked page missing from sitemap: ' + p);
   // the story text stays off the crawlable pages
   const story = JSON.parse(fs.readFileSync('content/pigeon-text.json', 'utf8')).sections[0][0][0][0];
-  ok(!fs.readFileSync(path.join(root, 'set-works/a-pigeon-called-feng/index.html'), 'utf8').includes(story), 'novel text on a public page');
+  for (const u of map) ok(!fs.readFileSync(path.join(root, u, 'index.html'), 'utf8').split('<script')[0].concat(u === '/' ? '' : fs.readFileSync(path.join(root, u, 'index.html'), 'utf8')).includes(story), 'novel text on a public page: ' + u);
   // with JavaScript: home boots, and a #hash deep link draws its own page
   const js = await b.newPage(); const errs = []; js.on('pageerror', e => errs.push(e.message)); await js.route(u => !u.href.startsWith(base), r => r.abort());
   await js.goto(base + '/'); await js.waitForTimeout(900); ok(await js.locator('#phr').count() === 1, 'app did not take over the home page');

@@ -15,3 +15,6 @@
 
 ## Loading
 - The Chinese web font is requested after the page loads; a size-matched fallback keeps text from re-wrapping when fonts arrive.
+
+## Study notes and exam questions on public pages
+- Useful phrases, topic notes with model answers and the essay toolkit each have a page; past-paper and practice questions are on the set-work page.

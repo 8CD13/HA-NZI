@@ -1,7 +1,6 @@
 // Static, crawlable pages for search engines and no-JavaScript readers. Runs after build.py (see package.json).
 // The app stays at / and takes over there; every page here links into it with a #hash address.
-// Public pages carry only our own writing: speaking questions, reading texts and set-work notes.
-// Never add the novel text, its quotations or past-paper questions here.
+// The novel text and its quotations stay inside the app: never add them to these pages.
 'use strict';
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
 const ROOT = path.resolve(__dirname, '..'), SITE = 'https://learnhanzi.uk';
@@ -9,7 +8,9 @@ const rd = p => fs.readFileSync(path.join(ROOT, p), 'utf8'), js = p => JSON.pars
 const OUTS = [ROOT, path.join(ROOT, 'dist')];   // Pages currently serves the repo root; dist is a complete copy
 const write = (rel, text) => OUTS.forEach(o => { const f = path.join(o, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, text); });
 
-const { COL, THEME_INFO, PIGEON, BICYCLE } = new Function(rd('src/content.js') + ';return{COL,THEME_INFO,PIGEON,BICYCLE}')();
+const { COL, THEME_INFO, PIGEON, BICYCLE, PHRASES } = new Function(rd('src/content.js') + ';return{COL,THEME_INFO,PIGEON,BICYCLE,PHRASES}')();
+/* the data the app itself is built from: study notes arrive with their pinyin already added */
+const D = JSON.parse(new Function('return ' + rd('packs/data.js').match(/^window\.__D=JSON\.parse\(([^]*)\);$/)[1])());
 const ICON = new Function('return ' + rd('src/app.js').match(/const ICON=(\{.*?\});/)[1])();
 /* the app's own title-case rule, applied to headings and links so both look the same */
 const tc = new Function(rd('src/app.js').match(/const SMALL=[^\n]*?;/)[0] + rd('src/app.js').match(/function tcStr\(t\)\{[^]*?\n(?=const TC_SEL)/)[0] + 'return tcStr')();
@@ -149,13 +150,45 @@ const WORKS = [
   { w: PIGEON, url: '/set-works/a-pigeon-called-feng/', kind: 'novel', by: 'Cao Wenxuan', app: 'pigeon', colour: COL[2], subs: ['2B', '1A'], title: 'A Pigeon Called Feng: A Level Notes | HA*NZI', desc: 'Revision notes on A Pigeon Called Feng by Cao Wenxuan: overview, characters, plot stages, themes and techniques for A level Chinese.' },
   { w: BICYCLE, url: '/set-works/beijing-bicycle/', kind: 'film', by: 'Wang Xiaoshuai', app: 'bicycle', colour: COL[3], subs: ['2B', '4A'], title: 'Beijing Bicycle: A Level Film Notes | HA*NZI', desc: 'Revision notes on Beijing Bicycle by Wang Xiaoshuai: characters, plot stages, themes and film techniques for A level Chinese.' },
 ];
+const qItem = (q, tag) => `<section><p><b>${tag}</b></p><p lang="zh-Hans">${esc(q.zh)}</p><p class="dim">${esc(q.en)}</p></section>`;
+const examQs = `<h2>Past paper questions</h2><p class="dim">From Pearson Edexcel 9CN0 Paper 2, 2021 to 2025. The English lines are our own renderings, not Pearson's wording.</p>${D.pigq.past.map(q => qItem(q, q.year)).join('')}<h2>Predicted practice questions</h2><p class="dim">Our own predictions for practice. They are not real exam questions.</p>${D.pigq.pred.map((q, i) => qItem(q, 'Practice ' + (i + 1))).join('')}<p><a href="/practice/essay-toolkit/">Essay toolkit: method, vocabulary and a sample essay</a></p>`;
+
+/* ---------- study notes ---------- */
+const N = D.notes, T = N.toolkit;
+const zhLine = ([z, e, p]) => `<li><span lang="zh-Hans">${esc(z)}</span>${p ? ` <span class="py" lang="zh-Latn-pinyin">${esc(p)}</span>` : ''}${e ? ` <span class="gl">${esc(e)}</span>` : ''}</li>`;
+const zhList = a => a && a.length ? `<ul class="links">${a.map(zhLine).join('')}</ul>` : '';
+const enList = a => `<ul class="links">${a.map(v => `<li>${rich(v)}</li>`).join('')}</ul>`;
+const paras = a => a.map(t => `<p lang="zh-Hans">${esc(t)}</p>`).join('');
+const NOTE_PAGES = [['/practice/useful-phrases/', 'Useful Phrases'], ['/practice/topic-notes/', 'Topic Notes and Model Answers'], ['/practice/essay-toolkit/', 'Essay Toolkit']];
+const notePage = (i, o) => page({ url: NOTE_PAGES[i][0], h1: NOTE_PAGES[i][1], glyph: '练', colour: COL[2], type: 'Study guide', sources: ['content/studynotes.json', 'src/content.js'], crumbs: [['/practice/', 'Practice']], ...o,
+  body: o.body + `<h2>More study notes</h2>${linkList(NOTE_PAGES.filter((_, k) => k !== i))}` });
+notePage(0, { title: 'A Level Chinese Useful Phrases | HA*NZI', app: 'phrases', appText: 'Open the Phrases in the App',
+  desc: 'Chinese phrases for A level essays and speaking: linking words by purpose, essay phrases and answer frames with pinyin and English.',
+  lead: '<p class="dim">Linking words, essay phrases and frames for answers, grouped by purpose.</p>',
+  body: `<h2>Core phrases</h2>${PHRASES.map(([t, l]) => `<h3>${esc(t)}</h3>${zhList(l)}`).join('')}${N.phraseGroups.map(g => `<h2>${esc(g.title)}</h2><p class="dim">${esc(g.intro)}</p>${g.groups.map(gr => `<h3>${esc(gr.title)}</h3>${zhList(gr.items)}`).join('')}`).join('')}
+<h2>Frames for answers</h2>${N.frames.map(f => `<h3>${esc(f.title)}</h3><p class="dim">${esc(f.intro)}</p>${f.rows.map(r => `<section><h4>${rich(r.q)}</h4><ul>${r.frames.map(x => `<li lang="zh-Hans">${esc(x)}</li>`).join('')}</ul></section>`).join('')}`).join('')}` });
+notePage(1, { title: 'A Level Chinese Topic Notes and Model Answers | HA*NZI', app: 'topicnotes', appText: 'Open the Topic Notes in the App',
+  desc: 'Topic notes on education and family for A level Chinese, with pinyin and English, topic keywords, model answers and research questions.',
+  lead: '<p class="dim">Notes on the education and family topics, a map of topic keywords, model answers and starter questions for the research project.</p>',
+  body: `<h2>Topic explanations</h2>${N.topics.flatMap(t => t.rows).map(r => `<section><h3>${esc(r.en)} <span lang="zh-Hans" class="dim">${esc(r.name)}</span></h3><p><b>${esc(r.labels[0])}</b></p>${zhList(r.a)}${r.b.length ? `<p><b>${esc(r.labels[1])}</b></p>${zhList(r.b)}` : ''}</section>`).join('')}
+<h2>Topic keywords</h2>${N.mindmap.map(([t, w]) => `<h3>${rich(t)}</h3><p lang="zh-Hans">${w.map(esc).join('、')}</p>`).join('')}
+<h2>Model answers</h2>${N.models.map(m => `<details class="as"><summary>${rich(m.title)}</summary>${paras(m.paras)}</details>`).join('')}
+<h2>Research project starter questions</h2>${N.research.map(r => `<h3>${rich(r.title)}</h3>${enList(r.items)}`).join('')}` });
+notePage(2, { title: 'A Level Chinese Essay Toolkit | HA*NZI', app: 'setnotes', appText: 'Open the Toolkit in the App',
+  desc: 'How to analyse a set work in Chinese: method, essay and film vocabulary, practice questions and a sample essay with reasons it works.',
+  lead: '<p class="dim">Method and vocabulary for the Paper 2 essays on the set works.</p>',
+  body: `<h2>How to analyse</h2>${enList(T.method)}<h2>Essay vocabulary</h2>${zhList(T.vocab)}<h2>Film vocabulary</h2>${zhList(T.film)}
+<h2>A Pigeon Called Feng</h2><h3>Practice questions</h3><ul>${T.pigeonQs.map(x => `<li lang="zh-Hans">${esc(x)}</li>`).join('')}</ul><h3>Past exam questions (teacher record)</h3>${T.pigeonPast.map(([y, q]) => `<p><b>${esc(y)}</b> <span lang="zh-Hans">${esc(q)}</span></p>`).join('')}
+<h3>Sample essay, with why it works</h3><p lang="zh-Hans"><b>${esc(T.sample.q)}</b></p>${paras(T.sample.paras)}${enList(T.sample.why)}
+<h2>Beijing Bicycle</h2>${enList(T.bicycle)}${T.links.length ? `<h2>Further reading</h2><ul class="links">${T.links.map(([t, u]) => `<li><a href="${esc(u)}" rel="noopener">${rich(t)}</a></li>`).join('')}</ul>` : ''}` });
+
 page({ url: '/set-works/', title: 'Edexcel A Level Chinese Set Works | HA*NZI', h1: 'Set Works', glyph: '书', colour: COL[3], type: 'Study guide', sources: ['src/content.js'], app: 'setworks',
   desc: 'Study pages for two Edexcel A level Chinese set works: A Pigeon Called Feng (novel) and Beijing Bicycle (film).',
   lead: '<p class="dim">Notes written for revision on two of the Edexcel A level Chinese set works.</p>',
   body: `<div class="cards two">${WORKS.map(x => card(x.url, x.w.en, `<span lang="zh-Hans">《${x.w.zh}》</span><br>${x.kind === 'film' ? 'Film' : 'Novel'} by ${x.by}`, x.colour)).join('')}</div>${WORKS.map(x => `<h2><a href="${x.url}">${esc(x.w.en)}</a></h2><p>${rich(x.w.blocks[x.kind === 'film' ? 2 : 0][1].join(x.kind === 'film' ? ' ' : ' '))}</p>`).join('')}` });
 WORKS.forEach(x => page({ url: x.url, title: x.title, desc: x.desc, h1: x.w.en, glyph: '书', colour: x.colour, type: 'Study guide', sources: ['src/content.js'], app: x.app, appText: 'Open the Study Page in the App', crumbs: [['/set-works/', 'Set Works']],
   lead: `<p class="dim"><span lang="zh-Hans">《${x.w.zh}》</span> · ${x.kind === 'film' ? 'Film' : 'Novel'} by ${esc(x.w.by)}</p>`,
-  body: x.w.blocks.filter(([t, l]) => t !== 'Quotations' && l.length).map(([t, l]) => `<section><h2>${esc(t)}</h2><ul>${l.map(v => `<li>${rich(v)}</li>`).join('')}</ul></section>`).join('') +
+  body: x.w.blocks.filter(([t, l]) => t !== 'Quotations' && l.length).map(([t, l]) => `<section><h2>${esc(t)}</h2><ul>${l.map(v => `<li>${rich(v)}</li>`).join('')}</ul></section>`).join('') + (x.kind === 'novel' ? examQs : '') +
     `<h2>Related</h2>${linkList([...WORKS.filter(o => o !== x).map(o => [o.url, 'Set work: ' + esc(o.w.en)]), ...SUBS.filter(s => x.subs.includes(s.code)).map(s => [s.url, `${s.code}: ${esc(s.name)}`])])}` }));
 
 /* ---------- practice and about ---------- */
@@ -164,7 +197,7 @@ page({ url: '/practice/', title: 'A Level Chinese Practice and Vocabulary | HA*N
   lead: '<p class="dim">Interactive practice tools. They run in the app and work without an account.</p>',
   body: [['exercises', 'Exercises', 'Grammar and gap-fill exercises, including by theme.'], ['translate', 'Translation', 'Sentences to translate in both directions, with model answers.'], ['listening', 'Listening', 'Short clips read aloud by your device, with English questions.'], ['grammar', 'Grammar Patterns', 'Patterns with pinyin, explanations and examples.'], ['idioms', 'Idioms', 'Idioms and four-character phrases.'], ['phrases', 'Useful Phrases', 'Connectives and phrases for essays and speaking.'], ['decks', 'Theme Decks', 'Ready-made vocabulary sets by theme.'], ['account/bank', 'Word Bank', 'Save words, study them as flashcards and export them for Anki.']]
     .map(([h, t, d]) => `<section><h2><a href="/#${h}">${t}</a></h2><p>${d}</p></section>`).join('') +
-    `<h2>Also useful</h2>${linkList([['/speaking/', 'Speaking questions by theme'], ['/articles/', 'Reading practice articles'], ['/set-works/', 'Set work notes']])}` });
+    `<h2>Also useful</h2>${linkList([...NOTE_PAGES, ['/speaking/', 'Speaking questions by theme'], ['/articles/', 'Reading practice articles'], ['/set-works/', 'Set work notes']])}` });
 
 page({ url: '/about/', title: 'About HA*NZI: Independent A Level Chinese Revision', h1: 'About HA*NZI', sources: ['scripts/prerender.js'],
   desc: 'HA*NZI is an independent revision site for Edexcel A level Chinese, made by a student. Not affiliated with or endorsed by Pearson or Edexcel.',

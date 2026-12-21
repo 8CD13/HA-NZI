@@ -20,7 +20,7 @@ npm test             # smoke test + API test + tests/features.test.js (two-devic
 npm run all          # all three
 npm run serve        # http://localhost:8080
 ```
-`dist/index.html` is committed on purpose, and `build.py` also writes the same file to the repo-root `index.html` because learnhanzi.uk (Cloudflare Pages) serves the repo root. Rebuild and commit them, with `packs/` and the static pages (`speaking/`, `articles/`, `set-works/`, `practice/`, `about/`, sitemap and Cloudflare files), on every content or code change. Public static pages must never include the novel text, its quotations or past-paper questions (docs/SEO.md). The old root `app.js`, `data.js` and `style.css` were deleted; do not recreate them.
+`dist/index.html` is committed on purpose, and `build.py` also writes the same file to the repo-root `index.html` because learnhanzi.uk (Cloudflare Pages) serves the repo root. Rebuild and commit them, with `packs/` and the static pages (`speaking/`, `articles/`, `set-works/`, `practice/`, `about/`, sitemap and Cloudflare files), on every content or code change. Public static pages must never include the novel text or its quotations (docs/SEO.md). The old root `app.js`, `data.js` and `style.css` were deleted; do not recreate them.
 
 ## Layout
 ```
