@@ -4,3 +4,14 @@
 - The web build now keeps only styles and markup in `index.html` (about 1.8 MB down to 66 KB). Data and code are `packs/data.js` and `packs/app.js`, loaded with `defer` and a `?v=` content hash. `dist/single.html` is unchanged in shape.
 - Bricolage Grotesque is self-hosted (`assets/fonts/`, SIL OFL 1.1) and preloaded. Noto Sans SC still comes from Google Fonts but no longer blocks the first paint.
 - Chinese text is marked `lang="zh-Hans"`; the header logo keeps its aspect ratio.
+
+## Crawlable pages
+- `scripts/prerender.js` writes static pages for the speaking themes and sub-themes, every article, both set works, practice and about, plus a real 404. The home page now has its content in the HTML.
+- Each page has its own title, description, canonical address, social tags and JSON-LD.
+
+## Crawl and hosting files
+- `sitemap.xml` (with lastmod), `robots.txt`, `_headers` (caching and security headers) and `_redirects` (hides project files while the repo root is served).
+- `tests/seo.test.js` checks status, links, orphans, titles, JSON-LD and no-JavaScript text.
+
+## Loading
+- The Chinese web font is requested after the page loads; a size-matched fallback keeps text from re-wrapping when fonts arrive.

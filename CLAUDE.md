@@ -15,12 +15,12 @@ pip install -r requirements.txt     # jieba, pypinyin (build only)
 npm install && npx playwright install chromium   # tests only
 npm run dict         # rebuild dict/ shards from CC-CEDICT (data/cedict_raw, git-ignored)
 npm run validate     # content checks (schema, glossary coverage, resources)   <- run first
-npm run build        # content/ + src/ -> index.html + packs/, and dist/single.html  (+ syntax check)
+npm run build        # content/ + src/ -> index.html + packs/, static search pages (prerender.js), dist/single.html
 npm test             # smoke test + API test + tests/features.test.js (two-device sync, menu, swap, flashcards)
 npm run all          # all three
 npm run serve        # http://localhost:8080
 ```
-`dist/index.html` is committed on purpose, and `build.py` also writes the same file to the repo-root `index.html` because learnhanzi.uk (Cloudflare Pages) serves the repo root. Rebuild and commit them, with `packs/`, on every content or code change. The old root `app.js`, `data.js` and `style.css` were deleted; do not recreate them.
+`dist/index.html` is committed on purpose, and `build.py` also writes the same file to the repo-root `index.html` because learnhanzi.uk (Cloudflare Pages) serves the repo root. Rebuild and commit them, with `packs/` and the static pages (`speaking/`, `articles/`, `set-works/`, `practice/`, `about/`, sitemap and Cloudflare files), on every content or code change. Public static pages must never include the novel text, its quotations or past-paper questions (docs/SEO.md). The old root `app.js`, `data.js` and `style.css` were deleted; do not recreate them.
 
 ## Layout
 ```
