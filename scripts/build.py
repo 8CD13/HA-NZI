@@ -141,7 +141,7 @@ def main():
         return hashlib.sha1(packs[name].encode()).hexdigest()[:8]
     if not single:
         for s in slim:
-            s['h'] = pack(f"stories/{s['id']}.json", {'body': s.pop('body'), 'qa': s.pop('qa')})
+            s['h'] = pack(f"stories/{s['id']}.json", {k: s.pop(k) for k in ('body', 'qa', 'vocab', 'patterns') if k in s})
         extra['searchH'] = pack('search.json', {s['id']: ''.join(t for _, t in s['body']) for s in stories})
         extra['lisH'] = pack('listening.json', lis)
     else:
@@ -173,7 +173,9 @@ def main():
         (root / 'packs/stories').mkdir(parents=True)
         for name, text in packs.items():
             (root / 'packs' / name).write_text(text, encoding='utf-8')
-        (root / '_headers').write_text('/packs/*\n  Cache-Control: public, max-age=31536000, immutable\n', encoding='utf-8')
+        (root / '_headers').write_text('/packs/*\n  Cache-Control: public, max-age=31536000, immutable\n/audio/*\n  Cache-Control: public, max-age=2592000\n', encoding='utf-8')
+    if (ROOT / 'audio').exists():
+        shutil.copytree(ROOT / 'audio', ROOT / 'dist/audio', dirs_exist_ok=True)
     # Cloudflare Pages for learnhanzi.uk serves the repo root, so mirror the build there too.
     (ROOT / 'index.html').write_text(html, encoding='utf-8')
     brand = ['favicon-16.png', 'favicon-32.png', 'favicon-48.png', 'favicon-192.png', 'favicon-512.png', 'favicon.ico', 'apple-touch-icon.png', 'maskable-512.png', 'og-image.png', 'lockup-light.png', 'icon-light.png', 'wordmark-light.png']

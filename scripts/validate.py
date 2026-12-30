@@ -37,20 +37,23 @@ for f in sorted((ROOT / 'content/stories').glob('*.json')):
     if s.get('edx') not in (1, 2, 3, 4): E_(f'{n}: edx must be 1-4')
     if not s.get('en') or ZH.search(s.get('en', '')): E_(f'{n}: English title missing or contains Chinese')
     if any(ZH.search(t) for t in s.get('themeEn', [])): E_(f'{n}: themeEn must be English only')
-    if len(s.get('qa', [])) < 3: E_(f'{n}: needs >= 3 English comprehension Q&As')
+    ex = s.get('typeEn') == 'A-Level Example'   # teacher resources are copied as printed: any number of questions, any length
+    if len(s.get('qa', [])) < 3 and not ex: E_(f'{n}: needs >= 3 English comprehension Q&As')
     for q in s.get('qa', []):
-        if len(q) != 2 or not re.search('[A-Za-z]{3}', q[0]) or not re.search('[A-Za-z]{3}', q[1]): E_(f'{n}: Q&A must be [English question, English answer] (quoting a few Chinese terms is fine)')
+        if len(q) != 2 or not q[0].strip() or not q[1].strip() or (not ex and (not re.search('[A-Za-z]{3}', q[0]) or not re.search('[A-Za-z]{3}', q[1]))): E_(f'{n}: Q&A must be [English question, English answer] (quoting a few Chinese terms is fine)')
     body = s.get('body', [])
     if not body or any(b[0] not in ('p', 'h') for b in body): E_(f'{n}: body must be [["p"|"h", text], ...]')
     text = ''.join(t for _, t in body)
     if '\n' in text or '**' in text: E_(f'{n}: stray markdown/newlines in body')
     han = len(ZH.findall(text))
-    if han < 450: W_(f'{n}: only {han} Chinese characters (target 600-1000)')
+    if han < 450 and not ex: W_(f'{n}: only {han} Chinese characters (target 600-1000)')
     est = round(han / 90)
     m = re.findall(r'\d+', s.get('mins', ''))
-    if m and abs(int(m[-1]) - est) > 3: W_(f'{n}: label "{s["mins"]}" but ~{est} min at 90 chars/min')
+    if m and abs(int(m[-1]) - est) > 3 and not ex: W_(f'{n}: label "{s["mins"]}" but ~{est} min at 90 chars/min')
     for g in s.get('glossary', []):
         if len(g) < 2 or not ONLY.fullmatch(g[0]) or ZH.search(g[1]): E_(f'{n}: bad glossary entry {g}')
+    for k in ('vocab', 'patterns'):
+        if any(len(x) != 3 or not all(isinstance(y, str) and y.strip() for y in x) for x in s.get(k, [])): E_(f'{n}: bad {k} entry (need [text, pinyin, english])')
     stories_loaded.append(s)
 if len(ids) != len(set(ids)): E_('duplicate story ids')
 
