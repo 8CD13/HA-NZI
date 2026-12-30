@@ -1,0 +1,363 @@
+{
+ "id": 241,
+ "ref": "v2-11.3",
+ "title": "英国乡村的文化之旅",
+ "en": "A Cultural Journey through the British Countryside",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "文化交流",
+ "themeEn": [
+  "Cultural exchange"
+ ],
+ "edx": 4,
+ "sub": "4B",
+ "level": "HSK 5–6",
+ "mins": "7 min",
+ "body": [
+  [
+   "p",
+   "小芳是一个对历史和文化充满好奇的女孩儿，她一直认为英国真正的文化精华隐藏在其风格各异的乡村之中，而非像伦敦那样的繁忙的大城市。因此，带着对英国乡村的向往和好奇心，小芳加入了一个旅行团，踏上了前往英格兰某个著名乡村的旅程。"
+  ],
+  [
+   "p",
+   "刚从旅游大巴上下来，小芳立刻被眼前的景象震撼到了。她仿佛走进了一幅栩栩如生的油画：古老的石头房子，郁郁葱葱的草地，还有悠闲自得的牛羊。这些画面，像是直接从童话书中走出来的。"
+  ],
+  [
+   "p",
+   "在中国，乡村意味着辛勤的劳动和现代化的农业技术；而在英国，乡村却保留着它原始的美感和宁静。这种对比让小芳深刻感受到文化和生活方式的差异。"
+  ],
+  [
+   "p",
+   "在她想拍下一座被藤蔓装饰的迷人小房子时，一位当地居民温和地提醒她，未经允许拍摄私人住宅是不礼貌的。这个小插曲让小芳意识到，尽管她是出于好奇和欣赏而来，但学会尊重当地的文化习俗同样重要。她开始更加小心地观察和体验，不再随意拍摄，而是尝试用心感受每一刻。"
+  ],
+  [
+   "p",
+   "在短暂的旅行中，小芳发现这个村庄的美不仅仅在于它的自然景观，更在于居民对生活的热爱和珍惜。没有壮观的景点或历史悠久的建筑，这个地方的魅力在于它的平凡中蕴含的不平凡，以及那份对日常生活的深深热爱。"
+  ],
+  [
+   "p",
+   "通过这次旅行，小芳对英国文化有了更深入的理解。她学会了欣赏和尊重文化差异，这是文化交流中极为重要的一课。小芳深刻感受到，每种文化都有其独特的美，只有通过深入的体验和理解，才能真正领略其精髓。"
+  ],
+  [
+   "p",
+   "这次旅行成了小芳宝贵的经历。她不仅体验到了英国乡村的宁静美好，更重要的是，她学到了如何与不同的文化进行交流和互动。未来，小芳希望能有更多机会探索世界的每一个角落，了解各种不同的文化，并分享自己的故事和经验。"
+  ]
+ ],
+ "qa": [
+  [
+   "What kind of girl is Xiaofang?",
+   "A girl curious about history and culture"
+  ],
+  [
+   "Where does Xiaofang believe the true essence of British culture is?",
+   "In its distinctive rural villages"
+  ],
+  [
+   "How did Xiaofang travel to a famous village in England?",
+   "Joined a tour group"
+  ],
+  [
+   "What was Xiaofang’s first impression of this famous village? (Write any two details)",
+   "Stone cottages; lush meadows (or grazing livestock)"
+  ],
+  [
+   "How does Xiaofang compare Chinese and British villages? (Write two details)",
+   "China: hard work and modern agriculture; UK: preserved natural beauty and tranquillity"
+  ],
+  [
+   "Why did a local remind her not to photograph private residences?",
+   "Considered impolite without permission"
+  ],
+  [
+   "What did Xiaofang realise from the incident of photographing private residences?",
+   "Importance of respecting local customs"
+  ],
+  [
+   "Where did Xiaofang find the beauty of this British village? (Write two details)",
+   "Its natural scenery; the residents' love and appreciation of life"
+  ],
+  [
+   "What important lesson about cultural exchange did Xiaofang learn from this trip?",
+   "Appreciating and respecting cultural differences"
+  ],
+  [
+   "How can one understand the beauty of each culture? (Write two details)",
+   "Immersive experience; genuine understanding"
+  ],
+  [
+   "What impact did this trip have on Xiaofang? (Write two details)",
+   "Experienced the peace and beauty of the British countryside; learned how to communicate and interact with different cultures"
+  ],
+  [
+   "What hopes and plans does Xiaofang have for the future? (Write three details)",
+   "Explore the world; learn about different cultures; share her stories and experiences"
+  ]
+ ],
+ "glossary": [
+  [
+   "栩栩如生",
+   "lifelike; vivid",
+   "xǔ xǔ rú shēng"
+  ],
+  [
+   "英格兰",
+   "England",
+   "Yīnggélán"
+  ],
+  [
+   "蕴含",
+   "to contain; to embody",
+   "yùn hán"
+  ],
+  [
+   "藤蔓",
+   "vines",
+   "téng wàn"
+  ],
+  [
+   "郁郁葱葱",
+   "lush and verdant",
+   "yù yù cōng cōng"
+  ],
+  [
+   "风格各异",
+   "varied in style",
+   "fēng gé gè yì"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "好奇",
+   "hào qí",
+   "curious"
+  ],
+  [
+   "文化精华",
+   "wén huà jīng huá",
+   "cultural essence"
+  ],
+  [
+   "风格各异",
+   "fēng gé gè yì",
+   "varied in style"
+  ],
+  [
+   "乡村",
+   "xiāng cūn",
+   "countryside; village"
+  ],
+  [
+   "繁忙大城市",
+   "fán máng dà chéng shì",
+   "busy metropolis"
+  ],
+  [
+   "向往",
+   "xiàng wǎng",
+   "long for; yearn"
+  ],
+  [
+   "好奇心",
+   "hào qí xīn",
+   "curiosity"
+  ],
+  [
+   "旅行团",
+   "lǚ xíng tuán",
+   "tour group"
+  ],
+  [
+   "旅程",
+   "lǚ chéng",
+   "journey"
+  ],
+  [
+   "旅游大巴",
+   "lǚ yóu dà bā",
+   "tour coach"
+  ],
+  [
+   "景象",
+   "jǐng xiàng",
+   "scene; sight"
+  ],
+  [
+   "震撼",
+   "zhèn hàn",
+   "shock; strike with awe"
+  ],
+  [
+   "仿佛",
+   "fǎng fú",
+   "as if; seem"
+  ],
+  [
+   "栩栩如生",
+   "xǔ xǔ rú shēng",
+   "lifelike; vivid"
+  ],
+  [
+   "油画",
+   "yóu huà",
+   "oil painting"
+  ],
+  [
+   "石头房子",
+   "shí tou fáng zi",
+   "stone house"
+  ],
+  [
+   "郁郁葱葱",
+   "yù yù cōng cōng",
+   "lush and verdant"
+  ],
+  [
+   "草地",
+   "cǎo dì",
+   "grassland; meadow"
+  ],
+  [
+   "悠闲自得",
+   "yōu xián zì dé",
+   "leisurely and carefree"
+  ],
+  [
+   "牛羊",
+   "niú yáng",
+   "cattle and sheep"
+  ],
+  [
+   "童话书",
+   "tóng huà shū",
+   "fairy tale book"
+  ],
+  [
+   "辛勤劳动",
+   "xīn qín láo dòng",
+   "hard work"
+  ],
+  [
+   "现代化农业技术",
+   "xiàn dài huà nóng yè jì shù",
+   "modern agricultural technology"
+  ],
+  [
+   "原始美感",
+   "yuán shǐ měi gǎn",
+   "primal beauty"
+  ],
+  [
+   "宁静",
+   "níng jìng",
+   "tranquillity"
+  ],
+  [
+   "对比",
+   "duì bǐ",
+   "contrast"
+  ],
+  [
+   "藤蔓",
+   "téng wàn",
+   "vines"
+  ],
+  [
+   "迷人",
+   "mí rén",
+   "charming"
+  ],
+  [
+   "当地居民",
+   "dāng dì jū mín",
+   "local resident"
+  ],
+  [
+   "温和",
+   "wēn hé",
+   "gentle; mild"
+  ],
+  [
+   "提醒",
+   "tí xǐng",
+   "remind"
+  ],
+  [
+   "未经允许",
+   "wèi jīng yǔn xǔ",
+   "without permission"
+  ],
+  [
+   "私人住宅",
+   "sī rén zhù zhái",
+   "private residence"
+  ],
+  [
+   "不礼貌",
+   "bù lǐ mào",
+   "impolite"
+  ],
+  [
+   "小插曲",
+   "xiǎo chā qǔ",
+   "minor episode; incident"
+  ],
+  [
+   "文化习俗",
+   "wén huà xí sú",
+   "cultural customs"
+  ],
+  [
+   "随意",
+   "suí yì",
+   "casually; at will"
+  ],
+  [
+   "自然景观",
+   "zì rán jǐng guān",
+   "natural landscape"
+  ],
+  [
+   "珍惜",
+   "zhēn xī",
+   "cherish; value"
+  ],
+  [
+   "壮观景点",
+   "zhuàng guān jǐng diǎn",
+   "spectacular sight"
+  ],
+  [
+   "平凡中蕴含不平凡",
+   "píng fán zhōng yùn hán bù píng fán",
+   "the extraordinary within the ordinary"
+  ],
+  [
+   "领略精髓",
+   "lǐng lüè jīng suǐ",
+   "grasp the essence"
+  ],
+  [
+   "宝贵经历",
+   "bǎo guì jīng lì",
+   "precious experience"
+  ],
+  [
+   "互动",
+   "hù dòng",
+   "interaction"
+  ]
+ ],
+ "patterns": [
+  [
+   "Subj + 倒 + (也/又) + Predicate",
+   "wǒ yǐ wéi tā huì duì chuán tǒng yīn yuè gǎn dào wú liáo，tā dào fēi cháng xǐ huan",
+   "倒 indicates something goes against expectations; it often precedes 也/又 and is typically followed by a favourable remark."
+  ],
+  [
+   "Time/Place + 至 + Endpoint；Verb + 至 + Result/Degree",
+   "chū kǒu liàng zài guò qù de yì nián nèi zēng zhǎng zhì lì shǐ xīn gāo",
+   "至 is the formal/literary equivalent of 到, meaning 'to/until'; it functions as a preposition or a result/degree complement."
+  ]
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "id": 256,
+ "ref": "v2-9.2",
+ "title": "城市梦之路",
+ "en": "The Road to an Urban Dream",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "城市移民",
+ "themeEn": [
+  "Urban migration"
+ ],
+ "edx": 4,
+ "sub": "4A",
+ "level": "HSK 5–6",
+ "mins": "7 min",
+ "body": [
+  [
+   "p",
+   "小梅来自中国西北的农村，从小生长在一个经济条件并不富裕的家庭中，父母都是辛勤的农民。尽管家庭条件不太好，但小梅一直努力学习，渴望用知识改变自己和家庭的命运。高考时，小梅以优异的成绩考入了北京的一所大学，实现了自己和家庭多年的梦想。大学四年，她不断充实自己，希望将来能够在这座充满机会的大城市里有自己的一席之地。"
+  ],
+  [
+   "p",
+   "然而，当小梅真正踏入社会，开始在北京追寻自己的城市梦时，她才发现现实比想象艰难得多。大学毕业后，她成了北京“城中村”里所谓的“蚁族”。这里低廉的生活成本和便利的交通吸引了众多像小梅一样的大学毕业生，但是他们大多从事着收入微薄、工作琐碎的职业，远远无法实现他们的梦想和期待。"
+  ],
+  [
+   "p",
+   "小梅找到了一份公司前台的工作，尽管工作琐碎、收入微薄，但她仍然坚持着，不愿放弃。面对家人，小梅始终保持着乐观的态度，不愿让他们知道自己在城市中的艰难处境。她知道家里的经济负担，不想让父母担心。与此同时，小梅也感受到了与城市孩子的差距，他们的见多识广和家庭背景让小梅感到自卑。"
+  ],
+  [
+   "p",
+   "小梅在城市中的艰难之路是许多农村大学生的真实写照。他们虽然通过自己的努力进入大学，改变了自己的命运，但毕业后发现自己仍然处于社会的边缘，成了城市里的弱势群体。这不仅是经济收入的问题，更是社会认知和资源分配的不平等。"
+  ],
+  [
+   "p",
+   "小梅的故事告诉人们，社会应该为像她这样的年轻人提供更多支持和机会，提供一个更加平等的竞争环境，帮助他们克服起点的不利。只有让每一个努力的年轻人都能享受到城市生活的成果、实现自己的梦想，社会才能更加公平和包容。农村大学生的城市梦，不应只是一个梦，而应是每一个人通过自己的努力可以达成的现实。"
+  ]
+ ],
+ "qa": [
+  [
+   "What kind of family was Xiaomei born into?",
+   "A financially disadvantaged farming family"
+  ],
+  [
+   "Why does Xiaomei work so hard in her studies?",
+   "To change her and her family's fate through education"
+  ],
+  [
+   "Why does Xiaomei consistently strive to improve herself at university?",
+   "Hopes to establish herself in the opportunity-rich capital"
+  ],
+  [
+   "What is Xiaomei’s understanding of pursuing her dreams in the city after graduation?",
+   "Far more difficult than imagined"
+  ],
+  [
+   "Why do many university graduates live in villages around Beijing? (Write two details)",
+   "Low living costs; convenient transportation"
+  ],
+  [
+   "What types of jobs do university graduates like Xiaomei typically undertake? (Write two details)",
+   "Low-paying jobs; mundane work"
+  ],
+  [
+   "Why does Xiaomei choose not to tell her family about her difficult life in the city?",
+   "Avoids worrying her financially-burdened parents"
+  ],
+  [
+   "Why does Xiaomei feel inferior when interacting with city children? (Write two details)",
+   "Urban peers' broader horizons; better family backgrounds"
+  ],
+  [
+   "What social issues are highlighted by rural university students becoming a disadvantaged group? (Write three details)",
+   "Economic inequality; social recognition gaps; uneven resource distribution"
+  ],
+  [
+   "How can society assist rural university students in overcoming their initial disadvantages? (Write two details)",
+   "Provide more support and opportunities; create a fairer competitive environment"
+  ],
+  [
+   "What kind of society is considered fair and inclusive for rural university students?",
+   "A society where every hardworking young person can realise their dreams and share in the benefits of urban life"
+  ]
+ ],
+ "glossary": [
+  [
+   "低廉",
+   "low; cheap",
+   "dī lián"
+  ],
+  [
+   "微薄",
+   "scanty; meager",
+   "wēibó"
+  ],
+  [
+   "琐碎",
+   "trivial",
+   "suǒ suì"
+  ],
+  [
+   "蚁族",
+   "ant tribe",
+   "yǐ zú"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "西北",
+   "xī běi",
+   "northwest"
+  ],
+  [
+   "经济条件",
+   "jīng jì tiáo jiàn",
+   "economic circumstances"
+  ],
+  [
+   "辛勤",
+   "xīn qín",
+   "hardworking; industrious"
+  ],
+  [
+   "努力学习",
+   "nǔ lì xué xí",
+   "study hard"
+  ],
+  [
+   "渴望",
+   "kě wàng",
+   "long for; yearn for"
+  ],
+  [
+   "知识",
+   "zhī shi",
+   "knowledge"
+  ],
+  [
+   "优异成绩",
+   "yōu yì chéng jì",
+   "excellent results"
+  ],
+  [
+   "考入",
+   "kǎo rù",
+   "gain admission to"
+  ],
+  [
+   "充实",
+   "chōng shí",
+   "enrich oneself"
+  ],
+  [
+   "一席之地",
+   "yì xí zhī dì",
+   "a place of one's own"
+  ],
+  [
+   "踏入社会",
+   "tà rù shè huì",
+   "enter society"
+  ],
+  [
+   "追寻",
+   "zhuī xún",
+   "pursue"
+  ],
+  [
+   "现实",
+   "xiàn shí",
+   "reality"
+  ],
+  [
+   "想象",
+   "xiǎng xiàng",
+   "imagination"
+  ],
+  [
+   "艰难",
+   "jiān nán",
+   "difficult; arduous"
+  ],
+  [
+   "大学毕业",
+   "dà xué bì yè",
+   "graduate from university"
+  ],
+  [
+   "城中村",
+   "chéng zhōng cūn",
+   "urban village"
+  ],
+  [
+   "蚁族",
+   "yǐ zú",
+   "ant tribe"
+  ],
+  [
+   "低廉",
+   "dī lián",
+   "low; cheap"
+  ],
+  [
+   "生活成本",
+   "shēng huó chéng běn",
+   "cost of living"
+  ],
+  [
+   "便利",
+   "biàn lì",
+   "convenient"
+  ],
+  [
+   "交通",
+   "jiāo tōng",
+   "transport"
+  ],
+  [
+   "大学毕业生",
+   "dà xué bì yè shēng",
+   "university graduate"
+  ],
+  [
+   "琐碎",
+   "suǒ suì",
+   "trivial"
+  ],
+  [
+   "职业",
+   "zhí yè",
+   "occupation"
+  ],
+  [
+   "期待",
+   "qī dài",
+   "expectation"
+  ],
+  [
+   "前台",
+   "qián tái",
+   "receptionist"
+  ],
+  [
+   "乐观",
+   "lè guān",
+   "optimistic"
+  ],
+  [
+   "经济负担",
+   "jīng jì fù dān",
+   "financial burden"
+  ],
+  [
+   "担心",
+   "dān xīn",
+   "worry"
+  ],
+  [
+   "差距",
+   "chā jù",
+   "gap"
+  ],
+  [
+   "见多识广",
+   "jiàn duō shí guǎng",
+   "experienced and knowledgeable"
+  ],
+  [
+   "家庭背景",
+   "jiā tíng bèi jǐng",
+   "family background"
+  ],
+  [
+   "自卑",
+   "zì bēi",
+   "inferiority"
+  ],
+  [
+   "真实写照",
+   "zhēn shí xiě zhào",
+   "true portrayal"
+  ],
+  [
+   "社会边缘",
+   "shè huì biān yuán",
+   "margins of society"
+  ],
+  [
+   "经济收入",
+   "jīng jì shōu rù",
+   "income"
+  ],
+  [
+   "社会认知",
+   "shè huì rèn zhī",
+   "social perception"
+  ],
+  [
+   "资源分配",
+   "zī yuán fēn pèi",
+   "resource allocation"
+  ],
+  [
+   "竞争环境",
+   "jìng zhēng huán jìng",
+   "competitive environment"
+  ],
+  [
+   "克服",
+   "kè fú",
+   "overcome"
+  ],
+  [
+   "起点不利",
+   "qǐ diǎn bù lì",
+   "initial disadvantage"
+  ],
+  [
+   "成果",
+   "chéng guǒ",
+   "achievements; fruits"
+  ]
+ ],
+ "patterns": [
+  [
+   "Subj + 也 + Verb / Verb Phrase；Subj + Verb + Obj 1，还 + Verb + Obj 2",
+   "pín kùn dì qū quē fá jī chǔ shè shī，fù yù dì qū yě cún zài lèi sì de wèn tí；gōng sī zēng jiā le shēng chǎn xiàn，hái yǐn rù le xīn de jì shù",
+   "也 links two subjects doing the same activity; 还 adds a second activity by one subject, like 'and also'."
+  ],
+  [
+   "Subj + 本来 + (是) + (要/会/应该) + Verb + 的，(但是/可是/不过)……",
+   "tā běn lái dǎ suàn liú zài dà chéng shì fā zhǎn，kě shì jiā xiāng de xū yào ràng tā jué dìng huí qù",
+   "Indicating an original plan that changed unexpectedly; often paired with 是……的."
+  ]
+ ]
+}

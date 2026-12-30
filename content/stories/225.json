@@ -1,0 +1,283 @@
+{
+ "id": 225,
+ "ref": "v2-4.3",
+ "title": "中国经济发展的奇迹：高速和高铁建设",
+ "en": "The Miracle of China's Economic Development: Expressway and High-Speed Rail Construction",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "经济发展",
+ "themeEn": [
+  "Economic developments"
+ ],
+ "edx": 3,
+ "sub": "3B",
+ "level": "HSK 5–6",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "中国有句俗语“要致富，先修路”，意思是畅通的道路和便利的交通对经济发展非常重要。因为发达的交通不仅能促进资源和产品的流动，而且能够转化为资本，进而推动贸易和经济活动。"
+  ],
+  [
+   "p",
+   "自1984年起，中国高速公路建设迅速发展，至2020年，通车里程超过16万公里，居世界之首。这些高速公路连接了广阔地区，加强了地区间的经济联系，提高了物流效率，从而促进了中国的经济发展和地区经济一体化。自20世纪90年代末以来，中国政府采取了积极的经济政策，特别在基础设施建设上进行了重点投资，尤其是高速公路，每年新增超过3000公里。这种发展不仅改善了人民的生活质量，也为经济增长提供了坚实的基础。然而，高速公路发展的同时也伴随着环境破坏、出行成本增加以及城乡发展不均等的多方面负面影响。"
+  ],
+  [
+   "p",
+   "20世纪90年代末，中国高速铁路建设开始起步。2008年，随着京津城际铁路（Beijing-Tianjin Intercity Railway）的开通，中国进入了高铁时代。如今，中国已拥有世界上最长的高速铁路网络，超过4万公里，并计划到2035年将网络长度扩展到7万公里，以覆盖95%以上的人口超过500万的城市。这一成就源于从向国外学习技术到自主研发技术的转变，其中复兴号动车组（Fuxing bullet train）已成为中国高铁的象征，设计时速可达350公里。高铁不仅促进了沿线地区的经济发展，加强了城市间的联系，也改变了人们的生活方式和工作模式，进一步推动了旅游业的发展。尽管面临成本、债务和环境影响的挑战，中国高铁展现了国家的科技进步和工程能力，成为全球铁路建设的典范。"
+  ]
+ ],
+ "qa": [
+  [
+   "What is the meaning of “To get rich, build roads first”?",
+   "Well-connected roads and convenient transportation are crucial for economic development."
+  ],
+  [
+   "Why does developed transportation promote trade and economic activities? (Write two details)",
+   "Facilitates resource/product flow, converts into capital."
+  ],
+  [
+   "How long were China's highways by 2020?",
+   "Over 160,000 kilometers."
+  ],
+  [
+   "What role do China's highways play in economic development? (Write any two details)",
+   "Strengthens regional economic ties, improves logistics efficiency."
+  ],
+  [
+   "How many kilometres of highways does China build each year?",
+   "Over 3,000 kilometers annually."
+  ],
+  [
+   "What negative impacts have arisen from the expansion of China's highways? (List three issues)",
+   "Environmental damage, increased travel costs, urban-rural development inequality."
+  ],
+  [
+   "When did China begin constructing high-speed railways?",
+   "In the late 1990s."
+  ],
+  [
+   "What is the current length of China’s high-speed railway network?",
+   "Over 40,000 kilometers."
+  ],
+  [
+   "What factors have driven the successes of China's high-speed rail? (Provide two factors)",
+   "Learning foreign technology, developing independent research and development capabilities."
+  ],
+  [
+   "How does high-speed rail contribute to China’s economic development? (List two benefits)",
+   "Promoting economic development along railway routes, strengthening connections between cities."
+  ],
+  [
+   "What challenges does high-speed rail face? (Write three details)",
+   "High costs, debt burdens, environmental impacts."
+  ]
+ ],
+ "glossary": [
+  [
+   "不均",
+   "uneven; distributed unevenly",
+   "bùjūn"
+  ],
+  [
+   "京津",
+   "Beijing and Tianjin",
+   "JīngJīn"
+  ],
+  [
+   "居",
+   "(archaic) sentence-final particle expressing a doubting attitude",
+   "jī"
+  ],
+  [
+   "里程",
+   "mileage (distance traveled); course (of development)",
+   "lǐchéng"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "俗语",
+   "sú yǔ",
+   "proverb; common saying"
+  ],
+  [
+   "致富",
+   "zhì fù",
+   "to get rich; to become wealthy"
+  ],
+  [
+   "修路",
+   "xiū lù",
+   "to build roads"
+  ],
+  [
+   "畅通",
+   "chàng tōng",
+   "smooth; unobstructed"
+  ],
+  [
+   "交通",
+   "jiāo tōng",
+   "transport; communications"
+  ],
+  [
+   "流动",
+   "liú dòng",
+   "flow; to circulate"
+  ],
+  [
+   "转化",
+   "zhuǎn huà",
+   "to convert; transformation"
+  ],
+  [
+   "资本",
+   "zī běn",
+   "capital"
+  ],
+  [
+   "贸易",
+   "mào yì",
+   "trade"
+  ],
+  [
+   "高速公路",
+   "gāo sù gōng lù",
+   "expressway; motorway"
+  ],
+  [
+   "通车里程",
+   "tōng chē lǐ chéng",
+   "traffic mileage; open-track length"
+  ],
+  [
+   "公里",
+   "gōng lǐ",
+   "kilometre"
+  ],
+  [
+   "居世界之首",
+   "jū shì jiè zhī shǒu",
+   "to rank first in the world"
+  ],
+  [
+   "物流效率",
+   "wù liú xiào lǜ",
+   "logistics efficiency"
+  ],
+  [
+   "经济联系",
+   "jīng jì lián xì",
+   "economic links"
+  ],
+  [
+   "经济一体化",
+   "jīng jì yì tǐ huà",
+   "economic integration"
+  ],
+  [
+   "重点投资",
+   "zhòng diǎn tóu zī",
+   "key investment; major investment"
+  ],
+  [
+   "城乡发展不均",
+   "chéng xiāng fā zhǎn bù jūn",
+   "uneven urban-rural development"
+  ],
+  [
+   "负面影响",
+   "fù miàn yǐng xiǎng",
+   "negative impact"
+  ],
+  [
+   "高速铁路",
+   "gāo sù tiě lù",
+   "high-speed railway"
+  ],
+  [
+   "起步",
+   "qǐ bù",
+   "to start; to get under way"
+  ],
+  [
+   "京津城际铁路",
+   "jīng jīn chéng jì tiě lù",
+   "Beijing-Tianjin Intercity Railway"
+  ],
+  [
+   "开通",
+   "kāi tōng",
+   "to open to traffic; to launch"
+  ],
+  [
+   "高铁时代",
+   "gāo tiě shí dài",
+   "high-speed rail era"
+  ],
+  [
+   "网络",
+   "wǎng luò",
+   "network"
+  ],
+  [
+   "自主研发",
+   "zì zhǔ yán fā",
+   "independent research and development"
+  ],
+  [
+   "复兴号动车组",
+   "fù xīng hào dòng chē zǔ",
+   "Fuxing bullet train (EMU)"
+  ],
+  [
+   "设计时速",
+   "shè jì shí sù",
+   "designed maximum speed"
+  ],
+  [
+   "沿线地区",
+   "yán xiàn dì qū",
+   "areas along the route"
+  ],
+  [
+   "工作模式",
+   "gōng zuò mó shì",
+   "working patterns; work model"
+  ],
+  [
+   "旅游业",
+   "lǚ yóu yè",
+   "tourism industry"
+  ],
+  [
+   "债务",
+   "zhài wù",
+   "debt"
+  ],
+  [
+   "工程能力",
+   "gōng chéng néng lì",
+   "engineering capability"
+  ],
+  [
+   "典范",
+   "diǎn fàn",
+   "model; paradigm; exemplar"
+  ]
+ ],
+ "patterns": [
+  [
+   "Verb + 于 + Place/Time；将于 + Time + Verb",
+   "yú",
+   "at; in; formal preposition of place or time; 将于 expresses a future scheduled time"
+  ],
+  [
+   "(但是+)Subj + 却 + Verb",
+   "què",
+   "yet; however; adverb placed after the subject and before the verb, expressing contrast to expectations"
+  ]
+ ]
+}

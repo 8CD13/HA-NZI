@@ -3268,5 +3268,1829 @@
     "en": "How about we go again tomorrow?"
    }
   ]
+ },
+ {
+  "id": "f-1-1",
+  "level": 5,
+  "pattern": "七八年 / 四五瓶 / 一两个月",
+  "pinyin": "qībānián sìwǔpíng yīliǎnggèyuè",
+  "meaning": "approximate numbers using two consecutive numbers",
+  "explanation": "Number + (Number + 1) + measure word + noun. Expressing approximate numbers in Chinese is quite simple, and this section introduces one of the most basic ways to do so. An easy way to express approximate numbers is to use two sequential numbers in a row.",
+  "examples": [
+   {
+    "zh": "我们七八年没有见面了。",
+    "py": "wǒmen qībānián méiyǒu jiànmiàn le.",
+    "en": "We haven't seen each other for seven or eight years."
+   },
+   {
+    "zh": "昨天我喝了四五瓶啤酒。",
+    "py": "zuótiān wǒ hē le sìwǔpíng píjiǔ.",
+    "en": "I drank four or five bottles of beer yesterday."
+   },
+   {
+    "zh": "我需要一两个月看完这本书。",
+    "py": "wǒ xūyào yīliǎnggè yuè kàn wán zhè běnshū.",
+    "en": "I need one or two months to finish reading this book."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-2-1",
+  "level": 5,
+  "pattern": "自（从）……后，便 / 就……",
+  "pinyin": "zì cóng ... hòu biàn jiù ...",
+  "meaning": "ever since",
+  "explanation": "自(从) + Time / Event + 后，Subj. + 便/就⋯⋯. 自从 (zì cóng) means ‘ever since’ in English, and is used to express the starting point of time or an event in the past.",
+  "examples": [
+   {
+    "zh": "自从他跟我分手后，他就没有联系过我。",
+    "py": "zìcóng tā gēn wǒ fēnshǒu hòu, tā jiù méiyǒu liánxì guò wǒ.",
+    "en": "Ever since he broke up with me he hasn't contacted me."
+   },
+   {
+    "zh": "自从用手机付款后，我便很少带现金出门。",
+    "py": "zìcóng yòng shǒujī fùkuǎn hòu, wǒ biàn hěnshǎo dài xiànjīn chūmén.",
+    "en": "Ever since I've started using my phone to pay for stuff I rarely take cash when I go out."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-2-2",
+  "level": 5,
+  "pattern": "Number (零) + 点 + Number",
+  "pinyin": "líng diǎn",
+  "meaning": "decimals (e.g. 零点四)",
+  "explanation": "Number (零) + 点 + Number. Fractions can also be stated as decimals quite easily in Chinese. This is because each digit of the decimal fraction is stated individually. So instead of remembering tens /hundredths /thousands etc… you just numerically list the numbers following a decimal point. The decimal point in Mandarin decimal fractions is stated as 点 (diǎn). If the number begins with the decimal point, it can optionally be prefaced with zero or 零 (líng).",
+  "examples": [
+   {
+    "zh": "昨天 100 米跑步比赛我跑了十四点三七秒。",
+    "py": "zuótiān 100 mǐ pǎobù bǐsài wǒ pǎo le shísìdiǎn sānqī miǎo.",
+    "en": "I ran the 100 metres in 14.37 seconds yesterday."
+   },
+   {
+    "zh": "这个苹果很大，大约有零点四公斤。",
+    "py": "zhège píngguǒ hěndà, dàyuē yǒu língdiǎn sì gōngjīn.",
+    "en": "This apple is very big, it is about 0.4 kg."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-3-1",
+  "level": 5,
+  "pattern": "Verb + 不得",
+  "pinyin": "bùdé",
+  "meaning": "cannot; be unable to (complement after a verb)",
+  "explanation": "Verb + 不得. A complement is a word or phrase following a verb (or sometimes an adjective) that provides additional meaning to the verb phrase. Complements are not the same as objects, and can be as short as one character, or practically as long as a sentence. Complements provide additional information associated with verbs, such as degree, result, direction or possibility, and are extremely common. A complement 不得 (bù dé) placed after a verb to express impossibility or inability; cannot; be unable to.",
+  "examples": [
+   {
+    "zh": "现在的孩子听不得别人的批评。",
+    "py": "xiànzài de háizi tīngbùdé biérén de pīpíng.",
+    "en": "Children nowadays can’t accept others’ criticism."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-5-1",
+  "level": 5,
+  "pattern": "Noun 1 + 像 + Noun 2 (+ 一样 + Adj. / Verb)",
+  "pinyin": "xiàng yīyàng",
+  "meaning": "to look like; to be similar to",
+  "explanation": "Noun 1 + 像 + Noun 2 (+ 一样 + Adj. / Verb). 像 (xiàng) is used as a verb, means ‘look like’ or ‘seem’, and is used to express the similarity between two persons or things in some aspects, used in the comparative sentence.",
+  "examples": [
+   {
+    "zh": "你像你妈妈一样漂亮。",
+    "py": "nǐ xiàng nǐ māmā yīyàng piàoliàng.",
+    "en": "You are as pretty as your mum."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-5-2",
+  "level": 5,
+  "pattern": "Subject + Predicate，Subject + 则 + Predicate",
+  "pinyin": "zé",
+  "meaning": "while / but (contrast, same meaning as 却)",
+  "explanation": "Subject + Predicate, Subject + 则+ Predicate. This grammar pattern takes two things and makes a comparison. The second clause of the sentence (which includes the 则) describes another thing with a contrasting characteristic. In this instance, 则 (zé) has the same meaning as 却.",
+  "examples": [
+   {
+    "zh": "英国人喜欢吃甜的东西，中国人则喜欢吃咸的东西。",
+    "py": "yīngguórén xǐhuān chī tián de dōngxī, zhōngguó rénzé xǐhuān chī xián de dōngxī.",
+    "en": "British people like sweet food, but Chinese people like salty food."
+   },
+   {
+    "zh": "很多人都觉得数学和英文很重要，我则觉得外语也很重要。",
+    "py": "hěnduō rén dōu juéde shùxué hé yīngwén hěn zhòngyào, wǒ zé juéde wàiyǔ yě hěn zhòngyào.",
+    "en": "Many people think maths and English are very important, but I think foreign languages are important too."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-5-3",
+  "level": 5,
+  "pattern": "我自己、你自己、他自己……",
+  "pinyin": "wǒzìjǐ nǐzìjǐ tāzìjǐ ...",
+  "meaning": "myself, yourself, himself... (reflexive 自己)",
+  "explanation": "When making reflexive sentences (sentences with himself, myself, etc.), you have to add 自己 (zì jǐ) after the personal pronoun. This is sort of the \"self\" marker, such as:",
+  "examples": [
+   {
+    "zh": "我自己",
+    "py": "wǒ zìjǐ",
+    "en": "myself"
+   },
+   {
+    "zh": "你自己",
+    "py": "nǐ zìjǐ",
+    "en": "yourself"
+   },
+   {
+    "zh": "他自己",
+    "py": "tā zìjǐ",
+    "en": "himself"
+   },
+   {
+    "zh": "她自己",
+    "py": "tā zìjǐ",
+    "en": "herself"
+   },
+   {
+    "zh": "我们自己",
+    "py": "wǒmen zìjǐ",
+    "en": "ourselves"
+   },
+   {
+    "zh": "你们自己",
+    "py": "nǐmen zìjǐ",
+    "en": "yourselves"
+   },
+   {
+    "zh": "他们自己",
+    "py": "tāmen zìjǐ",
+    "en": "themselves"
+   },
+   {
+    "zh": "她们自己",
+    "py": "tāmen zìjǐ",
+    "en": "themselves"
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-7-1",
+  "level": 5,
+  "pattern": "Collective nouns: 父母、师生、男女老少、人口、纸张、车辆",
+  "pinyin": "fùmǔ shīshēng nánnǚlǎoshào rénkǒu zhǐzhāng chēliàng",
+  "meaning": "group nouns, used with collective measure words",
+  "explanation": "Collective nouns are often called group nouns. That is because they represent a number of things together. Examples are: government, family and team. Therefore, collective nouns in Chinese can only be used with collective measure words or unquantified measure words.",
+  "examples": [
+   {
+    "zh": "父母",
+    "py": "fùmǔ",
+    "en": "parents"
+   },
+   {
+    "zh": "师生",
+    "py": "shīshēng",
+    "en": "teachers and students"
+   },
+   {
+    "zh": "男女老少",
+    "py": "nánnǚlǎoshào",
+    "en": "people regardless of age and sex"
+   },
+   {
+    "zh": "人口",
+    "py": "rénkǒu",
+    "en": "population"
+   },
+   {
+    "zh": "纸张",
+    "py": "zhǐzhāng",
+    "en": "paper"
+   },
+   {
+    "zh": "车辆",
+    "py": "chēliàng",
+    "en": "vehicles"
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-8-1",
+  "level": 5,
+  "pattern": "Noun suffixes 家、师、员、者",
+  "pinyin": "jiā shī yuán zhě",
+  "meaning": "suffixes that turn a word into a person",
+  "explanation": "The Chinese language has a number of characters which, when added to end of various nouns, verbs or adjectives, can form a noun indicating a person. The following characters are common noun suffixes",
+  "examples": [
+   {
+    "zh": "画家",
+    "py": "huàjiā",
+    "en": "painter"
+   },
+   {
+    "zh": "科学家",
+    "py": "kēxuéjiā",
+    "en": "scientist"
+   },
+   {
+    "zh": "艺术家",
+    "py": "yìshùjiā",
+    "en": "artist"
+   },
+   {
+    "zh": "专家",
+    "py": "zhuānjiā",
+    "en": "expert"
+   },
+   {
+    "zh": "老师",
+    "py": "lǎoshī",
+    "en": "teacher"
+   },
+   {
+    "zh": "设计师",
+    "py": "shèjìshī",
+    "en": "designer"
+   },
+   {
+    "zh": "建筑师",
+    "py": "jiànzhùshī",
+    "en": "architect"
+   },
+   {
+    "zh": "厨师",
+    "py": "chúshī",
+    "en": "chef"
+   },
+   {
+    "zh": "演员",
+    "py": "yǎnyuán",
+    "en": "actor/actress"
+   },
+   {
+    "zh": "球员",
+    "py": "qiúyuán",
+    "en": "player"
+   },
+   {
+    "zh": "服务员",
+    "py": "fúwùyuán",
+    "en": "waiter/waitress"
+   },
+   {
+    "zh": "售货员",
+    "py": "shòuhuòyuán",
+    "en": "shop assistant"
+   },
+   {
+    "zh": "作者",
+    "py": "zuòzhě",
+    "en": "author"
+   },
+   {
+    "zh": "学者",
+    "py": "xuézhě",
+    "en": "scholar"
+   },
+   {
+    "zh": "患者",
+    "py": "huànzhě",
+    "en": "patient"
+   },
+   {
+    "zh": "长者",
+    "py": "zhǎngzhě",
+    "en": "elder; senior"
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-8-2",
+  "level": 5,
+  "pattern": "特别",
+  "pinyin": "tèbié",
+  "meaning": "special; especially",
+  "explanation": "特别 (tè bié) can be either as an adjective that emphasizes something is ‘special’ or as an adverb that expresses ‘especially.’",
+  "examples": [
+   {
+    "zh": "除了工作以外，你还有其它特别的爱好吗？",
+    "py": "chúle gōngzuò yǐwài, nǐ háiyǒu qítā tèbié de àihào ma?",
+    "en": "Do you have any other special interests besides work?"
+   },
+   {
+    "zh": "你的名字很特别。",
+    "py": "nǐ de míngzì hěn tèbié.",
+    "en": "You have a special name."
+   },
+   {
+    "zh": "他喜欢很多体育运动，特别喜欢打乒乓球。",
+    "py": "tā xǐhuān hěnduō tǐyùyùndòng, tèbié xǐhuān dǎpīngpāngqiú.",
+    "en": "He likes lots of sports, especially Ping-Pong."
+   },
+   {
+    "zh": "今年上海的冬天特别冷。",
+    "py": "jīnnián shànghǎi de dōngtiān tèbié lěng.",
+    "en": "The winter in Shanghai this year is especially cold."
+   },
+   {
+    "zh": "我很喜欢学校的老师，特别是中文老师因为他又聪明又幽默。",
+    "py": "wǒ hěn xǐhuān xuéxiào de lǎoshī, tèbié shì zhōngwén lǎoshī yīnwèi tā yòu cōngmíng yòu yōumò.",
+    "en": "I like the teachers at school very much, especially the Chinese teacher, because he is both clever and humorous."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-9-1",
+  "level": 5,
+  "pattern": "总而言之 / 总之",
+  "pinyin": "zǒngéryánzhī zǒngzhī",
+  "meaning": "in short; in a word",
+  "explanation": "（⋯⋯ ,）总之, ⋯⋯. 总而言之 (zǒng ér yán zhī) or 总之 (zǒng zhī) is to summarize what was said before. The following are common phrase which set the speaker’s attitude or point of view before launching into the full comment:",
+  "examples": [
+   {
+    "zh": "他经常迟到，工作也不负责任，总之，公司必须要解雇他。",
+    "py": "tā jīngcháng chídào, gōngzuò yě bùfùzérèn, zǒngzhī, gōngsī bìxū yào jiěgù tā.",
+    "en": "He is often late and does not take his work seriously. In short, the company must dismiss him."
+   },
+   {
+    "zh": "无论他有什么理由，总之，我不会再相信他了。",
+    "py": "wúlùn tā yǒu shénme lǐyóu, zǒngzhī, wǒ búhuì zài xiāngxìn tā le.",
+    "en": "No matter what excuse he has, in short, I won’t believe him any more."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-10-1",
+  "level": 5,
+  "pattern": "一些 / 几 / 某些 + Noun",
+  "pinyin": "yīxiē jǐ mǒuxiē",
+  "meaning": "some; a few; certain",
+  "explanation": "一些 + Noun · 几 + Measure Word + Noun · 某些 + Noun. In order to express ‘some’ or ‘a few,’ you can use 一些 (yī xiē). To use it in this way, 一些 is placed before the noun it modifies. 一些 can modify the subject or the object. One of the definitions of the common character 几 (jǐ) is ‘several,’ ‘a couple’ or ‘a few.’ It's an uncertain number that is at least more than one, and probably less than five, but definitely less than ten. The simplest way to use 几 to mean ‘a few’ is to use it directly with a measure word. 某些 (mou xie) is placed before a noun, means certain things or certain objects",
+  "examples": [
+   {
+    "zh": "最近我交了一些朋友。",
+    "py": "zuìjìn wǒjiāo le yīxiē péngyǒu.",
+    "en": "I made a few new friends recently."
+   },
+   {
+    "zh": "下课以后，学生们问了几个问题。",
+    "py": "xiàkè yǐhòu, xuéshēng men wèn le jǐgè wèntí.",
+    "en": "After class, the students asked a few questions."
+   },
+   {
+    "zh": "在某些发达国家，骑自行车很流行。",
+    "py": "zài mǒuxiē fādáguójiā, qí zìxíngchē hěn liúxíng.",
+    "en": "In some developed countries, cycling is very popular."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-10-2",
+  "level": 5,
+  "pattern": "Common time phrases: 周初、这个月、去年、明年、年底",
+  "pinyin": "zhōuchū zhègeyuè qùnián míngnián niándǐ",
+  "meaning": "early / this / last / next / end of week, month, year, day",
+  "explanation": "The following table shows a list of common time expressions in Mandarin, which can be placed either before or after the subject, but must be put before the verbs:",
+  "examples": [
+   {
+    "zh": "周初",
+    "py": "zhōuchū",
+    "en": "the beginning of the week"
+   },
+   {
+    "zh": "这个星期",
+    "py": "zhège xīngqī",
+    "en": "this week"
+   },
+   {
+    "zh": "上个星期",
+    "py": "shànggèxīngqī",
+    "en": "last week"
+   },
+   {
+    "zh": "下个星期",
+    "py": "xiàgèxīngqī",
+    "en": "next week"
+   },
+   {
+    "zh": "周末",
+    "py": "zhōumò",
+    "en": "the weekend"
+   },
+   {
+    "zh": "月初",
+    "py": "yuèchū",
+    "en": "the beginning of the month"
+   },
+   {
+    "zh": "这个月",
+    "py": "zhège yuè",
+    "en": "this month"
+   },
+   {
+    "zh": "上个月",
+    "py": "shànggèyuè",
+    "en": "last month"
+   },
+   {
+    "zh": "下个月",
+    "py": "xiàgèyuè",
+    "en": "next month"
+   },
+   {
+    "zh": "月底/末",
+    "py": "yuèdǐ / mò",
+    "en": "the end of the month"
+   },
+   {
+    "zh": "年初",
+    "py": "niánchū",
+    "en": "the beginning of the year"
+   },
+   {
+    "zh": "今年",
+    "py": "jīnnián",
+    "en": "this year"
+   },
+   {
+    "zh": "去年",
+    "py": "qùnián",
+    "en": "last year"
+   },
+   {
+    "zh": "明年",
+    "py": "míngnián",
+    "en": "next year"
+   },
+   {
+    "zh": "年底/末",
+    "py": "niándǐ / mò",
+    "en": "the end of the year"
+   },
+   {
+    "zh": "清晨",
+    "py": "qīngchén",
+    "en": "early morning"
+   },
+   {
+    "zh": "今天",
+    "py": "jīntiān",
+    "en": "today"
+   },
+   {
+    "zh": "昨天",
+    "py": "zuótiān",
+    "en": "yesterday"
+   },
+   {
+    "zh": "明天",
+    "py": "míngtiān",
+    "en": "tomorrow"
+   },
+   {
+    "zh": "深夜",
+    "py": "shēnyè",
+    "en": "late at night"
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-11-1",
+  "level": 5,
+  "pattern": "十分 + Adj. / Verb",
+  "pinyin": "shífēn",
+  "meaning": "very; fully; completely (formal)",
+  "explanation": "十分 (shí fēn) means ‘very,’ ‘fully’ of ‘completely’ as it came from 10/10. It has the same meaning as 非常 (fēi cháng). 十分is usually used in the written language while 非常 is widely used both in written texts and oral speeches. In other words, 十分 is a very formal adv.",
+  "examples": [
+   {
+    "zh": "手机在我们生活中正起着十分重要的作用。",
+    "py": "shǒujī zài wǒmen shēnghuó zhōngzhèng qǐzhe shífēn zhòngyào de zuòyòng.",
+    "en": "Mobile phones now play a very important part in our lives."
+   },
+   {
+    "zh": "大家都十分喜欢中国的大熊猫。",
+    "py": "dàjiā dōu shífēn xǐhuān zhōngguó de dàxióngmāo.",
+    "en": "Everyone likes Chinese giant pandas very much."
+   },
+   {
+    "zh": "你说的话让她十分开心。",
+    "py": "nǐ shuō dehuà ràng tā shífēn kāixīn.",
+    "en": "What you said made her very happy."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-12-1",
+  "level": 5,
+  "pattern": "不断 / 再三",
+  "pinyin": "bùduàn zàisān",
+  "meaning": "continuously; repeatedly",
+  "explanation": "Subj. + 不断 (+地) + Verb · 再三 + Verb Phrase. 不断 (bù duàn) means ‘continuous’ or ‘incessant.’ It is to describe that something keeps happening and won't stop happening.不断 is usually placed before the verb it modifies, and it often requires the particle \"地\" to show that it is an adverb. 再三(zài sān) means ‘repeatedly’ or ‘time and again’ in a formal way, and is usually placed before a two-syllable verb. Although the verb phrase in the pattern is usually referring to past events, 了 and 过 are generally not used with 再三.",
+  "examples": [
+   {
+    "zh": "他不断地改变想法。",
+    "py": "tā bùduàn dì gǎibiàn xiǎngfǎ.",
+    "en": "He won’t stop changing his mind."
+   },
+   {
+    "zh": "妹妹不断要求我帮她做作业。",
+    "py": "mèimèi bùduàn yāoqiú wǒ bāng tā zuòzuòyè.",
+    "en": "My younger sister keeps asking me to help her with her homework."
+   },
+   {
+    "zh": "我再三考虑以后，决定放弃比赛。",
+    "py": "wǒ zàisān kǎolǜ yǐhòu, juédìng fàngqì bǐsài.",
+    "en": "After thinking it over many times, I have decided to give up the competition."
+   },
+   {
+    "zh": "妈妈再三告诉我放学后马上回家。",
+    "py": "māmā zàisān gàosù wǒ fàngxué hòu mǎshàng huíjiā.",
+    "en": "Mum told me again and again to come back home immediately after school."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-14-1",
+  "level": 5,
+  "pattern": "偶尔 + Verb",
+  "pinyin": "ǒuěr",
+  "meaning": "occasionally; once in a while",
+  "explanation": "偶尔 + Verb. 偶尔(ǒu ěr) means ‘occasionally’ or ‘once in a while’, it used to express low frequency before a verb. Its antonym is 经常.",
+  "examples": [
+   {
+    "zh": "我经常走路上班，偶尔骑自行车。",
+    "py": "wǒ jīngcháng zǒulù shàngbān, ǒuěr qí zìxíngchē.",
+    "en": "I usually walk to work, but once in a while I go to work by bike."
+   },
+   {
+    "zh": "结婚以后，她偶尔会回家看看父母。",
+    "py": "jiéhūn yǐhòu, tā ǒuěr huì huíjiā kànkàn fùmǔ.",
+    "en": "After she got married, she would occasionally go back home to see her parents."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-14-2",
+  "level": 5,
+  "pattern": "Subj. + 即将 + Verb phrase",
+  "pinyin": "jíjiāng",
+  "meaning": "to be about to",
+  "explanation": "The word 即将 (jì jiāng) means ‘to be about to’ or ‘be going to’. It is used in the future tense, which is similar to ‘将要’ (jiāng yào) or ‘快要’ (kuài yào). Subj. + 即将 + Verb phrase.",
+  "examples": [
+   {
+    "zh": "黑暗即将过去，黎明就在眼前。",
+    "py": "hēiàn jíjiāng guòqù, límíng jiù zài yǎnqián.",
+    "en": "The darkness is about to pass; dawn is right before our eyes."
+   },
+   {
+    "zh": "飞机即将起飞，但是我姐姐还没有来。",
+    "py": "fēijī jíjiāng qǐfēi, dànshì wǒ jiějiě hái méiyǒu lái.",
+    "en": "The plane is about to take off, but my elder sister hasn’t come yet."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-14-3",
+  "level": 5,
+  "pattern": "Separable verbs: 跑步、游泳、吃饭、唱歌、看书、见面",
+  "pinyin": "pǎobù yóuyǒng chīfàn chànggē kànshū jiànmiàn",
+  "meaning": "verb-object words whose two parts can separate",
+  "explanation": "Separable verbs are ‘verb-object phrases.’ They consist of two characters: the first is the verb, and the second is the object. Very often, these two will appear together, seemingly acting as a single verb, as in 吃饭, ‘to eat,’ 见面, ‘to meet,’ or 睡觉, ‘to sleep.’ But the two can also separate, and the verb can also be used without the object. In general, separable verbs cannot directly be followed by objects.",
+  "examples": [
+   {
+    "zh": "跑步 → 跑跑步 → 跑完步 → 跑一个小时步",
+    "py": "pǎobù → pǎopǎobù → pǎo wánbù → pǎo yígè xiǎoshí bù",
+    "en": "to run (word → short go → with a result or aspect word → with a measure)"
+   },
+   {
+    "zh": "游泳 → 游游泳 → 游完泳 → 游五回泳",
+    "py": "yóuyǒng → yóu yóuyǒng → yóu wányǒng → yóuwǔ huíyǒng",
+    "en": "to swim (word → short go → with a result or aspect word → with a measure)"
+   },
+   {
+    "zh": "吃饭 → 吃吃饭 → 吃过饭 → 吃几次饭",
+    "py": "chīfàn → chīchīfàn → chīguòfàn → chī jǐcì fàn",
+    "en": "to eat a meal (word → short go → with a result or aspect word → with a measure)"
+   },
+   {
+    "zh": "唱歌 → 唱唱歌 → 唱了歌 → 唱个歌",
+    "py": "chànggē → chàng chànggē → chàng le gē → chànggè gē",
+    "en": "to sing (word → short go → with a result or aspect word → with a measure)"
+   },
+   {
+    "zh": "看书 → 看看书 → 看着书 → 看五遍书",
+    "py": "kànshū → kànkànshū → kànzhe shū → kàn wǔbiàn shū",
+    "en": "to read a book (word → short go → with a result or aspect word → with a measure)"
+   },
+   {
+    "zh": "见面 → 见见面 → 见过面 → 见三次面",
+    "py": "jiànmiàn → jiànjiànmiàn → jiànguòmiàn → jiàn sāncì miàn",
+    "en": "to meet (word → short go → with a result or aspect word → with a measure)"
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-15-1",
+  "level": 5,
+  "pattern": "……，此外，……",
+  "pinyin": "... cǐwài ...",
+  "meaning": "besides; in addition to",
+  "explanation": "⋯⋯, 此外, ⋯⋯. The word 此外 (cǐ wài) means ‘besides’ or ‘in addition to’. It is short for 除此之外 (chú cǐ zhī wài) and always use before a sentence. As a conjunction, 此外 can link two sentences.",
+  "examples": [
+   {
+    "zh": "我没时间参加这个活动。此外，我也对它不太感兴趣。",
+    "py": "wǒ méi shíjiān cānjiā zhège huódòng. cǐwài, wǒ yě duì tā bù tài gǎnxìngqù.",
+    "en": "I don't have time to attend this activity. Besides, I'm not really interested."
+   },
+   {
+    "zh": "我常常去公园跑步。此外，我每天吃的食物也非常健康。",
+    "py": "wǒ chángcháng qù gōngyuán pǎobù. cǐwài, wǒ měitiān chī de shíwù yě fēicháng jiànkāng.",
+    "en": "I often go running in the park. Besides, the food I eat every day is also very healthy."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-15-2",
+  "level": 5,
+  "pattern": "及 / 以及",
+  "pinyin": "jí yǐjí",
+  "meaning": "and; as well as (written)",
+  "explanation": "[Noun Phrase 1]，[Noun Phrase 2] + 以及 + [Noun Phrase 3]. 及/以及 (jí/yǐ jí) means ‘and’ or ‘as well as’. It often appears in the written language, which is used to join for phrases, clauses or multi-syllable words (but not one-syllable words).",
+  "examples": [
+   {
+    "zh": "他们经常来找我，我的家人以及我的朋友。",
+    "py": "tāmen jīngcháng lái zhǎo wǒ, wǒ de jiārén yǐjí wǒ de péngyǒu.",
+    "en": "They often come to see me, my family and my friends."
+   },
+   {
+    "zh": "我们为小学生，中学生以及大学生设计了不同的考试。",
+    "py": "wǒmen wèi xiǎoxuéshēng, zhōngxuéshēng yǐjí dàxuéshēng shèjì le bùtóng de kǎoshì.",
+    "en": "We designed different exams for primary school pupils, secondary school pupils and university students."
+   },
+   {
+    "zh": "我能改变的只有我的认知，以及自己如何去用这些知识。",
+    "py": "wǒnéng gǎibiàn de zhǐyǒu wǒ de rènzhī, yǐjí zìjǐ rúhé qù yòng zhèxiē zhīshí.",
+    "en": "All I can change is what I understand and how I use that knowledge."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-15-3",
+  "level": 5,
+  "pattern": "除非",
+  "pinyin": "chúfēi",
+  "meaning": "unless; only if",
+  "explanation": "Result / Fact，除非 + Condition · 除非 + Condition，[否则/(要)不然] + [Result / Fact] · 除非 x，才 y. 除非 (chú fēi) can be used as a conjunction and means ‘unless.’ The simplified construction more directly maps to the basic English usage of ‘unless.’ 否则 (fǒu zé) or (要)不然 (yào bù rán) often appear in the following phrase, to form a construction meaning ‘unless x, otherwise y’: Reverse Pattern with 除非 and 才除非 is also used in the patterns below. The meaning expressed is the same as the sentences above, but below the ‘Y’ part expresses what won't happen unless the 除非 condition is met. It might be more helpful to think of 除非 here as meaning ‘only if.’",
+  "examples": [
+   {
+    "zh": "你不能出去踢足球，除非把作业做好。",
+    "py": "nǐ bùnéng chūqù tīzúqiú, chúfēi bǎ zuòyè zuòhǎo.",
+    "en": "You can’t go out to play football unless you finish your homework."
+   },
+   {
+    "zh": "除非你把作业做好，否则不能出去踢足球。",
+    "py": "chúfēi nǐ bǎ zuòyè zuòhǎo, fǒuzé bùnéng chūqù tīzúqiú.",
+    "en": "Unless you finish your homework, you can’t go out to play football."
+   },
+   {
+    "zh": "除非你把作业做好，才能出去踢足球。",
+    "py": "chúfēi nǐ bǎ zuòyè zuòhǎo, cáinéng chūqù tīzúqiú.",
+    "en": "Only if you finish your homework can you go out to play football."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-16-1",
+  "level": 5,
+  "pattern": "相当 / 极其 / 无比 + Adj.",
+  "pinyin": "xiāngdāng jíqí wúbǐ",
+  "meaning": "quite; extremely; incomparably",
+  "explanation": "相当(xiāng dāng), 极其(jí qí) & 无比(wú bǐ) are degree adverbs, which intensify or in some other way modify the degree of expression of the adjective (or verb). Subj. + degree adverbs + Adj (verb phrase).",
+  "examples": [
+   {
+    "zh": "他相当高兴。",
+    "py": "tā xiāngdāng gāoxìng.",
+    "en": "He’s quite happy."
+   },
+   {
+    "zh": "他极其高兴。",
+    "py": "tā jíqí gāoxìng.",
+    "en": "He’s extremely happy."
+   },
+   {
+    "zh": "他无比高兴。",
+    "py": "tā wúbǐ gāoxìng.",
+    "en": "He’s incomparably happy."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-16-2",
+  "level": 5,
+  "pattern": "明明",
+  "pinyin": "míngmíng",
+  "meaning": "clearly; apparently",
+  "explanation": "明明(míng míng) means ‘clearly; apparently.’ There is usually a rhetorical question or short transition sentence before or after the clause with ‘明明’.",
+  "examples": [
+   {
+    "zh": "我明明看见你走进了这个房间。",
+    "py": "wǒ míngmíng kànjiàn nǐ zǒujìn le zhège fángjiān.",
+    "en": "I clearly saw you walk into this room."
+   },
+   {
+    "zh": "这明明是一个非常好的工作，但是你不想要。",
+    "py": "zhè míngmíng shì yígè fēicháng hǎo de gōngzuò, dànshì nǐ bù xiǎngyào.",
+    "en": "This is clearly an extremely good job, but you don’t want it."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-17-1",
+  "level": 5,
+  "pattern": "不少 / 许多 + Noun",
+  "pinyin": "bùshǎo xǔduō",
+  "meaning": "quite a few; many",
+  "explanation": "Just like 一些(yī xiē) and 几(jǐ), 不少(bù shǎo) and 许多(xǔ duō) are also called plurality of nouns which are placed before the noun it modifies. 不少 means ‘quite a few’ and 许多 means ‘many.’",
+  "examples": [
+   {
+    "zh": "我去过中国不少地方。",
+    "py": "wǒ qùguò zhōngguó bùshǎo dìfāng.",
+    "en": "I have been to quite a few places in China."
+   },
+   {
+    "zh": "我去过中国许多地方。",
+    "py": "wǒ qùguò zhōngguó xǔduō dìfāng.",
+    "en": "I have been to many places in China."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f-17-2",
+  "level": 5,
+  "pattern": "直到 + Time / Event，Subj. + 才 / 都……",
+  "pinyin": "zhídào cái dōu ...",
+  "meaning": "until; all the way until",
+  "explanation": "直到 + Time / Event，Subj. + 才⋯⋯ · 直到 + Time / Event，Subj. + 都 + 不/没 ⋯⋯. 直到 (zhí dào) is for describing a time frame that began in the past and continued until a point closer to the present. It is like the English phrase, ‘all the way until.’ It can be used in an affirmative or negative form, expressing that something has taken a while or is late. In the positive form, which uses 才(cái), it may be more natural in English to express the idea as \"not until... did\" something happen. In the negative form, which normally uses 都(dōu) with 不(bù) or 没(méi)",
+  "examples": [
+   {
+    "zh": "直到今天早上，我才知道你有女朋友了。",
+    "py": "zhídào jīntiān zǎoshàng, wǒ cái zhīdào nǐ yǒu nǚpéngyǒu le.",
+    "en": "It wasn’t until this morning that I found out you have a girlfriend."
+   },
+   {
+    "zh": "直到经理来了以后我才离开办公室。",
+    "py": "zhídào jīnglǐ lái le yǐhòu wǒ cái líkāi bàngōngshì.",
+    "en": "It wasn’t until the manager came that I left the office."
+   },
+   {
+    "zh": "直到现在，我都没有离开过这个城市。",
+    "py": "zhídàoxiànzài, wǒ dōu méiyǒu líkāi guò zhège chéngshì.",
+    "en": "Even now I have never left this city."
+   },
+   {
+    "zh": "直到我有了工作，我都不会做家务。",
+    "py": "zhídào wǒ yǒu le gōngzuò, wǒ dōu búhuì zuò jiāwù.",
+    "en": "I won’t do housework until I have a job."
+   },
+   {
+    "zh": "直到生日那天，你才可以打开礼物。",
+    "py": "zhídào shēngrì nàtiān, nǐ cái kěyǐ dǎkāi lǐwù.",
+    "en": "You can’t open gifts until your birthday."
+   },
+   {
+    "zh": "她直到晚上很晚才回来。",
+    "py": "tā zhídào wǎnshàng hěnwǎn cái huílái.",
+    "en": "She didn’t come back until very late in the evening."
+   },
+   {
+    "zh": "直到电影结束，他都没来。",
+    "py": "zhídào diànyǐng jiéshù, tā dōu méilái.",
+    "en": "He didn’t show up until the movie was over."
+   },
+   {
+    "zh": "直到现在，我都不知道你会说中文。",
+    "py": "zhídàoxiànzài, wǒ dōu bù zhīdào nǐ huì shuō zhōngwén.",
+    "en": "Until now, I didn’t know that you could speak Chinese."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-1-1",
+  "level": 5,
+  "pattern": "同时 / 与此同时",
+  "pinyin": "tóngshí yǔcǐtóngshí",
+  "meaning": "at the same time; meanwhile",
+  "explanation": "同时 (tóng shí) is a common way to express ‘at the same time’ and’simultaneously’ in Chinese, which usually refers to the same subject. It is simply placed before the second action of phrase. 与此同时 (yú cǐ tóng shí) means ‘meanwhile’ and is normally put in front of the sentence.",
+  "examples": [
+   {
+    "zh": "这个投资会有很大的回报，同时也有巨大的风险。",
+    "py": "zhège tóuzī huì yǒu hěndà de huíbào, tóngshí yě yǒu jùdà de fēngxiǎn.",
+    "en": "This investment can bring great returns, but it also carries huge risk."
+   },
+   {
+    "zh": "他们同时也在学习我们的语言。",
+    "py": "tāmen tóngshí yě zài xuéxí wǒmen de yǔyán.",
+    "en": "At the same time, they are also learning our language."
+   },
+   {
+    "zh": "上个月的经济有了好转。与此同时，房价也出现了反弹。",
+    "py": "shànggèyuè de jīngjì yǒu le hǎozhuǎn. yǔcǐtóngshí, fángjià yě chūxiàn le fǎntán.",
+    "en": "The economy improved last month. Meanwhile, home prices have rebounded."
+   },
+   {
+    "zh": "与此同时，生态环境的日益恶化也严重制约了这里的经济发展。",
+    "py": "yǔcǐtóngshí, shēngtàihuánjìng de rìyì èhuà yě yánzhòng zhìyuē le zhèlǐ de jīngjì fāzhǎn.",
+    "en": "Meanwhile, the deterioration of ecological environment is severely restricting the development of local economy."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-1-2",
+  "level": 5,
+  "pattern": "大 / 一 / 少 + 部分、大多、全部",
+  "pinyin": "dà yī shǎo bùfèn dàduō quánbù",
+  "meaning": "most; a part; a small part; all",
+  "explanation": "大/一/少 + 部分 + 的 + Noun + Verb Phrases · Subject + 大/一/少 + 部分 + Verb Phrases · Subject + 大多 + Verb Phrases. 部分 (bù fen) means ‘part’ or ‘section’. To describe ‘mostly’, ‘portion’ or ‘a small part’, you need to add 大 (dà), 一 (yī) or 少 (shǎo) in front of 部分. You can put 的after 部分 to describe a noun. 大多 (dà duō) has the same meaning/function as 大部分. However, as an adverb, 大多can only be put after the subject as following: 全部 (quán bù) means ‘entirely’ or ‘whole’. In here, character 分is omitted.",
+  "examples": [
+   {
+    "zh": "今天全部的家务都是我做的。",
+    "py": "jīntiān quánbù de jiāwù dōu shì wǒ zuò de.",
+    "en": "I did all the housework today"
+   },
+   {
+    "zh": "今天的家务大部分都是我做的。",
+    "py": "jīntiān de jiāwù dàbùfèn dōu shì wǒ zuò de.",
+    "en": "I did most of the housework today."
+   },
+   {
+    "zh": "今天的家务大多都是我做的。",
+    "py": "jīntiān de jiāwù dàduō dōu shì wǒ zuò de.",
+    "en": "I did most of the housework today."
+   },
+   {
+    "zh": "今天一部分的家务是我做的。",
+    "py": "jīntiān yībùfèn de jiāwù shì wǒ zuò de.",
+    "en": "I did part of the housework today."
+   },
+   {
+    "zh": "今天的家务少部分是我做的。",
+    "py": "jīntiān de jiāwù shǎobùfèn shì wǒ zuò de.",
+    "en": "I did a small part of the housework today."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-1-3",
+  "level": 5,
+  "pattern": "读书 vs 看书",
+  "pinyin": "dúshū kànshū",
+  "meaning": "to study / read aloud vs to read with the eyes",
+  "explanation": "读书 (dú shū) and 看书 (kàn shū) both mean ‘to read’ in English. However, 读 means ‘to read with your mouth’ while 看 means ‘read with your eyes’. Therefore, 读书not only means to ‘read a book’ but also implies ‘to study’ or ‘to go to a school’ because Chinese children in the schools need to follow the teachers and read the books loudly.",
+  "examples": [
+   {
+    "zh": "我在看书。",
+    "py": "wǒ zài kànshū.",
+    "en": "I am reading a book."
+   },
+   {
+    "zh": "我在这个学校读书。",
+    "py": "wǒ zài zhège xuéxiào dúshū.",
+    "en": "I study in this school."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-2-1",
+  "level": 5,
+  "pattern": "不能不 / 不是不 / 不会不",
+  "pinyin": "bùnéngbù búshìbù búhuìbù",
+  "meaning": "double negative: strong affirmative",
+  "explanation": "Subj. + 不 + 能/是/会 + 不 + Predicate. Double negative is used in Chinese sentences to make an affirmative effect such as 不得不 (bù de bù). Other common double negative phrases are 不能不 (bù néng bù)、不是不 (bú shì bù) and 不会不 (bú huì bù). The affirmative effect in a double negative sentence is much stronger than in a single affirmative sentence. Therefore, a double negative is adopted to strengthen or emphasize the affirmative tone. Note: The predicate part of either pattern can be a verb or an adjective.",
+  "examples": [
+   {
+    "zh": "虽然你想减肥，但是不能不吃早饭。",
+    "py": "suīrán nǐ xiǎng jiǎnféi, dànshì bùnéngbù chī zǎofàn.",
+    "en": "Although you want to lose weight, you can’t not eat breakfast."
+   },
+   {
+    "zh": "命运不是不可以改变的。",
+    "py": "mìngyùn búshì bù kěyǐ gǎibiàn de.",
+    "en": "Fate is not unchangeable."
+   },
+   {
+    "zh": "只要你仔细听，不会不理解我说的话的。",
+    "py": "zhǐyào nǐ zǐxìtīng, búhuì bù lǐjiě wǒ shuō dehuà de.",
+    "en": "As long as you listen carefully, there is no way you won’t understand my words."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-2-2",
+  "level": 5,
+  "pattern": "靠 / 依靠",
+  "pinyin": "kào yīkào",
+  "meaning": "to rely on; to depend on",
+  "explanation": "靠 (kào) originally means ‘to lean on something’ such as 靠着墙 (kào zhe qiáng: leaning against the wall). It also can be translated as ‘to rely on’ or ‘to depend on’, the same meaning as 依靠 (yī kào). Usually the subject of a sentence which makes use of 靠/依靠 is a person， which can be followed by either an abstract noun or a concrete one.",
+  "examples": [
+   {
+    "zh": "奶奶正靠着沙发看电视。",
+    "py": "nǎinǎi zhèng kàozhe shāfā kàndiànshì.",
+    "en": "Grandmother is leaning on the sofa watching TV."
+   },
+   {
+    "zh": "你的成功完全靠你自己的努力。",
+    "py": "nǐ de chénggōng wánquán kào nǐ zìjǐ de nǔlì.",
+    "en": "Your success depends entirely on your own efforts."
+   },
+   {
+    "zh": "这个城市的经济主要依靠旅游业。",
+    "py": "zhège chéngshì de jīngjì zhǔyào yīkào lǚyóuyè.",
+    "en": "This city’s economy depends heavily on its tourist trade."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-2-3",
+  "level": 5,
+  "pattern": "Subj. + 跟 + Person + Verb + Obj.",
+  "pinyin": "gēn",
+  "meaning": "with",
+  "explanation": "Subj. + 跟 + Person + Verb + Obj. · Subj. + 跟 + Person + 一起 + Verb + Obj.. The preposition 跟 (gēn) is commonly used to express ‘with’. Just remember that the ‘with’ phrase comes before the verb. The word 一起 (yī qǐ) is used a lot with 跟, expressing the idea of ‘doing something together with somebody’. For most cases, 跟is interchangeable with 和 (hé). One of the most common mistakes is to fail to use跟 with见面 (jiàn miàn), ‘to meet’. It might help to think of 见面as ‘to meet with (somebody)’, the \"with\" cluing you into the fact that you need a 跟 in there. The verbs 结婚 (jié hūn), ‘to marry’ and 聊天 (liáo tiān), ‘to chat’ are used with 跟in the exact same way.",
+  "examples": [
+   {
+    "zh": "上个周末我跟朋友去海边了。",
+    "py": "shàng gè zhōumò wǒ gēn péngyǒu qù hǎibiān le.",
+    "en": "I went to the seaside with my friends last weekend."
+   },
+   {
+    "zh": "今年中秋节我要跟父母一起过。",
+    "py": "jīnnián zhōngqiūjié wǒyào gēn fùmǔ yìqǐ guò.",
+    "en": "I am going to spend this Mid-Autumn Festival with my parents."
+   },
+   {
+    "zh": "我昨天跟他见面了。",
+    "py": "wǒ zuótiān gēn tā jiànmiàn le.",
+    "en": "I met with him yesterday."
+   },
+   {
+    "zh": "今晚我想跟你聊天。",
+    "py": "jīnwǎn wǒ xiǎng gēn nǐ liáotiān.",
+    "en": "I want to chat with you tonight."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-2-4",
+  "level": 5,
+  "pattern": "Adjective (+ 的) + Noun",
+  "pinyin": "de",
+  "meaning": "one-syllable adjectives can drop 的; longer ones keep it",
+  "explanation": "A very common way to modify nouns is to attach an adjective to them using 的 (de). This 的 can be omitted with one syllable adjective. However, when an adjective has more than one syllable, it generally has a 的 after the adjective and before the noun.",
+  "examples": [
+   {
+    "zh": "你爸爸是一个高个子。",
+    "py": "nǐ bàbà shì yígè gāogèzi.",
+    "en": "Your father is a tall person."
+   },
+   {
+    "zh": "你爸爸是一个大个子。",
+    "py": "nǐ bàbà shì yígè dàgèzi.",
+    "en": "Your father is a big person."
+   },
+   {
+    "zh": "你爸爸是一个严格的人。",
+    "py": "nǐ bàbà shì yígè yángé de rén.",
+    "en": "Your father is a strict person."
+   },
+   {
+    "zh": "这是一件非常严重的问题。",
+    "py": "zhèshì yījiàn fēicháng yánzhòng de wèntí.",
+    "en": "This is a very serious matter."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-3-1",
+  "level": 5,
+  "pattern": "以便 / 以免",
+  "pinyin": "yǐbiàn yǐmiǎn",
+  "meaning": "in order to; so as not to",
+  "explanation": "Action + 以便 (+能) + Outcome · 以免 + Verb Phrase. 以便 (yǐ biàn) is a formal way to say ‘in order to’ or ‘to facilitate’, and is generally used to show that an outcome is the result of a particular action. In written Chinese, many phrases are shortened or simplified. In this section, we will look at how 以免 (yǐ miǎn) is used, which can be considered the shortened form of 以便避免 (yǐ biàn bì miǎn), meaning ‘in order to avoid’. In this grammar structure, the first clause brings up a reminder or a warning, and then the second clause starts of with 以免 (in order to) and tells the consequence of what happens if the reminder or warning is ignored.",
+  "examples": [
+   {
+    "zh": "我很早就去了火车站以便能赶上第一班火车。",
+    "py": "wǒ hěn zǎojiù qù le huǒchēzhàn yǐbiàn néng gǎnshàng dìyībān huǒchē.",
+    "en": "I went to the train station very early in order to catch the first train."
+   },
+   {
+    "zh": "她只想做兼职工作，以便可以多花时间陪孩子。",
+    "py": "tā zhǐ xiǎng zuò jiānzhí gōngzuò, yǐbiàn kěyǐ duōhuā shíjiān péi háizi.",
+    "en": "She only wants to do a part-time job so that she can spend more time with her children."
+   },
+   {
+    "zh": "感冒时应该少去公共场所，以免传染给别人。",
+    "py": "gǎnmào shí yīnggāi shǎoqù gōnggòngchǎngsuǒ, yǐmiǎn chuánrǎngěi biérén.",
+    "en": "When you have a cold, you should go to public places as little as possible so as not to infect others."
+   },
+   {
+    "zh": "不要去陌生的地方，以免迷路。",
+    "py": "búyào qù mòshēng de dìfāng, yǐmiǎn mílù.",
+    "en": "Don’t go to unfamiliar places, so as not to get lost."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-3-2",
+  "level": 5,
+  "pattern": "在 + a period of time + 里",
+  "pinyin": "zài lǐ",
+  "meaning": "within a period of time",
+  "explanation": "在 + (a period of time) + 里. 在…里 (zài…lǐ) is used to express ‘within a period of time’. It may sound a bit redundant, since 在 means ‘in’ and 里 means ‘within’ or ‘inside’, but it is a commonly used ‘sandwich pattern’ which means ‘within (a period of time)’. The period of time in this structure can be a clear-cut indicator of time (days, months, years) or it can be a more vague indicator of time (short amount of time, a lifetime, etc.). Note: 在…年出生 (zài…nián chū shēng) means ‘was born in…(year)’. For example: 我在二零零三年出生 means ‘I was born in 2003’.",
+  "examples": [
+   {
+    "zh": "这家公司在短短的一个月时间里发生了巨大的变化。",
+    "py": "zhèjiā gōngsī zài duǎnduǎnde yígèyuè shíjiān lǐ fāshēng le jùdà de biànhuà.",
+    "en": "This company has changed dramatically in just one month’s time."
+   },
+   {
+    "zh": "他在两年里走遍了全中国。",
+    "py": "tā zài liǎngnián lǐ zǒubiàn le quán zhōngguó.",
+    "en": "He travelled all over China in two years."
+   },
+   {
+    "zh": "在未来两个月里，我要完成我的毕业论文。",
+    "py": "zài wèilái liǎnggè yuè lǐ, wǒyào wánchéng wǒ de bìyèlùnwén.",
+    "en": "In the next two months, I will finish my dissertation."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-3-3",
+  "level": 5,
+  "pattern": "A，恰恰相反，B",
+  "pinyin": "qiàqiàxiāngfǎn",
+  "meaning": "on the contrary",
+  "explanation": "Subj. + 恰恰相反. 恰恰相反 (qià qià xiāng fǎn) is used in the context of the speaker expecting some kind of turning point. It normally starts a sentence, and when used should be followed with a comma. It also can act as the predicate of the sentence while it is placed after the subject. A，恰恰相反，B",
+  "examples": [
+   {
+    "zh": "我从来没有反对过你的意见，恰恰相反，我一直支持你的看法。",
+    "py": "wǒ cónglái méiyǒu fǎnduì guò nǐ de yìjiàn, qiàqiàxiāngfǎn, wǒ yìzhí zhīchí nǐ de kànfǎ.",
+    "en": "I’ve never opposed your opinions, on the contrary, I’ve always supported your points of view."
+   },
+   {
+    "zh": "老板的想法跟我的恰恰相反。",
+    "py": "lǎobǎn de xiǎngfǎ gēn wǒ de qiàqiàxiāngfǎn.",
+    "en": "The boss’s idea is the exact opposite of mine."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-4-1",
+  "level": 5,
+  "pattern": "坐 / 骑 + means of transport + Go Somewhere",
+  "pinyin": "zuò qí",
+  "meaning": "by (bus, plane, bike, horse...)",
+  "explanation": "Subj. + Time Phrase + Menas of Transport + Go Somewhere. 坐 (zuò) and 骑 (qí: for bikes and horses) are used to talk about means of transport in Chinese, which act as the meaning of ‘by’ in English. When talking about going to somewhere you must always put 坐and 骑before the main verb. If there is a time phrase in the sentence, then that comes before the means of transport.",
+  "examples": [
+   {
+    "zh": "我姐姐昨天坐了飞机去中国度假。",
+    "py": "wǒ jiějiě zuótiān zuò le fēijī qù zhōngguó dùjià.",
+    "en": "Yesterday my elder sister took a plane to China for a holiday."
+   },
+   {
+    "zh": "这个周末我要骑自行车去市中心买东西。",
+    "py": "zhège zhōumò wǒyào qí zìxíngchē qù shìzhōngxīn mǎi dōngxī.",
+    "en": "This weekend I am going to the city centre by bike to do some shopping."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-4-2",
+  "level": 5,
+  "pattern": "用 / 不用",
+  "pinyin": "yòng bùyòng",
+  "meaning": "to use; do not need to",
+  "explanation": "Subject + 用 + sth + to do sth · Subject + 不用 + Verb Phrase. 用 (yòng) originally means ‘to use’, and it also can act as a coverb to form a structure as following: One meaning of 要 (yào) is ‘need to’. However, when you want to express ‘don't need to’ you actually use 不用 (bù yòng), not 不要 (bù yào).",
+  "examples": [
+   {
+    "zh": "我用筷子吃米饭。",
+    "py": "wǒyòng kuàizi chī mǐfàn.",
+    "en": "I eat rice with chopsticks."
+   },
+   {
+    "zh": "我用手机玩游戏。",
+    "py": "wǒyòng shǒujī wányóuxì.",
+    "en": "I play games on my phone."
+   },
+   {
+    "zh": "你明天不用加班。",
+    "py": "nǐ míngtiān bùyòng jiābān.",
+    "en": "You don’t need to work overtime tomorrow."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-5-1",
+  "level": 5,
+  "pattern": "想 + Verb + 就 + Verb",
+  "pinyin": "xiǎng jiù",
+  "meaning": "do something as one pleases",
+  "explanation": "想 + Verb + 就 + Verb. You can use 想 (xiǎng)…就 (jiù)… pattern to express ‘to do something as one pleases’. This structure is similar to how we would say in English, ‘whatever I want to eat, I eat’ or, ‘wherever I want to go, I go.’ The verb that comes after the 想 and the 就are the same verb. You can also add in a question word, like 什么, 哪儿, or 怎么. When this is the case, the pronouns don't necessarily refer to anything specific. They can be seen more as words like ‘whatever\" or \"wherever’. This way, question pronouns (什么, 谁, 什么时候, etc) serve as ‘indefinite references‘.",
+  "examples": [
+   {
+    "zh": "想买就买，只要你喜欢。",
+    "py": "xiǎng mǎi jiù mǎi, zhǐyào nǐ xǐhuān.",
+    "en": "If you want to buy it, go ahead. As long as you like it."
+   },
+   {
+    "zh": "想吃就吃，考虑那么多干吗？",
+    "py": "xiǎng chī jiù chī, kǎolǜ nàme duō gànmá?",
+    "en": "If you want to eat, help yourself. Why do you need to think about it so much?"
+   },
+   {
+    "zh": "谁想去谁去。",
+    "py": "shuí xiǎng qù shuí qù.",
+    "en": "Whoever wants to go can go."
+   },
+   {
+    "zh": "想请谁就请谁。",
+    "py": "xiǎng qǐng shuí jiù qǐng shuí.",
+    "en": "You can invite whoever you like."
+   },
+   {
+    "zh": "想吃什么就吃什么。",
+    "py": "xiǎng chī shénme jiù chī shénme.",
+    "en": "You can eat whatever you like."
+   },
+   {
+    "zh": "什么时候想来就什么时候来。",
+    "py": "shénme shíhòu xiǎnglái jiù shénme shíhòu lái.",
+    "en": "You can come whenever you like."
+   },
+   {
+    "zh": "想去哪儿就去哪儿。",
+    "py": "xiǎng qù nǎér jiù qù nǎér.",
+    "en": "You can go wherever you’d like to go."
+   },
+   {
+    "zh": "这个游戏你想怎么玩就怎么玩。",
+    "py": "zhège yóuxì nǐ xiǎng zěnme wán jiù zěnme wán.",
+    "en": "You can play this game however you like."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-5-2",
+  "level": 5,
+  "pattern": "本来 (是) ……的，但是……",
+  "pinyin": "běnlái shì ... de dànshì ...",
+  "meaning": "originally; was meant to (a change of plans)",
+  "explanation": "本来 (běn lái) means ‘originally’. Use it when you need to explain that something else happened unexpectedly later. Since the action has already happened, the 是...的 construction is likely appropriate here. 是 is optional. Subj. + 本来 + (是) + (要/会/应该) + Verb + 的，(但是/可是/不过) ...",
+  "examples": [
+   {
+    "zh": "他本来是应该考得更好的，但是那天他生病了。",
+    "py": "tā běnlái shì yīnggāi kǎodé gènghǎo de, dànshì nàtiān tā shēngbìng le.",
+    "en": "He would have done better on the test, but he was sick that day."
+   },
+   {
+    "zh": "我本来是要做晚饭的，不过后来不舒服，就没做。",
+    "py": "wǒ běnlái shì yào zuò wǎnfàn de, bùguò hòulái bù shūfú, jiù méi zuò.",
+    "en": "I originally wanted to make dinner, but later I felt unwell, so I didn’t."
+   },
+   {
+    "zh": "如果能够的话，他本来是会离开的。",
+    "py": "rúguǒ nénggòu dehuà, tā běnlái shì huì líkāi de.",
+    "en": "He would have left if he could."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-5-3",
+  "level": 5,
+  "pattern": "万一……，……",
+  "pinyin": "wànyī ...",
+  "meaning": "in case; what if",
+  "explanation": "万一 ⋯⋯ ，⋯⋯ · 万一 ⋯⋯ 怎么办/呢？. Literally meaning ‘ten thousand (to) one’, 万一 (wàn yī) is used for a usually undesirable possibility which the speaker considers highly unlikely, which is similar to ‘what if’ or ‘in case’ in English. 万一 is often used in a rhetorical questions. It has the same basic meaning as in a statement, but because it's a question, there's no solution offered. Note：万一 can go before or after the subject of a sentence. Note: 以防万一 (yǐ fang wàn yī) means ‘just in case!’",
+  "examples": [
+   {
+    "zh": "万一明天下雨，我们就不能去了。",
+    "py": "wànyī míngtiān xiàyǔ, wǒmen jiù bùnéng qù le.",
+    "en": "If by any chance it rains tomorrow, we won’t be able to go."
+   },
+   {
+    "zh": "万一迷路了，你就用手机导航。",
+    "py": "wànyī mílù le, nǐ jiù yòng shǒujī dǎoháng.",
+    "en": "In case you get lost, use your phone’s navigation."
+   },
+   {
+    "zh": "万一这孩子走丢了，怎么办？",
+    "py": "wànyī zhè háizi zǒu diū le, zěnmebàn?",
+    "en": "What if the child gets lost?"
+   },
+   {
+    "zh": "万一你的父母不同意呢？",
+    "py": "wànyī nǐ de fùmǔ bù tóngyì ne?",
+    "en": "What if your parents disapprove?"
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-6-1",
+  "level": 5,
+  "pattern": "Subject + 一连 + Verb + (time) + Object",
+  "pinyin": "yīlián",
+  "meaning": "in a row; in succession",
+  "explanation": "Subject + 一连 + Verb + (time) + Objective. 一连 (yì lián) means ‘in a row’ or ‘in a succession’, which is used to express how long the actions have lasted for. It seems weird in English like ‘having a week’s vegetable’ (吃了一个星期的蔬菜), but in Chinese it gives a clear information of having continuously done something for some time.",
+  "examples": [
+   {
+    "zh": "我一连睡了三天。",
+    "py": "wǒ yīlián shuì le sāntiān.",
+    "en": "I slept for three days in a row."
+   },
+   {
+    "zh": "她一连做了三天的准备。",
+    "py": "tā yīlián zuò le sāntiān de zhǔnbèi.",
+    "en": "She spent three days in a row preparing."
+   },
+   {
+    "zh": "他一连喝了三杯水。",
+    "py": "tā yīlián hē le sānbēishuǐ.",
+    "en": "He drank three cups of water in a row."
+   },
+   {
+    "zh": "我一连做了十道数学题。",
+    "py": "wǒ yīlián zuò le shídào shùxuétí.",
+    "en": "I did ten maths problems in a row."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-6-2",
+  "level": 5,
+  "pattern": "给 vs 为",
+  "pinyin": "gěi wèi",
+  "meaning": "for (kindness vs formal)",
+  "explanation": "Subj. + 给 + Recipient + (Verb Phrase) · 为 + Person/Party + Verb/Adj.. Both 给 (gěi) and 为 (wèi) can mean ‘for’. The original meaning of 给 is ‘to give’. Therefore, 给 is often used with verbs to express an action done out of kindness or friendship, such as to give a service or to give something to someone. When you work for a company or do other sorts of physical (and even mental) activities for another party, you're likely to use the Chinese preposition 为. The word 为is more formal than 给 due to its association with classical Chinese. Note: Don't confuse this preposition with 为了, which is a bit different.",
+  "examples": [
+   {
+    "zh": "每个春节父母都给我红包。",
+    "py": "měigè chūnjié fùmǔ dōu gěi wǒ hóngbāo.",
+    "en": "My parents give me a red envelope every Chinese New Year."
+   },
+   {
+    "zh": "她离家后给我打过一次电话。",
+    "py": "tā líjiā hòu gěi wǒ dǎguò yīcì diànhuà.",
+    "en": "She has rung me once since she left."
+   },
+   {
+    "zh": "他为公司的发展贡献了很多。",
+    "py": "tā wèi gōngsī de fāzhǎn gòngxiàn le hěnduō.",
+    "en": "He contributed a lot to the development of the company."
+   },
+   {
+    "zh": "这个生日蛋糕是为你准备的。",
+    "py": "zhège shēngrìdàngāo shì wèi nǐ zhǔnbèi de.",
+    "en": "This birthday cake has been prepared for you."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-6-3",
+  "level": 5,
+  "pattern": "Verb + 于 + Place / Time",
+  "pinyin": "yú",
+  "meaning": "at; in (written Chinese)",
+  "explanation": "Verb + 于 + Place / Time; · 将于 + Time + Verb (for future tense). 于 (yu) is a preposition, means ‘at’ or ‘in’, mainly used in written Chinese as it is often used in ancient Chinese. One common usage of 于 is to indicate a location or time.",
+  "examples": [
+   {
+    "zh": "我毕业于剑桥大学。",
+    "py": "wǒ bìyè yú jiànqiáodàxué.",
+    "en": "I graduated from Cambridge University."
+   },
+   {
+    "zh": "这种啤酒产于中国。",
+    "py": "zhèzhǒng píjiǔ chǎnyú zhōngguó.",
+    "en": "This kind of beer is made in China."
+   },
+   {
+    "zh": "这座桥建于 1920 年。",
+    "py": "zhèzuò qiáo jiànyú 1920 nián.",
+    "en": "This bridge was built in 1920."
+   },
+   {
+    "zh": "这座桥将于明年建成。",
+    "py": "zhèzuò qiáo jiāng yú míngnián jiànchéng.",
+    "en": "This bridge will be completed next year."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-7-1",
+  "level": 5,
+  "pattern": "Subj. + 简直 + Predicate",
+  "pinyin": "jiǎnzhí",
+  "meaning": "simply; virtually; just",
+  "explanation": "Subj. + 简直 + Predicate. 简直 (jiǎn zhí) is similar to ‘simply’ or ‘completely’ in English, and can be used to modify adjectives or verbs, adding a tone of amazement on the part of the speaker.",
+  "examples": [
+   {
+    "zh": "我简直不明白你在说什么。",
+    "py": "wǒ jiǎnzhí bù míngbái nǐ zài shuō shénme.",
+    "en": "I just don’t know what you are talking about."
+   },
+   {
+    "zh": "她变了很多，我简直认不出她来了。",
+    "py": "tā biàn le hěnduō, wǒ jiǎnzhí rènbùchū tā lái le.",
+    "en": "She has changed a lot; I could barely recognise her."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-7-2",
+  "level": 5,
+  "pattern": "(更)何况……(呢？)",
+  "pinyin": "gèng hékuàng ... ne",
+  "meaning": "let alone; all the more",
+  "explanation": "(更)何况 ⋯⋯ (呢?). 何况 (hé kuàng) can mean ‘let alone’ or ‘all the more’. It is used to emphasize a statement or rhetorical question. In a formal way of saying 更 (gèng) can be added to 何况to add further emphasis.",
+  "examples": [
+   {
+    "zh": "这句话连孩子都懂，何况大人呢？",
+    "py": "zhèjù huà lián háizi dōu dǒng, hékuàng dàrén ne?",
+    "en": "Even children understand this sentence, let alone adults."
+   },
+   {
+    "zh": "这个东西两个男人都搬不动，更何况一个女人呢？",
+    "py": "zhège dōngxī liǎnggè nánrén dōu bān bùdòng, gènghékuàng yígè nǚrén ne?",
+    "en": "Two men can’t move this thing, let alone one woman."
+   },
+   {
+    "zh": "我不喜欢那个房子，何况价格也太高。",
+    "py": "wǒ bù xǐhuān nàge fángzi, hékuàng jiàgé yě tàigāo.",
+    "en": "I don’t like this house, and moreover, the price is too high."
+   },
+   {
+    "zh": "我们准备得不充分，更何况我们的资金不足。",
+    "py": "wǒmen zhǔnbèi dé bù chōngfèn, gènghékuàng wǒmen de zījīnbùzú.",
+    "en": "We are not well prepared; what is more, we are short of funds."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-7-3",
+  "level": 5,
+  "pattern": "反而 vs 与此相反",
+  "pinyin": "fǎnér yǔcǐxiāngfǎn",
+  "meaning": "on the contrary",
+  "explanation": "Expectation，反而 + The Opposite of Expectation. Both 反而 (fǎn'ér) and 与此相反 (yǔ cí xiāng fǎn) can mean ‘on the contrary’. 反而 is used to express ‘on the contrary’ or ‘in contrast’, with 反而appearing as part of the second part of the sentence. Note that the meaning of 反而 goes beyond just ‘but’ and is usually used to explain that something is totally the opposite of what one was expecting. 与此相反 is a conjunction. It normally starts a sentence, and when used should be followed with a comma. As an adverb, 反而 is not so set apart from the rest of the sentence, and should not be followed by a comma. Situation，与此相反，The Opposite of the Situation",
+  "examples": [
+   {
+    "zh": "风不但没有停，反而越刮越大了。",
+    "py": "fēng bùdàn méiyǒu tíng, fǎnér yuè guā yuè dà le.",
+    "en": "Instead of stopping, the wind is blowing even harder."
+   },
+   {
+    "zh": "他没有放弃，反而更努力了。",
+    "py": "tā méiyǒu fàngqì, fǎnér gèng nǔlì le.",
+    "en": "He didn’t give up; on the contrary, he worked even harder."
+   },
+   {
+    "zh": "老板没有生气，与此相反，他还表扬了我。",
+    "py": "lǎobǎn méiyǒu shēngqì, yǔcǐxiāngfǎn, tā hái biǎoyáng le wǒ.",
+    "en": "The boss wasn’t angry. On the contrary, he praised me."
+   },
+   {
+    "zh": "这样做帮不了他，与此相反，还会害了他。",
+    "py": "zhèyàng zuò bāngbùliǎo tā, yǔcǐxiāngfǎn, háihuìhài le tā.",
+    "en": "This won’t help him. On the contrary, it will harm him."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-7-4",
+  "level": 5,
+  "pattern": "Subj. + 替 + Someone + Verb Phrase",
+  "pinyin": "tì",
+  "meaning": "on behalf of; in place of",
+  "explanation": "Subj. + 替 + Someone + Verb Phrase. 替 (tì) acts as a preposition as ‘on behalf of’, it has the meaning of ‘to do something for somebody’ or ‘to take place of somebody’.",
+  "examples": [
+   {
+    "zh": "我替他付了房租。",
+    "py": "wǒtì tāfù le fángzū.",
+    "en": "I paid the rent for him."
+   },
+   {
+    "zh": "他替那个受了伤的球员打完了比赛。",
+    "py": "tā tì nàge shòuleshāng de qiúyuán dǎ wán le bǐsài.",
+    "en": "He finished the match in place of the injured player."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-8-1",
+  "level": 5,
+  "pattern": "要么……，要么……",
+  "pinyin": "yàome ... yàome ...",
+  "meaning": "either... or...",
+  "explanation": "要么 + Option A，要么 + Option B. 要么 (yào me) is used for offering a pair of choices with a hardline ‘either/or’ feel: these are the two choices. Choose one. You can give a series of alternatives by using 要么. The structure is pretty versatile, as you can put a wide variety of things after each 要么. It can be used both for commands and non-commands.",
+  "examples": [
+   {
+    "zh": "你要么继续找工作，要么自己创业，但是不能什么都不做。",
+    "py": "nǐ yàome jìxù zhǎo gōngzuò, yàome zìjǐ chuàngyè, dànshì bùnéng shénme dōu bù zuò.",
+    "en": "Either keep looking for a job or start your own business, but you can’t do nothing."
+   },
+   {
+    "zh": "我每天早上要么去跑步，要么去游泳，所以我的身体非常健康。",
+    "py": "wǒ měitiān zǎoshàng yàome qù pǎobù, yàome qù yóuyǒng, suǒyǐ wǒ de shēntǐ fēicháng jiànkāng.",
+    "en": "Every morning I either go for a run or go for a swim, so I am very healthy."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-8-2",
+  "level": 5,
+  "pattern": "……，从而……",
+  "pinyin": "... cóngér ...",
+  "meaning": "thus; thereby",
+  "explanation": "⋯⋯，从而 ⋯⋯. 从而 (cóng ér) roughly translates to ‘thus’ or ‘thereby’. It is used to express the consequent results of an action.",
+  "examples": [
+   {
+    "zh": "请让我知道原因，从而让我可以做得更好。",
+    "py": "qǐng ràng wǒ zhīdào yuányīn, cóngér ràng wǒ kěyǐ zuò dé gènghǎo.",
+    "en": "Please let me know the reason so that I can do better."
+   },
+   {
+    "zh": "这样做我们可以更快地完成这个项目，从而节省时间。",
+    "py": "zhèyàng zuò wǒmen kěyǐ gèngkuài dì wánchéng zhège xiàngmù, cóngér jiéshěngshíjiān.",
+    "en": "Doing it this way, we can finish the project faster and so save time."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-8-3",
+  "level": 5,
+  "pattern": "当 + Phrase (+ 时候)，……",
+  "pinyin": "dāng shíhòu ...",
+  "meaning": "when",
+  "explanation": "当 + Phrase (+ 时候)，…. 当……时候 (dāng... shí hou) means ‘when’, sometimes 时候 can be omitted.",
+  "examples": [
+   {
+    "zh": "当老师进教室的时候，大家都停止了说话。",
+    "py": "dāng lǎoshī jìn jiàoshì de shíhòu, dàjiā dōu tíngzhǐ le shuōhuà.",
+    "en": "When the teacher entered the classroom, everybody stopped talking."
+   },
+   {
+    "zh": "当我看到这张照片，我就想起了你。",
+    "py": "dāng wǒ kàndào zhèzhāng zhàopiān, wǒ jiù xiǎngqǐ le nǐ.",
+    "en": "When I saw this photo, I immediately thought of you."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-9-1",
+  "level": 5,
+  "pattern": "当时",
+  "pinyin": "dāngshí",
+  "meaning": "at that time (formal)",
+  "explanation": "当时 (dāng shí) is a formal way to express ‘at that time’, which usually refers to a very short period of time. 当in this context means ‘just at’ and 时 means ‘time’; so ‘just at-time’ is another way of saying ‘then’ or ‘at that time’. 当时 is often used when someone explains his/her actions at a certain time in a story.",
+  "examples": [
+   {
+    "zh": "直到今天，我也不明白他当时为什么生气。",
+    "py": "zhídào jīntiān, wǒ yě bù míngbái tā dāngshí wèishénme shēngqì.",
+    "en": "Even today I don’t understand why he was angry at that time."
+   },
+   {
+    "zh": "他们理解我们当时做的事情。",
+    "py": "tāmen lǐjiě wǒmen dāngshí zuò de shìqíng.",
+    "en": "They understand what we did at that time."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-9-2",
+  "level": 5,
+  "pattern": "至",
+  "pinyin": "zhì",
+  "meaning": "to; until (more literary than 到)",
+  "explanation": "Both 到(dao) and 至 (zhi) can function as preposition ‘to’ or result/degree complement ‘until; to the point of’. The difference is 到 is more colloquial and 至is more literary because 至 is often used in ancient Chinese.",
+  "examples": [
+   {
+    "zh": "我们公司办公时间从上午九点至下午五点。",
+    "py": "wǒmen gōngsī bàngōngshíjiān cóng shàngwǔ jiǔdiǎn zhì xiàwǔ wǔdiǎn.",
+    "en": "The office hours in our company are from 9 a.m to 5 p.m."
+   },
+   {
+    "zh": "我通常在周二至周四有空。",
+    "py": "wǒ tōngcháng zài zhōuèr zhì zhōusì yǒukòng.",
+    "en": "I am usually free from Tuesday to Thursday."
+   },
+   {
+    "zh": "太阳从东方升起，至西方落下。",
+    "py": "tàiyáng cóng dōngfāng shēngqǐ, zhì xīfāng làxià.",
+    "en": "The sun rises in the east and sets in the west."
+   },
+   {
+    "zh": "她原先的投资额已经增至两倍。",
+    "py": "tā yuánxiān de tóuzīé yǐjīng zēngzhì liǎngbèi.",
+    "en": "Her original investment has doubled."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-9-3",
+  "level": 5,
+  "pattern": "结果",
+  "pinyin": "jiéguǒ",
+  "meaning": "as a result; in the end",
+  "explanation": "Reason / Condition，结果 + Logical Result · Situation ，结果 + Unexpected Result. 结果 (jié guǒ) can be used as a conjunction or adverb, meaning ‘as a result’ or ‘consequently.’ It normally starts the second half of a sentence and can also introduce an unexpected or undesirable result.",
+  "examples": [
+   {
+    "zh": "我没有好好复习，结果考试没考好。",
+    "py": "wǒ méiyǒu hǎohǎo fùxí, jiéguǒ kǎoshì méikǎo hǎo.",
+    "en": "I didn’t review well. As a result, I didn’t do well in the exam."
+   },
+   {
+    "zh": "他总是迟到，结果老板解雇了他。",
+    "py": "tā zǒngshì chídào, jiéguǒ lǎobǎn jiěgù le tā.",
+    "en": "He is always late for work. As a result, his boss fired him."
+   },
+   {
+    "zh": "他吃了很多感冒药，结果没有用。",
+    "py": "tā chī le hěnduō gǎnmàoyào, jiéguǒ méiyǒu yòng.",
+    "en": "He took a lot of cold medicine, but in the end it didn’t work."
+   },
+   {
+    "zh": "我要的是牛肉汉堡，结果服务员给了我一个鸡肉的。",
+    "py": "wǒyào de shì niúròu hànbǎo, jiéguǒ fúwùyuán gěi le wǒ yígè jīròu de.",
+    "en": "I ordered a beef burger. The waiter gave me a chicken one instead."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-9-4",
+  "level": 5,
+  "pattern": "……，Subj. + 倒 + (也 / 又)……",
+  "pinyin": "... dào yě yòu ...",
+  "meaning": "contrary to expectations",
+  "explanation": "⋯⋯，Subj. + 倒 + (也/又) ⋯⋯. 倒 (dào) can be used to express something is contrary to expectations, acting as a turning point in the sentence. It is often followed by 也 (yě) or 又 (yòu) to add further emphasis and generally followed by a positive comment.",
+  "examples": [
+   {
+    "zh": "你对我这样客气，倒有点见外了。",
+    "py": "nǐ duì wǒ zhèyàng kèqì, dào yǒudiǎn jiànwài le.",
+    "en": "Please don’t go to so much trouble about me, or I’ll feel I’m being treated as a stranger."
+   },
+   {
+    "zh": "他要得这么少，我倒觉得不好意思了。",
+    "py": "tā yào dé zhème shǎo, wǒ dào juéde bùhǎoyìsī le.",
+    "en": "I am only ashamed of his asking so little."
+   },
+   {
+    "zh": "他不是非常努力，成绩倒也不错。",
+    "py": "tā búshì fēicháng nǔlì, chéngjì dào yě bùcuò.",
+    "en": "He isn’t very hard-working, but his results are actually not bad."
+   },
+   {
+    "zh": "已经是春天了，天气倒又冷起来了。",
+    "py": "yǐjīng shì chūntiān le, tiānqì dào yòu lěng qǐlái le.",
+    "en": "It is spring already, but the weather has turned cold again."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-10-1",
+  "level": 5,
+  "pattern": "……，可见……",
+  "pinyin": "... kějiàn ...",
+  "meaning": "it is clear that",
+  "explanation": "⋯⋯，可见 ⋯⋯. The word 可见 (kě jiàn) means ‘it can clearly be seen (that this is the case)/it is clear that’. 可见 is often used as a conjunction to introduce the last clause of a causational complex sentence. It indicates the conclusion drawn from the situations mentioned before. 由此可见 is the more formal expression.",
+  "examples": [
+   {
+    "zh": "只有几个学生通过了考试，可见考题是非常难的。",
+    "py": "zhǐyǒu jǐgè xuéshēng tōngguò le kǎoshì, kějiàn kǎotí shì fēicháng nán de.",
+    "en": "Only a few students passed the exam, so it is clear that the paper was extremely difficult."
+   },
+   {
+    "zh": "这么明显的错字他都没看出来，可见他很粗心。",
+    "py": "zhème míngxiǎn de cuòzì tā dōu méi kàn chūlái, kějiàn tā hěn cūxīn.",
+    "en": "He didn’t even notice such an obvious wrong character, which shows how careless he is."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-10-2",
+  "level": 5,
+  "pattern": "也 vs 还",
+  "pinyin": "yě hái",
+  "meaning": "also",
+  "explanation": "Subj. + 也 + Verb / Verb Phrase · Subj. + Verb + Obj. 1，还 + Verb + Obj. 2. Both 也 (yě) and 还 (hái) can mean ‘also’. Since it is an adverb, 也 is inserted after the subject, before the verb or verb phrase. The adverb 还can be used to link two phrases together, in a similar way to ‘and also’ in English. In this case, 还begins a new phrase or clause. Note: 也is used for TWO SUBJECTS are doing ONE THING while 还 is used for ONE SUBJECT is doing TWO DIFFERENT THINGS.",
+  "examples": [
+   {
+    "zh": "你是中国人，我也是中国人。",
+    "py": "nǐ shì zhōngguó rén, wǒ yě shì zhōngguó rén.",
+    "en": "You are Chinese, I am Chinese too."
+   },
+   {
+    "zh": "中国很漂亮，英国也很漂亮。",
+    "py": "zhōngguó hěnpiàoliàng, yīngguó yě hěnpiàoliàng.",
+    "en": "China is very beautiful, and the UK is also very beautiful."
+   },
+   {
+    "zh": "我晚上在家做了作业，还看了电视。",
+    "py": "wǒ wǎnshàng zàijiā zuò le zuòyè, hái kàn le diànshì.",
+    "en": "I did my homework at home in the evening, and also watched TV."
+   },
+   {
+    "zh": "我们吃了生日蛋糕，还唱了歌。",
+    "py": "wǒmen chī le shēngrìdàngāo, hái chàng le gē.",
+    "en": "We ate birthday cake, and also sang a song."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-11-1",
+  "level": 5,
+  "pattern": "本 / 此 / 该 + Noun",
+  "pinyin": "běn cǐ gāi",
+  "meaning": "this / that (formal written pronouns)",
+  "explanation": "本/此/该 + Noun. 本地 (běn dì) means ‘this locality’; 此事 (cǐ shì) means ‘this matter’ and 该活动 (gāi huó dòng) means ‘that activity’; they act as pronouns and are normally used in formal or written language. In formal written Chinese, 本 can mean ‘this side’, as in ‘this company’ or ‘this country’. It can refer to oneself, a place, an organization, or even a certain time and always refers to the side that the speaker is on. 此 means ‘this’ , which has the same function as 这 but more formal and normally is used in written language. 该 means ‘that’ in written language. It seems only to be used before ‘place’, ‘area’, ‘activity’ or ‘organization’.",
+  "examples": [
+   {
+    "zh": "他在本地非常有名。",
+    "py": "tā zài běndì fēicháng yǒumíng.",
+    "en": "He is extremely famous locally."
+   },
+   {
+    "zh": "我进了一家本地酒吧，要了一杯本地啤酒。",
+    "py": "wǒjìn le yījiā běndì jiǔbā, yào le yībēi běndì píjiǔ.",
+    "en": "I went into a local pub and ordered a glass of local beer."
+   },
+   {
+    "zh": "我期待就此事和您进一步商讨。",
+    "py": "wǒ qīdài jiù cǐshì hé nín jìnyíbù shāngtǎo.",
+    "en": "I am looking forward to discussing this with you."
+   },
+   {
+    "zh": "他们俩人为此事争论了很久。",
+    "py": "tāmen liǎ rénwéi cǐshì zhēnglùn le hěn jiǔ.",
+    "en": "The two of them have been arguing over this matter for a long time."
+   },
+   {
+    "zh": "该活动的目标是提高本地的教育水平。",
+    "py": "gāi huódòng de mùbiāo shì tígāo běndì de jiàoyù shuǐpíng.",
+    "en": "The purpose of that activity is to improve local education."
+   },
+   {
+    "zh": "结果显示该活动没有取得很好的效果。",
+    "py": "jiéguǒxiǎnshì gāi huódòng méiyǒu qǔdé hěn hǎo de xiàoguǒ.",
+    "en": "The results show that the activity did not achieve a very good effect."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-11-2",
+  "level": 5,
+  "pattern": "Verb + 来 / 去 + 了",
+  "pinyin": "lái qù le",
+  "meaning": "towards / away from the speaker",
+  "explanation": "Subject + Verb + 来/去 + 了. 来 (lái) and 去 (qù) also can be used as the directional complements, which are added to a verb to make passive and active sense. The complement 来 means towards the speaker, and the complement 去 means away from the speaker. For example: 送来 (sòng lái) means ‘to send (towards the speaker)’ and 送去 (sòng qù) means to ‘send (away from the speaker)’. Here are some common verbs which can take 来 or 去 as a complement:",
+  "examples": [
+   {
+    "zh": "桌子送来了。",
+    "py": "zhuōzi sònglái le.",
+    "en": "The table was delivered (to here)."
+   },
+   {
+    "zh": "桌子送去了。",
+    "py": "zhuōzi sòng qù le.",
+    "en": "The table was sent (away)."
+   },
+   {
+    "zh": "大衣拿来了。",
+    "py": "dàyī nálái le.",
+    "en": "The coat was brought (here)."
+   },
+   {
+    "zh": "大衣拿去了。",
+    "py": "dàyī ná qù le.",
+    "en": "The coat was taken (away)."
+   },
+   {
+    "zh": "飞机票寄来了。",
+    "py": "fēijīpiào jìlái le.",
+    "en": "The plane ticket arrived by post."
+   },
+   {
+    "zh": "飞机票寄去了。",
+    "py": "fēijīpiào jìqù le.",
+    "en": "The plane ticket was posted (away)."
+   },
+   {
+    "zh": "公共汽车开来了。",
+    "py": "gōnggòngqìchē kāilái le.",
+    "en": "The bus came."
+   },
+   {
+    "zh": "公共汽车开去了。",
+    "py": "gōnggòngqìchē kāiqù le.",
+    "en": "The bus left."
+   },
+   {
+    "zh": "老师进来了。",
+    "py": "lǎoshī jìnlái le.",
+    "en": "The teacher came in."
+   },
+   {
+    "zh": "老师进去了。",
+    "py": "lǎoshī jìnqù le.",
+    "en": "The teacher went in."
+   }
+  ],
+  "source": "teacher"
+ },
+ {
+  "id": "f2-12-1",
+  "level": 5,
+  "pattern": "Subj. + 果然 + Predicate",
+  "pinyin": "guǒrán",
+  "meaning": "as expected",
+  "explanation": "Subj. + 果然 + Predicate. You can add the adverb 果然 (guǒ rán) to add the sense that what you're about to say is entirely expected. It's kind of like starting a sentence with ‘just as we thought’ or ‘just as we expected’, but it's just one word in Chinese. 果然can also come before a full independent clause. In this case, it is usually preceded by a comma. Clause 1 ，果然，Clause 2",
+  "examples": [
+   {
+    "zh": "昨天天气预报说会下雨，今天果然下起来了。",
+    "py": "zuótiān tiānqìyùbào shuōhuì xiàyǔ, jīntiān guǒrán xià qǐlái le.",
+    "en": "Yesterday the weather forecast said it would rain, and today it did indeed start raining."
+   },
+   {
+    "zh": "你说的没错！他果然得了第一名。",
+    "py": "nǐ shuō de méicuò! tā guǒrán dé le dìyìmíng.",
+    "en": "You were right! He really did win first place."
+   },
+   {
+    "zh": "售票员说火车马上到，果然，五分钟以后火车就来了。",
+    "py": "shòupiàoyuán shuō huǒchē mǎshàng dào, guǒrán, wǔfēnzhōng yǐhòu huǒchē jiù lái le.",
+    "en": "The ticket seller said the train would be here soon. Sure enough, it came five minutes later."
+   },
+   {
+    "zh": "他让我别担心，果然，他很快就修好了我的电脑。",
+    "py": "tā ràng wǒbié dānxīn, guǒrán, tā hěnkuài jiù xiūhǎo le wǒ de diànnǎo.",
+    "en": "He told me not to worry. Sure enough, he soon fixed my computer."
+   }
+  ],
+  "source": "teacher"
  }
 ]

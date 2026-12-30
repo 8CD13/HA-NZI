@@ -80,8 +80,12 @@ const server = http.createServer((q, r) => {
   await p.click('[data-say^="c:"]'); await p.click('[data-spd="1"]'); await p.click('[data-say^="c:"]');
   ok(await p.evaluate(() => window.__r.length >= 2 && window.__r[window.__r.length-1] < window.__r[0] * 0.7 && window.__r[1] >= 0.4), 'listening: Slow plays clearly slower (rate 0.5 against 0.85)');
   await p.reload(); await p.waitForTimeout(400); ok(await p.evaluate(() => S.slow === true && document.querySelector('[data-spd="1"]').classList.contains('on')), 'listening: choice is remembered');
-  ok(await p.evaluate(() => document.querySelectorAll('[data-say^="c:"]').length === D.lis.clips.length && D.lis.clips.length === 420), 'listening: all 420 clips listed');
-  await p.click('[data-fmt="l-th"]'); await p.click('[data-fmv="l-th"][value="2"]'); ok(await p.evaluate(() => document.querySelectorAll('[data-say^="c:"]').length === D.lis.clips.filter(c => c.theme === 2).length), 'listening: theme filter');
+  ok(await p.evaluate(() => document.querySelectorAll('[data-say^="c:"],[data-aud]').length === D.lis.clips.length && D.lis.clips.length === 478 && document.querySelectorAll('[data-aud]').length === 33), 'listening: all 478 clips listed, 33 with a recording');
+  await p.click('[data-fmt="l-th"]'); await p.click('[data-fmv="l-th"][value="2"]'); ok(await p.evaluate(() => document.querySelectorAll('[data-say^="c:"],[data-aud]').length === D.lis.clips.filter(c => c.theme === 2).length), 'listening: theme filter');
+  // teacher's articles
+  ok(await p.evaluate(() => { const l = ST.filter(s => s.typeEn === 'A-Level Example'); return l.length > 90 && l.every(s => s.source === undefined && s.ref); }), 'examples: tagged articles are in the app');
+  const exId = await p.evaluate(() => ST.find(s => s.ref === 'v1-6.4').id); await go(p, 'articles/' + exId); await p.waitForSelector('[data-addvocab]', { state: 'attached' });
+  ok(await p.evaluate(id => { const s = ST.find(x => x.id === id), n = Object.keys(S.bank || {}).length; document.querySelector('[data-addvocab]').click(); return s.vocab.length > 20 && document.querySelectorAll('.vt tr').length === s.vocab.length && document.body.innerText.includes('words added'); }, exId), 'examples: vocabulary table and Add all to my bank');
   await go(p, 'translate'); await p.click('[data-tf="dir:zh"]'); await p.click('[data-fmt="t-tp"]'); await p.click('[data-fmv="t-tp"][value="family"]');
   ok(await p.evaluate(() => document.querySelectorAll('main section').length === D.trn.zh_to_en.filter(x => x.topic === 'family').length), 'translation: direction and topic filters');
   await go(p, 'practice'); ok(await p.evaluate(() => !document.querySelector('.wip[href="#translate"],.wip[href="#listening"]') && document.querySelector('a.card[href="#listening"]') && document.querySelector('a.card[href="#translate"]')), 'practice: Listening and Translation are out of In Development');
@@ -215,7 +219,7 @@ const server = http.createServer((q, r) => {
   await go(Z, 'articles/1'); ok(asked.join() === 'stories/1.json' && await Z.locator('.read p').count() > 3, 'lazy: opening an article fetches just that article: ' + asked);
   await go(Z, 'home'); await Z.fill('#q', '图书馆'); await Z.waitForTimeout(900); ok(asked.includes('search.json') && await Z.locator('main small[lang|=zh]').count() > 0, 'lazy: search covers article text');
   await Z.route('**/packs/listening.json*', r => r.abort()); await go(Z, 'listening'); ok(await Z.isVisible('[data-retry]'), 'lazy: a failed load offers Try Again');
-  await Z.unroute('**/packs/listening.json*'); await Z.click('[data-retry]'); await Z.waitForTimeout(600); ok(await Z.locator('[data-say^="c:"]').count() === 420, 'lazy: retry loads all clips');
+  await Z.unroute('**/packs/listening.json*'); await Z.click('[data-retry]'); await Z.waitForTimeout(600); ok(await Z.locator('[data-say^="c:"],[data-aud]').count() === 478, 'lazy: retry loads all clips');
 
   // --- vocabulary bank sorting
   await go(Z, 'account/bank');

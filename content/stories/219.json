@@ -1,0 +1,225 @@
+{
+ "id": 219,
+ "ref": "v2-3.1",
+ "title": "中国社交媒体的发展",
+ "en": "The Development of Social Media in China",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "社交媒体",
+ "themeEn": [
+  "Social media"
+ ],
+ "edx": 3,
+ "sub": "3A",
+ "level": "HSK 6+",
+ "mins": "8 min",
+ "body": [
+  [
+   "p",
+   "中国的社交媒体发展经历了多个重要阶段，从早期的论坛到如今的多样化社交平台，展现了科技进步和社会变革的巨大影响。"
+  ],
+  [
+   "p",
+   "在21世纪初，中国的社交媒体以论坛和博客为主。天涯、猫扑等论坛成为早期网民表达意见和交流思想的重要平台。用户可以在论坛上发布帖子、留言和评论，进行互动交流。这些平台为人们提供了一个相对自由、开放的表达空间。"
+  ],
+  [
+   "p",
+   "进入2010年后，智能手机的广泛应用推动了社交媒体的快速发展。微博和微信成为这个时期最具代表性的社交平台。微博类似于国外的X，用户可以通过它发布短消息、图片和视频，与粉丝互动。微信则以强大的即时通讯功能和朋友圈功能，迅速成为中国用户量最大的社交平台之一。微信的朋友圈功能允许用户分享生活点滴，好友可以点赞、评论，增强了用户之间的互动和交流。"
+  ],
+  [
+   "p",
+   "2015年以来，中国社交媒体进入了多样化发展的阶段。抖音、快手、小红书等新兴社交平台相继崛起，吸引了大量用户。抖音和快手以短视频为主，用户可以录制和分享各种创意视频，迅速吸引了大量粉丝和关注者。一些知名的主播也通过短视频平台与粉丝互动，形成了独特的粉丝文化。小红书则以分享生活方式和购物心得为主，用户可以通过平台交流购物经验、推荐产品，形成了独特的社区文化。"
+  ],
+  [
+   "p",
+   "社交媒体不仅改变了人们的交流方式，还对舆论和宣传产生了深远影响。通过社交媒体，用户可以快速传播信息、表达意见，形成公众舆论。企业和政府也利用社交媒体进行宣传和信息发布。然而，社交媒体上也存在一些问题，如账号和密码被盗、隐私泄露、网络诈骗等，因此，用户需要提高安全意识，正确使用社交媒体。"
+  ],
+  [
+   "p",
+   "总的来说，中国社交媒体的发展经历了从简单到复杂、从单一到多样化的过程。智能手机的普及、应用程序的丰富、用户互动方式的多样化，推动了社交媒体的快速发展。与此同时，人们也需要正确使用社交媒体，共同维护一个健康、安全的网络环境。"
+  ]
+ ],
+ "qa": [],
+ "glossary": [
+  [
+   "天涯",
+   "the other end of the world; a faraway place",
+   "tiānyá"
+  ],
+  [
+   "抖音",
+   "Douyin, Chinese app for creating and sharing short videos, released in its international version as TikTok",
+   "Dǒuyīn"
+  ],
+  [
+   "点赞",
+   "give a like; praise online",
+   "diǎn zàn"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "论坛",
+   "lùn tán",
+   "forum"
+  ],
+  [
+   "博客",
+   "bó kè",
+   "blog"
+  ],
+  [
+   "帖子",
+   "tiě zi",
+   "online post"
+  ],
+  [
+   "留言",
+   "liú yán",
+   "leave a message; comment"
+  ],
+  [
+   "评论",
+   "píng lùn",
+   "comment; review"
+  ],
+  [
+   "微博",
+   "wēi bó",
+   "Weibo"
+  ],
+  [
+   "即时通讯",
+   "jí shí tōng xùn",
+   "instant messaging"
+  ],
+  [
+   "朋友圈",
+   "péng you quán",
+   "WeChat Moments"
+  ],
+  [
+   "点赞",
+   "diǎn zàn",
+   "to like; thumbs-up"
+  ],
+  [
+   "短视频",
+   "duǎn shì pín",
+   "short video"
+  ],
+  [
+   "新兴",
+   "xīn xīng",
+   "emerging; newly rising"
+  ],
+  [
+   "崛起",
+   "jué qǐ",
+   "to rise; to emerge"
+  ],
+  [
+   "录制",
+   "lù zhì",
+   "to record (audio/video)"
+  ],
+  [
+   "创意",
+   "chuàng yì",
+   "creativity; original idea"
+  ],
+  [
+   "粉丝",
+   "fěn sī",
+   "fan; follower"
+  ],
+  [
+   "关注者",
+   "guān zhù zhě",
+   "follower"
+  ],
+  [
+   "主播",
+   "zhǔ bō",
+   "live-streamer; anchor; host"
+  ],
+  [
+   "粉丝文化",
+   "fěn sī wén huà",
+   "fan culture"
+  ],
+  [
+   "生活方式",
+   "shēng huó fāng shì",
+   "lifestyle"
+  ],
+  [
+   "购物心得",
+   "gòu wù xīn dé",
+   "shopping tips and insights"
+  ],
+  [
+   "社区文化",
+   "shè qū wén huà",
+   "community culture"
+  ],
+  [
+   "舆论",
+   "yú lùn",
+   "public opinion"
+  ],
+  [
+   "宣传",
+   "xuān chuán",
+   "publicity; to promote"
+  ],
+  [
+   "传播",
+   "chuán bō",
+   "to disseminate; to spread"
+  ],
+  [
+   "表达意见",
+   "biǎo dá yì jiàn",
+   "to express one's views"
+  ],
+  [
+   "隐私泄露",
+   "yǐn sī xiè lòu",
+   "privacy breach"
+  ],
+  [
+   "网络诈骗",
+   "wǎng luò zhà piàn",
+   "online fraud; cyber scam"
+  ],
+  [
+   "安全意识",
+   "ān quán yì shí",
+   "safety awareness"
+  ],
+  [
+   "代表性",
+   "dài biǎo xìng",
+   "representativeness; typicality"
+  ],
+  [
+   "账号",
+   "zhàng hào",
+   "account"
+  ]
+ ],
+ "patterns": [
+  [
+   "想+Verb+就+Verb",
+   "xiǎng + dòng cí + jiù + dòng cí",
+   "to do something as one wishes; with a question pronoun (什么/谁/哪儿/怎么/什么时候) it means whatever/whoever/wherever/how/whenever one wants"
+  ],
+  [
+   "Action + 以便(+能) + Outcome",
+   "yǐ biàn",
+   "in order to; so that; to facilitate a desired result (formal written Chinese)"
+  ]
+ ]
+}

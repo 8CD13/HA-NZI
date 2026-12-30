@@ -1,0 +1,271 @@
+{
+ "id": 234,
+ "ref": "v2-6.4",
+ "title": "中国的低碳之旅",
+ "en": "China’s Low-Carbon Journey",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "环境保护",
+ "themeEn": [
+  "Environmental protection"
+ ],
+ "edx": 3,
+ "sub": "3B",
+ "level": "HSK 5–6",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "美国的人均碳排放量居全球之首。中国则是全球碳排放总量最大的国家，其碳排放量占全球排放总量的四分之一，承受着巨大的减碳压力。面对这一挑战，中国大力发展清洁能源和新能源汽车产业，展现出其向低碳经济转型的决心。"
+  ],
+  [
+   "p",
+   "从2000年开始，太阳能成为国家战略的重点，政府的坚定支持使光伏产业迅速成长。仅用十几年的时间，中国就从光伏产业的追随者变成了领军者，超过德国成为世界上最大的光伏发电国。中国不仅技术进步显著，还拥有全球最完整的光伏产业链、最大的市场和众多的专利。在西部地区大力发展太阳能电站，显著提升了清洁能源在能源结构中的比重，为全球光伏技术的发展和清洁能源比例的提升作出了重要贡献。"
+  ],
+  [
+   "p",
+   "同时，中国自2010年起成为全球风电装机容量最大的市场，展现了风能领域的显著成就。地理优势和政府政策的鼓励促进了风电技术的快速进步和产业扩张，令中国成为全球最大的风力发电国。2022年，中国的风力发电量比整个欧洲的风力发电量高出46%。除此之外，中国的风电技术专利申请量在全球排名第一，中国还计划，到2030年，将非化石燃料在一次能源消费中的份额提高至百分之二十五。"
+  ],
+  [
+   "p",
+   "在新能源汽车方面，中国的发展更是引领全球。自2015年以来，中国已成为全球最大的新能源汽车市场。尽管2022年底结束了补贴政策，中国新能源汽车产业的发展势头却没有减缓，技术创新和市场竞争力不断提升。这一转变不仅推动了制造业的升级换代，也为全球汽车行业的绿色转型做出了重大贡献。中国新能源汽车的成功，展现了政策引导与市场驱动相结合的强大动力，为全球能源转型提供了宝贵经验。"
+  ]
+ ],
+ "qa": [
+  [
+   "Which country has the highest per capita carbon emissions in the world?",
+   "The United States."
+  ],
+  [
+   "What proportion of global carbon emissions is accounted for by China's total emissions?",
+   "One-quarter."
+  ],
+  [
+   "In order to transition to a low-carbon economy, which two industries are China vigorously developing?",
+   "Clean energy, new energy vehicle industries."
+  ],
+  [
+   "Whose support has allowed China's photovoltaic industry to grow rapidly?",
+   "Government support."
+  ],
+  [
+   "What are the advantages of China's photovoltaic industry? (Write any two details)",
+   "Most complete industrial chain, largest market (or numerous patents, technological advancements)."
+  ],
+  [
+   "Where is China vigorously developing solar power stations?",
+   "Western regions."
+  ],
+  [
+   "Since when has China been the world's largest wind power market?",
+   "Since 2010."
+  ],
+  [
+   "What has caused China's wind power technology to advance rapidly and its industry to expand? (Write two details)",
+   "Geographical advantages, supportive government policies."
+  ],
+  [
+   "How does China's wind power generation in 2022 compare to that of Europe?",
+   "46% higher than Europe's."
+  ],
+  [
+   "Since when has China become the world's largest new energy vehicle market?",
+   "Since 2015."
+  ],
+  [
+   "Which policy was cancelled after 2022?",
+   "Subsidy policy."
+  ],
+  [
+   "The success of China's new energy vehicles is a combination of which two forces?",
+   "Policy guidance, market-driven forces."
+  ]
+ ],
+ "glossary": [
+  [
+   "产业链",
+   "industry chain",
+   "chǎn yè liàn"
+  ],
+  [
+   "光伏",
+   "photovoltaic (e.g. cell)",
+   "guāngfú"
+  ],
+  [
+   "居",
+   "(archaic) sentence-final particle expressing a doubting attitude",
+   "jī"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "低碳之旅",
+   "dī tàn zhī lǚ",
+   "low-carbon journey"
+  ],
+  [
+   "人均碳排放",
+   "rén jūn tàn pái fàng",
+   "per capita carbon emissions"
+  ],
+  [
+   "总量",
+   "zǒng liàng",
+   "total volume"
+  ],
+  [
+   "减碳压力",
+   "jiǎn tàn yā lì",
+   "pressure to cut carbon"
+  ],
+  [
+   "新能源汽车",
+   "xīn néng yuán qì chē",
+   "new energy vehicle"
+  ],
+  [
+   "低碳经济转型",
+   "dī tàn jīng jì zhuǎn xíng",
+   "low-carbon economic transition"
+  ],
+  [
+   "决心",
+   "jué xīn",
+   "determination"
+  ],
+  [
+   "国家战略",
+   "guó jiā zhàn lüè",
+   "national strategy"
+  ],
+  [
+   "光伏产业",
+   "guāng fú chǎn yè",
+   "photovoltaic industry"
+  ],
+  [
+   "追随者",
+   "zhuī suí zhě",
+   "follower"
+  ],
+  [
+   "领军者",
+   "lǐng jūn zhě",
+   "leader"
+  ],
+  [
+   "光伏发电",
+   "guāng fú fā diàn",
+   "photovoltaic power generation"
+  ],
+  [
+   "专利",
+   "zhuān lì",
+   "patent"
+  ],
+  [
+   "太阳能电站",
+   "tài yáng néng diàn zhàn",
+   "solar power station"
+  ],
+  [
+   "比重",
+   "bǐ zhòng",
+   "proportion"
+  ],
+  [
+   "风电装机容量",
+   "fēng diàn zhuāng jī róng liàng",
+   "wind power installed capacity"
+  ],
+  [
+   "地理优势",
+   "dì lǐ yōu shì",
+   "geographical advantage"
+  ],
+  [
+   "产业扩张",
+   "chǎn yè kuò zhāng",
+   "industry expansion"
+  ],
+  [
+   "风力发电",
+   "fēng lì fā diàn",
+   "wind power generation"
+  ],
+  [
+   "发电量",
+   "fā diàn liàng",
+   "power generation output"
+  ],
+  [
+   "非化石燃料",
+   "fēi huà shí rán liào",
+   "non-fossil fuel"
+  ],
+  [
+   "一次能源消费",
+   "yí cì néng yuán xiāo fèi",
+   "primary energy consumption"
+  ],
+  [
+   "份额",
+   "fèn é",
+   "share"
+  ],
+  [
+   "补贴政策",
+   "bǔ tiē zhèng cè",
+   "subsidy policy"
+  ],
+  [
+   "发展势头",
+   "fā zhǎn shì tóu",
+   "development momentum"
+  ],
+  [
+   "市场竞争力",
+   "shì chǎng jìng zhēng lì",
+   "market competitiveness"
+  ],
+  [
+   "升级换代",
+   "shēng jí huàn dài",
+   "upgrading and replacement"
+  ],
+  [
+   "政策引导",
+   "zhèng cè yǐn dǎo",
+   "policy guidance"
+  ],
+  [
+   "市场驱动",
+   "shì chǎng qū dòng",
+   "market drive"
+  ],
+  [
+   "能源转型",
+   "néng yuán zhuǎn xíng",
+   "energy transition"
+  ],
+  [
+   "宝贵经验",
+   "bǎo guì jīng yàn",
+   "valuable experience"
+  ]
+ ],
+ "patterns": [
+  [
+   "主语 + 一直 + 谓语",
+   "zhǔ yǔ + yì zhí + wèi yǔ",
+   "Continuously / all along; expresses an ongoing action or sustained state over a period."
+  ],
+  [
+   "主语 + 终于 + 谓语 + 了",
+   "zhǔ yǔ + zhōng yú + wèi yǔ + le",
+   "Finally; expresses satisfaction or relief that something has happened after a long effort."
+  ]
+ ]
+}

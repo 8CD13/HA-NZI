@@ -1,0 +1,319 @@
+{
+ "id": 227,
+ "ref": "v2-5.1",
+ "title": "中国的环境污染",
+ "en": "Environmental Pollution in China",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "环境污染",
+ "themeEn": [
+  "Environmental pollution"
+ ],
+ "edx": 3,
+ "sub": "3B",
+ "level": "HSK 5–6",
+ "mins": "8 min",
+ "body": [
+  [
+   "p",
+   "近年来，随着工业化和城市化的快速推进，中国在经济取得巨大成就的同时，也面临着日益严重的环境污染问题。以下是中国环境污染问题的几个主要方面。"
+  ],
+  [
+   "p",
+   "首先，空气污染是中国最为严重的环境问题之一。工业排放、燃煤发电和汽车尾气等是空气污染的主要来源。特别是在冬季，城市中频繁出现的雾霾天气，极大地威胁了人们的呼吸健康。大量的燃煤和污染物排放，使得空气中的灰尘、细菌和病毒大幅增加，容易引发各种呼吸道疾病和传染病。"
+  ],
+  [
+   "p",
+   "其次，水资源污染问题也不容忽视。尽管中国的水资源总量丰富，但由于过度开发和不合理利用，许多地区已经出现了水资源短缺现象。同时，工业废水和生活污水的排放，严重污染了许多河流、湖泊和水库。这不仅影响了水资源的可持续利用，还威胁着人们的饮用水安全。"
+  ],
+  [
+   "p",
+   "再次，土壤污染也是中国面临的重要环境问题。由于化肥、农药的过度使用和工业废弃物的不当处理，许多土地的土壤中积累了有害物质。这不仅影响了农作物的生长和品质，还通过食物链威胁人类健康。土壤污染导致土地生产力下降，进一步加剧了资源短缺的问题。"
+  ],
+  [
+   "p",
+   "最后，气候变化和全球变暖对中国的环境也产生了深远影响。温室气体排放增加导致气温上升，极端天气事件频发。这不仅影响了农业生产，还威胁到生态系统的稳定。全球变暖带来的海平面上升也对沿海地区的生态环境构成了严重威胁。"
+  ],
+  [
+   "p",
+   "此外，中国还频繁遭受自然灾害的困扰，如洪水泛滥、旱灾和地震等。这些自然灾害不仅直接破坏了环境，还间接加剧了环境污染问题。洪水泛滥会造成大量污染物进入水体，旱灾则会使土壤中的污染物更加集中，导致土地荒漠化的加剧。"
+  ],
+  [
+   "p",
+   "综上所述，中国在经济的快速发展过程中，面临着各种环境污染以及气候变化等问题的挑战。这些问题的存在不仅对环境造成了严重破坏，更对人民的健康和社会的可持续发展构成了威胁。因此，中国必须采取积极有效的措施来应对这些环境污染问题，以实现经济与环境的和谐发展。"
+  ]
+ ],
+ "qa": [],
+ "glossary": [
+  [
+   "农药",
+   "pesticide",
+   "nóng yào"
+  ],
+  [
+   "水体",
+   "body of water",
+   "shuǐtǐ"
+  ],
+  [
+   "燃煤",
+   "coal fuel",
+   "ránméi"
+  ],
+  [
+   "荒漠化",
+   "desertification",
+   "huāng mò huà"
+  ],
+  [
+   "频发",
+   "(usu. of bad things) to frequently happen; to occur often",
+   "pínfā"
+  ],
+  [
+   "食物链",
+   "food chain",
+   "shí wù liàn"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "城市化",
+   "chéng shì huà",
+   "urbanisation"
+  ],
+  [
+   "推进",
+   "tuī jìn",
+   "to push forward; to advance"
+  ],
+  [
+   "环境污染",
+   "huán jìng wū rǎn",
+   "environmental pollution"
+  ],
+  [
+   "空气污染",
+   "kōng qì wū rǎn",
+   "air pollution"
+  ],
+  [
+   "工业排放",
+   "gōng yè pái fàng",
+   "industrial emissions"
+  ],
+  [
+   "燃煤发电",
+   "rán méi fā diàn",
+   "coal-fired power generation"
+  ],
+  [
+   "汽车尾气",
+   "qì chē wěi qì",
+   "vehicle exhaust"
+  ],
+  [
+   "雾霾",
+   "wù mái",
+   "smog"
+  ],
+  [
+   "呼吸健康",
+   "hū xī jiàn kāng",
+   "respiratory health"
+  ],
+  [
+   "灰尘",
+   "huī chén",
+   "dust"
+  ],
+  [
+   "细菌",
+   "xì jūn",
+   "bacteria"
+  ],
+  [
+   "病毒",
+   "bìng dú",
+   "virus"
+  ],
+  [
+   "呼吸道疾病",
+   "hū xī dào jí bìng",
+   "respiratory disease"
+  ],
+  [
+   "传染病",
+   "chuán rǎn bìng",
+   "infectious disease"
+  ],
+  [
+   "水资源污染",
+   "shuǐ zī yuán wū rǎn",
+   "water pollution"
+  ],
+  [
+   "水资源短缺",
+   "shuǐ zī yuán duǎn quē",
+   "water shortage"
+  ],
+  [
+   "过度开发",
+   "guò dù kāi fā",
+   "overexploitation"
+  ],
+  [
+   "工业废水",
+   "gōng yè fèi shuǐ",
+   "industrial wastewater"
+  ],
+  [
+   "生活污水",
+   "shēng huó wū shuǐ",
+   "domestic sewage"
+  ],
+  [
+   "湖泊",
+   "hú pō",
+   "lake"
+  ],
+  [
+   "水库",
+   "shuǐ kù",
+   "reservoir"
+  ],
+  [
+   "可持续利用",
+   "kě chí xù lì yòng",
+   "sustainable use"
+  ],
+  [
+   "饮用水安全",
+   "yǐn yòng shuǐ ān quán",
+   "drinking water safety"
+  ],
+  [
+   "土壤污染",
+   "tǔ rǎng wū rǎn",
+   "soil pollution"
+  ],
+  [
+   "化肥",
+   "huà féi",
+   "fertiliser"
+  ],
+  [
+   "农药",
+   "nóng yào",
+   "pesticide"
+  ],
+  [
+   "工业废弃物",
+   "gōng yè fèi qì wù",
+   "industrial waste"
+  ],
+  [
+   "有害物质",
+   "yǒu hài wù zhì",
+   "harmful substances"
+  ],
+  [
+   "农作物",
+   "nóng zuò wù",
+   "crops"
+  ],
+  [
+   "食物链",
+   "shí wù liàn",
+   "food chain"
+  ],
+  [
+   "生产力",
+   "shēng chǎn lì",
+   "productivity"
+  ],
+  [
+   "气候变化",
+   "qì hòu biàn huà",
+   "climate change"
+  ],
+  [
+   "全球变暖",
+   "quán qiú biàn nuǎn",
+   "global warming"
+  ],
+  [
+   "温室气体",
+   "wēn shì qì tǐ",
+   "greenhouse gas"
+  ],
+  [
+   "气温",
+   "qì wēn",
+   "air temperature"
+  ],
+  [
+   "极端天气",
+   "jí duān tiān qì",
+   "extreme weather"
+  ],
+  [
+   "生态系统",
+   "shēng tài xì tǒng",
+   "ecosystem"
+  ],
+  [
+   "海平面",
+   "hǎi píng miàn",
+   "sea level"
+  ],
+  [
+   "沿海地区",
+   "yán hǎi dì qū",
+   "coastal areas"
+  ],
+  [
+   "自然灾害",
+   "zì rán zāi hài",
+   "natural disaster"
+  ],
+  [
+   "洪水泛滥",
+   "hóng shuǐ fàn làn",
+   "flooding"
+  ],
+  [
+   "旱灾",
+   "hàn zāi",
+   "drought"
+  ],
+  [
+   "地震",
+   "dì zhèn",
+   "earthquake"
+  ],
+  [
+   "荒漠化",
+   "huāng mò huà",
+   "desertification"
+  ],
+  [
+   "和谐发展",
+   "hé xié fā zhǎn",
+   "harmonious development"
+  ]
+ ],
+ "patterns": [
+  [
+   "根据 + 名词短语",
+   "gēn jù + míng cí duǎn yǔ",
+   "According to + NP; formal written use, typically referring to authoritative sources such as laws, reports or official investigations (根据政府报告……)."
+  ],
+  [
+   "动词短语1 + 并 + 动词短语2",
+   "dòng cí duǎn yǔ yī + bìng + dòng cí duǎn yǔ èr",
+   "并 links two verb phrases of equal weight; the phrases are usually formal and bisyllabic (e.g. 理解并赞成)."
+  ]
+ ]
+}

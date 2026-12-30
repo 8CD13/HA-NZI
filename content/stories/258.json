@@ -1,0 +1,307 @@
+{
+ "id": 258,
+ "ref": "v2-9.4",
+ "title": "新老两代农民工的城市之路",
+ "en": "The Urban Path of Two Generations of Migrant Workers",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "城市移民",
+ "themeEn": [
+  "Urban migration"
+ ],
+ "edx": 4,
+ "sub": "4A",
+ "level": "HSK 5–6",
+ "mins": "7 min",
+ "body": [
+  [
+   "p",
+   "在20世纪90年代，中国城市化的快速发展吸引了大量农民工前往城市寻找工作机会。他们面临着一个复杂的现实——“经济吸纳，社会排斥”。城市虽然提供了工作机会，但很少给予他们应有的尊重和社会地位。尽管如此，这一代农民工带着对未来的期待和梦想来到城市，他们渴望融入这个新环境，成为城市里的一部分。"
+  ],
+  [
+   "p",
+   "李强和王丽是这波“民工潮”中的一对夫妇。带着对美好生活的渴望，他们从河南的一个小村庄来到了广州。刚到城市时，他们面对的是语言的障碍、生活方式的巨大差异，以及工作场所的艰苦环境。李强在一家建筑工地上班，而王丽则在一家服装厂工作。这对夫妇通过不懈的努力和坚持，生活渐渐稳定下来，并在城市中找到了自己的一席之地。"
+  ],
+  [
+   "p",
+   "转眼间，二十多年过去了，李强和王丽的孩子也在城市长大，成了新一代农民工。与他们的父辈不同，这一代人几乎没有务农的经历，他们拥有更高的教育水平和更现代的生活观念。他们不仅想在城市中寻找有尊严和价值的工作，更希望在这座城市中找到属于自己的位置。尽管时代发生了变化，但一些挑战——如不平等的待遇和难以获得城市户籍等问题——依旧存在。"
+  ],
+  [
+   "p",
+   "李强一家两代人的故事是中国改革开放以来无数农民工家庭故事的缩影，反映了中国社会在快速发展中的层层转变和进步。面对新时代的挑战和机遇，新老两代农民工都在用自己的方式为自己和家庭追求更好的未来。在这个过程中，他们的努力和坚持不仅改变了自己的命运，也推动了中国社会的进步。为了支持农民工更好地融入城市生活，政府和社会需要采取更加有效的措施，提供更多的支持和保障，以帮助农民工实现个人价值和推动建设一个更加公平、包容和繁荣的社会。"
+  ]
+ ],
+ "qa": [
+  [
+   "Why did many migrant workers move to cities for work in the 1990s?",
+   "Rapid urbanisation created job opportunities"
+  ],
+  [
+   "What does “economic inclusion, social exclusion” mean? (Write two details)",
+   "Cities provide jobs; lack of respect/social status"
+  ],
+  [
+   "Why did Li Qiang and Wang Li relocate from Henan to Guangzhou?",
+   "Pursuit of better living standards"
+  ],
+  [
+   "What challenges did Li Qiang and Wang Li face initially in Guangzhou? (Write three details)",
+   "Language barriers; lifestyle differences; harsh work conditions"
+  ],
+  [
+   "What types of work do Li Qiang and Wang Li do in Guangzhou? (Write two details)",
+   "Construction worker (Li); garment factory worker (Wang)"
+  ],
+  [
+   "How did Li Qiang and Wang Li manage to stabilise their lives in Guangzhou?",
+   "Through persistent effort and perseverance"
+  ],
+  [
+   "How does the new generation of migrant workers differ from the older generation? (Write two details)",
+   "Higher education; modern lifestyles (no farming experience)"
+  ],
+  [
+   "What kinds of jobs do the new generation of migrant workers prefer in the city?",
+   "Jobs with dignity and value"
+  ],
+  [
+   "What challenges does the new generation of migrant workers encounter in the city? (Write two details)",
+   "Unequal treatment; and difficulty obtaining urban residency (hukou)."
+  ],
+  [
+   "What contributions have been made by both the new and old generations of migrant workers? (Write two details)",
+   "Personal advancement; societal progress"
+  ],
+  [
+   "How can the government and society support migrant workers in better integrating into urban life? (Write two details)",
+   "Take more effective measures; provide more support and protection"
+  ]
+ ],
+ "glossary": [
+  [
+   "务农",
+   "farming",
+   "wù nóng"
+  ],
+  [
+   "户籍",
+   "census register; household register",
+   "hùjí"
+  ],
+  [
+   "父辈",
+   "parents' generation",
+   "fù bèi"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "20世纪90年代",
+   "èr shí shì jì jiǔ shí nián dài",
+   "the 1990s"
+  ],
+  [
+   "快速发展",
+   "kuài sù fā zhǎn",
+   "rapid development"
+  ],
+  [
+   "寻找工作机会",
+   "xún zhǎo gōng zuò jī huì",
+   "seek job opportunities"
+  ],
+  [
+   "复杂现实",
+   "fù zá xiàn shí",
+   "complex reality"
+  ],
+  [
+   "经济吸纳",
+   "jīng jì xī nà",
+   "economic inclusion"
+  ],
+  [
+   "社会排斥",
+   "shè huì pái chì",
+   "social exclusion"
+  ],
+  [
+   "社会地位",
+   "shè huì dì wèi",
+   "social status"
+  ],
+  [
+   "民工潮",
+   "mín gōng cháo",
+   "migrant labour wave"
+  ],
+  [
+   "夫妇",
+   "fū fù",
+   "couple"
+  ],
+  [
+   "美好生活",
+   "měi hǎo shēng huó",
+   "better life"
+  ],
+  [
+   "河南",
+   "Hé nán",
+   "Henan"
+  ],
+  [
+   "小村庄",
+   "xiǎo cūn zhuāng",
+   "small village"
+  ],
+  [
+   "广州",
+   "Guǎng zhōu",
+   "Guangzhou"
+  ],
+  [
+   "语言障碍",
+   "yǔ yán zhàng ài",
+   "language barrier"
+  ],
+  [
+   "巨大差异",
+   "jù dà chā yí",
+   "great difference"
+  ],
+  [
+   "工作场所",
+   "gōng zuò chǎng suǒ",
+   "workplace"
+  ],
+  [
+   "艰苦环境",
+   "jiān kǔ huán jìng",
+   "harsh environment"
+  ],
+  [
+   "服装厂",
+   "fú zhuāng chǎng",
+   "garment factory"
+  ],
+  [
+   "不懈努力",
+   "bú xiè nǔ lì",
+   "unremitting efforts"
+  ],
+  [
+   "稳定下来",
+   "wěn dìng xià lái",
+   "settle down"
+  ],
+  [
+   "转眼间",
+   "zhuǎn yǎn jiān",
+   "in the twinkling of an eye"
+  ],
+  [
+   "新一代",
+   "xīn yí dài",
+   "new generation"
+  ],
+  [
+   "父辈",
+   "fù bèi",
+   "parents' generation"
+  ],
+  [
+   "务农",
+   "wù nóng",
+   "farming"
+  ],
+  [
+   "教育水平",
+   "jiào yù shuǐ píng",
+   "education level"
+  ],
+  [
+   "生活观念",
+   "shēng huó guān niàn",
+   "attitudes to life"
+  ],
+  [
+   "尊严",
+   "zūn yán",
+   "dignity"
+  ],
+  [
+   "价值",
+   "jià zhí",
+   "value"
+  ],
+  [
+   "位置",
+   "wèi zhì",
+   "place; position"
+  ],
+  [
+   "时代",
+   "shí dài",
+   "era"
+  ],
+  [
+   "不平等待遇",
+   "bù píng děng dài yù",
+   "unequal treatment"
+  ],
+  [
+   "依旧",
+   "yī jiù",
+   "still; as before"
+  ],
+  [
+   "层层转变",
+   "céng céng zhuǎn biàn",
+   "successive transformations"
+  ],
+  [
+   "进步",
+   "jìn bù",
+   "progress"
+  ],
+  [
+   "新时代",
+   "xīn shí dài",
+   "new era"
+  ],
+  [
+   "个人价值",
+   "gè rén jià zhí",
+   "personal value"
+  ],
+  [
+   "保障",
+   "bǎo zhàng",
+   "security; safeguard"
+  ],
+  [
+   "公平包容",
+   "gōng píng bāo róng",
+   "fair and inclusive"
+  ],
+  [
+   "繁荣社会",
+   "fán róng shè huì",
+   "prosperous society"
+  ]
+ ],
+ "patterns": [
+  [
+   "……，从而 + ……",
+   "zhè xiē nǔ lì hé jiān chí bù jǐn gǎi biàn le zì jǐ de mìng yùn，cóng ér tuī dòng le zhōng guó shè huì de jìn bù",
+   "Conveys a subsequent outcome or result of an action, like 'thus' or 'thereby'."
+  ],
+  [
+   "Subj + 本来 + (是) + (要/会/应该) + Verb + 的，(但是/可是/不过)……",
+   "tā men běn lái shì zhǐ xiǎng zài chéng shì dǎ gōng zhuàn qián de，dàn shì xīn yí dài gèng xī wàng zhǎo dào shǔ yú zì jǐ de wèi zhì",
+   "Indicating an original plan that changed unexpectedly; often paired with 是……的."
+  ]
+ ]
+}

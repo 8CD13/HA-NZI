@@ -1,0 +1,326 @@
+{
+ "id": 240,
+ "ref": "v2-11.2",
+ "title": "英国文化中国“秀”",
+ "en": "British Culture Showcased in China",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "文化交流",
+ "themeEn": [
+  "Cultural exchange"
+ ],
+ "edx": 4,
+ "sub": "4B",
+ "level": "HSK 5–6",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "在全球化的浪潮中，文化交流成为连接不同国家与民族的重要桥梁。英国作为世界文化大国，其丰富的文化遗产和历史深度一直吸引着全球目光。近年来，英国政府通过一系列举措，将英国的优秀文化遗产带到了中国，这不仅展示了英国的软实力，也促进了中英两个文明古国间的文化合作与相互了解。"
+  ],
+  [
+   "p",
+   "大英博物馆的“100件文物讲述的世界历史”展览在中国巡展，体现了英国政府对文化交流的重视。该展览通过文物讲述从两百万年前至当代的世界历史，展示了许多珍贵的文化遗产。这样的展览让中国观众能近距离感受到英国乃至世界的文化深度和广度，也增进了中国观众对英国文化的了解和认同。"
+  ],
+  [
+   "p",
+   "皇家莎士比亚剧团（Royal Shakespeare Company）、泰特美术馆（Tate Gallery）等英国知名文化机构纷纷来到中国展出或演出，为中国观众带来英国艺术精粹，也为中英文化合作提供新平台。这种跨国文化交流活动有助于促进双方相互了解，帮助消除文化差异带来的障碍，加强两国人民友谊。"
+  ],
+  [
+   "p",
+   "然而，文化交流过程中存在的语言障碍、文化差异等问题也需要中英双方共同努力克服。英国政府的资助和支持为克服这些阻碍提供了帮助，同时这种文化交流也促进了中国的文化开放，对改善中国国际形象、增强文化自信具有重要意义。"
+  ],
+  [
+   "p",
+   "英国在中国展示其文化遗产，不仅是文化输出，也是软实力的展现。这对促进国际间和平与合作、增强英国国际影响力具有重要作用。"
+  ],
+  [
+   "p",
+   "随着中英文化交流活动增多，双方理解和合作将更加深入。可以预见，通过文化交流活动，中英两国不仅能在文化领域实现互利共赢，还能在经济、政治等领域拓展合作，共同推进人类文明进步。"
+  ]
+ ],
+ "qa": [
+  [
+   "What is the role of cultural exchange in the process of globalisation?",
+   "A bridge connecting different countries and peoples"
+  ],
+  [
+   "What is the UK perceived as?",
+   "A global cultural powerhouse"
+  ],
+  [
+   "Which aspects of the UK attract global attention? (Write two details)",
+   "Rich heritage; historical depth"
+  ],
+  [
+   "Why does the UK government want to bring British cultural heritage to China? (Write two details)",
+   "Showcase soft power; promote mutual understanding"
+  ],
+  [
+   "The exhibition “A History of the World in 100 Objects” covers which historical period?",
+   "From two million years ago to the present day"
+  ],
+  [
+   "What are the significances of this exhibition being displayed in China? (Write two details)",
+   "Enables Chinese audiences to experience British and world culture more closely; enhanced UK cultural recognition"
+  ],
+  [
+   "What are the impacts of Sino-British cultural exchange activities on both sides? (Write two details)",
+   "Deepens mutual understanding; strengthens bilateral friendship"
+  ],
+  [
+   "What issues exist in the process of Sino-British cultural exchange? (Write two details)",
+   "Language barriers; cultural differences"
+  ],
+  [
+   "What is the significance of these exchange activities for China’s image and confidence? (Write two details)",
+   "Improves international image; boosts cultural confidence"
+  ],
+  [
+   "With the increase in Sino-British cultural exchange activities, in which areas are both sides expected to achieve mutual benefits and win-win outcomes? (Write three details)",
+   "Culture, the economy and politics"
+  ]
+ ],
+ "glossary": [
+  [
+   "互利",
+   "mutually beneficial",
+   "hùlì"
+  ],
+  [
+   "巡展",
+   "touring exhibition",
+   "xún zhǎn"
+  ],
+  [
+   "皇家",
+   "royal; imperial household",
+   "huángjiā"
+  ],
+  [
+   "精粹",
+   "succinct; pure and concise",
+   "jīngcuì"
+  ],
+  [
+   "美术馆",
+   "art gallery",
+   "měishùguǎn"
+  ],
+  [
+   "莎士比亚",
+   "Shakespeare (name); William Shakespeare (1564-1616), poet and playwright",
+   "Shāshìbǐyà"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "全球化浪潮",
+   "quán qiú huà làng cháo",
+   "wave of globalisation"
+  ],
+  [
+   "连接",
+   "lián jiē",
+   "connect"
+  ],
+  [
+   "民族",
+   "mín zú",
+   "nation; people"
+  ],
+  [
+   "文化大国",
+   "wén huà dà guó",
+   "major cultural nation"
+  ],
+  [
+   "历史深度",
+   "lì shǐ shēn dù",
+   "historical depth"
+  ],
+  [
+   "全球目光",
+   "quán qiú mù guāng",
+   "global attention"
+  ],
+  [
+   "举措",
+   "jǔ cuò",
+   "measure; initiative"
+  ],
+  [
+   "文明古国",
+   "wén míng gǔ guó",
+   "ancient civilised country"
+  ],
+  [
+   "相互了解",
+   "hù xiāng liǎo jiě",
+   "mutual understanding"
+  ],
+  [
+   "大英博物馆",
+   "dà yīng bó wù guǎn",
+   "the British Museum"
+  ],
+  [
+   "文物",
+   "wén wù",
+   "cultural relic"
+  ],
+  [
+   "巡展",
+   "xún zhǎn",
+   "touring exhibition"
+  ],
+  [
+   "重视",
+   "zhòng shì",
+   "attach importance to"
+  ],
+  [
+   "百万年前",
+   "bǎi wàn nián qián",
+   "millions of years ago"
+  ],
+  [
+   "当代",
+   "dāng dài",
+   "contemporary; modern"
+  ],
+  [
+   "珍贵",
+   "zhēn guì",
+   "precious"
+  ],
+  [
+   "观众",
+   "guān zhòng",
+   "audience; visitors"
+  ],
+  [
+   "近距离",
+   "jìn jù lí",
+   "at close range"
+  ],
+  [
+   "广度",
+   "guǎng dù",
+   "breadth; scope"
+  ],
+  [
+   "认同",
+   "rèn tóng",
+   "identification; approval"
+  ],
+  [
+   "皇家莎士比亚剧团",
+   "huáng jiā shā shì bǐ yà jù tuán",
+   "Royal Shakespeare Company"
+  ],
+  [
+   "泰特美术馆",
+   "tài tè měi shù guǎn",
+   "Tate Gallery"
+  ],
+  [
+   "文化机构",
+   "wén huà jī gòu",
+   "cultural institution"
+  ],
+  [
+   "展出",
+   "zhǎn chū",
+   "display; exhibit"
+  ],
+  [
+   "演出",
+   "yǎn chū",
+   "performance; show"
+  ],
+  [
+   "艺术精粹",
+   "yì shù jīng cuì",
+   "artistic essence"
+  ],
+  [
+   "平台",
+   "píng tái",
+   "platform"
+  ],
+  [
+   "跨国文化交流",
+   "kuà guó wén huà jiāo liú",
+   "cross-national cultural exchange"
+  ],
+  [
+   "消除障碍",
+   "xiāo chú zhàng ài",
+   "remove barriers"
+  ],
+  [
+   "资助和支持",
+   "zī zhù hé zhī chí",
+   "funding and support"
+  ],
+  [
+   "阻碍",
+   "zǔ ài",
+   "obstacle; hinder"
+  ],
+  [
+   "文化开放",
+   "wén huà kāi fàng",
+   "cultural openness"
+  ],
+  [
+   "国际形象",
+   "guó jì xíng xiàng",
+   "international image"
+  ],
+  [
+   "文化自信",
+   "wén huà zì xìn",
+   "cultural confidence"
+  ],
+  [
+   "文化输出",
+   "wén huà shū chū",
+   "cultural export"
+  ],
+  [
+   "展现",
+   "zhǎn xiàn",
+   "reveal; display"
+  ],
+  [
+   "互利共赢",
+   "hù lì gòng yíng",
+   "mutual benefit and win-win"
+  ],
+  [
+   "拓展合作",
+   "tuò zhǎn hé zuò",
+   "expand cooperation"
+  ],
+  [
+   "人类文明进步",
+   "rén lèi wén míng jìn bù",
+   "progress of human civilisation"
+  ]
+ ],
+ "patterns": [
+  [
+   "Time/Place + 至 + Endpoint；Verb + 至 + Result/Degree",
+   "guó jì huì yì jiāng zài zhōu yī zhì zhōu wǔ jǔ xíng；zhè cì hé zuò shǐ wǒ men de shì chǎng fù gài fàn wéi kuò zhǎn zhì ōu zhōu",
+   "至 is the formal/literary equivalent of 到, meaning 'to/until'; it functions as a preposition or a result/degree complement."
+  ],
+  [
+   "Verb + 起来；Verb/Adj + 起来了",
+   "suí zhe jì shù de jìn bù，kuà jìng diàn shāng jiāo yì pín fán qǐ lái le",
+   "起来 is a directional complement: literally 'up', or figuratively marking the start/accumulation of an action or state."
+  ]
+ ]
+}

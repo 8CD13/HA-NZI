@@ -1,0 +1,282 @@
+{
+ "id": 222,
+ "ref": "v2-3.4",
+ "title": "中国的四大社交媒体",
+ "en": "The Four Major Social Media Platforms in China",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "社交媒体",
+ "themeEn": [
+  "Social media"
+ ],
+ "edx": 3,
+ "sub": "3A",
+ "level": "HSK 5–6",
+ "mins": "7 min",
+ "body": [
+  [
+   "p",
+   "微信相当于西方的WhatsApp。它于2011年由腾讯公司推出，是一款集语音信息、视频、图片及文字发送于一体的免费手机应用程序。除了聊天功能以外，微信还提供了支付功能，使用户可以方便和快捷地进行在线支付和转账。微信不仅完全免费，而且截至2024年底，它已覆盖了中国94%的智能手机，每月活跃用户超过13亿，服务范围扩展到200多个国家和地区，并支持20多种语言。微信是全球使用范围最广泛的社交应用之一。"
+  ],
+  [
+   "p",
+   "抖音，西方称之为TikTok。这是一款以音乐和创意短视频为核心的社交媒体应用，主要代表青少年文化。抖音的功能丰富，从社交互动到音乐短视频创作，再到朋友聊天室、老友计划等。2023年，抖音推出方言翻译功能，加强地域文化的交流。此外，通过与央视春晚合作、开展科普计划等活动，抖音在文化传播、教育推广上也发挥了重要作用。抖音的影响力体现在其每天平均的视频播放量过亿，成为明星、网红推广的热门平台之一。"
+  ],
+  [
+   "p",
+   "微博被视为中国的Facebook。自从2009年8月推出以来，微博迅速成为中国最受欢迎的社交媒体平台之一。微博独特的发布和转发机制，不仅让用户能够分享生活点滴，发布图片、视频，还能参与时事热点讨论，实现信息的快速传播。随着时间的推移，微博成为连接名人与普通用户、“达人”与“草根”的桥梁，影响着数亿用户的生活方式和价值观。"
+  ],
+  [
+   "p",
+   "小红书把自己看作中国的Instagram。这是一个非常受年轻人欢迎的社交媒体平台。凭借独特的社区氛围和丰富的内容，小红书迅速成为消费决策的重要参考。在小红书上，用户可以找到从美妆用品到运动和旅游的各类生活方式信息，真实用户的分享使得小红书社区具有了高度的信任度和互动性。电商业务的加入，进一步强化了小红书作为“消费升级”代表的地位。小红书的发展，不仅仅是一个商业奇迹，更是中国消费文化变迁的一个缩影，影响着数以百万计用户的生活方式和消费观念。"
+  ]
+ ],
+ "qa": [
+  [
+   "What types of communication does WeChat integrate? (Write four details)",
+   "Voice messages, videos, pictures, and text messages."
+  ],
+  [
+   "What are the functions of WeChat's payment feature? (Write two details)",
+   "Online payments, money transfers."
+  ],
+  [
+   "How many languages does WeChat support?",
+   "Over 20 languages."
+  ],
+  [
+   "What are the core elements of Douyin as a social media app? (Write two details)",
+   "Music, creative short videos."
+  ],
+  [
+   "How does Douyin enhance the exchange of regional culture?",
+   "Through dialect translation feature (launched in 2023)."
+  ],
+  [
+   "In what ways does Douyin promote the dissemination of culture and education? (Write two details)",
+   "Collaborating with CCTV Spring Festival Gala, launching science popularisation programmes."
+  ],
+  [
+   "What can users do through Weibo? (Write two details)",
+   "Share daily life updates, pictures and videos, and participate in discussions on current topics."
+  ],
+  [
+   "Who does Weibo connect together? (Write two details)",
+   "Celebrities with ordinary users, grassroots creators with influencers."
+  ],
+  [
+   "How has Xiaohongshu become an important reference for consumer decisions? (Write two details)",
+   "A unique community atmosphere and rich content."
+  ],
+  [
+   "What information can users find on Xiaohongshu? (Write three details)",
+   "Beauty products, sports, and travel information."
+  ],
+  [
+   "Which industry’s involvement has strengthened Xiaohongshu’s status as a symbol of “consumer upgrading”?",
+   "E-commerce."
+  ]
+ ],
+ "glossary": [
+  [
+   "抖音",
+   "Douyin, Chinese app for creating and sharing short videos, released in its international version as TikTok",
+   "Dǒuyīn"
+  ],
+  [
+   "老友",
+   "old friend; sb who passed the county level imperial exam (in Ming dynasty)",
+   "lǎoyǒu"
+  ],
+  [
+   "达",
+   "to attain; to reach; to amount to",
+   "dá"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "相当于",
+   "xiāng dāng yú",
+   "to be equivalent to; comparable to"
+  ],
+  [
+   "腾讯公司",
+   "téng xùn gōng sī",
+   "Tencent Holdings"
+  ],
+  [
+   "集……于一体",
+   "jí …… yú yī tǐ",
+   "to integrate ... into one"
+  ],
+  [
+   "语音信息",
+   "yǔ yīn xìn xī",
+   "voice message"
+  ],
+  [
+   "支付功能",
+   "zhī fù gōng néng",
+   "payment feature"
+  ],
+  [
+   "转账",
+   "zhuǎn zhàng",
+   "money transfer; to transfer funds"
+  ],
+  [
+   "活跃用户",
+   "huó yuè yòng hù",
+   "active user"
+  ],
+  [
+   "覆盖",
+   "fù gài",
+   "to cover; to cover a range of"
+  ],
+  [
+   "核心",
+   "hé xīn",
+   "core; central"
+  ],
+  [
+   "青少年文化",
+   "qīng shào nián wén huà",
+   "youth culture"
+  ],
+  [
+   "社交互动",
+   "shè jiāo hù dòng",
+   "social interaction"
+  ],
+  [
+   "方言翻译",
+   "fāng yán fān yì",
+   "dialect translation"
+  ],
+  [
+   "地域文化",
+   "dì yù wén huà",
+   "regional culture"
+  ],
+  [
+   "科普计划",
+   "kē pǔ jì huà",
+   "science popularization programme"
+  ],
+  [
+   "文化传播",
+   "wén huà chuán bō",
+   "cultural dissemination"
+  ],
+  [
+   "教育推广",
+   "jiào yù tuī guǎng",
+   "education promotion"
+  ],
+  [
+   "影响力",
+   "yǐng xiǎng lì",
+   "influence; clout"
+  ],
+  [
+   "播放量",
+   "bō fàng liàng",
+   "number of views/plays"
+  ],
+  [
+   "名人",
+   "míng rén",
+   "celebrity; famous person"
+  ],
+  [
+   "普通用户",
+   "pǔ tōng yòng hù",
+   "ordinary user"
+  ],
+  [
+   "达人",
+   "dá rén",
+   "expert; influencer; master"
+  ],
+  [
+   "草根",
+   "cǎo gēn",
+   "grassroots; ordinary people"
+  ],
+  [
+   "桥梁",
+   "qiáo liáng",
+   "bridge; link"
+  ],
+  [
+   "价值观",
+   "jià zhí guān",
+   "values; value system"
+  ],
+  [
+   "社区氛围",
+   "shè qū fēn wéi",
+   "community atmosphere"
+  ],
+  [
+   "消费决策",
+   "xiāo fèi jué cè",
+   "consumer decision-making"
+  ],
+  [
+   "美妆用品",
+   "měi zhuāng yòng pǐn",
+   "beauty products"
+  ],
+  [
+   "信任度",
+   "xìn rèn dù",
+   "level of trust; credibility"
+  ],
+  [
+   "互动性",
+   "hù dòng xìng",
+   "interactivity"
+  ],
+  [
+   "电商业务",
+   "diàn shāng yè wù",
+   "e-commerce business"
+  ],
+  [
+   "消费升级",
+   "xiāo fèi shēng jí",
+   "consumption upgrading"
+  ],
+  [
+   "商业奇迹",
+   "shāng yè qí jī",
+   "commercial miracle"
+  ],
+  [
+   "缩影",
+   "suō yǐng",
+   "microcosm; epitome"
+  ],
+  [
+   "消费观念",
+   "xiāo fèi guān niàn",
+   "consumption attitudes; spending values"
+  ]
+ ],
+ "patterns": [
+  [
+   "Action + 以便(+能) + Outcome",
+   "yǐ biàn",
+   "in order to; so that; to facilitate a desired result"
+  ],
+  [
+   "想+Q-word+就+Q-word",
+   "xiǎng + yí wèn cí + jiù + yí wèn cí",
+   "to follow whatever/whoever/wherever one wants; indefinite reference with question pronouns"
+  ]
+ ]
+}

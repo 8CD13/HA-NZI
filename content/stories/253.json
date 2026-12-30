@@ -1,0 +1,375 @@
+{
+ "id": 253,
+ "ref": "v2-8.3",
+ "title": "城市里的螺丝钉",
+ "en": "The Screws in the City",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "超级大都市",
+ "themeEn": [
+  "Megacities"
+ ],
+ "edx": 4,
+ "sub": "4A",
+ "level": "HSK 5–6",
+ "mins": "7 min",
+ "body": [
+  [
+   "p",
+   "在中国的繁华城市里，有一群特殊的群体——他们穿着朴素，口语中带有浓厚的乡土气息，眼神里闪烁着坚定与希望。这些人被称为城市的“螺丝钉”——农民工。来自遥远乡村的他们，为了谋生，远离故土，涌入城市的怀抱，成为城市建设中不可或缺的力量。"
+  ],
+  [
+   "p",
+   "丁立杰就是这样一位农民工，他出生在中国西部的一个贫困村庄。随着农业逐渐机械化，对人力的需求减少，丁立杰的家庭陷入经济困境。面对生计的压力，丁立杰决定前往东部沿海城市，寻找改变命运的机会。"
+  ],
+  [
+   "p",
+   "抵达城市之后，丁立杰面临的第一个挑战就是文化和生活方式的巨大差异。城市的喧嚣繁华与乡村的宁静简朴形成了鲜明对比。他开始在建筑工地工作，成了城市发展中的一个小小“螺丝钉”。尽管工作艰辛、待遇微薄，丁立杰仍然坚持了下去，因为他相信这里能给他带来改变生活的机会。"
+  ],
+  [
+   "p",
+   "丁立杰在城市的生活并不容易。他的收入虽然比在农村要高不少，但城市的消费水平也比农村要高。尤其是当他想存钱为家里的老人和孩子提供更好的生活时，压力更大。然而，在丁立杰的辛勤劳动下，老家的房子翻新了，他的儿子也考上了大学，丁立杰认为这一切的付出都是值得的。"
+  ],
+  [
+   "p",
+   "丁立杰的故事是无数农民工在城市打拼生活的缩影。他们虽然被称为“农民工”，但在城市建设中发挥着不可替代的作用。正如丁立杰一样，每一个在城市中努力的农民工都是支撑着城市发展的“螺丝钉”。尽管他们面临着种种挑战和不公平，但他们依然坚持着，用自己的汗水和智慧，为城市的繁荣稳定做出了自己的贡献。因此，认识到并正视这些贡献，改善农民工的工作和生活条件，不仅是对他们劳动成果的基本尊重，也是中国社会应承担的责任和义务。"
+  ]
+ ],
+ "qa": [
+  [
+   "What are the characteristics of migrant workers? (Write any two details)",
+   "Simple clothing; strong rural accents"
+  ],
+  [
+   "What are migrant workers in cities also called?",
+   "The \"Screws of the city\""
+  ],
+  [
+   "How did Ding Lijie’s family become poor? (Write two details)",
+   "Agricultural mechanization, reduced labour demand"
+  ],
+  [
+   "Why did Ding Lijie go to the eastern coastal cities?",
+   "To seek opportunities for a better life"
+  ],
+  [
+   "What was the first challenge Ding Lijie faced when he arrived in the city?",
+   "Cultural and lifestyle differences"
+  ],
+  [
+   "What differences did Ding Lijie notice between the city and the countryside when he first arrived? (Provide two details.)",
+   "Urban noise vs rural tranquility; prosperity vs simplicity"
+  ],
+  [
+   "Despite the hard work and low pay, why did Ding Lijie continue to work on the construction site?",
+   "Believed it offered life-changing opportunities"
+  ],
+  [
+   "How is Ding Lijie’s income in the city compared to that in the countryside?",
+   "Higher than rural income"
+  ],
+  [
+   "Why does Ding Lijie want to save money?",
+   "To provide a better life for his elderly parents and children"
+  ],
+  [
+   "What two factors make Ding Lijie feel that his efforts are worthwhile?",
+   "Renovated family home; son's university admission"
+  ],
+  [
+   "What does Ding Lijie’s story represent?",
+   "The lives and struggles of countless migrant workers in the cities"
+  ],
+  [
+   "How can we respect the labour of these migrant workers? (Write two details)",
+   "Recognise their contributions; improve working and living conditions"
+  ]
+ ],
+ "glossary": [
+  [
+   "喧嚣",
+   "to clamor; to make noise",
+   "xuānxiāo"
+  ],
+  [
+   "微薄",
+   "scanty; meager",
+   "wēibó"
+  ],
+  [
+   "简朴",
+   "simple; frugal",
+   "jiǎn pǔ"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "繁华",
+   "fán huá",
+   "bustling; prosperous"
+  ],
+  [
+   "特殊群体",
+   "tè shū qún tǐ",
+   "special group"
+  ],
+  [
+   "朴素",
+   "pǔ sù",
+   "plain; simple"
+  ],
+  [
+   "口语",
+   "kǒu yǔ",
+   "spoken language"
+  ],
+  [
+   "乡土气息",
+   "xiāng tǔ qì xī",
+   "rural flavour"
+  ],
+  [
+   "眼神",
+   "yǎn shén",
+   "eyes; gaze"
+  ],
+  [
+   "闪烁",
+   "shǎn shuò",
+   "glimmer; sparkle"
+  ],
+  [
+   "坚定",
+   "jiān dìng",
+   "firm; determined"
+  ],
+  [
+   "螺丝钉",
+   "luó sī dīng",
+   "screw"
+  ],
+  [
+   "农民工",
+   "nóng mín gōng",
+   "migrant worker"
+  ],
+  [
+   "遥远乡村",
+   "yáo yuǎn xiāng cūn",
+   "distant village"
+  ],
+  [
+   "谋生",
+   "móu shēng",
+   "make a living"
+  ],
+  [
+   "远离故土",
+   "yuǎn lí gù tǔ",
+   "leave one's homeland"
+  ],
+  [
+   "怀抱",
+   "huái bào",
+   "embrace"
+  ],
+  [
+   "不可或缺",
+   "bù kě huò quē",
+   "indispensable"
+  ],
+  [
+   "贫困村庄",
+   "pín kùn cūn zhuāng",
+   "impoverished village"
+  ],
+  [
+   "机械化",
+   "jī xiè huà",
+   "mechanisation"
+  ],
+  [
+   "人力",
+   "rén lì",
+   "manpower"
+  ],
+  [
+   "经济困境",
+   "jīng jì kùn jìng",
+   "economic hardship"
+  ],
+  [
+   "生计压力",
+   "shēng jì yā lì",
+   "pressure of livelihood"
+  ],
+  [
+   "东部沿海城市",
+   "dōng bù yán hǎi chéng shì",
+   "eastern coastal city"
+  ],
+  [
+   "改变命运",
+   "gǎi biàn mìng yùn",
+   "change one's fate"
+  ],
+  [
+   "抵达",
+   "dǐ dá",
+   "arrive"
+  ],
+  [
+   "文化差异",
+   "wén huà chā yí",
+   "cultural difference"
+  ],
+  [
+   "喧嚣繁华",
+   "xuān xiāo fán huá",
+   "hustle and bustle"
+  ],
+  [
+   "宁静简朴",
+   "níng jìng jiǎn pǔ",
+   "quiet and simple"
+  ],
+  [
+   "鲜明对比",
+   "xiān míng duì bǐ",
+   "sharp contrast"
+  ],
+  [
+   "建筑工地",
+   "jiàn zhù gōng dì",
+   "construction site"
+  ],
+  [
+   "艰辛",
+   "jiān xīn",
+   "arduous; hard"
+  ],
+  [
+   "待遇微薄",
+   "dài yù wēi bó",
+   "low pay"
+  ],
+  [
+   "坚持",
+   "jiān chí",
+   "persist; persevere"
+  ],
+  [
+   "收入",
+   "shōu rù",
+   "income"
+  ],
+  [
+   "消费水平",
+   "xiāo fèi shuǐ píng",
+   "consumption level"
+  ],
+  [
+   "存钱",
+   "cún qián",
+   "save money"
+  ],
+  [
+   "老人",
+   "lǎo rén",
+   "elderly"
+  ],
+  [
+   "翻新",
+   "fān xīn",
+   "renovate"
+  ],
+  [
+   "考上大学",
+   "kǎo shàng dà xué",
+   "gain admission to university"
+  ],
+  [
+   "付出",
+   "fù chū",
+   "effort; contribution"
+  ],
+  [
+   "值得",
+   "zhí dé",
+   "worthwhile; deserve"
+  ],
+  [
+   "无数",
+   "wú shù",
+   "countless"
+  ],
+  [
+   "打拼",
+   "dǎ pīn",
+   "struggle; hustle"
+  ],
+  [
+   "缩影",
+   "suō yǐng",
+   "microcosm"
+  ],
+  [
+   "不可替代",
+   "bù kě tì dài",
+   "irreplaceable"
+  ],
+  [
+   "不公平",
+   "bù gōng píng",
+   "unfair"
+  ],
+  [
+   "汗水",
+   "hàn shuǐ",
+   "sweat"
+  ],
+  [
+   "智慧",
+   "zhì huì",
+   "wisdom"
+  ],
+  [
+   "繁荣稳定",
+   "fán róng wěn dìng",
+   "prosperity and stability"
+  ],
+  [
+   "正视",
+   "zhèng shì",
+   "face up to"
+  ],
+  [
+   "劳动成果",
+   "láo dòng chéng guǒ",
+   "fruits of labour"
+  ],
+  [
+   "尊重",
+   "zūn zhòng",
+   "respect"
+  ],
+  [
+   "责任义务",
+   "zé rèn yì wù",
+   "responsibility and obligation"
+  ]
+ ],
+ "patterns": [
+  [
+   "Subj + 一连 + Verb + (Time) + Obj",
+   "tā yī lián yán jiū le jǐ zhōu de pín fù chā jù wèn tí",
+   "Expressing a series of consecutive actions carried on without interruption over a period of time."
+  ],
+  [
+   "Subj + 给 + Recipient (+ Verb Phrase) / 为 + Person/Party + Verb/Adj",
+   "qǐ yè jiā gěi pín kùn dì qū juān zèng le xǔ duō shū jí；xǔ duō zhì yuàn zhě wèi jiǎn shǎo chéng shì pín fù chā jù ér nǔ lì gōng zuò",
+   "Both mean 'for': 给 suggests generosity or offering a service; 为 is more formal and denotes acting on behalf of someone."
+  ]
+ ]
+}

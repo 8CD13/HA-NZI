@@ -1,0 +1,259 @@
+{
+ "id": 231,
+ "ref": "v2-6.1",
+ "title": "中国的环境保护",
+ "en": "The Environmental Protection in China",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "环境保护",
+ "themeEn": [
+  "Environmental protection"
+ ],
+ "edx": 3,
+ "sub": "3B",
+ "level": "HSK 5–6",
+ "mins": "8 min",
+ "body": [
+  [
+   "p",
+   "近年来，中国在环境保护方面取得了非常明显的进步。政府和社会各界共同努力，通过多种措施来提升环境保护意识，维护生态平衡，实现可持续发展。"
+  ],
+  [
+   "p",
+   "为了加强环境保护，中国政府制定和实施了一系列政策、法律和法规。例如，政府订立了减排目标，明确规定了二氧化碳等温室气体的排放标准，并采取措施来减少排放。同时，政府还加强了对破坏环境行为的惩罚力度，对违反环保法规的企业进行罚款，确保它们承担起环保的责任。"
+  ],
+  [
+   "p",
+   "为了恢复生态平衡，政府还积极开展绿化运动，种植了大量的树木，保护野生动植物的栖息地。这不仅有助于改善空气质量，还能有效防止水土流失，保护生态环境。通过这些措施，中国的森林面积逐年增加，生态环境也得到了明显的改善。"
+  ],
+  [
+   "p",
+   "此外，中国大力发展再生能源，如风能、太阳能和水能等，减少对传统化石燃料的依赖。使用这些清洁能源，既减少了污染，也提高了能源使用效率，有助于经济的持续健康发展。政府还鼓励企业和家庭使用可再生能源，倡导低碳生活方式。"
+  ],
+  [
+   "p",
+   "环保不仅是政府的责任，企业和普通市民也应该参与其中。政府通过制定规定和签署协议，引导企业采取环保措施，减少废物排放，保护环境。同时，社会各界加强对企业环保行为的监督，推动企业自觉履行环保责任。除此之外，政府和非政府组织通过宣传和教育活动，向公众普及环保知识，增强人们的环保意识，让更多人参与到环境保护的行动中来。"
+  ],
+  [
+   "p",
+   "在环境保护中，预防与处理同样重要。政府加强对工业排放的监控，推广清洁生产技术，以减少污染源。同时，对于已经存在的污染问题，政府和企业共同努力，采取有效的处理措施，恢复被破坏的环境。例如，治理废水、废气和废渣，改善土壤和水质，恢复生态系统。"
+  ],
+  [
+   "p",
+   "总之，环境保护是关系到每个人、每个企业和整个社会的长期任务。只有通过政府、企业和公众的共同努力，才能有效应对环境挑战，创造一个干净、健康、可持续的生活环境。"
+  ]
+ ],
+ "qa": [],
+ "glossary": [
+  [
+   "栖息地",
+   "habitat",
+   "qī xī dì"
+  ],
+  [
+   "水质",
+   "water quality",
+   "shuǐ zhì"
+  ],
+  [
+   "污染源",
+   "pollution source",
+   "wū rǎn yuán"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "环境保护",
+   "huán jìng bǎo hù",
+   "environmental protection"
+  ],
+  [
+   "政策",
+   "zhèng cè",
+   "policy"
+  ],
+  [
+   "法律",
+   "fǎ lǜ",
+   "law"
+  ],
+  [
+   "减排目标",
+   "jiǎn pái mù biāo",
+   "emission reduction target"
+  ],
+  [
+   "二氧化碳",
+   "èr yǎng huà tàn",
+   "carbon dioxide"
+  ],
+  [
+   "排放标准",
+   "pái fàng biāo zhǔn",
+   "emission standard"
+  ],
+  [
+   "违反",
+   "wéi fǎn",
+   "to violate"
+  ],
+  [
+   "罚款",
+   "fá kuǎn",
+   "to impose a fine"
+  ],
+  [
+   "恢复",
+   "huī fù",
+   "to restore; to recover"
+  ],
+  [
+   "绿化运动",
+   "lǜ huà yùn dòng",
+   "greening campaign"
+  ],
+  [
+   "野生动植物",
+   "yě shēng dòng zhí wù",
+   "wild fauna and flora"
+  ],
+  [
+   "栖息地",
+   "qī xī dì",
+   "habitat"
+  ],
+  [
+   "水土流失",
+   "shuǐ tǔ liú shī",
+   "soil erosion"
+  ],
+  [
+   "再生能源",
+   "zài shēng néng yuán",
+   "renewable energy"
+  ],
+  [
+   "风能",
+   "fēng néng",
+   "wind energy"
+  ],
+  [
+   "太阳能",
+   "tài yáng néng",
+   "solar energy"
+  ],
+  [
+   "水能",
+   "shuǐ néng",
+   "hydropower"
+  ],
+  [
+   "化石燃料",
+   "huà shí rán liào",
+   "fossil fuel"
+  ],
+  [
+   "清洁能源",
+   "qīng jié néng yuán",
+   "clean energy"
+  ],
+  [
+   "使用效率",
+   "shǐ yòng xiào lǜ",
+   "energy efficiency"
+  ],
+  [
+   "可再生能源",
+   "kě zài shēng néng yuán",
+   "renewable energy"
+  ],
+  [
+   "低碳生活",
+   "dī tàn shēng huó",
+   "low-carbon lifestyle"
+  ],
+  [
+   "市民",
+   "shì mín",
+   "citizen; resident"
+  ],
+  [
+   "签署协议",
+   "qiān shǔ xié yì",
+   "to sign an agreement"
+  ],
+  [
+   "监督",
+   "jiān dū",
+   "supervision; to oversee"
+  ],
+  [
+   "自觉",
+   "zì jué",
+   "conscious; on one’s own initiative"
+  ],
+  [
+   "履行",
+   "lǚ xíng",
+   "to fulfil (a duty)"
+  ],
+  [
+   "非政府组织",
+   "fēi zhèng fǔ zǔ zhī",
+   "non-governmental organisation (NGO)"
+  ],
+  [
+   "监控",
+   "jiān kòng",
+   "monitoring"
+  ],
+  [
+   "清洁生产",
+   "qīng jié shēng chǎn",
+   "clean production"
+  ],
+  [
+   "污染源",
+   "wū rǎn yuán",
+   "pollution source"
+  ],
+  [
+   "治理",
+   "zhì lǐ",
+   "to tackle; to govern"
+  ],
+  [
+   "废气",
+   "fèi qì",
+   "waste gas"
+  ],
+  [
+   "废渣",
+   "fèi zhā",
+   "solid waste"
+  ],
+  [
+   "长期任务",
+   "cháng qī rèn wu",
+   "long-term task"
+  ],
+  [
+   "公众",
+   "gōng zhòng",
+   "the public"
+  ]
+ ],
+ "patterns": [
+  [
+   "按照 + 标准 / 规定 / 要求",
+   "àn zhào + biāo zhǔn / guī dìng / yāo qiú",
+   "按照 = according to; actions are taken following a criterion, standard or example (按照环保法律要求……)."
+  ],
+  [
+   "随着 + 趋势，主语 + 谓语",
+   "suí zhe + qū shì, zhǔ yǔ + wèi yǔ",
+   "随着 + trend, and the main clause shows a corresponding shift, reflecting a broad trend such as economic growth."
+  ]
+ ]
+}

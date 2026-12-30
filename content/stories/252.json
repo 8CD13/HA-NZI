@@ -1,0 +1,348 @@
+{
+ "id": 252,
+ "ref": "v2-8.2",
+ "title": "中国超级都市的标志：北上广深",
+ "en": "Icons of China's Megacities: Beijing, Shanghai, Guangzhou, Shenzhen",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "超级大都市",
+ "themeEn": [
+  "Megacities"
+ ],
+ "edx": 4,
+ "sub": "4A",
+ "level": "HSK 5–6",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "在过去的几十年里，中国的城市化进程以前所未有的速度发展。尤其是那些常住人口超过1000万的超大城市，成为推动国家经济和社会发展的重要力量。根据2014年的定义，超大城市是指城区常住人口超过1000万的城市。到2022年末，中国已拥有超过10个这样的城市，它们不仅是中国的经济引擎，也在国际舞台上发挥着重要作用。"
+  ],
+  [
+   "p",
+   "北京作为国家的政治、文化中心，拥有数千年的历史和丰富的文化遗产。从故宫到天坛，北京的历史遗迹不仅吸引了全世界的游客，也让这座城市成为中国文化传承的象征。"
+  ],
+  [
+   "p",
+   "上海这个曾经的小城市，如今已发展成为一个充满活力的国际大都市。它以其惊人的经济发展速度和独特的城市魅力成为“魔都”。上海不仅是中国的经济中心，还是一个重要的国际贸易和金融中心，其影响力远远超出了国界。"
+  ],
+  [
+   "p",
+   "广州被誉为“南国之珠”，以其开放和包容著称。作为历史上海上丝绸之路的起点之一，广州不仅是中国南部的经济中心，也是一个文化多样性的典范，充满了独特的地方特色和国际元素的交融。"
+  ],
+  [
+   "p",
+   "深圳的故事是中国改革开放最引人注目的案例之一。深圳在短短几十年内从一个沿海小镇转变为一个国际化的现代都市，成为高新技术和创新的象征，展示了中国经济快速发展的活力。"
+  ],
+  [
+   "p",
+   "尽管中国的超大城市在经济、文化、科技等多个方面取得了显著成就，但它们也面临着如交通拥堵、环境污染、住房紧张等一系列城市化进程中的普遍问题。这些问题的存在，提示人们必须在追求经济增长的同时，寻找到可持续发展的道路。"
+  ]
+ ],
+ "qa": [
+  [
+   "According to the article, what is the key force driving the country’s economic and social development?",
+   "Megacities (with over 10 million permanent residents)"
+  ],
+  [
+   "What type of city is referred to as a megacity?",
+   "Urban areas with over 10 million permanent residents"
+  ],
+  [
+   "What roles do Chinese megacities play domestically and internationally? (Write two details)",
+   "Domestic economic engines, international influencers"
+  ],
+  [
+   "What role does Beijing play in China?",
+   "Political and cultural center"
+  ],
+  [
+   "What are the significances of Beijing’s historical sites? (Write two details)",
+   "Global tourist attractions, symbols of cultural heritage"
+  ],
+  [
+   "Why is Shanghai called the “Magic City”? (Write two details)",
+   "Rapid economic growth, unique urban charm"
+  ],
+  [
+   "What is Shanghai’s status in China and the world? (Write two details)",
+   "China's economic centre; an important international trade and financial centre"
+  ],
+  [
+   "In which two aspects is Guangzhou famous?",
+   "Openness; inclusiveness"
+  ],
+  [
+   "In which area is Guangzhou the economic centre?",
+   "Southern China"
+  ],
+  [
+   "How has Shenzhen transformed in the past few decades?",
+   "From coastal town to modern tech metropolis"
+  ],
+  [
+   "What does Shenzhen symbolise in China?",
+   "High-tech innovation"
+  ],
+  [
+   "What problems can arise during urbanisation? (Write three details)",
+   "Traffic congestion, pollution, housing shortages"
+  ],
+  [
+   "What balance needs to be achieved in the process of urbanisation?",
+   "Economic growth with sustainable development"
+  ]
+ ],
+ "glossary": [
+  [
+   "著称",
+   "to be widely known as",
+   "zhùchēng"
+  ],
+  [
+   "遗迹",
+   "trace; vestige; historical remains",
+   "yíjì"
+  ],
+  [
+   "魔",
+   "(bound form) evil spirit; devil; (prefix) supernatural",
+   "mó"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "城市化进程",
+   "chéng shì huà jìn chéng",
+   "urbanisation process"
+  ],
+  [
+   "前所未有",
+   "qián suǒ wèi yǒu",
+   "unprecedented"
+  ],
+  [
+   "速度",
+   "sù dù",
+   "speed"
+  ],
+  [
+   "常住人口",
+   "cháng zhù rén kǒu",
+   "permanent residents"
+  ],
+  [
+   "超大城市",
+   "chāo dà chéng shì",
+   "megacity"
+  ],
+  [
+   "经济引擎",
+   "jīng jì yǐn qíng",
+   "economic engine"
+  ],
+  [
+   "国际舞台",
+   "guó jì wǔ tái",
+   "international stage"
+  ],
+  [
+   "政治中心",
+   "zhèng zhì zhōng xīn",
+   "political centre"
+  ],
+  [
+   "文化中心",
+   "wén huà zhōng xīn",
+   "cultural centre"
+  ],
+  [
+   "文化遗产",
+   "wén huà yí chǎn",
+   "cultural heritage"
+  ],
+  [
+   "历史遗迹",
+   "lì shǐ yí jì",
+   "historical sites; relics"
+  ],
+  [
+   "游客",
+   "yóu kè",
+   "tourist"
+  ],
+  [
+   "文化传承",
+   "wén huà chuán chéng",
+   "cultural transmission"
+  ],
+  [
+   "象征",
+   "xiàng zhēng",
+   "symbol"
+  ],
+  [
+   "充满活力",
+   "chōng mǎn huó lì",
+   "vibrant; full of energy"
+  ],
+  [
+   "国际大都市",
+   "guó jì dà dū shì",
+   "international metropolis"
+  ],
+  [
+   "城市魅力",
+   "chéng shì mèi lì",
+   "city charm"
+  ],
+  [
+   "经济中心",
+   "jīng jì zhōng xīn",
+   "economic centre"
+  ],
+  [
+   "国际贸易",
+   "guó jì mào yì",
+   "international trade"
+  ],
+  [
+   "金融中心",
+   "jīn róng zhōng xīn",
+   "financial centre"
+  ],
+  [
+   "影响力",
+   "yǐng xiǎng lì",
+   "influence"
+  ],
+  [
+   "国界",
+   "guó jiè",
+   "national border"
+  ],
+  [
+   "开放",
+   "kāi fàng",
+   "open; open-minded"
+  ],
+  [
+   "包容",
+   "bāo róng",
+   "inclusive; tolerant"
+  ],
+  [
+   "海上丝绸之路",
+   "hǎi shàng sī chóu zhī lù",
+   "Maritime Silk Road"
+  ],
+  [
+   "起点",
+   "qǐ diǎn",
+   "starting point"
+  ],
+  [
+   "文化多样性",
+   "wén huà duō yàng xìng",
+   "cultural diversity"
+  ],
+  [
+   "典范",
+   "diǎn fàn",
+   "model; exemplar"
+  ],
+  [
+   "地方特色",
+   "dì fāng tè sè",
+   "local characteristics"
+  ],
+  [
+   "国际元素",
+   "guó jì yuán sù",
+   "international elements"
+  ],
+  [
+   "交融",
+   "jiāo róng",
+   "blending; integration"
+  ],
+  [
+   "引人注目",
+   "yǐn rén zhù mù",
+   "striking; eye-catching"
+  ],
+  [
+   "案例",
+   "àn lì",
+   "case"
+  ],
+  [
+   "沿海小镇",
+   "yán hǎi xiǎo zhèn",
+   "coastal town"
+  ],
+  [
+   "国际化",
+   "guó jì huà",
+   "internationalisation"
+  ],
+  [
+   "高新技术",
+   "gāo xīn jì shù",
+   "high and new technology"
+  ],
+  [
+   "活力",
+   "huó lì",
+   "vitality"
+  ],
+  [
+   "显著成就",
+   "xiǎn zhù chéng jiù",
+   "remarkable achievements"
+  ],
+  [
+   "交通拥堵",
+   "jiāo tōng yōng dǔ",
+   "traffic congestion"
+  ],
+  [
+   "环境污染",
+   "huán jìng wū rǎn",
+   "environmental pollution"
+  ],
+  [
+   "住房紧张",
+   "zhù fáng jǐn zhāng",
+   "housing shortage"
+  ],
+  [
+   "普遍问题",
+   "pǔ biàn wèn tí",
+   "common problems"
+  ],
+  [
+   "可持续发展",
+   "kě chí xù fā zhǎn",
+   "sustainable development"
+  ],
+  [
+   "道路",
+   "dào lù",
+   "path; way"
+  ]
+ ],
+ "patterns": [
+  [
+   "要么 + Option A，要么 + Option B",
+   "yào me tí gāo zuì dī gōng zī，yào me zēng jiā shè huì fú lì",
+   "Presenting two alternatives; either one or the other must be chosen."
+  ],
+  [
+   "当 + Phrase (+ 时候/时)，……",
+   "dāng wǒ dú dào guān yú pín fù chā jù de bào dào shí，wǒ lì kè xiǎng dào le shè huì de bù píng děng",
+   "Meaning 'when': introduces a time clause; 时候/时 may be omitted."
+  ]
+ ]
+}

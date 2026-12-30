@@ -1,0 +1,309 @@
+{
+ "id": 236,
+ "ref": "v2-10.2",
+ "title": "电商之路：中英贸易的新时代",
+ "en": "The E-commerce Path: A New Era of Sino-British Trade",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "贸易",
+ "themeEn": [
+  "Trade"
+ ],
+ "edx": 4,
+ "sub": "4B",
+ "level": "HSK 6+",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "杜威从一所英国大学毕业后，因为家族有从事服装生意的传统，他选择了在英国自主创业，而不是寻找工作。他认为，英国的在线购物市场一直保持活跃，尤其是在疫情之后，线上购物需求急剧增长。考虑到英国服装市场的巨大潜力和家族企业能够提供的优质低价服装，他相信服装电商将是一项利润丰厚的事业。"
+  ],
+  [
+   "p",
+   "在英国注册公司简单快捷，仅需在线提交必要信息并支付不到20英镑的费用，即可在几天内完成注册。这种高效的营商环境极大增强了杜威对自己电商事业的信心。"
+  ],
+  [
+   "p",
+   "根据世界银行发布的《2019年营商环境报告》（2019 Business Environment Report），英国在欧洲十大经济体中排名首位，在开办企业、获得电信许可等方面都处于领先位置。这样的环境无疑为杜威以及其他电商创业者提供了良好的起步平台。"
+  ],
+  [
+   "p",
+   "杜威的办公地点位于一个充满活力的创业社区。得益于透明的信息、合理的费用和优质的服务，这里聚集了众多初创企业，拥有浓厚的创业氛围。在这样一个平等、开放且有序的市场环境中，杜威和许多年轻的创业者都能找到自己的立足之地。"
+  ],
+  [
+   "p",
+   "为了吸引更多创业者和投资者，英国政府推出了一系列政策，包括税收优惠和签证政策的简化，这些措施大大降低了创业门槛，提高了电商创业的吸引力。杜威认为，这些政策对他决定在英国创办电商产生了决定性的影响。"
+  ],
+  [
+   "p",
+   "杜威的故事反映了许多寻求电商创业机会的年轻人勇敢追梦的情景。在全球化的背景下，中英两国的紧密合作为他们提供了无限机遇。面对未来，杜威和许多年轻人将继续在这条充满挑战与机遇的电商道路上勇往直前。"
+  ]
+ ],
+ "qa": [
+  [
+   "Why did Du Wei choose to start his own business in the UK rather than look for a job?",
+   "Family tradition in garment business"
+  ],
+  [
+   "What changes have occurred in the UK online shopping market after the pandemic?",
+   "Significant surge in online shopping demand"
+  ],
+  [
+   "What are the reasons Du Wei chose to do e-commerce in clothing? (Write two details)",
+   "Huge market potential; access to high-quality and low-cost clothing through the family business"
+  ],
+  [
+   "What are the two requirements to register a company in the UK?",
+   "Online information submission; payment of a fee of less than £20"
+  ],
+  [
+   "Why is Du Wei confident about his e-commerce business?",
+   "The UK's efficient business environment"
+  ],
+  [
+   "Which organisation published the 2019 Business Environment Report?",
+   "World Bank"
+  ],
+  [
+   "In the 2019 Business Environment Report, what is the UK’s ranking in Europe?",
+   "Top among Europe's top 10 economies"
+  ],
+  [
+   "What areas is the UK leading in the 2019 Business Environment Report? (Write two details)",
+   "Business startup procedures; telecom licensing"
+  ],
+  [
+   "Where is Du Wei’s office located?",
+   "Vibrant startup community"
+  ],
+  [
+   "Why are there many start-ups in the area where Du Wei’s office is located? (Write three details)",
+   "Transparent information; reasonable costs; quality services"
+  ],
+  [
+   "What policies has the UK government introduced to attract entrepreneurs and investors? (Write two details)",
+   "Tax incentives; simplified visa policies"
+  ],
+  [
+   "In the context of globalisation, what does the close cooperation between China and the UK provide for young entrepreneurs?",
+   "Unlimited entrepreneurial opportunities"
+  ]
+ ],
+ "glossary": [
+  [
+   "杜威",
+   "Du Wei (1982-), Shanghai soccer star; Dewey (name)",
+   "DùWēi"
+  ],
+  [
+   "疫情",
+   "epidemic; pandemic",
+   "yì qíng"
+  ],
+  [
+   "经济体",
+   "economy",
+   "jīng jì tǐ"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "自主创业",
+   "zì zhǔ chuàng yè",
+   "start one's own business"
+  ],
+  [
+   "服装生意",
+   "fú zhuāng shēng yi",
+   "clothing trade"
+  ],
+  [
+   "在线购物",
+   "zài xiàn gòu wù",
+   "online shopping"
+  ],
+  [
+   "活跃",
+   "huó yuè",
+   "active; vibrant"
+  ],
+  [
+   "疫情",
+   "yì qíng",
+   "pandemic"
+  ],
+  [
+   "需求",
+   "xū qiú",
+   "demand"
+  ],
+  [
+   "急剧增长",
+   "jí jù zēng zhǎng",
+   "sharp increase"
+  ],
+  [
+   "潜力",
+   "qián lì",
+   "potential"
+  ],
+  [
+   "家族企业",
+   "jiā zú qǐ yè",
+   "family business"
+  ],
+  [
+   "优质低价",
+   "yōu zhì dī jià",
+   "high quality at low prices"
+  ],
+  [
+   "电商",
+   "diàn shāng",
+   "e-commerce"
+  ],
+  [
+   "利润丰厚",
+   "lì rùn fēng hòu",
+   "highly profitable"
+  ],
+  [
+   "注册公司",
+   "zhù cè gōng sī",
+   "register a company"
+  ],
+  [
+   "提交信息",
+   "tí jiāo xìn xī",
+   "submit information"
+  ],
+  [
+   "支付",
+   "zhī fù",
+   "pay"
+  ],
+  [
+   "英镑",
+   "yīng bàng",
+   "British pound"
+  ],
+  [
+   "费用",
+   "fèi yòng",
+   "fee; cost"
+  ],
+  [
+   "营商环境",
+   "yíng shāng huán jìng",
+   "business environment"
+  ],
+  [
+   "增强",
+   "zēng qiáng",
+   "strengthen"
+  ],
+  [
+   "信心",
+   "xìn xīn",
+   "confidence"
+  ],
+  [
+   "世界银行",
+   "shì jiè yín háng",
+   "World Bank"
+  ],
+  [
+   "排名首位",
+   "pái míng shǒu wèi",
+   "rank first"
+  ],
+  [
+   "经济体",
+   "jīng jì tǐ",
+   "economy"
+  ],
+  [
+   "电信许可",
+   "diàn xìn xǔ kě",
+   "telecommunications licence"
+  ],
+  [
+   "创业者",
+   "chuàng yè zhě",
+   "entrepreneur"
+  ],
+  [
+   "透明",
+   "tòu míng",
+   "transparent"
+  ],
+  [
+   "初创企业",
+   "chū chuāng qǐ yè",
+   "start-up company"
+  ],
+  [
+   "创业氛围",
+   "chuàng yè fēn wéi",
+   "entrepreneurial atmosphere"
+  ],
+  [
+   "立足之地",
+   "lì zú zhī dì",
+   "foothold"
+  ],
+  [
+   "投资者",
+   "tóu zī zhě",
+   "investor"
+  ],
+  [
+   "推出",
+   "tuī chū",
+   "launch (a policy)"
+  ],
+  [
+   "税收优惠",
+   "shuì shōu yōu huì",
+   "tax incentives"
+  ],
+  [
+   "签证政策",
+   "qiān zhèng zhèng cè",
+   "visa policy"
+  ],
+  [
+   "简化",
+   "jiǎn huà",
+   "simplify"
+  ],
+  [
+   "创业门槛",
+   "chuàng yè mén kǎn",
+   "threshold for starting a business"
+  ],
+  [
+   "吸引力",
+   "xī yǐn lì",
+   "attractiveness"
+  ],
+  [
+   "决定性",
+   "jué dìng xìng",
+   "decisive"
+  ]
+ ],
+ "patterns": [
+  [
+   "没有 + (Obj/Subj) + 这么 + (Adj/Verb) + Other Elements",
+   "guó jì mào yì méi yǒu wǒ men xiǎng xiàng de zhè me jiǎn dān",
+   "'not as … as …' — 没有……这么…… indicates something does not reach the degree or level of another thing."
+  ],
+  [
+   "Subj + Verb + 来 / 去 + 了",
+   "shū bāo dài lái le / shū bāo dài qù le",
+   "'来' and '去' as directional complements: 来 moves towards the speaker, 去 moves away from the speaker."
+  ]
+ ]
+}

@@ -1,0 +1,344 @@
+{
+ "id": 251,
+ "ref": "v2-8.1",
+ "title": "中国的超级大都市",
+ "en": "China's Megacities",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "超级大都市",
+ "themeEn": [
+  "Megacities"
+ ],
+ "edx": 4,
+ "sub": "4A",
+ "level": "HSK 5–6",
+ "mins": "8 min",
+ "body": [
+  [
+   "p",
+   "在经济高速增长的推动下，中国近年来出现了许多超级大都市，这些城市不仅在经济领域取得了显著的成就，而且在城市化的进程中展示了它们独特的面貌。"
+  ],
+  [
+   "p",
+   "首先，土地改革和城市化是中国超级大都市崛起的重要原因。政府通过合理的土地规划和利用，增加了用于城市建设的土地面积，加速了城市化的步伐。特别是在沿海地区，由于地理位置的优势，这些地区迅速发展为经济繁荣、人口密集的超级大都市。"
+  ],
+  [
+   "p",
+   "其次，超级大都市的发展带来了人口结构的变化。在城市化过程中，许多农村居民迁入城市，他们从农业户口转为非农业户口，获得了更多的就业机会和城市福利。与此同时，户籍制度的改革也使得农村人口更容易融入城市生活。随着城市的扩张，老百姓的生活方式发生了显著变化，从传统的农村生活转向现代城市生活。"
+  ],
+  [
+   "p",
+   "此外，在经济结构转变方面，第一产业（农业）逐渐让位于第二产业（制造业）和第三产业（服务业）。特别是高科技产业的发展，使得这些城市成为创新和科技的中心。许多大城市如北京、上海、深圳等，都是高科技企业的集中地，吸引了大量高素质人才，从而推动了经济的持续增长。"
+  ],
+  [
+   "p",
+   "最后，超级大都市还注重公共设施的建设和福利的提供。公园、图书馆、博物馆等公共设施为居民提供了丰富的休闲和娱乐场所，而医疗、教育等福利的完善则让居民的生活更加便捷和舒适。"
+  ],
+  [
+   "p",
+   "然而，超级大都市的快速发展也带来了一系列挑战。例如，人口过于密集导致了住房需求增加，使得许多人难以承受不断上涨的房价。而拆迁问题也引发了不少社会矛盾，许多居民在城市扩张过程中被迫搬迁，面临生活的不稳定。除此之外，由于人口密集和车辆众多，城市交通压力巨大，尤其是在上下班高峰期，交通堵塞现象更为严重。"
+  ],
+  [
+   "p",
+   "综上所述，中国的超级大都市在展现其经济繁荣和现代化成就的同时，也面临许多挑战。政府需要制定合理的政策和措施，以促进城市的健康发展，为市民创造更加美好的生活环境。"
+  ]
+ ],
+ "qa": [],
+ "glossary": [
+  [
+   "户籍制度",
+   "household registration system",
+   "hù jí zhì dù"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "经济高速增长",
+   "jīng jì gāo sù zēng zhǎng",
+   "rapid economic growth"
+  ],
+  [
+   "城市化",
+   "chéng shì huà",
+   "urbanisation"
+  ],
+  [
+   "进程",
+   "jìn chéng",
+   "process"
+  ],
+  [
+   "面貌",
+   "miàn mào",
+   "appearance; character"
+  ],
+  [
+   "土地改革",
+   "tǔ dì gǎi gé",
+   "land reform"
+  ],
+  [
+   "崛起",
+   "jué qǐ",
+   "rise"
+  ],
+  [
+   "规划",
+   "guī huà",
+   "planning"
+  ],
+  [
+   "利用",
+   "lì yòng",
+   "utilisation"
+  ],
+  [
+   "沿海地区",
+   "yán hǎi dì qū",
+   "coastal areas"
+  ],
+  [
+   "地理位置",
+   "dì lǐ wèi zhì",
+   "geographical location"
+  ],
+  [
+   "优势",
+   "yōu shì",
+   "advantage"
+  ],
+  [
+   "人口密集",
+   "rén kǒu mì jí",
+   "densely populated"
+  ],
+  [
+   "人口结构",
+   "rén kǒu jié gòu",
+   "population structure"
+  ],
+  [
+   "农村居民",
+   "nóng cūn jū mín",
+   "rural residents"
+  ],
+  [
+   "迁入",
+   "qiān rù",
+   "migrate into"
+  ],
+  [
+   "农业户口",
+   "nóng yè hù kǒu",
+   "agricultural household"
+  ],
+  [
+   "非农业户口",
+   "fēi nóng yè hù kǒu",
+   "non-agricultural household"
+  ],
+  [
+   "城市福利",
+   "chéng shì fú lì",
+   "urban welfare"
+  ],
+  [
+   "户籍制度",
+   "hù jí zhì dù",
+   "household registration system"
+  ],
+  [
+   "融入",
+   "róng rù",
+   "integrate into"
+  ],
+  [
+   "扩张",
+   "kuò zhāng",
+   "expansion"
+  ],
+  [
+   "生活方式",
+   "shēng huó fāng shì",
+   "lifestyle"
+  ],
+  [
+   "经济结构",
+   "jīng jì jié gòu",
+   "economic structure"
+  ],
+  [
+   "转变",
+   "zhuǎn biàn",
+   "transformation"
+  ],
+  [
+   "第一产业",
+   "dì yī chǎn yè",
+   "primary industry"
+  ],
+  [
+   "第二产业",
+   "dì èr chǎn yè",
+   "secondary industry"
+  ],
+  [
+   "服务业",
+   "fú wù yè",
+   "service sector"
+  ],
+  [
+   "高科技产业",
+   "gāo kē jì chǎn yè",
+   "high-tech industry"
+  ],
+  [
+   "创新",
+   "chuàng xīn",
+   "innovation"
+  ],
+  [
+   "集中地",
+   "jí zhōng dì",
+   "hub; concentration point"
+  ],
+  [
+   "高素质人才",
+   "gāo sù zhì rén cái",
+   "highly skilled professionals"
+  ],
+  [
+   "持续增长",
+   "chí xù zēng zhǎng",
+   "sustained growth"
+  ],
+  [
+   "公共设施",
+   "gōng gòng shè shī",
+   "public facilities"
+  ],
+  [
+   "福利",
+   "fú lì",
+   "welfare"
+  ],
+  [
+   "居民",
+   "jū mín",
+   "resident"
+  ],
+  [
+   "休闲娱乐",
+   "xiū xián yú lè",
+   "recreation and entertainment"
+  ],
+  [
+   "便捷",
+   "biàn jié",
+   "convenient"
+  ],
+  [
+   "舒适",
+   "shū shì",
+   "comfortable"
+  ],
+  [
+   "一系列",
+   "yí xì liè",
+   "a series of"
+  ],
+  [
+   "挑战",
+   "tiǎo zhàn",
+   "challenge"
+  ],
+  [
+   "住房需求",
+   "zhù fáng xū qiú",
+   "housing demand"
+  ],
+  [
+   "承受",
+   "chéng shòu",
+   "afford; withstand"
+  ],
+  [
+   "房价",
+   "fáng jià",
+   "housing price"
+  ],
+  [
+   "拆迁",
+   "chāi qiān",
+   "demolition; forced relocation"
+  ],
+  [
+   "社会矛盾",
+   "shè huì máo dùn",
+   "social conflict"
+  ],
+  [
+   "被迫搬迁",
+   "bèi pò bān qiān",
+   "forced relocation"
+  ],
+  [
+   "交通压力",
+   "jiāo tōng yā lì",
+   "traffic pressure"
+  ],
+  [
+   "高峰期",
+   "gāo fēng qī",
+   "rush hour"
+  ],
+  [
+   "交通堵塞",
+   "jiāo tōng dǔ sè",
+   "traffic congestion"
+  ],
+  [
+   "综上所述",
+   "zōng shàng suǒ shù",
+   "in summary"
+  ],
+  [
+   "现代化",
+   "xiàn dài huà",
+   "modernisation"
+  ],
+  [
+   "政策",
+   "zhèng cè",
+   "policy"
+  ],
+  [
+   "措施",
+   "cuò shī",
+   "measure"
+  ],
+  [
+   "健康发展",
+   "jiàn kāng fā zhǎn",
+   "healthy development"
+  ],
+  [
+   "市民",
+   "shì mín",
+   "citizen"
+  ]
+ ],
+ "patterns": [
+  [
+   "Subj + 给 + Recipient (+ Verb Phrase) / 为 + Person/Party + Verb/Adj",
+   "lǎo shī zǒng shì gěi xué shēng men tí gōng é wài de fǔ dǎo；zhè lǐ de gōng rén wèi chéng shì jiàn shè fù chū le xīn xuè",
+   "Both mean 'for': 给 suggests generosity or offering a service; 为 is more formal and denotes acting on behalf of someone."
+  ],
+  [
+   "当 + Phrase (+ 时候/时)，……",
+   "dāng jīng jì fā zhǎn jiā sù de shí hou，pín fù chā jù wǎng wǎng huì kuò dà",
+   "Meaning 'when': introduces a time clause; 时候/时 may be omitted."
+  ]
+ ]
+}

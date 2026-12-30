@@ -1,0 +1,274 @@
+{
+ "id": 239,
+ "ref": "v2-11.1",
+ "title": "中英文化交流",
+ "en": "Sino-British Cultural Exchanges",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "文化交流",
+ "themeEn": [
+  "Cultural exchange"
+ ],
+ "edx": 4,
+ "sub": "4B",
+ "level": "HSK 5–6",
+ "mins": "7 min",
+ "body": [
+  [
+   "p",
+   "中英两国，一个是历史悠久的东方文明古国，一个是底蕴深厚的西方文化代表，两国之间的交流不仅是两国文化之间的对话，更是东西方文明的一种交汇与碰撞。"
+  ],
+  [
+   "p",
+   "近年来，中英文化交流呈现出多元化、双向交流的特点。英国文化协会等组织在这方面发挥了积极作用，推动了双方在艺术、教育、科技等领域的广泛合作。通过外交官、文化使者以及各界人士的共同努力，中英两国在文化交流上取得了显著成果。"
+  ],
+  [
+   "p",
+   "中英文化交流形式多样，包括文物展览、表演艺术、电影节、交响乐团巡回演出等多个方面。两国每年都会举办各种文化活动，如电影节、艺术展览和音乐会等，这些活动不仅丰富了两国人民的文化生活，也增强了两国人民的相互理解，提高了两国人民的艺术欣赏能力。中国的京剧、传统音乐和舞蹈在英国受到了广泛欢迎，而英国的戏剧、交响乐和现代艺术在中国也拥有众多粉丝。"
+  ],
+  [
+   "p",
+   "友好城市关系是中英文化交流的另一个重要途径。通过建立友好城市，两国地方政府和人民之间的联系更加紧密，文化交流更加频繁。这种双向交流不仅有助于增进两国人民的友谊，还促进了经济和社会的发展。"
+  ],
+  [
+   "p",
+   "中英两国有着许多共同关心的议题，和平、发展与文化传承都是双方深入探讨的内容。在这种交流中，文化成为一种软实力，它不仅能够增强国家的国际影响力，还能够加深两国人民之间的相互理解和友谊。"
+  ],
+  [
+   "p",
+   "然而，在中英文化交流的过程中，也存在一些挑战和无形障碍，比如语言差异、文化背景的不同等。但正是这些差异，使得文化交流更加丰富多彩，也更能促进双方的相互理解和尊重。"
+  ],
+  [
+   "p",
+   "总的来说，中英文化交流不仅是增进两国人民友谊的桥梁，也是推动世界和平与发展的重要力量。通过不断的交流与合作，中英两国必将在文化领域实现更多的共赢与发展。"
+  ]
+ ],
+ "qa": [],
+ "glossary": [
+  [
+   "巡回演出",
+   "performing tour",
+   "xún huí yǎn chū"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "历史悠久",
+   "lì shǐ yōu jiǔ",
+   "long-established; time-honoured"
+  ],
+  [
+   "东方文明古国",
+   "dōng fāng wén míng gǔ guó",
+   "an ancient Eastern civilisation"
+  ],
+  [
+   "底蕴深厚",
+   "dǐ yùn shēn hòu",
+   "deeply rooted; with profound heritage"
+  ],
+  [
+   "交汇与碰撞",
+   "jiāo huì yǔ pèng zhuàng",
+   "convergence and collision"
+  ],
+  [
+   "多元化",
+   "duō yuán huà",
+   "diversification"
+  ],
+  [
+   "双向交流",
+   "shuāng xiàng jiāo liú",
+   "two-way exchange"
+  ],
+  [
+   "英国文化协会",
+   "yīng guó wén huà xié huì",
+   "British Council"
+  ],
+  [
+   "外交官",
+   "wài jiāo guān",
+   "diplomat"
+  ],
+  [
+   "文化使者",
+   "wén huà shǐ zhě",
+   "cultural envoy"
+  ],
+  [
+   "各界人士",
+   "gè jiè rén shì",
+   "people from all sectors"
+  ],
+  [
+   "显著成果",
+   "xiǎn zhù chéng guǒ",
+   "notable achievements"
+  ],
+  [
+   "文物展览",
+   "wén wù zhǎn lǎn",
+   "exhibition of cultural relics"
+  ],
+  [
+   "表演艺术",
+   "biǎo yǎn yì shù",
+   "performing art"
+  ],
+  [
+   "电影节",
+   "diàn yǐng jié",
+   "film festival"
+  ],
+  [
+   "交响乐团",
+   "jiāo xiǎng yuè tuán",
+   "symphony orchestra"
+  ],
+  [
+   "巡回演出",
+   "xún huí yǎn chū",
+   "performing tour"
+  ],
+  [
+   "艺术展览",
+   "yì shù zhǎn lǎn",
+   "art exhibition"
+  ],
+  [
+   "音乐会",
+   "yīn yuè huì",
+   "concert"
+  ],
+  [
+   "相互理解",
+   "xiāng hù lǐ jiě",
+   "mutual understanding"
+  ],
+  [
+   "艺术欣赏能力",
+   "yì shù xīn shǎng néng lì",
+   "artistic appreciation"
+  ],
+  [
+   "京剧",
+   "jīng jù",
+   "Peking opera"
+  ],
+  [
+   "传统音乐",
+   "chuán tǒng yīn yuè",
+   "traditional music"
+  ],
+  [
+   "舞蹈",
+   "wǔ dǎo",
+   "dance"
+  ],
+  [
+   "戏剧",
+   "xì jù",
+   "drama; theatre"
+  ],
+  [
+   "交响乐",
+   "jiāo xiǎng yuè",
+   "symphony"
+  ],
+  [
+   "现代艺术",
+   "xiàn dài yì shù",
+   "modern art"
+  ],
+  [
+   "粉丝",
+   "fěn sī",
+   "fans; followers"
+  ],
+  [
+   "友好城市关系",
+   "yǒu hǎo chéng shì guān xi",
+   "sister city relationship"
+  ],
+  [
+   "联系紧密",
+   "lián xì jǐn mì",
+   "closely connected"
+  ],
+  [
+   "频繁",
+   "pín fán",
+   "frequent"
+  ],
+  [
+   "增进友谊",
+   "zēng jìn yǒu yì",
+   "enhance friendship"
+  ],
+  [
+   "共同关心的议题",
+   "gòng tóng guān xīn de yì tí",
+   "topics of common interest"
+  ],
+  [
+   "和平",
+   "hé píng",
+   "peace"
+  ],
+  [
+   "软实力",
+   "ruǎn shí lì",
+   "soft power"
+  ],
+  [
+   "国际影响力",
+   "guó jì yǐng xiǎng lì",
+   "international influence"
+  ],
+  [
+   "无形障碍",
+   "wú xíng zhàng ài",
+   "invisible barrier"
+  ],
+  [
+   "语言差异",
+   "yǔ yán chā yì",
+   "language differences"
+  ],
+  [
+   "文化背景",
+   "wén huà bèi jǐng",
+   "cultural background"
+  ],
+  [
+   "丰富多彩",
+   "fēng fù duō cǎi",
+   "rich and colourful"
+  ],
+  [
+   "桥梁",
+   "qiáo liáng",
+   "bridge"
+  ],
+  [
+   "共赢",
+   "gòng yíng",
+   "win-win"
+  ]
+ ],
+ "patterns": [
+  [
+   "Subj + 倒 + (也/又) + Predicate",
+   "tā men bú tài liǎo jiě zhōng guó wén huà，dào duì zhōng guó cài hěn gǎn xìng qù",
+   "倒 indicates something goes against expectations; it often precedes 也/又 and is typically followed by a favourable remark."
+  ],
+  [
+   "……，当时 + Clause",
+   "dāng shí shì chǎng fēi cháng bù wěn dìng，yú shì wǒ men jué dìng bù tóu zī",
+   "当时 is a narrative time adverbial meaning 'at that time', referring to a specific moment in the past."
+  ]
+ ]
+}

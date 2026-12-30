@@ -1,0 +1,289 @@
+{
+ "id": 229,
+ "ref": "v2-5.3",
+ "title": "癌症村：中国经济发展的代价",
+ "en": "Cancer Villages: The Price of China’s Economic Development",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "环境污染",
+ "themeEn": [
+  "Environmental pollution"
+ ],
+ "edx": 3,
+ "sub": "3B",
+ "level": "HSK 5–6",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "在过去的几十年中，随着中国的快速工业化，一些地区面临严重的环境污染问题，特别是在江苏、浙江、陕西和河南等地，出现了被称为“癌症村”的村庄。这些地方的癌症发病率远远超过全国平均水平，暴露出长期环境污染的严重后果。"
+  ],
+  [
+   "p",
+   "环境污染的主要源头包括化工厂、纺织厂和印染厂等。这些企业在缺乏有效环境保护措施的情况下，将大量未经处理的有害废水直接排放到河流中，严重污染了水源。同时，空气中的污染物排放也对居民的健康构成了威胁。"
+  ],
+  [
+   "p",
+   "例如，杭集村（Hangji Village）和绍兴县（Shaoxing County，现在叫柯桥区）的坞里村（Wuli Village）居民长期饮用受污染的井水和河水，这导致了食道癌、肝癌等多种癌症的高发。居民们不仅遭受着巨大的身体痛苦，也面临着心理和经济上的重重压力。"
+  ],
+  [
+   "p",
+   "环境污染对人体健康的影响是深远而复杂的。长期暴露在受污染的水和空气中会破坏人体内部机制，极大增加患癌风险。此外，土壤污染问题也不容忽视，它直接影响食物链的安全，从而进一步威胁人类健康。"
+  ],
+  [
+   "p",
+   "解决这一问题，需要政府、企业和社会各界共同努力。政府应加强环保法规的制定和执行，严格控制污染物排放；企业需要采取有效的污染控制措施，实现绿色生产；公众也应提高环保意识，共同参与环境保护活动。对于已受污染的地区，更需要开展环境治理和修复工作，改善居民生活条件。"
+  ],
+  [
+   "p",
+   "“癌症村”的现象是对快速工业化进程中环境保护缺失的严峻警示。它表明，环境污染与公共健康之间存在着不可忽视的密切联系。在追求经济发展的同时，维护生态平衡、保护环境健康是每个人的责任和义务。只有实现经济与环境的和谐发展，人类才能拥有美好的未来。"
+  ]
+ ],
+ "qa": [
+  [
+   "What consequence has resulted from China's rapid industrialisation in some areas?",
+   "Severe environmental pollution."
+  ],
+  [
+   "What types of villages have appeared in Jiangsu, Zhejiang, Shaanxi, and Henan?",
+   "Cancer villages."
+  ],
+  [
+   "Why do some places in China have higher cancer rates than the national average?",
+   "Long-term environmental pollution exposure."
+  ],
+  [
+   "What types of factories are primarily responsible for environmental pollution? (Write three details)",
+   "Chemical factories, textile factories, and printing and dyeing factories."
+  ],
+  [
+   "How have some enterprises polluted the water sources?",
+   "Direct discharge of untreated wastewater into rivers."
+  ],
+  [
+   "Why are oesophageal cancer and liver cancer prevalent among residents of Hangji Village and Wuli Village in Shaoxing County?",
+   "Long-term consumption of contaminated well/river water."
+  ],
+  [
+   "How does long-term exposure to polluted water and air affect human health? (Write two details)",
+   "Damages internal body mechanisms, increases cancer risk."
+  ],
+  [
+   "What are the impacts of soil pollution? (Write two details)",
+   "Threatens food chain safety, endangers human health."
+  ],
+  [
+   "What does the government need to do to solve environmental pollution problems? (Write two details)",
+   "Strengthen environmental laws, strictly control pollutant emissions."
+  ],
+  [
+   "How can enterprises achieve green production?",
+   "Implement effective pollution control measures."
+  ],
+  [
+   "What aspect of society is closely linked to environmental pollution?",
+   "Public health."
+  ],
+  [
+   "Who should be responsible for maintaining ecological balance and protecting environmental health?",
+   "Everyone."
+  ]
+ ],
+ "glossary": [
+  [
+   "坞",
+   "(bound form) low area within a surrounding barrier; (literary) small castle; fort",
+   "wù"
+  ],
+  [
+   "柯桥区",
+   "Keqiao, a district of Shaoxing City  (ShàoxīngShì), Zhejiang",
+   "KēqiáoQū"
+  ],
+  [
+   "浙江",
+   "= : Zhejiang Province, capital Hangzhou  (HángzhōuShì) (short name  (Zhè))",
+   "Zhèjiāng"
+  ],
+  [
+   "警示",
+   "warning",
+   "jǐng shì"
+  ],
+  [
+   "食物链",
+   "food chain",
+   "shí wù liàn"
+  ],
+  [
+   "食道癌",
+   "oesophageal cancer",
+   "shí dào ái"
+  ],
+  [
+   "饮用",
+   "drink; drinking or drinkable (water)",
+   "yǐnyòng"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "癌症村",
+   "ái zhèng cūn",
+   "cancer village"
+  ],
+  [
+   "发病率",
+   "fā bìng lǜ",
+   "disease incidence rate"
+  ],
+  [
+   "平均水平",
+   "píng jūn shuǐ píng",
+   "average level"
+  ],
+  [
+   "暴露",
+   "bào lù",
+   "to expose; to expose oneself to"
+  ],
+  [
+   "源头",
+   "yuán tóu",
+   "source"
+  ],
+  [
+   "纺织厂",
+   "fǎng zhī chǎng",
+   "textile mill"
+  ],
+  [
+   "印染厂",
+   "yìn rǎn chǎng",
+   "dyeing and printing plant"
+  ],
+  [
+   "环境保护措施",
+   "huán jìng bǎo hù cuò shī",
+   "environmental protection measures"
+  ],
+  [
+   "有害废水",
+   "yǒu hài fèi shuǐ",
+   "harmful wastewater"
+  ],
+  [
+   "排放",
+   "pái fàng",
+   "to discharge; emissions"
+  ],
+  [
+   "水源",
+   "shuǐ yuán",
+   "water source"
+  ],
+  [
+   "居民",
+   "jū mín",
+   "resident"
+  ],
+  [
+   "食道癌",
+   "shí dào ái",
+   "oesophageal cancer"
+  ],
+  [
+   "肝癌",
+   "gān ái",
+   "liver cancer"
+  ],
+  [
+   "遭受",
+   "zāo shòu",
+   "to suffer"
+  ],
+  [
+   "痛苦",
+   "tòng kǔ",
+   "suffering"
+  ],
+  [
+   "内部机制",
+   "nèi bù jī zhì",
+   "internal mechanisms"
+  ],
+  [
+   "患癌风险",
+   "huàn ái fēng xiǎn",
+   "cancer risk"
+  ],
+  [
+   "法规",
+   "fǎ guī",
+   "regulations"
+  ],
+  [
+   "执行",
+   "zhí xíng",
+   "to enforce"
+  ],
+  [
+   "污染控制",
+   "wū rǎn kòng zhì",
+   "pollution control"
+  ],
+  [
+   "绿色生产",
+   "lǜ sè shēng chǎn",
+   "green production"
+  ],
+  [
+   "环保意识",
+   "huán bǎo yì shí",
+   "environmental awareness"
+  ],
+  [
+   "环境治理",
+   "huán jìng zhì lǐ",
+   "environmental governance"
+  ],
+  [
+   "修复",
+   "xiū fù",
+   "restoration; to repair"
+  ],
+  [
+   "警示",
+   "jǐng shì",
+   "warning"
+  ],
+  [
+   "密切联系",
+   "mì qiè lián xì",
+   "close link"
+  ],
+  [
+   "生态平衡",
+   "shēng tài píng héng",
+   "ecological balance"
+  ],
+  [
+   "义务",
+   "yì wù",
+   "obligation"
+  ]
+ ],
+ "patterns": [
+  [
+   "根据 + 名词短语",
+   "gēn jù + míng cí duǎn yǔ",
+   "According to + NP, used in formal reports with authoritative sources such as laws or official investigations."
+  ],
+  [
+   "对……负责 / 表示关心 / 有热情",
+   "duì……fù zé / biǎo shì guān xīn / yǒu rè qíng",
+   "对 + object + verb phrase expressing attitude: to be responsible for / to show concern for / to be enthusiastic about."
+  ]
+ ]
+}

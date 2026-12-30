@@ -1,0 +1,339 @@
+{
+ "id": 223,
+ "ref": "v2-4.1",
+ "title": "中国的经济发展",
+ "en": "The Development of the Chinese Economy",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "经济发展",
+ "themeEn": [
+  "Economic developments"
+ ],
+ "edx": 3,
+ "sub": "3B",
+ "level": "HSK 5–6",
+ "mins": "8 min",
+ "body": [
+  [
+   "p",
+   "自1949年新中国成立以来，中国经济经历了从计划经济到市场经济的深刻转型，这一过程不仅推动了国内的经济繁荣，还对全球经济格局产生了显著的影响。"
+  ],
+  [
+   "p",
+   "在新中国成立后的三十年里，中国实行的是计划经济体制，国家的经济资源由中央政府统一计划、分配和调节。尽管这一时期中国的经济发展较为缓慢，但也为国家工业化和基础建设打下了基础。"
+  ],
+  [
+   "p",
+   "1978年改革开放的实施，标志着中国向市场经济的逐步转型。政府逐步放宽对经济活动的控制，允许市场调节资源配置。这一转型激发了企业的活力，吸引了大量外资，促进了经济的快速增长。与此同时，中国积极参与国际贸易，出口和进口大幅增加，带动了国内消费的提升。"
+  ],
+  [
+   "p",
+   "进入21世纪，中国经济保持了迅猛的发展势头。消费者市场的扩展以及中产阶级的迅速崛起极大地推动了消费需求。此外，大规模的基础设施建设，如公路、铁路和高铁网络的建设，显著提高了交通运输效率，进一步促进了区域经济的发展。同时，房地产市场的快速扩张也成为推动经济增长的一个重要因素。"
+  ],
+  [
+   "p",
+   "制造业的升级和转型，特别是在电子产品、汽车和机械制造领域的发展，巩固了中国作为“世界工厂”的地位。服务业，尤其是电子商务和金融服务的迅猛发展，也极大地改变了消费模式和经济结构。电子商务平台如淘宝、京东的兴起，不仅彻底改变了消费者的购物方式，也推动了线上经济的繁荣。科技的进步和创新能力的提升使得中国在人工智能和新能源等领域取得了突破，为经济发展注入了新的活力。"
+  ],
+  [
+   "p",
+   "但是，中国经济的快速发展也伴随着许多挑战，包括金融风险、经济泡沫以及周期性的经济不景气等问题。2008年全球金融危机对中国经济产生了短期影响，但得益于政府的有效宏观调控和积极的财政政策，经济很快恢复了增长。然而，通货膨胀、供需不平衡和生产成本上升等问题仍然制约着中国经济的健康发展。"
+  ],
+  [
+   "p",
+   "综上所述，中国经济自改革开放以来实现了飞跃发展，从计划经济向市场经济成功转型，到互联网经济的兴起，每一步都标志着中国经济新的高度。面对未来的挑战，中国将继续深化改革，推动经济持续健康发展，以适应全球经济的新变化。"
+  ]
+ ],
+ "qa": [],
+ "glossary": [
+  [
+   "京东",
+   "Jingdong, Chinese e-commerce company",
+   "Jīngdōng"
+  ],
+  [
+   "迅猛",
+   "quick and violent",
+   "xùnměng"
+  ],
+  [
+   "迅猛发展",
+   "rapid development",
+   "xùn měng fā zhǎn"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "新中国",
+   "xīn zhōng guó",
+   "New China"
+  ],
+  [
+   "计划经济",
+   "jì huà jīng jì",
+   "planned economy"
+  ],
+  [
+   "市场经济",
+   "shì chǎng jīng jì",
+   "market economy"
+  ],
+  [
+   "深刻转型",
+   "shēn kè zhuǎn xíng",
+   "profound transformation"
+  ],
+  [
+   "经济繁荣",
+   "jīng jì fán róng",
+   "economic prosperity"
+  ],
+  [
+   "经济格局",
+   "jīng jì gé jú",
+   "economic landscape; economic pattern"
+  ],
+  [
+   "体制",
+   "tǐ zhì",
+   "system; institutional structure"
+  ],
+  [
+   "资源",
+   "zī yuán",
+   "resources"
+  ],
+  [
+   "中央政府",
+   "zhōng yāng zhèng fǔ",
+   "central government"
+  ],
+  [
+   "分配",
+   "fēn pèi",
+   "to allocate; distribution"
+  ],
+  [
+   "调节",
+   "tiáo jié",
+   "to regulate; adjustment"
+  ],
+  [
+   "工业化",
+   "gōng yè huà",
+   "industrialization"
+  ],
+  [
+   "基础建设",
+   "jī chǔ jiàn shè",
+   "infrastructure"
+  ],
+  [
+   "改革开放",
+   "gǎi gé kāi fàng",
+   "Reform and Opening-Up policy"
+  ],
+  [
+   "放宽",
+   "fàng kuān",
+   "to relax; to liberalize"
+  ],
+  [
+   "市场调节",
+   "shì chǎng tiáo jié",
+   "market regulation"
+  ],
+  [
+   "资源配置",
+   "zī yuán pèi zhì",
+   "resource allocation"
+  ],
+  [
+   "企业活力",
+   "qǐ yè huó lì",
+   "entrepreneurial dynamism"
+  ],
+  [
+   "外资",
+   "wài zī",
+   "foreign capital; foreign investment"
+  ],
+  [
+   "国际贸易",
+   "guó jì mào yì",
+   "international trade"
+  ],
+  [
+   "出口",
+   "chū kǒu",
+   "export"
+  ],
+  [
+   "进口",
+   "jìn kǒu",
+   "import"
+  ],
+  [
+   "消费者市场",
+   "xiāo fèi zhě shì chǎng",
+   "consumer market"
+  ],
+  [
+   "中产阶级",
+   "zhōng chǎn jiē jí",
+   "middle class"
+  ],
+  [
+   "消费需求",
+   "xiāo fèi xū qiú",
+   "consumer demand"
+  ],
+  [
+   "基础设施",
+   "jī chǔ shè shī",
+   "infrastructure"
+  ],
+  [
+   "交通运输",
+   "jiāo tōng yùn shū",
+   "transport and communications"
+  ],
+  [
+   "效率",
+   "xiào lǜ",
+   "efficiency"
+  ],
+  [
+   "区域经济",
+   "qū yù jīng jì",
+   "regional economy"
+  ],
+  [
+   "房地产市场",
+   "fáng dì chǎn shì chǎng",
+   "real estate market"
+  ],
+  [
+   "扩张",
+   "kuò zhāng",
+   "expansion; to expand"
+  ],
+  [
+   "制造业",
+   "zhì zào yè",
+   "manufacturing industry"
+  ],
+  [
+   "世界工厂",
+   "shì jiè gōng chǎng",
+   "the world's factory"
+  ],
+  [
+   "服务业",
+   "fú wù yè",
+   "service industry"
+  ],
+  [
+   "金融服务",
+   "jīn róng fú wù",
+   "financial services"
+  ],
+  [
+   "消费模式",
+   "xiāo fèi mó shì",
+   "consumption patterns"
+  ],
+  [
+   "经济结构",
+   "jīng jì jié gòu",
+   "economic structure"
+  ],
+  [
+   "新能源",
+   "xīn néng yuán",
+   "renewable energy"
+  ],
+  [
+   "活力",
+   "huó lì",
+   "vitality; dynamism"
+  ],
+  [
+   "金融风险",
+   "jīn róng fēng xiǎn",
+   "financial risk"
+  ],
+  [
+   "经济泡沫",
+   "jīng jì pào mò",
+   "economic bubble"
+  ],
+  [
+   "周期性",
+   "zhōu qī xìng",
+   "cyclical; periodic"
+  ],
+  [
+   "经济不景气",
+   "jīng jì bù jǐng qì",
+   "economic downturn; recession"
+  ],
+  [
+   "金融危机",
+   "jīn róng wēi jī",
+   "financial crisis"
+  ],
+  [
+   "宏观调控",
+   "hóng guān tiáo kòng",
+   "macroeconomic control"
+  ],
+  [
+   "财政政策",
+   "cái zhèng zhèng cè",
+   "fiscal policy"
+  ],
+  [
+   "通货膨胀",
+   "tōng huò péng zhàng",
+   "inflation"
+  ],
+  [
+   "供需不平衡",
+   "gōng xū bù píng héng",
+   "supply-demand imbalance"
+  ],
+  [
+   "生产成本",
+   "shēng chǎn chéng běn",
+   "production cost"
+  ],
+  [
+   "制约",
+   "zhì yuē",
+   "to constrain; to restrict"
+  ],
+  [
+   "飞跃发展",
+   "fēi yuè fā zhǎn",
+   "leapfrog development; rapid growth"
+  ],
+  [
+   "深化改革",
+   "shēn huà gǎi gé",
+   "to deepen reform"
+  ]
+ ],
+ "patterns": [
+  [
+   "(但是+)Subj + 却 + Verb",
+   "què",
+   "yet; however; the adverb 却 follows the subject (not before it) and marks a result contrary to expectations; it is an adverb, not a conjunction"
+  ],
+  [
+   "Verb + 于 + Place/Time；将于 + Time + Verb",
+   "yú",
+   "at; in; formal/literary preposition indicating place or time; 将于 introduces a future time"
+  ]
+ ]
+}

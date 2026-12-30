@@ -1,0 +1,259 @@
+{
+ "id": 232,
+ "ref": "v2-6.2",
+ "title": "一次有意义的植树之旅",
+ "en": "A Meaningful Tree-Planting Trip",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "环境保护",
+ "themeEn": [
+  "Environmental protection"
+ ],
+ "edx": 3,
+ "sub": "3B",
+ "level": "HSK 5–6",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "随着春天的到来，中国迎来了一个重要的环保节日——植树节。这一天，张明跟随学校组织的队伍，前往森林公园，参与了一场特别的植树活动。这次活动是为了让学生走出课堂，亲近自然，加深对环境保护的认识和理解。"
+  ],
+  [
+   "p",
+   "植树节源于1928年，是为了纪念伟人孙中山先生而设立的。孙中山先生是最早指出森林保护意义的先驱。自从那时起，每年的3月12日就被定为植树节，其目的是鼓励每个人参与到绿化祖国、保护环境的行动中来。"
+  ],
+  [
+   "p",
+   "张明了解到，植树对于环境保护来说极其重要。它不仅能够美化家园，更有助于调节气候、保持水源、减少污染。森林被称为地球之肺，它通过光合作用吸收二氧化碳，释放氧气，有效地减轻温室效应，带来清新的空气。此外，植树还能预防水土流失、保护耕地、促进经济的发展，是一项对现代社会和未来都有益的伟大工程。"
+  ],
+  [
+   "p",
+   "在活动当天，张明一大早就来到了森林公园。首先，环保专家为大家开展了一场生动的讲座，讲解了植树节的历史背景、植树的意义以及维护知识。随后，在老师和志愿者的指导下，张明和同学们一起开始了植树活动。"
+  ],
+  [
+   "p",
+   "经过几个小时的辛勤劳动，张明和他的同学们共同种下了数百棵树苗。站在这片新生的小树林中，张明感到前所未有的兴奋和自豪，因为他深信，这些小小的树苗随着时间的变化，将长成茂盛的大树，从而为地球贡献更多的绿色。"
+  ],
+  [
+   "p",
+   "通过这样一次活动，张明不仅深刻感受到了个人对环境保护的责任，也认识到了集体行动的力量。他希望更多的人能参与到这样有意义的活动中来，一起努力，让世界更加绿色、更加健康。"
+  ]
+ ],
+ "qa": [
+  [
+   "What kind of festival is Arbor Day?",
+   "An important environmental protection festival."
+  ],
+  [
+   "Where did Zhang Ming and his school go to plant trees?",
+   "Forest Park."
+  ],
+  [
+   "What is the purpose of this tree-planting activity? (Write three details)",
+   "To leave the classroom, get close to nature, and deepen students’ understanding of environmental protection."
+  ],
+  [
+   "Why is Arbor Day commemorated in honour of Sun Zhongshan?",
+   "Because he was the earliest advocate of forest protection."
+  ],
+  [
+   "What are the purposes of conducting Arbor Day activities every year? (Write two details)",
+   "Encourage public participation in greening, promote environmental protection."
+  ],
+  [
+   "What are the reasons tree-planting is important for environmental protection? (Write any two details)",
+   "Regulates climate, maintains water sources (or reduces pollution)."
+  ],
+  [
+   "Why are forests called the lungs of the Earth? (Write any two details)",
+   "Absorbs CO2; releases oxygen through photosynthesis."
+  ],
+  [
+   "In which aspects is tree-planting a crucial project for both the present and the future? (Write three details)",
+   "Preventing soil erosion, protecting farmland, and promoting economic development."
+  ],
+  [
+   "What information did the environmental expert share during the lecture? (Write three details)",
+   "The history of Arbor Day, the importance of tree planting, and tree maintenance knowledge."
+  ],
+  [
+   "How many saplings did Zhang Ming and his classmates plant in total?",
+   "Hundreds of saplings."
+  ],
+  [
+   "Why did Zhang Ming feel excited and proud? (Write two details)",
+   "the saplings would grow into large trees, Contributing more greenery to the Earth."
+  ],
+  [
+   "What did Zhang Ming learn from this tree-planting activity? (Write two details)",
+   "Personal environmental responsibility, the power of collective action."
+  ]
+ ],
+ "glossary": [
+  [
+   "伟人",
+   "great person",
+   "wěirén"
+  ],
+  [
+   "先驱",
+   "pioneer",
+   "xiān qū"
+  ],
+  [
+   "孙中山",
+   "Dr Sun Yat-sen (1866-1925), first president of the Republic of China and co-founder of the Guomintang",
+   "SūnZhōngshān"
+  ],
+  [
+   "植树",
+   "tree planting",
+   "zhí shù"
+  ],
+  [
+   "植树节",
+   "Arbor Day",
+   "zhí shù jié"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "植树节",
+   "zhí shù jié",
+   "Arbor Day"
+  ],
+  [
+   "森林公园",
+   "sēn lín gōng yuán",
+   "forest park"
+  ],
+  [
+   "亲近自然",
+   "qīn jìn zì rán",
+   "to get close to nature"
+  ],
+  [
+   "纪念",
+   "jì niàn",
+   "to commemorate"
+  ],
+  [
+   "先驱",
+   "xiān qū",
+   "pioneer"
+  ],
+  [
+   "美化家园",
+   "měi huà jiā yuán",
+   "to beautify the home"
+  ],
+  [
+   "调节气候",
+   "tiáo jié qì hòu",
+   "to regulate the climate"
+  ],
+  [
+   "保持水源",
+   "bǎo chí shuǐ yuán",
+   "to conserve water sources"
+  ],
+  [
+   "光合作用",
+   "guāng hé zuò yòng",
+   "photosynthesis"
+  ],
+  [
+   "吸收",
+   "xī shōu",
+   "to absorb"
+  ],
+  [
+   "氧气",
+   "yǎng qì",
+   "oxygen"
+  ],
+  [
+   "温室效应",
+   "wēn shì xiào yìng",
+   "greenhouse effect"
+  ],
+  [
+   "清新",
+   "qīng xīn",
+   "fresh; pure"
+  ],
+  [
+   "耕地",
+   "gēng dì",
+   "arable land"
+  ],
+  [
+   "讲座",
+   "jiǎng zuò",
+   "lecture"
+  ],
+  [
+   "历史背景",
+   "lì shǐ bèi jǐng",
+   "historical background"
+  ],
+  [
+   "志愿者",
+   "zhì yuàn zhě",
+   "volunteer"
+  ],
+  [
+   "辛勤劳动",
+   "xīn qín láo dòng",
+   "hard work"
+  ],
+  [
+   "树苗",
+   "shù miáo",
+   "sapling"
+  ],
+  [
+   "前所未有的",
+   "qián suǒ wèi yǒu de",
+   "unprecedented"
+  ],
+  [
+   "自豪",
+   "zì háo",
+   "pride"
+  ],
+  [
+   "深信",
+   "shēn xìn",
+   "to firmly believe"
+  ],
+  [
+   "茂盛",
+   "mào shèng",
+   "lush; thriving"
+  ],
+  [
+   "集体行动",
+   "jí tǐ xíng dòng",
+   "collective action"
+  ],
+  [
+   "认识",
+   "rèn shi",
+   "awareness; understanding"
+  ]
+ ],
+ "patterns": [
+  [
+   "随着 + 趋势，主语 + 谓语",
+   "suí zhe + qū shì, zhǔ yǔ + wèi yǔ",
+   "随着 marks that one condition changes concurrently with another (随着春天的到来……)."
+  ],
+  [
+   "主语 + 终于 + 谓语 + 了",
+   "zhǔ yǔ + zhōng yú + wèi yǔ + le",
+   "终于 = finally; it indicates the culmination of a long wait, always paired with 了, and cannot stand alone or precede the subject."
+  ]
+ ]
+}

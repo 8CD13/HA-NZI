@@ -1,0 +1,338 @@
+{
+ "id": 255,
+ "ref": "v2-9.1",
+ "title": "中国的城市移民",
+ "en": "Urban Migration in China",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "城市移民",
+ "themeEn": [
+  "Urban migration"
+ ],
+ "edx": 4,
+ "sub": "4A",
+ "level": "HSK 5–6",
+ "mins": "8 min",
+ "body": [
+  [
+   "p",
+   "在中国的城市化过程中，城市移民，特别是那些从农村迁移到城市的农民工，已成为一个日益重要的群体。随着城乡之间差距的扩大，越来越多的农民离开家乡前往城市寻找更好的生计机会。"
+  ],
+  [
+   "p",
+   "这些农民工通常希望通过在城市的劳动来改善自己的生活条件。城市提供的就业机会多、收入高，吸引了大量农民工进城，他们成为城市的流动人口。尽管他们在城市中工作，但许多农民工很难完全融入城市生活，并且面临着各种挑战和困难。"
+  ],
+  [
+   "p",
+   "农民工大多从事劳动密集型产业的工作，如建筑业、制造业等，他们的劳动强度大、劳动条件艰苦，却缺乏基本的劳动保护。农民工与雇主之间经常发生纠纷，尤其在工资支付和工作条件方面，他们往往缺乏有效的法律保护，生活稳定性差。"
+  ],
+  [
+   "p",
+   "此外，由于户籍制度的限制，农民工可能被视为“二等公民”，处于社会的中下阶层。他们在城市中被视为弱势群体，面临各种歧视和不公正待遇。由于没有城市户口，他们无法享受与本地居民同等的公共服务和社会福利，例如医疗和教育福利，这进一步加剧了他们的生活困境和社会不平等。"
+  ],
+  [
+   "p",
+   "除了农民工自身面临的挑战外，他们的家庭也受到了影响。农民工的子女常被称为“留守儿童”，由于父母进城工作，这些孩子只能留在农村由祖父母或其他亲戚照顾，缺乏父母的关爱和教育支持，这种分离导致他们在情感和教育上可能面临缺失。"
+  ],
+  [
+   "p",
+   "然而，尽管存在着许多困难，农民工仍然为城市的建设和发展做出了巨大的贡献。他们不仅建设了城市的基础设施，还参与了制造业的生产，是城市经济增长的重要推动力。同时，他们也将自己的文化带入城市，增加了城市文化的多样性。"
+  ],
+  [
+   "p",
+   "为改善农民工的处境，政府和社会也采取了多项措施，包括完善劳动法规和社会保障体系，并推动户籍制度的改革，以减少城乡之间的差异，让农民工能够享受与城市居民同等的权利和福利。"
+  ],
+  [
+   "p",
+   "总的来说，城市移民是中国社会和经济发展的一个重要组成部分。政府和社会应继续努力提高他们的生活和工作条件，确保这一群体能够公平地分享经济发展的成果。"
+  ]
+ ],
+ "qa": [],
+ "glossary": [
+  [
+   "户籍制度",
+   "household registration system",
+   "hù jí zhì dù"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "城市移民",
+   "chéng shì yí mín",
+   "urban migrant"
+  ],
+  [
+   "日益重要",
+   "rì yì zhòng yào",
+   "increasingly important"
+  ],
+  [
+   "城乡差异",
+   "chéng xiāng chā yì",
+   "urban-rural gap"
+  ],
+  [
+   "扩大",
+   "kuò dà",
+   "widen; expand"
+  ],
+  [
+   "离开家乡",
+   "lí kāi jiā xiāng",
+   "leave one's hometown"
+  ],
+  [
+   "生计机会",
+   "shēng jì jī huì",
+   "livelihood opportunities"
+  ],
+  [
+   "劳动",
+   "láo dòng",
+   "labour"
+  ],
+  [
+   "生活条件",
+   "shēng huó tiáo jiàn",
+   "living conditions"
+  ],
+  [
+   "收入高",
+   "shōu rù gāo",
+   "high income"
+  ],
+  [
+   "流动人口",
+   "liú dòng rén kǒu",
+   "floating population"
+  ],
+  [
+   "劳动密集型产业",
+   "láo dòng mì jí xíng chǎn yè",
+   "labour-intensive industries"
+  ],
+  [
+   "建筑业",
+   "jiàn zhù yè",
+   "construction industry"
+  ],
+  [
+   "制造业",
+   "zhì zào yè",
+   "manufacturing industry"
+  ],
+  [
+   "劳动强度",
+   "láo dòng qiáng dù",
+   "intensity of labour"
+  ],
+  [
+   "劳动条件",
+   "láo dòng tiáo jiàn",
+   "working conditions"
+  ],
+  [
+   "艰苦",
+   "jiān kǔ",
+   "harsh; arduous"
+  ],
+  [
+   "劳动保护",
+   "láo dòng bǎo hù",
+   "labour protection"
+  ],
+  [
+   "雇主",
+   "gù zhǔ",
+   "employer"
+  ],
+  [
+   "纠纷",
+   "jiū fēn",
+   "dispute"
+  ],
+  [
+   "工资支付",
+   "gōng zī zhī fù",
+   "wage payment"
+  ],
+  [
+   "法律保护",
+   "fǎ lǜ bǎo hù",
+   "legal protection"
+  ],
+  [
+   "生活稳定性",
+   "shēng huó wěn dìng xìng",
+   "stability of life"
+  ],
+  [
+   "限制",
+   "xiàn zhì",
+   "restrict; limit"
+  ],
+  [
+   "二等公民",
+   "èr děng gōng mín",
+   "second-class citizens"
+  ],
+  [
+   "中下阶层",
+   "zhōng xià jiē céng",
+   "middle and lower classes"
+  ],
+  [
+   "弱势群体",
+   "ruò shì qún tǐ",
+   "disadvantaged group"
+  ],
+  [
+   "歧视",
+   "qí shì",
+   "discrimination"
+  ],
+  [
+   "城市户口",
+   "chéng shì hù kǒu",
+   "urban household registration"
+  ],
+  [
+   "本地居民",
+   "běn dì jū mín",
+   "local residents"
+  ],
+  [
+   "同等公共服务",
+   "tóng děng gōng gòng fú wù",
+   "equivalent public services"
+  ],
+  [
+   "社会福利",
+   "shè huì fú lì",
+   "social welfare"
+  ],
+  [
+   "医疗",
+   "yī liáo",
+   "healthcare"
+  ],
+  [
+   "加剧",
+   "jiā jù",
+   "exacerbate; intensify"
+  ],
+  [
+   "生活困境",
+   "shēng huó kùn jìng",
+   "living hardship"
+  ],
+  [
+   "社会不平等",
+   "shè huì bù píng děng",
+   "social inequality"
+  ],
+  [
+   "留守儿童",
+   "liú shǒu ér tóng",
+   "left-behind children"
+  ],
+  [
+   "祖父母",
+   "zǔ fù mǔ",
+   "grandparents"
+  ],
+  [
+   "亲戚",
+   "qīn qì",
+   "relatives"
+  ],
+  [
+   "关爱",
+   "guān ài",
+   "care and love"
+  ],
+  [
+   "教育支持",
+   "jiào yù zhī chí",
+   "educational support"
+  ],
+  [
+   "分离",
+   "fēn lí",
+   "separation"
+  ],
+  [
+   "情感",
+   "qíng gǎn",
+   "emotion"
+  ],
+  [
+   "基础设施",
+   "jī chǔ shè shī",
+   "infrastructure"
+  ],
+  [
+   "经济增长",
+   "jīng jì zēng zhǎng",
+   "economic growth"
+  ],
+  [
+   "推动力",
+   "tuī dòng lì",
+   "driving force"
+  ],
+  [
+   "处境",
+   "chǔ jìng",
+   "plight; situation"
+  ],
+  [
+   "劳动法规",
+   "láo dòng fǎ guī",
+   "labour laws"
+  ],
+  [
+   "社会保障体系",
+   "shè huì bǎo zhàng tǐ xì",
+   "social security system"
+  ],
+  [
+   "改革",
+   "gǎi gé",
+   "reform"
+  ],
+  [
+   "权利",
+   "quán lì",
+   "rights"
+  ],
+  [
+   "组成部分",
+   "zǔ chéng bù fen",
+   "component"
+  ],
+  [
+   "分享",
+   "fēn xiǎng",
+   "share"
+  ],
+  [
+   "发展成果",
+   "fā zhǎn chéng guǒ",
+   "fruits of development"
+  ]
+ ],
+ "patterns": [
+  [
+   "……，从而 + ……",
+   "cǎi yòng xīn jì shù kě yǐ tí gāo shēng chǎn xiào lǜ，cóng ér jiàng dī chéng běn",
+   "Conveys a subsequent outcome or result of an action, like 'thus' or 'thereby'."
+  ],
+  [
+   "Subj + 本来 + (是) + (要/会/应该) + Verb + 的，(但是/可是/不过)……",
+   "wǒ běn lái shì jì huà qù dú dà xué de，dàn shì jiā tíng jīng jì kùn nán shǐ wǒ bù dé bù tí qián cān jiā gōng zuò",
+   "Indicating an original plan that changed unexpectedly; often paired with 是……的."
+  ]
+ ]
+}

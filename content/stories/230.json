@@ -1,0 +1,300 @@
+{
+ "id": 230,
+ "ref": "v2-5.4",
+ "title": "中国面临的几大环境问题",
+ "en": "Major Environmental Problems Facing China",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "环境污染",
+ "themeEn": [
+  "Environmental pollution"
+ ],
+ "edx": 3,
+ "sub": "3B",
+ "level": "HSK 5–6",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "在过去的几十年里，随着中国经济的快速增长，环境污染问题逐渐成为不容忽视的问题。空气污染、水体污染、土地荒漠化和沙尘暴是中国面临的几大环境挑战。"
+  ],
+  [
+   "p",
+   "空气污染问题：从世界银行2005年的数据到2023年的《世界空气质量报告》，全球30个污染最严重的城市中，中国的数量已从二十个下降到仅有一个。然而，国家环境保护总局的估计显示，每年因空气污染死亡的人数达到35.8万人。特别是细小的空气微粒，对健康构成了极大的威胁，北京的空气微粒指数一度高达每立方米993微克，超过世界卫生组织推荐标准的四十倍。"
+  ],
+  [
+   "p",
+   "水污染问题：中国的七大水系普遍遭受严重污染，其中有百分之四十二的水质连最基本的饮用标准都达不到。长江和黄河，作为中国的生命之河，其污染状况尤为严重，不仅威胁着人们的饮水安全，还对水下生物的生存环境造成了巨大的破坏。"
+  ],
+  [
+   "p",
+   "土地荒漠化和沙尘暴问题：中国国土上大约有百分之二十七点三的土地遭受荒漠化的侵蚀，每年还以2460平方公里的速度扩大。北方辽阔的平原地区，由于过度放牧和耕地扩张等原因，面临严重的沙漠化问题。中国政府启动了“三北防护林”（Three-North Shelter Forest）项目以阻止沙漠的扩张，但挑战依然巨大。"
+  ],
+  [
+   "p",
+   "环境污染不仅威胁着人们的健康，也破坏了生态系统的平衡，影响了农业生产，扩大了城乡之间的贫富差距，让很多地区的居民生活在困苦中。解决这些环境问题需要政府、企业和每一位公民的共同努力，通过科技创新和政策革新，寻找到更有效的污染防治和生态修复方法。"
+  ]
+ ],
+ "qa": [
+  [
+   "What major environmental pollution problems is China facing? (Write four details)",
+   "Air pollution, water pollution, land desertification, sandstorms."
+  ],
+  [
+   "How has the number of Chinese cities in the world’s 30 most polluted changed from 2005 to 2023?",
+   "It decreased from 20 cities to just one."
+  ],
+  [
+   "How many people in China die each year due to air quality issues?",
+   "About 358,000 people annually."
+  ],
+  [
+   "By how much does Beijing's particulate matter index exceed the standards recommended by the World Health Organisation?",
+   "Forty times higher."
+  ],
+  [
+   "What proportion of China's water quality does not meet basic drinking standards?",
+   "42%."
+  ],
+  [
+   "Which two rivers are considered the lifelines of China?",
+   "Yangtze River, Yellow River."
+  ],
+  [
+   "Besides affecting drinking water safety, whose habitats are destroyed by polluted water?",
+   "Aquatic life."
+  ],
+  [
+   "How much of China's land is affected by desertification?",
+   "27.3% of China’s land."
+  ],
+  [
+   "What causes the problem of desertification in the northern plains? (Write two details)",
+   "Overgrazing, farmland expansion."
+  ],
+  [
+   "What has the government done to prevent the expansion of deserts?",
+   "Launched Three-North Shelter Forest project."
+  ],
+  [
+   "What are the adverse effects of environmental pollution? (Write any two details)",
+   "Threats to human health, damage to ecological balance (or agricultural impacts, wealth gap expansion)."
+  ],
+  [
+   "How can more effective pollution control and ecological restoration methods be found? (Write two details)",
+   "Technological innovation, policy reforms."
+  ]
+ ],
+ "glossary": [
+  [
+   "侵蚀",
+   "erosion; to erode",
+   "qīn shí"
+  ],
+  [
+   "微克",
+   "microgram",
+   "wēi kè"
+  ],
+  [
+   "微粒",
+   "particulate matter",
+   "wēi lì"
+  ],
+  [
+   "放牧",
+   "to graze (livestock); to herd (livestock)",
+   "fàngmù"
+  ],
+  [
+   "水体",
+   "body of water",
+   "shuǐtǐ"
+  ],
+  [
+   "水质",
+   "water quality",
+   "shuǐ zhì"
+  ],
+  [
+   "沙尘暴",
+   "sandstorm",
+   "shā chén bào"
+  ],
+  [
+   "荒漠化",
+   "desertification",
+   "huāng mò huà"
+  ],
+  [
+   "达",
+   "to attain; to reach; to amount to",
+   "dá"
+  ],
+  [
+   "饮用",
+   "drink; drinking or drinkable (water)",
+   "yǐnyòng"
+  ],
+  [
+   "高达",
+   "Gundam, Japanese animation franchise; (Tw) Gouda (cheese)",
+   "Gāodá"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "环境问题",
+   "huán jìng wèn tí",
+   "environmental problem"
+  ],
+  [
+   "水体污染",
+   "shuǐ tǐ wū rǎn",
+   "water-body pollution"
+  ],
+  [
+   "土地荒漠化",
+   "tǔ dì huāng mò huà",
+   "land desertification"
+  ],
+  [
+   "沙尘暴",
+   "shā chén bào",
+   "sandstorm"
+  ],
+  [
+   "世界银行",
+   "shì jiè yín háng",
+   "World Bank"
+  ],
+  [
+   "空气质量报告",
+   "kōng qì zhì liàng bào gào",
+   "air quality report"
+  ],
+  [
+   "国家环境保护总局",
+   "guó jiā huán jìng bǎo hù zǒng jú",
+   "State Environmental Protection Administration"
+  ],
+  [
+   "微粒",
+   "wēi lì",
+   "particulate matter"
+  ],
+  [
+   "指数",
+   "zhǐ shù",
+   "index"
+  ],
+  [
+   "微克",
+   "wēi kè",
+   "microgram"
+  ],
+  [
+   "世界卫生组织",
+   "shì jiè wèi shēng zǔ zhī",
+   "World Health Organisation"
+  ],
+  [
+   "推荐标准",
+   "tuī jiàn biāo zhǔn",
+   "recommended standard"
+  ],
+  [
+   "水系",
+   "shuǐ xī",
+   "river system"
+  ],
+  [
+   "水质",
+   "shuǐ zhì",
+   "water quality"
+  ],
+  [
+   "饮用标准",
+   "yǐn yòng biāo zhǔn",
+   "drinking standard"
+  ],
+  [
+   "生命之河",
+   "shēng mìng zhī hé",
+   "lifeline river"
+  ],
+  [
+   "水下生物",
+   "shuǐ xià shēng wù",
+   "underwater organisms"
+  ],
+  [
+   "侵蚀",
+   "qīn shí",
+   "erosion; to erode"
+  ],
+  [
+   "过度放牧",
+   "guò dù fàng mù",
+   "overgrazing"
+  ],
+  [
+   "耕地扩张",
+   "gēng dì kuò zhāng",
+   "farmland expansion"
+  ],
+  [
+   "三北防护林",
+   "sān běi fáng hù lín",
+   "Three-North Shelter Forest"
+  ],
+  [
+   "贫富差距",
+   "pín fù chā jù",
+   "wealth gap between rich and poor"
+  ],
+  [
+   "困苦",
+   "kùn kǔ",
+   "hardship"
+  ],
+  [
+   "公民",
+   "gōng mín",
+   "citizen"
+  ],
+  [
+   "政策革新",
+   "zhèng cè gé xīn",
+   "policy reform"
+  ],
+  [
+   "污染防治",
+   "wū rǎn fáng zhì",
+   "pollution prevention and control"
+  ],
+  [
+   "生态修复",
+   "shēng tài xiū fù",
+   "ecological restoration"
+  ]
+ ],
+ "patterns": [
+  [
+   "据 + 某人 + 说 / 看来",
+   "jù + mǒu rén + shuō / kàn lái",
+   "据 + person + 说/看来 = according to someone (e.g. 据专家说……); contrasts with 根据 + NP."
+  ],
+  [
+   "动词短语1 + 并 + 动词短语2",
+   "dòng cí duǎn yǔ yī + bìng + dòng cí duǎn yǔ èr",
+   "并 connects two parallel verb phrases, linking formal actions in sequence."
+  ],
+  [
+   "（更）何况……（呢？）",
+   "（gèng）hé kuàng……（ne？）",
+   "Let alone; even more so, emphasising a rhetorical question after an even harder case is mentioned."
+  ]
+ ]
+}

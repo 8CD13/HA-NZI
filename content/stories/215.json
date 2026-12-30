@@ -1,0 +1,374 @@
+{
+ "id": 215,
+ "ref": "v2-2.1",
+ "title": "中国的互联网发展",
+ "en": "The Development of the Internet in China",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "互联网",
+ "themeEn": [
+  "The internet"
+ ],
+ "edx": 3,
+ "sub": "3A",
+ "level": "HSK 5–6",
+ "mins": "8 min",
+ "body": [
+  [
+   "p",
+   "中国的互联网发展历程可以分为几个重要阶段，从初期的有线网络到现在的无线宽带，这一变迁充分展现了中国科技和社会的快速变革。"
+  ],
+  [
+   "p",
+   "在20世纪90年代初期，中国开始接入全球互联网，最初的互联网连接主要依赖于有线网络。这一时期的网民数量较少，主要是科研人员和大学生群体。随着技术的进步和网络基础设施的建设，宽带上网逐渐普及，网民数量迅速增加。"
+  ],
+  [
+   "p",
+   "进入21世纪，宽带网络成为主流，大大地提升了上网的速度和稳定性。这一时期，网吧在全国各地兴起，成为人们上网的主要场所。随着家庭宽带网络的普及，网民开始享受到网上购物以及在线服务的便利，这些新兴应用极大地改变了人们的生活方式。"
+  ],
+  [
+   "p",
+   "2010年后，随着智能手机的广泛使用，移动互联网时代全面到来。无线网络的便利性使得人们随时随地都能连接互联网，从而推动了移动支付、社交媒体等应用的快速发展。这些应用不仅方便了人们的日常生活，也极大地改变了人们的交流方式和消费习惯。同时，在流媒体技术的推动下，视频流和音频流服务应用广泛，用户可以随时随地观看视频、听音乐。此外，网络红人和直播平台的出现，使得互联网不仅是一个获取信息的平台，更成为一个展示自我的舞台。"
+  ],
+  [
+   "p",
+   "然而，随着互联网的发展，上网成瘾、数据鸿沟等问题日益显现。与此同时，假新闻、网络安全、个人资料和隐私保护等问题也逐渐受到社会的广泛关注。这些问题需要政府和社会各界共同努力来寻找有效的解决方案。"
+  ],
+  [
+   "p",
+   "中国互联网产业的发展也诞生了许多知名企业，如百度、腾讯、阿里巴巴等。这些企业在搜索引擎、社交媒体、电子商务等领域取得了巨大成功，推动了中国互联网经济的发展。同时，随着互联网经济的壮大，中国政府也逐步加强网络监管，确保网络环境的安全和稳定。"
+  ],
+  [
+   "p",
+   "总体来看，中国互联网的演变从有线到无线，从宽带到移动网络，不仅展示了技术的巨大进步，也反映了社会的深刻变革。随着数字化进程的不断推进，互联网已成为中国人民生活中不可或缺的一部分。未来，随着技术的进一步创新，中国互联网产业将继续蓬勃发展，迎接更多的机遇和挑战。"
+  ]
+ ],
+ "qa": [],
+ "glossary": [
+  [
+   "阿里巴巴",
+   "Alibaba",
+   "Ālǐbābā"
+  ],
+  [
+   "音频",
+   "audio; sound; audio frequency",
+   "yīnpín"
+  ],
+  [
+   "鸿沟",
+   "(fig.) gulf; chasm; wide gap",
+   "hónggōu"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "发展历程",
+   "fāzhǎn lìchéng",
+   "development history"
+  ],
+  [
+   "有线网络",
+   "yǒuxiàn wǎngluò",
+   "wired network"
+  ],
+  [
+   "无线宽带",
+   "wúxiàn kuāndài",
+   "wireless broadband"
+  ],
+  [
+   "变迁",
+   "biànqiān",
+   "change; transition"
+  ],
+  [
+   "展现",
+   "zhǎnxiàn",
+   "to show; to demonstrate"
+  ],
+  [
+   "快速变革",
+   "kuàisù biàngé",
+   "rapid transformation"
+  ],
+  [
+   "接入",
+   "jiērù",
+   "to connect to; access"
+  ],
+  [
+   "全球互联网",
+   "quánqiú hùliánwǎng",
+   "global Internet"
+  ],
+  [
+   "网民",
+   "wǎngmín",
+   "netizen"
+  ],
+  [
+   "技术进步",
+   "jìshù jìnbù",
+   "technological progress"
+  ],
+  [
+   "网络基础设施",
+   "wǎngluò jīchǔ shèshī",
+   "network infrastructure"
+  ],
+  [
+   "宽带上网",
+   "kuāndài shàngwǎng",
+   "broadband internet access"
+  ],
+  [
+   "迅速",
+   "xùnsù",
+   "rapidly"
+  ],
+  [
+   "主流",
+   "zhǔliú",
+   "mainstream"
+  ],
+  [
+   "稳定性",
+   "wěndìngxìng",
+   "stability"
+  ],
+  [
+   "网吧",
+   "wǎngbā",
+   "internet cafe"
+  ],
+  [
+   "全国各地",
+   "quánguó gèdì",
+   "all over the country"
+  ],
+  [
+   "家庭宽带",
+   "jiātíng kuāndài",
+   "home broadband"
+  ],
+  [
+   "网上购物",
+   "wǎngshàng gòuwù",
+   "online shopping"
+  ],
+  [
+   "便利",
+   "biànlì",
+   "convenience"
+  ],
+  [
+   "新兴应用",
+   "xīnxīng yìngyòng",
+   "emerging application"
+  ],
+  [
+   "智能手机",
+   "zhìnéng shǒujī",
+   "smartphone"
+  ],
+  [
+   "移动互联网时代",
+   "yídòng hùliánwǎng shídài",
+   "mobile internet era"
+  ],
+  [
+   "无线网络",
+   "wúxiàn wǎngluò",
+   "wireless network"
+  ],
+  [
+   "便利性",
+   "biànlìxìng",
+   "convenience"
+  ],
+  [
+   "随时随地",
+   "suíshí suídì",
+   "anytime, anywhere"
+  ],
+  [
+   "移动支付",
+   "yídòng zhīfù",
+   "mobile payment"
+  ],
+  [
+   "社交媒体",
+   "shèjiāo méitǐ",
+   "social media"
+  ],
+  [
+   "消费习惯",
+   "xiāofèi xíguàn",
+   "consumption habits"
+  ],
+  [
+   "流媒体技术",
+   "liúméitǐ jìshù",
+   "streaming technology"
+  ],
+  [
+   "视频流",
+   "shìpín liú",
+   "video stream"
+  ],
+  [
+   "音频流",
+   "yīnpín liú",
+   "audio stream"
+  ],
+  [
+   "网络红人",
+   "wǎngluò hóngrén",
+   "internet celebrity"
+  ],
+  [
+   "直播平台",
+   "zhíbō píngtái",
+   "live-streaming platform"
+  ],
+  [
+   "获取信息",
+   "huòqǔ xìnxī",
+   "to obtain information"
+  ],
+  [
+   "展示自我",
+   "zhǎnshì zìwǒ",
+   "to present oneself"
+  ],
+  [
+   "上网成瘾",
+   "shàngwǎng chéngyǐn",
+   "internet addiction"
+  ],
+  [
+   "数据鸿沟",
+   "shùjù hónggōu",
+   "digital divide"
+  ],
+  [
+   "日益显现",
+   "rìyì xiǎnxiàn",
+   "to emerge increasingly"
+  ],
+  [
+   "假新闻",
+   "jiǎ xīnwén",
+   "fake news"
+  ],
+  [
+   "个人资料",
+   "gèrén zīliào",
+   "personal data"
+  ],
+  [
+   "隐私保护",
+   "yǐnsī bǎohù",
+   "privacy protection"
+  ],
+  [
+   "广泛关注",
+   "guǎngfàn guānzhù",
+   "widespread attention"
+  ],
+  [
+   "共同努力",
+   "gòngtóng nǔlì",
+   "joint effort"
+  ],
+  [
+   "知名企业",
+   "zhīmíng qǐyè",
+   "well-known enterprise"
+  ],
+  [
+   "百度",
+   "Bǎidù",
+   "Baidu"
+  ],
+  [
+   "腾讯",
+   "Téngxùn",
+   "Tencent"
+  ],
+  [
+   "阿里巴巴",
+   "Ālǐbābā",
+   "Alibaba"
+  ],
+  [
+   "搜索引擎",
+   "sōusuǒ yǐnqíng",
+   "search engine"
+  ],
+  [
+   "电子商务",
+   "diànzǐ shāngwù",
+   "e-commerce"
+  ],
+  [
+   "互联网经济",
+   "hùliánwǎng jīngjì",
+   "internet economy"
+  ],
+  [
+   "网络监管",
+   "wǎngluò jiānguǎn",
+   "online regulation"
+  ],
+  [
+   "确保",
+   "quèbǎo",
+   "to ensure"
+  ],
+  [
+   "网络环境",
+   "wǎngluò huánjìng",
+   "online environment"
+  ],
+  [
+   "演变",
+   "yǎnbiàn",
+   "evolution"
+  ],
+  [
+   "深刻变革",
+   "shēnkè biàngé",
+   "profound transformation"
+  ],
+  [
+   "数字化进程",
+   "shùzìhuà jìnchéng",
+   "digitalisation process"
+  ],
+  [
+   "不可或缺",
+   "bùkě huòquè",
+   "indispensable"
+  ]
+ ],
+ "patterns": [
+  [
+   "用：Subj + 用 + sth + 来做某事",
+   "我用电脑做作业。",
+   "I do my homework on the computer."
+  ],
+  [
+   "部分：大/一/少 + 部分 + 的 + Noun",
+   "我大部分时间都在用手机。",
+   "I spend most of my time on my phone."
+  ],
+  [
+   "疑问词 + 都：Question Word + 都 + VP",
+   "什么信息都能在线找到。",
+   "Any information can be found online."
+  ]
+ ]
+}
