@@ -3,7 +3,7 @@
   "private": true,
   "description": "HA*NZI - Edexcel A-level Chinese (9CN0) revision site, built to one static index.html",
   "scripts": {
-    "build": "python scripts/build.py && python scripts/build.py --single && python scripts/build_extension.py && node scripts/check_syntax.js",
+    "build": "python scripts/build.py && node scripts/prerender.js && python scripts/build.py --single && python scripts/build_extension.py && node scripts/check_syntax.js",
     "dict": "python scripts/build_cedict.py",
     "validate": "python scripts/validate.py",
     "test": "node scripts/test.js",

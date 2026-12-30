@@ -1,0 +1,329 @@
+{
+ "id": 191,
+ "ref": "v1-4.1",
+ "title": "中国人口老龄化",
+ "en": "The Ageing Population in China",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "人口老龄化",
+ "themeEn": [
+  "Population ageing"
+ ],
+ "edx": 1,
+ "sub": "1A",
+ "level": "HSK 5–6",
+ "mins": "8 min",
+ "body": [
+  [
+   "p",
+   "近年来，中国正面临严峻的人口老龄化挑战。随着社会经济的快速发展和生活水平的提升，人们的寿命普遍延长，然而出生率的持续下降导致老年人口比例迅速攀升，这给社会和经济带来了多方面的压力。"
+  ],
+  [
+   "p",
+   "人口老龄化首先冲击的是社会保障体系。随着老年人口的增多，对养老金和医疗资源的需求急剧上升。然而，劳动年龄人口的减少意味着缴纳社保的基数在缩减，从而使养老金的支付压力日益加大。同时，老年病和慢性病患者的增多也使得医疗资源面临更大的需求。统计数据显示，中国60岁及以上的老年人口数量和比例均持续上升，这一趋势预计在未来还会持续。"
+  ],
+  [
+   "p",
+   "在劳动力市场方面，人口老龄化的影响同样深远。年轻劳动力的减少让许多企业——特别是劳动密集型产业——面临招聘难题。这不仅影响了企业的日常运营，也对国家的经济增长构成了威胁。此外，老年人口的增加可能会导致社会整体生产力的下滑，从而进一步拖累经济发展。与此同时，老龄化也可能引领消费市场的新趋势，对老年消费品和服务的需求预计将不断增长。"
+  ],
+  [
+   "p",
+   "对于家庭而言，人口老龄化的影响更是显著。随着每个家庭的子女数量减少，照顾老人的责任变得更加重大。老年人在日常生活、医疗保健和精神慰藉等方面都需要更多的关注和支持，这对许多家庭而言是一个不小的负担。"
+  ],
+  [
+   "p",
+   "为了应对这一挑战，中国政府已经采取了多项措施。例如，正在逐步推行的延迟退休年龄政策旨在增加劳动力市场上的老年劳动力供给。同时，政府还积极推动养老服务产业的发展，并鼓励社会力量参与其中，以提升老年人的生活质量。此外，三孩政策的实施也是为了提高出生率，从而缓解人口老龄化的压力。"
+  ],
+  [
+   "p",
+   "除了政府的努力，全社会也需要共同参与应对人口老龄化的挑战。一方面，社会保障制度需要进一步完善，以确保老年人的基本生活需求得到满足；另一方面，老年人服务体系建设需要加强，为老年人提供更加周到和高效的服务。"
+  ],
+  [
+   "p",
+   "综上所述，中国的人口老龄化问题是一个复杂且严峻的社会挑战。只有通过政府、社会和家庭的共同努力，老年人才能有一个更加美好、和谐的生活环境。"
+  ]
+ ],
+ "qa": [],
+ "glossary": [
+  [
+   "均",
+   "(bound form) equal; uniform; even",
+   "jūn"
+  ],
+  [
+   "基数",
+   "base; contribution base",
+   "jī shù"
+  ],
+  [
+   "慰藉",
+   "to console; to comfort",
+   "wèijiè"
+  ],
+  [
+   "而言",
+   "(typically preceded by … or …… etc) as far as ... is concerned; speaking in terms of .",
+   "éryán"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "老龄化",
+   "lǎo líng huà",
+   "ageing; the ageing of the population"
+  ],
+  [
+   "人口老龄化",
+   "rén kǒu lǎo líng huà",
+   "population ageing"
+  ],
+  [
+   "严峻挑战",
+   "jùn yán tiǎo zhàn",
+   "severe challenge"
+  ],
+  [
+   "寿命",
+   "shòu mìng",
+   "lifespan; life expectancy"
+  ],
+  [
+   "普遍延长",
+   "pǔ biàn yán cháng",
+   "generally extended (life expectancy)"
+  ],
+  [
+   "持续下降",
+   "chí xù xià jiàng",
+   "continuous decline"
+  ],
+  [
+   "老年人口",
+   "lǎo nián rén kǒu",
+   "elderly population"
+  ],
+  [
+   "比例",
+   "bǐ lì",
+   "proportion; ratio"
+  ],
+  [
+   "攀升",
+   "pān shēng",
+   "to climb; to rise rapidly"
+  ],
+  [
+   "社会保障体系",
+   "shè huì bǎo zhàng tǐ xì",
+   "social security system"
+  ],
+  [
+   "养老金",
+   "yǎng lǎo jīn",
+   "pension; retirement benefit"
+  ],
+  [
+   "退休金",
+   "tuì xiū jīn",
+   "retirement pension"
+  ],
+  [
+   "医疗资源",
+   "yī liáo zī yuán",
+   "medical resources"
+  ],
+  [
+   "劳动年龄人口",
+   "láo dòng nián líng rén kǒu",
+   "working-age population"
+  ],
+  [
+   "缴纳社保",
+   "jiǎo nà shè bǎo",
+   "to pay social security contributions"
+  ],
+  [
+   "基数",
+   "jī shù",
+   "base; contribution base"
+  ],
+  [
+   "缩减",
+   "suō jiǎn",
+   "to shrink; to contract"
+  ],
+  [
+   "支付压力",
+   "zhī fù yā lì",
+   "pressure of pension payments"
+  ],
+  [
+   "日益加大",
+   "rì yì jiā dà",
+   "to grow increasingly intense"
+  ],
+  [
+   "老年病",
+   "lǎo nián bìng",
+   "geriatric illness; old-age disease"
+  ],
+  [
+   "慢性病",
+   "màn xìng bìng",
+   "chronic disease"
+  ],
+  [
+   "劳动力市场",
+   "láo dòng lì shì chǎng",
+   "labour market"
+  ],
+  [
+   "年轻劳动力",
+   "nián qīng láo dòng lì",
+   "young labour force"
+  ],
+  [
+   "企业",
+   "qǐ yè",
+   "enterprise; company"
+  ],
+  [
+   "劳动密集型产业",
+   "láo dòng mì jí xíng chǎn yè",
+   "labour-intensive industry"
+  ],
+  [
+   "招聘难题",
+   "zhāo pìn nán tí",
+   "recruitment difficulties"
+  ],
+  [
+   "日常运营",
+   "rì cháng yùn yíng",
+   "daily operations"
+  ],
+  [
+   "构成威胁",
+   "gòu chéng wēi xié",
+   "to pose a threat"
+  ],
+  [
+   "生产力",
+   "shēng chǎn lì",
+   "productivity"
+  ],
+  [
+   "下滑",
+   "xià huá",
+   "decline; downturn"
+  ],
+  [
+   "拖累",
+   "tuō lěi",
+   "to drag down; to be a burden on"
+  ],
+  [
+   "消费市场",
+   "xiāo fèi shì chǎng",
+   "consumer market"
+  ],
+  [
+   "老年消费品",
+   "lǎo nián xiāo fèi pǐn",
+   "elderly consumer goods"
+  ],
+  [
+   "精神慰藉",
+   "jīng shén wèi jiè",
+   "emotional comfort; solace"
+  ],
+  [
+   "医疗保健",
+   "yī liáo bǎo jiàn",
+   "medical care and health care"
+  ],
+  [
+   "多项措施",
+   "duō xiàng cuò shī",
+   "a number of measures"
+  ],
+  [
+   "延迟退休年龄",
+   "yán chí tuì xiū nián líng",
+   "delaying the retirement age"
+  ],
+  [
+   "老年劳动力供给",
+   "lǎo nián láo dòng lì gōng jǐ",
+   "supply of older workers"
+  ],
+  [
+   "养老服务产业",
+   "yǎng lǎo fú wù chǎn yè",
+   "elderly care services industry"
+  ],
+  [
+   "社会力量",
+   "shè huì lì liàng",
+   "social forces; non-governmental bodies"
+  ],
+  [
+   "参与其中",
+   "cān yǔ qí zhōng",
+   "to take part in it"
+  ],
+  [
+   "社会保障制度",
+   "shè huì bǎo zhàng zhì dù",
+   "social security system"
+  ],
+  [
+   "基本生活需求",
+   "jī běn shēng huó xū qiú",
+   "basic living needs"
+  ],
+  [
+   "服务体系",
+   "fú wù tǐ xì",
+   "service system"
+  ],
+  [
+   "周到",
+   "zhōu dào",
+   "thoughtful; attentive"
+  ],
+  [
+   "高效",
+   "gāo xiào",
+   "efficient; high-efficiency"
+  ],
+  [
+   "综上所述",
+   "zōng shàng suǒ shù",
+   "in conclusion; to sum up"
+  ],
+  [
+   "统计数据",
+   "tǒng jì shù jù",
+   "statistics; statistical data"
+  ]
+ ],
+ "patterns": [
+  [
+   "分母 + 分之 + 分子 (分数)",
+   "fēn mǔ + fēn zhī + fēn zǐ",
+   "fractions: denominator + 分之 + numerator, e.g. 五分之一 one-fifth"
+  ],
+  [
+   "百分之 + 分子 (百分比)",
+   "bǎi fēn zhī + fēn zǐ",
+   "percentage: 百分之X, e.g. 百分之七十 70 percent"
+  ],
+  [
+   "只要……，就……",
+   "zhǐ yào …, jiù …",
+   "as long as …, then … (a sufficient condition)"
+  ]
+ ]
+}

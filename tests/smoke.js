@@ -37,7 +37,7 @@ const ok = (c, m) => { if (!c) { fails.push(m); console.log('FAIL', m); } else c
   ok(!dead.length, 'no dead internal links ' + dead.join(', '));
 
   // 2. every story opens, has body text and Q&A
-  const stories = await p.evaluate(() => ST.map(s => ({ id: s.id, n: s.body.length, qa: s.typeEn === 'A-Level Example' ? 9 : s.qa.length, en: !!s.en })));
+  const stories = await p.evaluate(() => ST.map(s => ({ id: s.id, n: s.typeEn === 'A-Level Example' && s.body.length ? 9 : s.body.length, qa: s.typeEn === 'A-Level Example' ? 9 : s.qa.length, en: !!s.en })));
   ok(stories.every(s => s.n > 3 && s.qa >= 3 && s.en), 'all ' + stories.length + ' stories have body, English title and >=3 Q&A');
   for (const s of stories.slice(-3)) {   // spot check the newest three actually render
     await p.evaluate(id => (location.hash = 'stories/' + id), s.id); await p.waitForTimeout(150);

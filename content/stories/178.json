@@ -1,0 +1,153 @@
+{
+ "id": 178,
+ "ref": "fan2-rc-9-migration-3",
+ "title": "一个农民工的自白",
+ "en": "A Migrant Worker's Confession",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "城市移民",
+ "themeEn": [
+  "Urban migration"
+ ],
+ "edx": 4,
+ "sub": "4A",
+ "level": "HSK 5–6",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "在我生活的那个农村，仍在过着日出而作日入而息的生活，但大部分的年轻人基本已外出打工，在大城市各行各业的最底层拼命挣扎着，用自己的汗水养活着家里的孩子和日渐老去的父母。成为城市人眼中的农民工。"
+  ],
+  [
+   "p",
+   "在城市里我们干最脏的活做最累的工作。我们冒着风吹，顶着雨淋，用脊梁扛起一捆捆钢筋，一袋袋水泥，筑成一栋栋价格让我们望而生畏的楼房。我们不怕爬的高，因为爬的越高挣的越多，这样就可以给媳妇多买身花衣裳。我们用汗水挣钱，用生命顾家，我们想让下一代不再像我们爬上爬下，家人却在担惊受怕。我们上公交，乘地铁却不敢坐在座位上，怕把粘在衣服上的泥土留下。我们在公共场所不敢喧哗，怕喊出的家乡话惊扰大家。"
+  ],
+  [
+   "p",
+   "我们顶着酷暑，在几百度的高温下炙烤，我们不怕新长的幼皮还没覆盖全老皮又开始燃烧。我们吸入大量的有毒气体却仍能坚持不倒。我们只想把活干好却在心里祈求年底老板不要跑，我们也都上有老下有小。"
+  ],
+  [
+   "p",
+   "我们每天上千次的挥刀，上万次的颠勺，我们做出可口的菜肴，却在后厨吃着青菜面条。我们在柴米油盐里转了一年，父母却从没有吃过我们煮的饭。我们穿上白大褂，戴上筒子帽，对客户点头哈腰。我们收拾狼藉的残羹，却还要给喝醉的他拎包。我们从早上营业到午夜打烊，脚跟都已经麻掉。如果收到了假钞，那才是自寻烦恼。"
+  ],
+  [
+   "p",
+   "我们出门在外，回家的渴望从不曾减少，相爱的人儿，离多聚少。我抱起了砖头却抱不了你，我放下了砖头却养不了你。"
+  ],
+  [
+   "p",
+   "我们都成了不孝的儿子，成了不靠谱的男人，成了孩子眼中模糊的爹。我们都想卸甲归田，可现实太难。"
+  ]
+ ],
+ "qa": [
+  [
+   "他们为什么愿意离开农村去大城市打工？",
+   "养活着家里的孩子和日渐老去的父母"
+  ],
+  [
+   "面临什么环境困难？",
+   "最脏与累的工作，凤，雨，爬很高，很危险，"
+  ],
+  [
+   "为什么做公共交通不舒服？",
+   "担心 把粘在衣服上的泥土留下。我们在公共场所不敢喧哗，怕喊出的家乡话惊扰大家"
+  ],
+  [
+   "农民工的家人面对什么挑战？",
+   "回家的渴望从不曾减少，离多聚少。抱不了家人，因为不见了所以成了不孝的儿子，成了不靠谱的男人，成了孩子眼中模糊的爹。"
+  ]
+ ],
+ "glossary": [
+  [
+   "不孝",
+   "unfilial",
+   "bùxiào"
+  ],
+  [
+   "人儿",
+   "figurine",
+   "rénr"
+  ],
+  [
+   "假钞",
+   "counterfeit money; forged note",
+   "jiǎchāo"
+  ],
+  [
+   "午夜",
+   "midnight",
+   "wǔyè"
+  ],
+  [
+   "厨",
+   "kitchen",
+   "chú"
+  ],
+  [
+   "帽",
+   "hat; cap",
+   "mào"
+  ],
+  [
+   "惊扰",
+   "to alarm; to agitate",
+   "jīngrǎo"
+  ],
+  [
+   "打烊",
+   "to close shop in the evening",
+   "dǎyàng"
+  ],
+  [
+   "日渐",
+   "to progress (or increase, change etc) day by day; more (or better etc) with each passing day",
+   "rìjiàn"
+  ],
+  [
+   "望而生畏",
+   "(idiom) to feel intimidated",
+   "wàng'érshēngwèi"
+  ],
+  [
+   "柴米油盐",
+   "(lit.) firewood, rice, oil and salt (idiom); (fig.) life's daily necessities",
+   "cháimǐyóuyán"
+  ],
+  [
+   "残羹",
+   "leftovers from a meal",
+   "cángēng"
+  ],
+  [
+   "炙烤",
+   "(of the sun) to scorch; to roast; to grill",
+   "zhìkǎo"
+  ],
+  [
+   "狼藉",
+   "in a mess; scattered about; in complete disorder",
+   "lángjí"
+  ],
+  [
+   "白大褂",
+   "white lab coat (worn by medical staff); (metonym) clinician; medical professional",
+   "báidàguà"
+  ],
+  [
+   "相爱",
+   "to love each other",
+   "xiāng'ài"
+  ],
+  [
+   "祈求",
+   "pray for",
+   "qíqiú"
+  ],
+  [
+   "酷暑",
+   "intense heat; extremely hot weather",
+   "kùshǔ"
+  ]
+ ],
+ "source": "teacher"
+}

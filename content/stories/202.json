@@ -1,0 +1,213 @@
+{
+ "id": 202,
+ "ref": "v1-6.4",
+ "title": "“双减”政策引起的焦虑",
+ "en": "The Anxiety Caused by the “Double Reduction” Policy",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "学生议题",
+ "themeEn": [
+  "Student issues"
+ ],
+ "edx": 1,
+ "sub": "1B",
+ "level": "HSK 4–5",
+ "mins": "5 min",
+ "body": [
+  [
+   "p",
+   "自从中国政府在2021年7月开始实行减轻学生作业负担和校外培训负担的“双减”政策后，很多家长开始担心孩子的学习，张女士（Mrs Zhang）就是其中一个。她的儿子小明正在上初中，她一直很重视他的学习。以前，除了学校的功课，小明在周末还会去参加补习班，并用线上学习软件来提高成绩。"
+  ],
+  [
+   "p",
+   "但自从“双减”政策执行以后，很多补习班被关了，一些学习软件也减少了课程。张女士担心小明得不到足够的学习资源，在学习上会落后，将来上好学校或找工作会有困难。"
+  ],
+  [
+   "p",
+   "张女士的这种担心在中国家长中很常见。他们觉得学校的教育不能完全满足孩子的需要，特别是在现在这个以考试为主的教育体系下。很多家长认为孩子要是不上额外的补习班，就会输在起跑线上。所以，虽然政府是为了减轻学生的学习压力，但很多家长还是想办法让孩子学到更多。"
+  ],
+  [
+   "p",
+   "为了解决这些问题，政府应该采取更全面、系统的措施。比如，提高学校教育的质量，提供更好的学习资源和机会。同时，政府还应加强对家长的教育，让他们知道孩子的健康和全面发展更重要。此外，政府也要密切关注“双减”政策的效果，根据实际情况做出调整，确保这个政策能真正帮助到学生。"
+  ],
+  [
+   "p",
+   "对张女士和很多家长来说，他们对孩子学习的担心可能只有在看到孩子真正得到了好的教育、健康成长后才会减少，因此，政府“双减”政策的执行还有很长的路要走。"
+  ]
+ ],
+ "qa": [
+  [
+   "What does the “Double Reduction” policy refer to?",
+   "Reducing homework and off-campus tutoring burdens."
+  ],
+  [
+   "Besides doing homework, what other methods did Xiaoming use to improve his academic performance? (Write two details)",
+   "Attended tutoring classes and used online learning apps."
+  ],
+  [
+   "Why is Mrs Zhang worried that Xiaoming might fall behind in his studies? (Write two details)",
+   "Tutoring classes were closed; learning apps reduced their courses."
+  ],
+  [
+   "What does Mrs Zhang worry will happen if Xiaoming falls behind in his studies?",
+   "He may have difficulty entering a good school or finding a job."
+  ],
+  [
+   "Why do Chinese parents feel that schools do not fully meet their children’s needs?",
+   "Because the exam-oriented education system makes parents feel that school education alone is not enough."
+  ],
+  [
+   "What is emphasised as most important in the current Chinese education system?",
+   "examinations."
+  ],
+  [
+   "What method do many Chinese parents believe can prevent their children from falling behind at the starting line?",
+   "Extra tutoring classes."
+  ],
+  [
+   "Why is enhancing education for parents necessary?",
+   "So that parents understand that children’s health and overall development are more important."
+  ],
+  [
+   "According to this article, under what circumstances can parents reduce their worries about their children’s education? (Write two details)",
+   "Children receive quality education and grow up healthily."
+  ]
+ ],
+ "glossary": [
+  [
+   "校外",
+   "off campus",
+   "xiàowài"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "作业负担",
+   "zuò yè fù dān",
+   "homework burden"
+  ],
+  [
+   "校外培训负担",
+   "xiào wài péi xùn fù dān",
+   "after-school tutoring burden"
+  ],
+  [
+   "政策",
+   "zhèng cè",
+   "policy"
+  ],
+  [
+   "重视",
+   "zhòng shì",
+   "to attach importance to"
+  ],
+  [
+   "功课",
+   "gōng kè",
+   "schoolwork; homework"
+  ],
+  [
+   "补习班",
+   "bǔ xí bān",
+   "cram school; tutoring class"
+  ],
+  [
+   "线上学习软件",
+   "xiàn shàng xué xí ruǎn jiàn",
+   "online learning software/app"
+  ],
+  [
+   "执行",
+   "zhí xíng",
+   "to implement; carry out"
+  ],
+  [
+   "学习资源",
+   "xué xí zī yuán",
+   "learning resources"
+  ],
+  [
+   "落后",
+   "luò hòu",
+   "to fall behind"
+  ],
+  [
+   "常见",
+   "cháng jiàn",
+   "common; frequently seen"
+  ],
+  [
+   "满足",
+   "mǎn zú",
+   "to satisfy; meet (needs)"
+  ],
+  [
+   "教育体系",
+   "jiào yù tǐ xì",
+   "education system"
+  ],
+  [
+   "以考试为主",
+   "yǐ kǎo shì wéi zhǔ",
+   "exam-oriented; focusing on exams"
+  ],
+  [
+   "输在起跑线上",
+   "shū zài qǐ páo xiàn shàng",
+   "to lose at the starting line"
+  ],
+  [
+   "全面系统措施",
+   "quán miàn xì tǒng cuò shī",
+   "comprehensive and systematic measures"
+  ],
+  [
+   "家长教育",
+   "jiā zhǎng jiào yù",
+   "education of parents"
+  ],
+  [
+   "密切关注",
+   "mì qiè guān zhù",
+   "to pay close attention to"
+  ],
+  [
+   "政策效果",
+   "zhèng cè xiào guǒ",
+   "policy effectiveness"
+  ],
+  [
+   "实际情况",
+   "shí jì qíng kuàng",
+   "actual situation"
+  ],
+  [
+   "调整",
+   "tiáo zhěng",
+   "to adjust; revise"
+  ],
+  [
+   "确保",
+   "què bǎo",
+   "to ensure"
+  ],
+  [
+   "健康成长",
+   "jiàn kāng chéng zhǎng",
+   "healthy growth"
+  ]
+ ],
+ "patterns": [
+  [
+   "如果 / 假如 / 要是……，就……",
+   "rú guǒ / jiǎ rú / yào shi……, jiù……",
+   "If …, then …; e.g. 要是不上补习班，就会输在起跑线上"
+  ],
+  [
+   "比较：Subj + 比较 + Adj / Verb Phrase",
+   "bǐ jiào: zhǔ yǔ + bǐ jiào + xíng róng cí / dòng cí duàn yǔ",
+   "Comparatively; quite; rather"
+  ]
+ ]
+}

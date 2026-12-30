@@ -1,0 +1,92 @@
+{
+ "id": 151,
+ "ref": "fan2-rc-11-culture-1",
+ "title": "伦敦中国站 (China Exchange)",
+ "en": "China Exchange in London",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "文化交流",
+ "themeEn": [
+  "Cultural exchange"
+ ],
+ "edx": 4,
+ "sub": "4B",
+ "level": "HSK 5–6",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "路过伦敦中国城，你一定不会错过位于Gerrard Street上两只可爱的石狮子。在它们的背后，一栋灰色的大楼给生机勃勃的中国城增添了一分威严。这里曾经是伦敦的电话总机室(BT Telephone Exchange)。在那个还没有固定电话和互联网的年代，伦敦市民的电话都是先拨到这里，才能经由接线员转接到你想要呼叫的对象。"
+  ],
+  [
+   "p",
+   "2015年，在来自香港的著名慈善家邓永锵爵士(Sir David Tang)的带领下，这栋历史悠久的大楼翻开了新的一页。闻名遐迩的“中国站”(China Exchange)文化交流中心就此拉开大幕。而之所以命名为“中国站”，用邓永锵爵士的话来说是因为“‘站’即火车站，有来有往”，“中国站”作为一个平台，外国人可以进来看看中国，中国人也可以进来看看世界。"
+  ],
+  [
+   "p",
+   "活跃在英国上流社会里的邓永锵爵士为“中国站”带来了第一个系列活动——“明辨”系列对话活动(Prudential Series)，如今这个让大众与社会名流开展对话交流的讲座已经进入到了第七个年头。包括演员裘德洛、主持人Jeremy Clarkson、政治人物雪莉·布莱尔在内的近百位知名人士在“中国站”举行了讲座。"
+  ],
+  [
+   "p",
+   "在“中国站”里，观点、讨论、创意才是最大的主角。除了“中国站”主打的“明辨”系列对话活动（Prudential Series）以外，其它“中国站”长期举行的活动还包括专注探索时尚、设计和美食的“品位”系列(The Curators of Taste)；为年轻才俊提供创意项目场地的“栽培”计划(The Cultivate Programme)；为满足22岁以下并为社会弱势群体服务的年轻人好奇心的“奇思”(The Curiosity Collective)活动。另外，还有“中国站”与英国皇家音乐学院(Royal Academy of Music)和英国国家歌剧工作坊(National OperaStudio)合作举办的现场音乐表演。"
+  ],
+  [
+   "p",
+   "“中国站”还经常展出相关艺术、文化作品，同时他们的场地也向公众开放租赁。整整两层的开阔空间是举行公司活动、学术讲座、商业会议等的理想场所。"
+  ]
+ ],
+ "qa": [
+  [
+   "根据文章把句子按正确的顺序排列 A 中国站里举办的那些表演 B 在伦敦市中心的唐人街有一栋历史悠久的大楼 C 从第一到第七年的活动与明星合作 D 中国站的来源与目的是什么",
+   "BDCA"
+  ]
+ ],
+ "glossary": [
+  [
+   "呼叫",
+   "to shout; to yell; (telecommunications) to call",
+   "hūjiào"
+  ],
+  [
+   "威严",
+   "dignified; imposing; august",
+   "wēiyán"
+  ],
+  [
+   "工作坊",
+   "workshop; atelier; studio",
+   "gōngzuòfāng"
+  ],
+  [
+   "布莱尔",
+   "Blair (name)",
+   "Bùlái'ěr"
+  ],
+  [
+   "总机",
+   "central exchange; telephone exchange; switchboard",
+   "zǒngjī"
+  ],
+  [
+   "明辨",
+   "to discern; to distinguish clearly",
+   "míngbiàn"
+  ],
+  [
+   "生机勃勃",
+   "(idiom) vibrant; full of vitality",
+   "shēngjībóbó"
+  ],
+  [
+   "石狮子",
+   "guardian lion, a lion statue traditionally placed at the entrance of Chinese imperial palaces, imperial tombs,",
+   "shíshīzi"
+  ],
+  [
+   "闻名遐迩",
+   "(idiom) to be famous far and wide",
+   "wénmíngxiá'ěr"
+  ]
+ ],
+ "source": "teacher"
+}

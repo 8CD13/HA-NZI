@@ -210,10 +210,10 @@ const server = http.createServer((q, r) => {
   await A.evaluate(() => { ME = { ...ME, usernameNext: 0 }; route(); }); ok(await A.evaluate(() => !document.getElementById('un') && !!document.querySelector('[data-act="unedit"]')), 'username: hidden behind a Change Username button'); await A.click('[data-act="unedit"]'); ok(await A.evaluate(() => !!document.querySelector('[data-act="saveun"]') && !document.querySelector('.lock')), 'username: Save returns when allowed');
 
   // --- lazy packs (the split build, as deployed)
-  const [Z] = await mk({ width: 1280, height: 900 }); const asked = []; Z.on('request', q => { if (q.url().includes('/packs/')) asked.push(q.url().split('/packs/')[1].split('?')[0]); });
+  const [Z] = await mk({ width: 1280, height: 900 }); const asked = []; Z.on('request', q => { if (q.url().includes('/packs/')) { const n = q.url().split('/packs/')[1].split('?')[0]; if (!/^(data|app)\.js$/.test(n)) asked.push(n); } });
   await go(Z, 'home'); ok(asked.length === 0 && await Z.evaluate(() => !D.lis && !ST.some(s => s.body)), 'lazy: the first page fetches no packs');
   await go(Z, 'articles/1'); ok(asked.join() === 'stories/1.json' && await Z.locator('.read p').count() > 3, 'lazy: opening an article fetches just that article: ' + asked);
-  await go(Z, 'home'); await Z.fill('#q', '图书馆'); await Z.waitForTimeout(900); ok(asked.includes('search.json') && await Z.locator('main small[lang=zh]').count() > 0, 'lazy: search covers article text');
+  await go(Z, 'home'); await Z.fill('#q', '图书馆'); await Z.waitForTimeout(900); ok(asked.includes('search.json') && await Z.locator('main small[lang|=zh]').count() > 0, 'lazy: search covers article text');
   await Z.route('**/packs/listening.json*', r => r.abort()); await go(Z, 'listening'); ok(await Z.isVisible('[data-retry]'), 'lazy: a failed load offers Try Again');
   await Z.unroute('**/packs/listening.json*'); await Z.click('[data-retry]'); await Z.waitForTimeout(600); ok(await Z.locator('[data-say^="c:"]').count() === 420, 'lazy: retry loads all clips');
 
@@ -226,7 +226,7 @@ const server = http.createServer((q, r) => {
 
   // --- mobile
   const [M] = await mk({ width: 390, height: 800 }, { isMobile: true, hasTouch: true, deviceScaleFactor: 2 }); await go(M, 'home');
-  await go(M, 'speaking'); ok(await M.evaluate(() => document.querySelector('.tab').getBoundingClientRect().bottom > innerHeight - 40), 'mobile: the bar is at the bottom on other pages'); await go(M, 'home');
+  await go(M, 'speaking'); await M.waitForTimeout(1200); ok(await M.evaluate(() => document.querySelector('.tab').getBoundingClientRect().bottom > innerHeight - 40), 'mobile: the bar is at the bottom on other pages'); await go(M, 'home');
   await M.tap('#mb2'); ok(await M.evaluate(() => { const m = document.querySelector('#menu').getBoundingClientRect(), t = document.querySelector('.tab').getBoundingClientRect(); return t.top < 40 && m.top >= t.bottom && m.left >= 0 && m.right <= innerWidth; }), 'mobile: bar starts at the top, menu opens below it and fits the screen');
   await M.tap('main h1'); await M.evaluate(() => scrollTo(0, 200)); await M.waitForTimeout(800);
   await M.tap('#mb2'); ok(await M.evaluate(() => { const m = document.querySelector('#menu').getBoundingClientRect(), t = document.querySelector('.tab').getBoundingClientRect(); return t.bottom > innerHeight - 40 && m.bottom <= t.top && m.top >= 0; }), 'mobile: once scrolled the bar is at the bottom and the menu opens above it');

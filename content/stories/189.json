@@ -1,0 +1,296 @@
+{
+ "id": 189,
+ "ref": "v1-3.3",
+ "title": "妈宝男",
+ "en": "Mama's Boy",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "家庭计划",
+ "themeEn": [
+  "Family planning"
+ ],
+ "edx": 1,
+ "sub": "1A",
+ "level": "HSK 5–6",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "刘军从小就是家中的宝贝，过着“饭来张口，衣来伸手”的日子。作为家中的独子，他的母亲为他包办了一切——从洗衣做饭到生活中的每一个小细节。母亲总是认为刘军是个脆弱的孩子，需要特别的照顾和保护。"
+  ],
+  [
+   "p",
+   "上了大学以后，刘军的母亲每天都会给他打电话，询问他的饮食、生活和学习情况。刘军并不觉得有什么不妥，因为这在他看来是母爱的体现。但刘军并没有意识到他从未真正地独立过。"
+  ],
+  [
+   "p",
+   "大学毕业后，刘军选择了一个离家很近的公司工作，这样他每天都可以回家吃饭。他的同事们常常取笑他是一个“妈宝男”，但他并不在意，因为在他眼中这是一种幸福。"
+  ],
+  [
+   "p",
+   "然而，当他遇到自己喜欢的女孩玲玲时，问题出现了。玲玲是个独立自主的女孩，她希望两个人可以一起租个小屋，过二人世界。但刘军觉得回家更方便，因为母亲可以为他们做饭，打理一切家务事。然而玲玲不满意刘军过于依赖母亲，认为他不够成熟。"
+  ],
+  [
+   "p",
+   "一次，两人因为一件小事而争吵。玲玲责怪刘军没有主见，事事都要听他母亲的意见；刘军则反驳说玲玲不懂得珍惜家庭的温暖。争吵后，玲玲决定和刘军分手。"
+  ],
+  [
+   "p",
+   "这次分手给了刘军很大的打击，他从未想过自己对母亲的依赖会影响到恋爱关系。他开始深入思考自己的问题。他意识到，母亲的过度关心虽然是出于爱，但却限制了他的成长。他开始反思，决定要变得独立。"
+  ],
+  [
+   "p",
+   "刘军决定从家里搬出去，开始自己独立生活。他学会了做饭、洗衣、处理生活中的大小事情。经过一段时间的锻炼，刘军变得更加独立和自信。他找到了玲玲，再次表达了自己的心意，希望可以得到两个人重新开始的机会……"
+  ]
+ ],
+ "qa": [
+  [
+   "What was Liu Jun's childhood like at home?",
+   "He lived a life where everything was provided for him, and his mother arranged everything for him."
+  ],
+  [
+   "Why did Liu Jun's mother arrange all the details of his life for him?",
+   "Because she thought he was a fragile child who needed special care and protection."
+  ],
+  [
+   "How did Liu Jun's mother show her concern for him when he was in college?",
+   "She called him every day to ask about his food, life and studies."
+  ],
+  [
+   "Why did Liu Jun choose to work at a company close to home?",
+   "So that he could go home every day to eat."
+  ],
+  [
+   "Why didn't Liu Jun mind being called a “mama's boy”?",
+   "Because he thinks it is a kind of happiness."
+  ],
+  [
+   "Did Liu Jun want to live a life for two? Why or why not? (Write two details)",
+   "No. He thinks going home is more convenient and his mother can cook and take care of all the housework."
+  ],
+  [
+   "Why did Lingling think Liu Jun is immature?",
+   "Because he depends too much on his mother."
+  ],
+  [
+   "What did Liu Jun realise about his mother's love after breaking up with Lingling?",
+   "He realised that although his mother’s excessive care came from love, it limited his growth."
+  ],
+  [
+   "What changes did Liu Jun experience after moving out and starting to live independently?",
+   "He became more independent and confident."
+  ]
+ ],
+ "glossary": [
+  [
+   "洗衣",
+   "laundry",
+   "xǐyī"
+  ],
+  [
+   "玲玲",
+   "(onom.) tinkling (e.g. of jewels)",
+   "línglíng"
+  ],
+  [
+   "衣来伸手",
+   "to reach out for clothes (be waited on)",
+   "yī lái shēn shǒu"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "妈宝男",
+   "mā bǎo nán",
+   "mama's boy; mummy's boy"
+  ],
+  [
+   "饭来张口",
+   "fàn lái zhāng kǒu",
+   "to wait for food to be served (do nothing)"
+  ],
+  [
+   "衣来伸手",
+   "yī lái shēn shǒu",
+   "to reach out for clothes (be waited on)"
+  ],
+  [
+   "独子",
+   "dú zǐ",
+   "only son"
+  ],
+  [
+   "包办",
+   "bāo bàn",
+   "to arrange everything for; to take over"
+  ],
+  [
+   "细节",
+   "xì jié",
+   "detail"
+  ],
+  [
+   "脆弱",
+   "cuì ruò",
+   "fragile; delicate"
+  ],
+  [
+   "保护",
+   "bǎo hù",
+   "to protect"
+  ],
+  [
+   "不妥",
+   "bù tuǒ",
+   "improper; inappropriate"
+  ],
+  [
+   "母爱",
+   "mǔ ài",
+   "motherly love"
+  ],
+  [
+   "独立",
+   "dú lì",
+   "independent"
+  ],
+  [
+   "同事",
+   "tóng shì",
+   "colleague"
+  ],
+  [
+   "取笑",
+   "qǔ xiào",
+   "to mock; to ridicule"
+  ],
+  [
+   "在意",
+   "zài yì",
+   "to mind; to care about"
+  ],
+  [
+   "依靠",
+   "yī kào",
+   "to rely on; to depend on"
+  ],
+  [
+   "不成熟",
+   "bù chéng shú",
+   "immature"
+  ],
+  [
+   "小事",
+   "xiǎo shì",
+   "trivial matter"
+  ],
+  [
+   "争吵",
+   "zhēng chǎo",
+   "to quarrel; to argue"
+  ],
+  [
+   "责怪",
+   "zé guài",
+   "to blame; to reproach"
+  ],
+  [
+   "主见",
+   "zhǔ jiàn",
+   "one's own opinion; initiative"
+  ],
+  [
+   "反驳",
+   "fǎn bó",
+   "to retort; to refute"
+  ],
+  [
+   "分手",
+   "fēn shǒu",
+   "to break up; to part"
+  ],
+  [
+   "打击",
+   "dǎ jī",
+   "a blow; a setback"
+  ],
+  [
+   "恋爱关系",
+   "liàn ài guān xì",
+   "romantic relationship"
+  ],
+  [
+   "深入思考",
+   "shēn rù sī kǎo",
+   "to reflect deeply"
+  ],
+  [
+   "过度关心",
+   "guò dù guān xīn",
+   "excessive care"
+  ],
+  [
+   "限制",
+   "xiàn zhì",
+   "to limit; to restrict"
+  ],
+  [
+   "反思",
+   "fǎn sī",
+   "to reflect on; to rethink"
+  ],
+  [
+   "搬出去",
+   "bān chū qù",
+   "to move out"
+  ],
+  [
+   "自理",
+   "zì lǐ",
+   "to take care of oneself"
+  ],
+  [
+   "处理",
+   "chǔ lǐ",
+   "to handle; to deal with"
+  ],
+  [
+   "锻炼",
+   "duàn liàn",
+   "to exercise; to train"
+  ],
+  [
+   "自信",
+   "zì xìn",
+   "confident; self-confident"
+  ],
+  [
+   "心意",
+   "xīn yì",
+   "one's feelings; intention"
+  ],
+  [
+   "重新开始",
+   "chóng xīn kāi shǐ",
+   "to start all over again"
+  ]
+ ],
+ "patterns": [
+  [
+   "人称代词 + 自己 (反身代词)",
+   "rén chēng dài cí + zì jǐ",
+   "reflexive pronoun: himself / herself / ourselves etc., following the personal pronoun"
+  ],
+  [
+   "Condition + 否则 / (要)不然 + Result",
+   "fǒu zé / yào bù rán",
+   "otherwise; or else"
+  ],
+  [
+   "跟 / 和 / 与 + Topic + 有关 (+ 的 + Noun)",
+   "gēn / hé / yǔ + Topic + yǒu guān",
+   "related to; connected with"
+  ]
+ ]
+}

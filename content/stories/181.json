@@ -1,0 +1,368 @@
+{
+ "id": 181,
+ "ref": "v1-1.3",
+ "title": "采访一位单亲母亲",
+ "en": "Interview with a Single Mother",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "家庭结构",
+ "themeEn": [
+  "Family structure"
+ ],
+ "edx": 1,
+ "sub": "1A",
+ "level": "HSK 4–5",
+ "mins": "8 min",
+ "body": [
+  [
+   "p",
+   "现在中国的单亲家庭越来越多了，《城市晚报》的记者想通过采访一位单亲母亲让社会大众更了解这类家庭的生活状况。"
+  ],
+  [
+   "p",
+   "记者：您好，我是《城市晚报》的记者。我听说您是一位单亲母亲，能否和我们分享一下您的故事？"
+  ],
+  [
+   "p",
+   "刘女士：当然，很高兴能有机会与您交流。"
+  ],
+  [
+   "p",
+   "记者：首先，请您介绍一下您的情况。"
+  ],
+  [
+   "p",
+   "刘女士：我的丈夫出了车祸意外去世，所以我成了单亲母亲。我们有两个孩子：一个儿子、一个女儿。独自抚养孩子对我来说是一个巨大的挑战，但我觉得我必须坚强地面对现实。"
+  ],
+  [
+   "p",
+   "记者：您是如何应对这种挑战的呢？"
+  ],
+  [
+   "p",
+   "刘女士：一开始，我确实感到非常沮丧和无助。但我很快意识到，为了孩子们，我必须更加努力地工作，争取更好的经济条件来支持他们的成长和教育。"
+  ],
+  [
+   "p",
+   "记者：作为单亲母亲，您是如何平衡工作和家庭的？"
+  ],
+  [
+   "p",
+   "刘女士：这确实是一个挑战。我要感谢我的家人和朋友，他们一直在我身边支持我。另外，我也学会了更好地管理时间，合理地分配工作和陪伴孩子们的时间。我尽量在晚上和周末与他们共度时光，关注他们的学习和生活。"
+  ],
+  [
+   "p",
+   "记者：在这个过程中，您觉得最大的困难是什么？"
+  ],
+  [
+   "p",
+   "刘女士：最大的困难可能是经济方面的压力。靠一个人的收入来养活整个家庭是不容易的，尤其是在孩子们的成长阶段，他们有许多需求。我不得不做出权衡，但我一直在努力提供他们所需要的。"
+  ],
+  [
+   "p",
+   "记者：您觉得单亲母亲在社会中是否受到了足够的关注和支持？"
+  ],
+  [
+   "p",
+   "刘女士：我认为在某种程度上还不够。单亲母亲们面临着许多挑战，不仅是经济上的，还有心理上的压力。如果社会能够提供更多的支持，无论是经济援助还是心理健康服务，都会对我们有很大的帮助。"
+  ],
+  [
+   "p",
+   "记者：最后，您对其他单亲母亲有什么建议？"
+  ],
+  [
+   "p",
+   "刘女士：我想告诉她们，不要放弃希望。虽然道路可能艰辛，但我们可以通过努力和坚持，为孩子们创造一个美好的未来。同时，也不要忽视自己的心理健康，尽量寻求适当的支持和帮助。"
+  ],
+  [
+   "p",
+   "记者：非常感谢您与我们分享您的故事和见解。"
+  ],
+  [
+   "p",
+   "刘女士：不客气，希望我的经历能够鼓励更多的单亲母亲，让她们知道自己不是一个人在战斗。"
+  ]
+ ],
+ "qa": [
+  [
+   "Why did the reporter want to interview Ms Liu?",
+   "To raise public awareness about single-parent families."
+  ],
+  [
+   "How did Ms Liu become a single mother?",
+   "Her husband died in a car accident."
+  ],
+  [
+   "Why does Ms Liu work hard?",
+   "To support her children’s growth and education."
+  ],
+  [
+   "Why does Ms Liu thank her family and friends?",
+   "They supported her."
+  ],
+  [
+   "What challenges do single mothers like Ms Liu face? (Write two details)",
+   "Financial difficulties and psychological stress."
+  ],
+  [
+   "Who does Ms Liu hope can provide more help to single-parent families?",
+   "Society (e.g., through financial aid or counseling)."
+  ],
+  [
+   "What are Ms Liu's suggestions for other single mothers? (Write two details)",
+   "Stay hopeful and seek mental health support."
+  ]
+ ],
+ "glossary": [
+  [
+   "无助",
+   "helpless",
+   "wú zhù"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "采访",
+   "cǎi fǎng",
+   "interview"
+  ],
+  [
+   "记者",
+   "jì zhě",
+   "reporter; journalist"
+  ],
+  [
+   "社会大众",
+   "shè huì dà zhòng",
+   "the general public"
+  ],
+  [
+   "状况",
+   "zhuàng kuàng",
+   "situation; condition"
+  ],
+  [
+   "交流",
+   "jiāo liú",
+   "exchange views; communicate"
+  ],
+  [
+   "车祸",
+   "chē huò",
+   "road accident"
+  ],
+  [
+   "意外",
+   "yì wài",
+   "accident; unexpected event"
+  ],
+  [
+   "去世",
+   "qù shì",
+   "pass away; die"
+  ],
+  [
+   "独自",
+   "dú zì",
+   "alone; by oneself"
+  ],
+  [
+   "抚养",
+   "fǔ yǎng",
+   "bring up; raise"
+  ],
+  [
+   "巨大",
+   "jù dà",
+   "huge; enormous"
+  ],
+  [
+   "挑战",
+   "tiǎo zhàn",
+   "challenge"
+  ],
+  [
+   "坚强",
+   "jiān qiáng",
+   "strong; resolute"
+  ],
+  [
+   "面对",
+   "miàn duì",
+   "face up to"
+  ],
+  [
+   "现实",
+   "xiàn shí",
+   "reality"
+  ],
+  [
+   "应对",
+   "yìng duì",
+   "cope with; respond to"
+  ],
+  [
+   "沮丧",
+   "jǔ sàng",
+   "depressed; frustrated"
+  ],
+  [
+   "无助",
+   "wú zhù",
+   "helpless"
+  ],
+  [
+   "意识到",
+   "yì shí dào",
+   "realise; become aware of"
+  ],
+  [
+   "争取",
+   "zhēng qù",
+   "strive for; secure"
+  ],
+  [
+   "条件",
+   "tiáo jiàn",
+   "conditions"
+  ],
+  [
+   "平衡",
+   "píng héng",
+   "balance"
+  ],
+  [
+   "管理",
+   "guǎn lǐ",
+   "manage; administer"
+  ],
+  [
+   "合理",
+   "hé lǐ",
+   "reasonable; rational"
+  ],
+  [
+   "分配",
+   "fēn pèi",
+   "allocate; distribute"
+  ],
+  [
+   "陪伴",
+   "péi bàn",
+   "keep company; accompany"
+  ],
+  [
+   "共度",
+   "gòng dù",
+   "spend (time) together"
+  ],
+  [
+   "关注",
+   "guān zhù",
+   "pay attention to; follow closely"
+  ],
+  [
+   "阶段",
+   "jiē duàn",
+   "stage; phase"
+  ],
+  [
+   "需求",
+   "xū qiú",
+   "needs; requirements"
+  ],
+  [
+   "权衡",
+   "quán héng",
+   "weigh up; trade-off"
+  ],
+  [
+   "提供",
+   "tí gōng",
+   "provide"
+  ],
+  [
+   "援助",
+   "yuán zhù",
+   "aid; assistance"
+  ],
+  [
+   "心理健康",
+   "xīn lǐ jiàn kāng",
+   "mental health"
+  ],
+  [
+   "建议",
+   "jiàn yì",
+   "suggestion; advise"
+  ],
+  [
+   "放弃",
+   "fàng qì",
+   "give up"
+  ],
+  [
+   "艰辛",
+   "jiān xīn",
+   "hard; arduous"
+  ],
+  [
+   "创造",
+   "chuàng zào",
+   "create"
+  ],
+  [
+   "忽视",
+   "hū shì",
+   "neglect; overlook"
+  ],
+  [
+   "寻求",
+   "xún qiú",
+   "seek"
+  ],
+  [
+   "适当",
+   "shì dàng",
+   "appropriate; suitable"
+  ],
+  [
+   "见解",
+   "jiàn jiě",
+   "insight; viewpoint"
+  ],
+  [
+   "经历",
+   "jīng lì",
+   "experience"
+  ],
+  [
+   "鼓励",
+   "gǔ lì",
+   "encourage"
+  ],
+  [
+   "战斗",
+   "zhàn dòu",
+   "fight; battle"
+  ]
+ ],
+ "patterns": [
+  [
+   "主语 + 不得不 + 动词",
+   "zhǔ yǔ + bù dé bù + dòng cí",
+   "Subj has no choice but to Verb; a forced, compelled action."
+  ],
+  [
+   "……，尤其……",
+   "……，yóu qí……",
+   "Particularly; especially; singles out and emphasises a notable item within a group."
+  ],
+  [
+   "主语 + 不但……，而且/也/还……",
+   "zhǔ yǔ + bú dàn……，ér qiě / yě / hái……",
+   "Not only ... but also ...; the same subject applies to both clauses."
+  ]
+ ]
+}

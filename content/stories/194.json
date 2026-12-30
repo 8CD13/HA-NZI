@@ -1,0 +1,254 @@
+{
+ "id": 194,
+ "ref": "v1-4.4",
+ "title": "黄昏恋",
+ "en": "Love in the Twilight Years",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "人口老龄化",
+ "themeEn": [
+  "Population ageing"
+ ],
+ "edx": 1,
+ "sub": "1A",
+ "level": "HSK 5–6",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "重庆市中心的洪崖洞有一个著名的相亲角，每到周末那里都聚集了不少老年人。周老先生就是其中的一员。"
+  ],
+  [
+   "p",
+   "周老先生今年68岁，妻子离世多年。虽然有一对儿女，但他们都在外地工作。尽管有时候他会和一些老朋友见见面、聊聊天，但总是觉得日子过得很孤独。于是，他来到了重庆人都知道的洪崖洞相亲角，想为自己找一个伴侣。"
+  ],
+  [
+   "p",
+   "每次来相亲角，周老先生都带着一把旧式的雨伞，那是他和早逝妻子的纪念物。他说，带着这把伞，感觉妻子也在陪着他。"
+  ],
+  [
+   "p",
+   "那天，在洪崖洞旁边的小桥上，他遇见了高阿姨。高阿姨是从山东来的，她的女儿在重庆工作，而她多年来一直单身，来这里就是希望找个伴儿。"
+  ],
+  [
+   "p",
+   "两人刚开始交谈的时候，都有些不好意思。周老先生讲述了他和妻子的往事，高阿姨也说了自己的过去。原来，她离异多年，女儿一直建议她重新找个伴儿，于是她来到了这里。"
+  ],
+  [
+   "p",
+   "他们发现彼此有很多共同点：都喜欢听老歌，都爱好书法，都怀念着过去的日子。在洪崖洞旁边，两人决定一起去吃一碗小面，再去长江边散步。"
+  ],
+  [
+   "p",
+   "一个月过去了，周老先生和高阿姨的关系逐渐密切。他们一起参加书法班，一起去菜市场买菜，一起看老电影。过了不久，两人决定走进婚姻的殿堂，给自己的晚年再增添一份温暖。"
+  ],
+  [
+   "p",
+   "儿女们得知这个消息后都表示支持。他们说，只要父母开心，他们都会祝福。于是，两位老人在重庆的一个饭店里举行了简单的婚礼，双方的儿女和朋友们都前来祝福，整个场面温馨又感人。"
+  ],
+  [
+   "p",
+   "这是两位老人的第二次婚姻，和第一次婚姻一样美好。在人生的黄昏，他们找到了真正的伴侣，再也不孤单。"
+  ]
+ ],
+ "qa": [
+  [
+   "Where do some elderly people in Chongqing gather on weekends?",
+   "Hongya Cave matchmaking corner."
+  ],
+  [
+   "How many children does Mr Zhou have?",
+   "Two children (a son and a daughter)."
+  ],
+  [
+   "What was Mr Zhou's purpose in going to the Hongya Cave matchmaking corner?",
+   "To find a companion."
+  ],
+  [
+   "Why did Mr Zhou always carry an old umbrella with him?",
+   "It was a memento of his late wife."
+  ],
+  [
+   "Where does Aunt Gao come from?",
+   "Shandong."
+  ],
+  [
+   "Why is Aunt Gao single?",
+   "Because she has been divorced for many years."
+  ],
+  [
+   "What do Mr Zhou and Aunt Gao have in common? (Write three details)",
+   "Love old songs, enjoy calligraphy, and miss the past."
+  ],
+  [
+   "Who attended their wedding? (Write two details)",
+   "Their children and friends."
+  ],
+  [
+   "Why is their marriage meaningful in their later years?",
+   "Because they found a true companion in their later years and were no longer lonely."
+  ]
+ ],
+ "glossary": [
+  [
+   "早逝",
+   "to die young; early death",
+   "zǎo shì"
+  ],
+  [
+   "洪",
+   "flood; big; great",
+   "hóng"
+  ],
+  [
+   "离世",
+   "to pass away; to die",
+   "lí shì"
+  ],
+  [
+   "离异",
+   "divorced",
+   "lí yì"
+  ],
+  [
+   "重庆",
+   "Chongqing",
+   "Chóng qìng"
+  ],
+  [
+   "重庆市",
+   "Chongqing municipality (short name  (Yú))",
+   "ChóngqìngShì"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "黄昏恋",
+   "huáng hūn liàn",
+   "romance in later years; twilight love"
+  ],
+  [
+   "相亲角",
+   "xiāng qīn jiǎo",
+   "matchmaking corner"
+  ],
+  [
+   "离世",
+   "lí shì",
+   "to pass away; to die"
+  ],
+  [
+   "外地",
+   "wài dì",
+   "another place; out of town"
+  ],
+  [
+   "纪念物",
+   "jì niàn wù",
+   "memento; keepsake"
+  ],
+  [
+   "早逝",
+   "zǎo shì",
+   "to die young; early death"
+  ],
+  [
+   "陪同",
+   "péi tóng",
+   "to accompany; to be with"
+  ],
+  [
+   "山东",
+   "Shān dōng",
+   "Shandong province"
+  ],
+  [
+   "离异",
+   "lí yì",
+   "divorced"
+  ],
+  [
+   "共同点",
+   "gòng tóng diǎn",
+   "common point / ground"
+  ],
+  [
+   "怀念",
+   "huái niàn",
+   "to cherish the memory of; to miss"
+  ],
+  [
+   "过去的日子",
+   "guò qù de rì zi",
+   "past days; bygone years"
+  ],
+  [
+   "长江边",
+   "cháng jiāng biān",
+   "by the Yangtze River"
+  ],
+  [
+   "散步",
+   "sàn bù",
+   "to take a walk; to stroll"
+  ],
+  [
+   "关系密切",
+   "guān xì mì qiè",
+   "close relationship"
+  ],
+  [
+   "婚姻殿堂",
+   "hūn yīn diàn táng",
+   "the realm of marriage; wedlock"
+  ],
+  [
+   "晚年",
+   "wǎn nián",
+   "later years of life"
+  ],
+  [
+   "增添温暖",
+   "zēng tiān wēn nuǎn",
+   "to add warmth"
+  ],
+  [
+   "祝福",
+   "zhù fú",
+   "blessing; to wish well"
+  ],
+  [
+   "简单婚礼",
+   "jiǎn dān hūn lǐ",
+   "simple wedding"
+  ],
+  [
+   "感人",
+   "gǎn rén",
+   "moving; touching"
+  ],
+  [
+   "第二次婚姻",
+   "dì èr cì hūn yīn",
+   "second marriage"
+  ],
+  [
+   "人生的黄昏",
+   "rén shēng de huáng hūn",
+   "the twilight of one's life"
+  ]
+ ],
+ "patterns": [
+  [
+   "只要……，就……",
+   "zhǐ yào …, jiù …",
+   "as long as …, then … (a sufficient condition)"
+  ],
+  [
+   "(主语 +) 好像……",
+   "(zhǔ yǔ +) hǎo xiàng …",
+   "it seems / appears that …; seems as if …"
+  ]
+ ]
+}

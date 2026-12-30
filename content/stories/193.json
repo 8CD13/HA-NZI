@@ -1,0 +1,253 @@
+{
+ "id": 193,
+ "ref": "v1-4.3",
+ "title": "广场舞大妈的幸福生活",
+ "en": "The Happy Life of Square-Dancing Aunts",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "人口老龄化",
+ "themeEn": [
+  "Population ageing"
+ ],
+ "edx": 1,
+ "sub": "1A",
+ "level": "HSK 5–6",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "王文静是一位将近六十岁的退休女教师。退休后，她曾感到生活有些单调和无聊。她的两个子女都已经成家立业，所以她也没有多大的生活和家庭压力。因此，王文静希望找到一种有趣的方式来充实自己的退休生活。"
+  ],
+  [
+   "p",
+   "一天，王文静在小区的广场上看到一群大妈们跳着欢快的广场舞。她被她们的活力和热情所吸引，于是尝试着加入广场舞大妈的队伍。她开始学习广场舞，并且认识了一群有相似背景和经历的朋友。"
+  ],
+  [
+   "p",
+   "王文静的生活从此发生了极大的变化。每天，她和一群快乐的大妈们聚集在社区广场上。她们穿着五颜六色的舞蹈服装，音响中传出欢快的音乐。跟随着音乐的旋律，她们跳起了精彩的广场舞。在欢快的音乐中，王文静感到自己仿佛又回到了年轻时代。广场舞成了她们生活中的一部分，也成了她们保持身体健康、愉快生活的方式。"
+  ],
+  [
+   "p",
+   "不仅如此，王文静还参加了一些社区志愿活动。她和朋友们一起去养老院给老人们送去温暖和欢笑。她们还组织了植树活动，美化了社区的环境。这些活动让她感到非常充实和有价值。"
+  ],
+  [
+   "p",
+   "王文静的家庭生活也因此更加和谐。她的丈夫对她的兴趣爱好表示支持，甚至有时还会和她一起跳广场舞。子女也看到了她积极的生活态度和健康的状态，感到非常欣慰。"
+  ],
+  [
+   "p",
+   "王文静通过跳广场舞结交了许多朋友，通过参与社区建设充实了自己的生活，她不再感到无聊和孤独。这一切都让她觉得自己的退休生活比工作时更加精彩。"
+  ]
+ ],
+ "qa": [
+  [
+   "How old is Wang Wenjing?",
+   "Nearly 60 years old."
+  ],
+  [
+   "How did Wang Wenjing feel about her life after retirement? (Write two details)",
+   "Monotonous and boring."
+  ],
+  [
+   "Why does Wang Wenjing not feel much pressure in life and family?",
+   "Because her two children are already married and have their own careers."
+  ],
+  [
+   "Why did she want to join the ladies' square dancing team?",
+   "She was attracted by their energy and enthusiasm."
+  ],
+  [
+   "What activity makes Wang Wenjing feel like she is back in her youth?",
+   "Square dancing."
+  ],
+  [
+   "Besides square dancing, what other community activities do Wang Wenjing and her friends participate in? (Write two details)",
+   "Volunteering at nursing homes and tree-planting."
+  ],
+  [
+   "Why are Wang Wenjing's children reassured about her well-being?",
+   "Because they see her positive attitude towards life and her healthy condition."
+  ],
+  [
+   "Why does Wang Wenjing feel that her retirement life is wonderful? (Write two details)",
+   "Making many friends; participating in community activities."
+  ]
+ ],
+ "glossary": [
+  [
+   "植树",
+   "tree planting",
+   "zhí shù"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "广场舞大妈",
+   "guǎng chǎng wǔ dà mā",
+   "aunties who dance in public squares"
+  ],
+  [
+   "将近六十",
+   "jiāng jìn liù shí",
+   "approaching sixty years old"
+  ],
+  [
+   "退休女教师",
+   "tuì xiū nǚ jiào shī",
+   "retired female teacher"
+  ],
+  [
+   "单调",
+   "dān diào",
+   "monotonous; dull"
+  ],
+  [
+   "无聊",
+   "wú liáo",
+   "boring; tedious"
+  ],
+  [
+   "成家立业",
+   "chéng jiā lì yè",
+   "to marry and establish one's career"
+  ],
+  [
+   "广场",
+   "guǎng chǎng",
+   "public square"
+  ],
+  [
+   "欢快",
+   "huān kuài",
+   "cheerful; lively"
+  ],
+  [
+   "活力",
+   "huó lì",
+   "energy; vitality"
+  ],
+  [
+   "吸引",
+   "xī yǐn",
+   "to attract"
+  ],
+  [
+   "队伍",
+   "duì wu",
+   "team; contingent; group"
+  ],
+  [
+   "相似背景",
+   "xiāng sì bèi jǐng",
+   "similar background and experience"
+  ],
+  [
+   "聚集",
+   "jù jí",
+   "to gather; to assemble"
+  ],
+  [
+   "五颜六色",
+   "wǔ yán liù sè",
+   "colourful; of all colours"
+  ],
+  [
+   "舞蹈服装",
+   "wǔ dǎo fú zhuāng",
+   "dance costume"
+  ],
+  [
+   "音响",
+   "yīn xiǎng",
+   "speaker; sound system"
+  ],
+  [
+   "旋律",
+   "xuán lǜ",
+   "melody"
+  ],
+  [
+   "精彩",
+   "jīng cǎi",
+   "wonderful; splendid"
+  ],
+  [
+   "仿佛",
+   "fǎng fú",
+   "as if; as though; seemingly"
+  ],
+  [
+   "年轻时代",
+   "nián qīng shí dài",
+   "youth; one's young days"
+  ],
+  [
+   "身体健康",
+   "shēn tǐ jiàn kāng",
+   "physical health; good health"
+  ],
+  [
+   "愉快生活",
+   "yú kuài shēng huó",
+   "happy and pleasant life"
+  ],
+  [
+   "志愿活动",
+   "zhì yuàn huó dòng",
+   "voluntary activities"
+  ],
+  [
+   "欢笑",
+   "huān xiào",
+   "laughter; cheerful laughter"
+  ],
+  [
+   "植树",
+   "zhí shù",
+   "tree planting"
+  ],
+  [
+   "美化环境",
+   "měi huà huán jìng",
+   "to beautify the environment"
+  ],
+  [
+   "有价值",
+   "yǒu jià zhí",
+   "worthwhile; valuable"
+  ],
+  [
+   "欣慰",
+   "xīn wèi",
+   "gratified; relieved; comforted"
+  ],
+  [
+   "积极生活态度",
+   "jī jí shēng huó tài du",
+   "positive attitude towards life"
+  ],
+  [
+   "结交朋友",
+   "jié jiāo péng you",
+   "to make friends"
+  ],
+  [
+   "孤单",
+   "gū dān",
+   "lonely; alone"
+  ],
+  [
+   "退休生活",
+   "tuì xiū shēng huó",
+   "retired life"
+  ]
+ ],
+ "patterns": [
+  [
+   "(主语 +) 好像……",
+   "(zhǔ yǔ +) hǎo xiàng …",
+   "it seems / appears that …; seems as if …"
+  ]
+ ]
+}

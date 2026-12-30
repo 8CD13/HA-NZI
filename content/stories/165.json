@@ -1,0 +1,56 @@
+{
+ "id": 165,
+ "ref": "fan2-rc-5-pollution-1",
+ "title": "人与自然",
+ "en": "Humans and Nature",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "环境污染",
+ "themeEn": [
+  "Environmental pollution"
+ ],
+ "edx": 3,
+ "sub": "3B",
+ "level": "HSK 5–6",
+ "mins": "3 min",
+ "body": [
+  [
+   "p",
+   "人与自然的关系是一个古老而又崭新的课题。"
+  ],
+  [
+   "p",
+   "人类在与自然环境进行了几百万年的抗争后，终于生存繁衍了下来，成为世界的‘主人’。"
+  ],
+  [
+   "p",
+   "然而如今，科学在不断进步，人口也在急剧膨胀，工业迅速发展但是资源日趋紧缺，人们的物质消费水平越来越高，自然资源的消耗也越来越多，向环境排放的有毒、有害废弃物更是与日俱增。"
+  ],
+  [
+   "p",
+   "大自然开始无情地报复人类：生态恶化、环境污染、资源衰竭、环境公害事件不断发生。环境问题已经成为全人类共同关注的焦点。"
+  ],
+  [
+   "p",
+   "人们从环境对人类的惩罚中逐渐醒悟：我们只有一个地球。既然大部分环境问题都是由人类造成的，那么解决环境问题也只有依靠人类自己。"
+  ]
+ ],
+ "qa": [
+  [
+   "Match up the Mandarin with the English translation: 崭新 / 抗争 / 繁衍 / 急剧膨胀 / 日趋紧缺 / 与日俱增 / 报复 / 衰竭 (English: Increase gradually; Day by day in short supply; Exhaustion; To confront; Rapidly expand; Retaliate; Grow with each passing day; Brand new)",
+   "崭新 Brand new; 抗争 To confront; 繁衍 Increase gradually; 急剧膨胀 Rapidly expand; 日趋紧缺 Day by day in short supply; 与日俱增 Grow with each passing day; 报复 Retaliate; 衰竭 Exhaustion"
+  ],
+  [
+   "Use the words above to fill in the blanks according to the text: 自然问题不是完全___________的知识，而是人类一直___________的挑战。随着人口____________，污染___________、____________，资源也_____________，快面对____________。人类应该____________自己创造的公害。",
+   "自然问题不是完全__崭新___的知识，而是人类一直__抗争___的挑战。随着人口__急剧膨胀__，污染__繁衍___、_与日俱增___，资源也___日趋紧缺____，快面对__衰竭__。人类应该_报复_自己创造的公害。"
+  ]
+ ],
+ "glossary": [
+  [
+   "繁衍",
+   "to multiply; to reproduce; to increase gradually in number or quantity",
+   "fányǎn"
+  ]
+ ],
+ "source": "teacher"
+}

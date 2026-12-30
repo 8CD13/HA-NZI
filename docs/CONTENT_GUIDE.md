@@ -41,3 +41,10 @@ Every story gets `edx` (1-4) and `sub` (e.g. "2A"). Check coverage with the tabl
 
 ## Importing article batches
 `python scripts/import_articles.py file.json [...]` converts `hanzi-articles-*.json` batches (`articles` array: titleEn/titleZh, theme, subTheme, type, level, minutes, paragraphs, headings, questions, vocab) into `content/stories/NNN.json`. It never overwrites an existing id. `vocab` becomes the glossary, `headings` become `h` paragraphs, `basis` becomes `kind`. Batches 54-101 and 102-117 were imported this way (64 articles, 116 in total). After importing, run `npm run validate`: names and word fragments with no English meaning still show as glossary WARNs for some of these articles.
+
+## Teacher articles ("A-Level Example")
+Articles from the teacher's PDFs and booklets, used with the teacher's permission (reported by the site owner, December 2026).
+- `typeEn` is exactly `A-Level Example` (the Type filter on Articles uses it), `type` is `课本范文`, `source` is `teacher`, and `ref` names the original (`v1-6.4` = textbook volume I section 6.4, `v2-…` volume II, `d13`/`d14` reading booklets, `fan2-rc-…` Mr Fan's Book 2). Use the tag for nothing else.
+- Text is copied word for word, typos included. The usual length and three-question checks are skipped.
+- Optional `vocab` (`[word, pinyin, English]`) and `patterns` (`[structure, pinyin, English]`) hold the chapter's vocabulary list and key patterns. They load with the article text.
+- `scripts/prerender.js` leaves these articles out of the public search pages.

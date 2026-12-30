@@ -1,0 +1,260 @@
+{
+ "id": 184,
+ "ref": "v1-2.2",
+ "title": "选择的权利",
+ "en": "The Right to Choose",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "代沟",
+ "themeEn": [
+  "Generation gap"
+ ],
+ "edx": 1,
+ "sub": "1A",
+ "level": "HSK 5–6",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "郑洁是一位上了年纪的退休教师，她在一个小城市长大，并在那里度过了自己的一生。从小到大，她的人生轨迹几乎都是按照父母和社会的期望走的：高中毕业后考入师范大学，大学毕业后留在家乡的一所中学里教书，结婚、生子，然后在同一个学校退休。"
+  ],
+  [
+   "p",
+   "她的女儿黄兰月是一个典型的90后，她的青春岁月正值中国社会飞速变革的时期。黄兰月在大学时期选择了自己热爱的舞蹈专业，并在毕业后去了上海发展。在那里，她创办了自己的舞蹈工作室，并与一个外国男友谈起了恋爱。"
+  ],
+  [
+   "p",
+   "在郑洁看来，黄兰月的选择都太过冒险。不稳定的工作、外国男朋友，这些与她的价值观和人生经验都大相径庭。她多次劝说黄兰月回到家乡，找一份稳定的工作，与一个本地的男孩结婚。"
+  ],
+  [
+   "p",
+   "但黄兰月坚信每个人都应该有选择自己人生道路的权利。她尊重母亲的意见，但也不想放弃自己的梦想和追求。"
+  ],
+  [
+   "p",
+   "一天，郑洁决定去上海探望女儿。她看到了黄兰月的舞蹈工作室，看到了她在教学中的专注和喜悦，还见到了那个热情而体贴的外国男友。"
+  ],
+  [
+   "p",
+   "郑洁深深地叹了口气，她突然意识到，尽管外界的环境和选择发生了变化，但黄兰月的选择都是为了追求自己的幸福，这与她年轻时为了幸福而选择成为教师的初心其实是一样的。"
+  ],
+  [
+   "p",
+   "在回家的火车上，郑洁给黄兰月发了一条信息：“孩子，无论你选择什么，妈妈都会支持你。希望你永远快乐。”"
+  ],
+  [
+   "p",
+   "这个故事展现了代沟的真实面貌：尽管不同年代的人之间有着不同的价值观和人生经验，但爱和理解可以成为连接两代人之间的桥梁。每个人都有选择自己人生道路的权利，而家庭的支持和理解是最宝贵的力量。"
+  ]
+ ],
+ "qa": [
+  [
+   "Whose expectations did Zheng Jie follow in her life? (Write two details)",
+   "Her parents’ and society’s expectations."
+  ],
+  [
+   "From starting work to retirement, did Zheng Jie ever change jobs?",
+   "No, she retired from the same school."
+  ],
+  [
+   "What happened in Chinese society during Huang Lanyue's teenage years?",
+   "Chinese society underwent rapid changes."
+  ],
+  [
+   "Where did Huang Lanyue establish her dance studio?",
+   "In Shanghai."
+  ],
+  [
+   "Did Zheng Jie agree with Huang Lanyue's values? Why? (Write two details)",
+   "No. She viewed the choices as risky and conflicting with her traditional values."
+  ],
+  [
+   "Who did Huang Lanyue believe should decide her life path?",
+   "Herself (every individual has the right to choose)."
+  ],
+  [
+   "What was Zheng Jie's ideal job when she was young?",
+   "To become a teacher."
+  ],
+  [
+   "Why did Zheng Jie ultimately support her daughter's choice?",
+   "Because she wanted her daughter to be happy."
+  ],
+  [
+   "Through this story, what do we learn about resolving the generation gap in families? (Write two details)",
+   "Through love and understanding."
+  ]
+ ],
+ "glossary": [
+  [
+   "大相径庭",
+   "totally different; poles apart",
+   "dà xiāng jìng tíng"
+  ],
+  [
+   "男友",
+   "boyfriend",
+   "nányǒu"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "退休教师",
+   "tuì xiū jiào shī",
+   "retired teacher"
+  ],
+  [
+   "人生轨迹",
+   "rén shēng guǐ jì",
+   "life trajectory"
+  ],
+  [
+   "师范大学",
+   "shī fàn dà xué",
+   "teachers' college / normal university"
+  ],
+  [
+   "家乡",
+   "jiā xiāng",
+   "hometown"
+  ],
+  [
+   "生子",
+   "shēng zǐ",
+   "to have a child"
+  ],
+  [
+   "90后",
+   "jiǔ líng hòu",
+   "the post-1990s generation"
+  ],
+  [
+   "青春岁月",
+   "qīng chūn suì yuè",
+   "one's youthful years"
+  ],
+  [
+   "飞速变革",
+   "fēi sù biàn gé",
+   "rapid transformation"
+  ],
+  [
+   "舞蹈专业",
+   "wǔ dǎo zhuān yè",
+   "dance major"
+  ],
+  [
+   "创办",
+   "chuàng bàn",
+   "to establish; found"
+  ],
+  [
+   "舞蹈工作室",
+   "wǔ dǎo gōng zuò shì",
+   "dance studio"
+  ],
+  [
+   "谈恋爱",
+   "tán liàn ài",
+   "to court; go out with; date"
+  ],
+  [
+   "不稳定",
+   "bù wěn dìng",
+   "unstable; insecure"
+  ],
+  [
+   "人生经验",
+   "rén shēng jīng yàn",
+   "life experience"
+  ],
+  [
+   "大相径庭",
+   "dà xiāng jìng tíng",
+   "totally different; poles apart"
+  ],
+  [
+   "劝说",
+   "quàn shuō",
+   "to persuade; urge"
+  ],
+  [
+   "坚信",
+   "jiān xìn",
+   "to firmly believe"
+  ],
+  [
+   "人生道路",
+   "rén shēng dào lù",
+   "life path"
+  ],
+  [
+   "权利",
+   "quán lì",
+   "right; entitlement"
+  ],
+  [
+   "尊重",
+   "zūn zhòng",
+   "to respect"
+  ],
+  [
+   "探望",
+   "tàn wàng",
+   "to visit (a person)"
+  ],
+  [
+   "专注",
+   "zhuān zhù",
+   "focused; devoted"
+  ],
+  [
+   "喜悦",
+   "xǐ yuè",
+   "joy; delight"
+  ],
+  [
+   "体贴",
+   "tǐ tiē",
+   "considerate; caring"
+  ],
+  [
+   "外界",
+   "wài jiè",
+   "the outside world"
+  ],
+  [
+   "初心",
+   "chū xīn",
+   "original aspiration; original intention"
+  ],
+  [
+   "桥梁",
+   "qiáo liáng",
+   "bridge (figurative)"
+  ],
+  [
+   "宝贵",
+   "bǎo guì",
+   "precious; valuable"
+  ],
+  [
+   "力量",
+   "lì liàng",
+   "strength; power"
+  ]
+ ],
+ "patterns": [
+  [
+   "特别（形容词：特殊的；副词：尤其）",
+   "tè bié (xíng róng cí: tè shū de; fù cí: yóu qí)",
+   "As an adjective, 'special/unique'; as an adverb, 'especially/particularly'."
+  ],
+  [
+   "虽然……，但是/可是……",
+   "suī rán …, dàn shì / kě shì …",
+   "Although …, but/yet …; a concessive clause followed by a contrasting main clause."
+  ]
+ ]
+}

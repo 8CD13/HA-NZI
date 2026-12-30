@@ -1,0 +1,263 @@
+{
+ "id": 196,
+ "ref": "v1-5.2",
+ "title": "两代人的高考之路",
+ "en": "Two Generations' Gaokao Journey",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "学校生活",
+ "themeEn": [
+  "School life"
+ ],
+ "edx": 1,
+ "sub": "1B",
+ "level": "HSK 5–6",
+ "mins": "5 min",
+ "body": [
+  [
+   "p",
+   "邓强的大学生活处在改革开放后的20世纪80年代，那是一个充满机会与挑战的时代。在他的记忆中，高考似乎是通往成功之路的唯一大门。在当时的社会背景下，上大学意味着改变命运的机会，而高考就是获得这个机会的关键。"
+  ],
+  [
+   "p",
+   "整个家庭都把希望放在邓强的身上。而邓强为了家庭的荣誉，为了自己的未来，每天刻苦学习，努力奋斗。终于，他依靠出色的成绩考进了北京的一所著名大学，成了家族的骄傲。"
+  ],
+  [
+   "p",
+   "20多年后，邓强的女儿邓蓉也面临高考。但她所处的时代与她父亲的大不相同。如今的中国更加开放，教育方式和观念也发生了巨大变化。邓蓉不否认高考的重要性，但她不认为那是改变命运的唯一途径。"
+  ],
+  [
+   "p",
+   "邓蓉对父亲说：“爸爸，我想全面发展自己，而不是成为考试机器。我知道高考很重要，但现在有更多的方式追求梦想。”"
+  ],
+  [
+   "p",
+   "邓蓉最终选择去英国的一所大学学习艺术，她想在那里开阔视野、体验多元文化。邓强虽然心中有些遗憾，但是仍然尊重女儿的选择，并且为她的独立和勇气感到自豪。"
+  ],
+  [
+   "p",
+   "两代人面对高考，态度和选择大不相同。这是时代的进步，也是思维的开放。但不论怎样，家庭的支持和鼓励对一个人的成功起着举足轻重的作用。"
+  ]
+ ],
+ "qa": [
+  [
+   "In what era did Deng Qiang attend university?",
+   "In the 1980s, during China’s reform and opening-up period."
+  ],
+  [
+   "What did Chinese society at that time believe could change one’s life? (Write two details)",
+   "The college entrance exam (Gaokao) and university education."
+  ],
+  [
+   "Why did Deng Qiang study so hard during that period? (Write two details)",
+   "For family honor and personal future prospects."
+  ],
+  [
+   "Compared to her father’s era, in what two major aspects had China changed by the time Deng Rong took the college entrance exam?",
+   "China had become more open; Educational methods and ideas had changed greatly."
+  ],
+  [
+   "Why didn’t Deng Rong want to become an exam machine?",
+   "she wanted to develop herself in a well-rounded way rather than focus only on exams."
+  ],
+  [
+   "What was Deng Rong’s purpose in studying art in the UK? (Write two details)",
+   "To broaden her horizons; to experience multiculturalism."
+  ],
+  [
+   "What plays an important role in achieving success?",
+   "Family support and encouragement."
+  ]
+ ],
+ "glossary": [],
+ "source": "teacher",
+ "vocab": [
+  [
+   "高考",
+   "gāo kǎo",
+   "national college entrance exam"
+  ],
+  [
+   "改革开放",
+   "gǎi gé kāi fàng",
+   "reform and opening-up"
+  ],
+  [
+   "机会",
+   "jī huì",
+   "opportunity"
+  ],
+  [
+   "成功之路",
+   "chéng gōng zhī lù",
+   "road to success"
+  ],
+  [
+   "社会背景",
+   "shè huì bèi jǐng",
+   "social background"
+  ],
+  [
+   "改变命运",
+   "gǎi biàn mìng yùn",
+   "to change one's fate"
+  ],
+  [
+   "荣誉",
+   "róng yù",
+   "honour"
+  ],
+  [
+   "刻苦学习",
+   "kè kǔ xué xí",
+   "to study diligently"
+  ],
+  [
+   "奋斗",
+   "fèn dòu",
+   "to strive; to struggle"
+  ],
+  [
+   "出色",
+   "chū sè",
+   "outstanding"
+  ],
+  [
+   "骄傲",
+   "jiāo ào",
+   "pride"
+  ],
+  [
+   "著名大学",
+   "zhù míng dà xué",
+   "famous university"
+  ],
+  [
+   "面临",
+   "miàn lín",
+   "to be faced with"
+  ],
+  [
+   "开放",
+   "kāi fàng",
+   "to open up"
+  ],
+  [
+   "观念",
+   "guān niàn",
+   "outlook; beliefs"
+  ],
+  [
+   "巨大变化",
+   "jù dà biàn huà",
+   "tremendous change"
+  ],
+  [
+   "否认",
+   "fǒu rèn",
+   "to deny"
+  ],
+  [
+   "重要性",
+   "zhòng yào xìng",
+   "importance"
+  ],
+  [
+   "途径",
+   "tú jìng",
+   "way; means"
+  ],
+  [
+   "考试机器",
+   "kǎo shì jī qì",
+   "exam machine"
+  ],
+  [
+   "追求梦想",
+   "zhuī qiú mèng xiǎng",
+   "to pursue one's dream"
+  ],
+  [
+   "最终",
+   "zuì zhōng",
+   "in the end"
+  ],
+  [
+   "艺术",
+   "yì shù",
+   "art"
+  ],
+  [
+   "开阔视野",
+   "kāi kuò shì yě",
+   "to broaden one's horizons"
+  ],
+  [
+   "多元文化",
+   "duō yuán wéi huà",
+   "multiculturalism"
+  ],
+  [
+   "遗憾",
+   "yí hàn",
+   "regret; pity"
+  ],
+  [
+   "尊重",
+   "zūn zhòng",
+   "to respect"
+  ],
+  [
+   "独立",
+   "dú lì",
+   "independence"
+  ],
+  [
+   "勇气",
+   "yǒng qì",
+   "courage"
+  ],
+  [
+   "自豪",
+   "zì háo",
+   "proud"
+  ],
+  [
+   "进步",
+   "jìn bù",
+   "progress"
+  ],
+  [
+   "鼓励",
+   "gǔ lì",
+   "to encourage"
+  ],
+  [
+   "举足轻重",
+   "jǔ zú qīng zhòng",
+   "to carry decisive weight"
+  ],
+  [
+   "获得",
+   "huò dé",
+   "to obtain; to get"
+  ]
+ ],
+ "patterns": [
+  [
+   "因为……，所以……",
+   "yīn wèi……, suǒ yǐ……",
+   "Cause-and-effect sentence marking cause with 因为 and result with 所以."
+  ],
+  [
+   "又 + 动词（过去再一次）/ 再 + 动词（未来再一次）",
+   "yòu + dòng cí / zài + dòng cí",
+   "又 means 'again' for a past action; 再 means 'again' for an expected future action (e.g. 再见)."
+  ],
+  [
+   "主语 + 动词 + 得 + 可能补语",
+   "zhǔ yǔ + dòng cí + de + kě néng bǔ yǔ",
+   "Potential complement introduced by 得 after a verb, indicating feasibility (e.g. 听得明白, 踢得进去)."
+  ]
+ ]
+}

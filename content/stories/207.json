@@ -1,0 +1,259 @@
+{
+ "id": 207,
+ "ref": "v1-8.1",
+ "title": "中国年轻人工作和生活的平衡",
+ "en": "Work-Life Balance for Young People in China",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "工作和生活的平衡",
+ "themeEn": [
+  "Work-life balance"
+ ],
+ "edx": 1,
+ "sub": "1B",
+ "level": "HSK 5–6",
+ "mins": "7 min",
+ "body": [
+  [
+   "p",
+   "在中国，年轻人工作繁忙，常常面临事业和生活之间的平衡问题。他们希望通过努力工作实现事业的成功，但也渴望拥有更多的自由和休息时间。"
+  ],
+  [
+   "p",
+   "很多年轻人为了争取升迁和奖金，经常加班和超时工作。虽然加班能带来短期的效益，但长期来看，超时工作会导致身心疲惫，影响工作效率和生活质量。为了在事业上有所成就，有些人甚至频繁出差，牺牲了与家人和朋友相处的时间。"
+  ],
+  [
+   "p",
+   "在工作和生活之间找到平衡对年轻人的健康和工作效率非常重要。适当的休息和娱乐能让他们更有精力应对工作挑战。有些公司已经意识到这个问题，开始推行更为人性化的管理制度，比如允许员工轮班工作、提供心理咨询服务，帮助员工缓解压力。"
+  ],
+  [
+   "p",
+   "追求事业成功并不意味着要一辈子都在同一个职位上奋斗。年轻人需要根据自己的兴趣和发展目标，及时调整职业规划。转行和辞职在现代职场中已经变得越来越普遍。一些人在发现当前工作岗位不适合自己后，会选择寻找新的职位，以实现自我价值。"
+  ],
+  [
+   "p",
+   "除了工作内容，工作中的人际关系也是一个重要因素。良好的人际关系可以带来愉快的工作环境，提高工作效率和满意度。相反，糟糕的人际关系可能导致工作压力增加，甚至影响到个人的社会地位和自信心。"
+  ],
+  [
+   "p",
+   "为了实现工作和生活的平衡，年轻人需要学会管理时间和精力。有效的时间管理可以帮助他们提高工作效率，减少不必要的加班时间。同时，合理的精力管理能让他们在工作和休息之间找到平衡点，避免因过度劳累而导致的健康问题。"
+  ],
+  [
+   "p",
+   "总的来说，中国年轻人在追求事业成功的同时，也重视生活的质量。通过有效的时间和精力管理，维护良好的人际关系，他们可以在繁忙的工作中找到平衡，享受充实而有意义的生活。无论是在职场上争取升职加薪，还是在生活中享受自由和快乐，年轻人都可以通过努力来实现事业和生活的双赢。"
+  ]
+ ],
+ "qa": [],
+ "glossary": [
+  [
+   "加薪",
+   "to raise salary",
+   "jiāxīn"
+  ],
+  [
+   "职场",
+   "workplace; workforce (of a nation or industry etc); job market",
+   "zhíchǎng"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "繁忙",
+   "fán máng",
+   "busy; occupied"
+  ],
+  [
+   "事业",
+   "shì yè",
+   "career"
+  ],
+  [
+   "平衡",
+   "píng héng",
+   "balance"
+  ],
+  [
+   "争取",
+   "zhēng qǔ",
+   "strive for; compete for"
+  ],
+  [
+   "升迁",
+   "shēng qiān",
+   "promotion; advancement"
+  ],
+  [
+   "奖金",
+   "jiǎng jīn",
+   "bonus"
+  ],
+  [
+   "加班",
+   "jiā bān",
+   "work overtime"
+  ],
+  [
+   "超时工作",
+   "chāo shí gōng zuò",
+   "overtime work; working extra hours"
+  ],
+  [
+   "效益",
+   "xiào yì",
+   "benefit; profit; return"
+  ],
+  [
+   "身心疲惫",
+   "shēn xīn pí bèi",
+   "physically and mentally exhausted"
+  ],
+  [
+   "效率",
+   "xiào lǜ",
+   "efficiency"
+  ],
+  [
+   "生活质量",
+   "shēng huó zhì liàng",
+   "quality of life"
+  ],
+  [
+   "频繁出差",
+   "pín fán chū chāi",
+   "travel frequently on business"
+  ],
+  [
+   "牺牲",
+   "xī shēng",
+   "sacrifice"
+  ],
+  [
+   "娱乐",
+   "yú lè",
+   "leisure; entertainment"
+  ],
+  [
+   "精力",
+   "jīng lì",
+   "energy; vigour"
+  ],
+  [
+   "人性化",
+   "rén xìng huà",
+   "humane; people-oriented"
+  ],
+  [
+   "管理制度",
+   "guǎn lǐ zhì dù",
+   "management system"
+  ],
+  [
+   "轮班工作",
+   "lún bān gōng zuò",
+   "work shifts; shift work"
+  ],
+  [
+   "心理咨询",
+   "xīn lǐ zī xún",
+   "psychological counselling"
+  ],
+  [
+   "缓解压力",
+   "huǎn jiě yā lì",
+   "relieve stress"
+  ],
+  [
+   "一辈子",
+   "yí bèi zi",
+   "for a lifetime; all one's life"
+  ],
+  [
+   "转行",
+   "zhuǎn háng",
+   "change one's career"
+  ],
+  [
+   "辞职",
+   "cí zhí",
+   "resign; quit one's job"
+  ],
+  [
+   "普遍",
+   "pǔ biàn",
+   "common; widespread"
+  ],
+  [
+   "工作岗位",
+   "gōng zuò gǎng wèi",
+   "job position; post"
+  ],
+  [
+   "自我价值",
+   "zì wǒ jià zhí",
+   "self-worth"
+  ],
+  [
+   "人际关系",
+   "rén jì guān xì",
+   "interpersonal relationship"
+  ],
+  [
+   "满意度",
+   "mǎn yì dù",
+   "satisfaction"
+  ],
+  [
+   "社会地位",
+   "shè huì dì wèi",
+   "social status"
+  ],
+  [
+   "自信心",
+   "zì xìn xīn",
+   "self-confidence"
+  ],
+  [
+   "精力管理",
+   "jīng lì guǎn lǐ",
+   "energy management"
+  ],
+  [
+   "过度劳累",
+   "guò dù láo lèi",
+   "overwork; excessive fatigue"
+  ],
+  [
+   "双赢",
+   "shuāng yíng",
+   "win-win"
+  ],
+  [
+   "升职加薪",
+   "shēng zhí jiā xīn",
+   "promotion and pay rise"
+  ],
+  [
+   "充实",
+   "chōng shí",
+   "fulfilling; substantial; rich"
+  ]
+ ],
+ "patterns": [
+  [
+   "X + 比 + Y + 形容词（肯定比较）",
+   "X bǐ Y + xíng róng cí",
+   "Positive comparison: X is more Adj than Y; 比 sits between the two items compared."
+  ],
+  [
+   "首先……，其次/然后……，最后……",
+   "shǒu xiān …，qí cì / rán hòu …，zuì hòu …",
+   "Firstly …, secondly/then …, lastly …; used to list several points in turn."
+  ],
+  [
+   "名词1 + 的 + 名词2（领属）",
+   "míng cí yī + de + míng cí èr",
+   "Possessive: Noun1's Noun2; 的 links the owner to the item owned, like an apostrophe 's."
+  ]
+ ]
+}

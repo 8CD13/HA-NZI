@@ -1,0 +1,423 @@
+{
+ "id": 179,
+ "ref": "v1-1.1",
+ "title": "中国家庭结构的变化",
+ "en": "Changes in Chinese Family Structures",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "家庭结构",
+ "themeEn": [
+  "Family structure"
+ ],
+ "edx": 1,
+ "sub": "1A",
+ "level": "HSK 5–6",
+ "mins": "7 min",
+ "body": [
+  [
+   "p",
+   "自1978年中国实施改革开放政策以来，中国的家庭结构发生了显著变化。这些变化反映了经济和社会的快速发展，也体现了文化观念的转变。"
+  ],
+  [
+   "p",
+   "首先，传统的大家庭模式逐渐被核心家庭模式所取代。过去，三代甚至四代同堂的大家庭是中国社会的普遍现象，但随着城市化进程的加快和住房条件的改善，由父母和子女组成的小型核心家庭成为主流。这种变化不仅发生在城市中，也逐渐影响到了农村地区。"
+  ],
+  [
+   "p",
+   "其次，家庭类型呈现出多样化的趋势。除了核心家庭外，单亲家庭和重组家庭的数量不断增加。随着离婚率的上升和社会对单亲家庭接纳程度的提高，单亲家庭在城市和农村地区都变得越来越普遍。重组家庭的出现则反映了人们在婚姻关系中的新的选择和生活方式的变化。"
+  ],
+  [
+   "p",
+   "另外，丁克家庭的兴起也成为一个显著现象。丁克家庭，即夫妻双方都不打算生育子女的家庭，反映了部分人对生活质量和个人自由的追求，这种家庭结构在大城市更加多见。这种选择不仅改变了传统的家庭模式，也对社会文化产生了影响。"
+  ],
+  [
+   "p",
+   "与此同时，留守家庭也逐渐增多。随着农村人口大量向城市流动，许多儿童和老人留在农村，由其他家庭成员或亲戚照顾。这种现象对家庭成员之间的关系产生了深远的影响。"
+  ],
+  [
+   "p",
+   "最后，家庭功能逐渐多样化。在改革开放初期，家庭主要承担生产和生活的基本职能。随着社会福利体系的完善和市场经济的发展，家庭的功能开始向情感支持和文化传承方面转变。女性受教育程度的提高和就业机会的增加，使得女性在家庭中的地位和价值不断提升，传统的性别角色分工正在被重新定义。"
+  ],
+  [
+   "p",
+   "总的来说，中国家庭结构在改革开放后的几十年里经历了深刻的变革。这些变化不仅反映了经济和社会的发展，也为理解当代中国社会提供了重要的视角。"
+  ]
+ ],
+ "qa": [],
+ "glossary": [],
+ "source": "teacher",
+ "vocab": [
+  [
+   "改革开放",
+   "gǎi gé kāi fàng",
+   "reform and opening-up"
+  ],
+  [
+   "政策",
+   "zhèng cè",
+   "policy"
+  ],
+  [
+   "实施",
+   "shí shī",
+   "to implement; to carry out"
+  ],
+  [
+   "家庭结构",
+   "jiā tíng jié gòu",
+   "family structure"
+  ],
+  [
+   "显著",
+   "xiǎn zhù",
+   "significant; remarkable"
+  ],
+  [
+   "反映",
+   "fǎn yìng",
+   "to reflect; to mirror"
+  ],
+  [
+   "经济",
+   "jīng jì",
+   "economy; economic"
+  ],
+  [
+   "文化观念",
+   "wén huà guān niàn",
+   "cultural perspectives / values"
+  ],
+  [
+   "转变",
+   "zhuǎn biàn",
+   "to transform; shift"
+  ],
+  [
+   "传统",
+   "chuán tǒng",
+   "traditional; tradition"
+  ],
+  [
+   "大家庭",
+   "dà jiā tíng",
+   "extended family"
+  ],
+  [
+   "模式",
+   "mó shì",
+   "model; pattern"
+  ],
+  [
+   "逐渐",
+   "zhú jiàn",
+   "gradually"
+  ],
+  [
+   "被……所取代",
+   "bèi … suǒ qǔ dài",
+   "to be replaced by …"
+  ],
+  [
+   "核心家庭",
+   "hé xīn jiā tíng",
+   "nuclear family"
+  ],
+  [
+   "三代同堂",
+   "sān dài tóng táng",
+   "three generations under the same roof"
+  ],
+  [
+   "普遍现象",
+   "pǔ biàn xiàn xiàng",
+   "common phenomenon"
+  ],
+  [
+   "城市化",
+   "chéng shì huà",
+   "urbanisation"
+  ],
+  [
+   "进程",
+   "jìn chéng",
+   "process; course"
+  ],
+  [
+   "加快",
+   "jiā kuài",
+   "to accelerate; speed up"
+  ],
+  [
+   "住房条件",
+   "zhù fáng tiáo jiàn",
+   "housing conditions"
+  ],
+  [
+   "改善",
+   "gǎi shàn",
+   "to improve"
+  ],
+  [
+   "由……组成",
+   "yóu … zǔ chéng",
+   "to be composed of; to consist of"
+  ],
+  [
+   "子女",
+   "zǐ nǚ",
+   "children; sons and daughters"
+  ],
+  [
+   "主流",
+   "zhǔ liú",
+   "mainstream"
+  ],
+  [
+   "类型",
+   "lèi xíng",
+   "type; category"
+  ],
+  [
+   "多样化",
+   "duō yàng huà",
+   "diversification; diverse"
+  ],
+  [
+   "趋势",
+   "qū shì",
+   "trend"
+  ],
+  [
+   "单亲家庭",
+   "dān qīn jiā tíng",
+   "single-parent family"
+  ],
+  [
+   "重组家庭",
+   "chóng zǔ jiā tíng",
+   "reconstituted / blended family"
+  ],
+  [
+   "不断增加",
+   "bú duàn zēng jiā",
+   "to keep increasing"
+  ],
+  [
+   "离婚率",
+   "lí hūn lǜ",
+   "divorce rate"
+  ],
+  [
+   "上升",
+   "shàng shēng",
+   "to rise; go up"
+  ],
+  [
+   "接纳",
+   "jiē nà",
+   "to accept; acceptance"
+  ],
+  [
+   "程度",
+   "chéng dù",
+   "degree; extent"
+  ],
+  [
+   "越来越普遍",
+   "yuè lái yuè pǔ biàn",
+   "increasingly common"
+  ],
+  [
+   "婚姻关系",
+   "hūn yīn guān xì",
+   "marital relationship"
+  ],
+  [
+   "生活方式",
+   "shēng huó fāng shì",
+   "lifestyle"
+  ],
+  [
+   "丁克家庭",
+   "dīng kè jiā tíng",
+   "DINK family (Double Income, No Kids)"
+  ],
+  [
+   "兴起",
+   "xīng qǐ",
+   "to rise; emerge"
+  ],
+  [
+   "夫妻双方",
+   "fū qī shuāng fāng",
+   "both husband and wife"
+  ],
+  [
+   "生育",
+   "shēng yù",
+   "to give birth; fertility"
+  ],
+  [
+   "追求",
+   "zhuī qiú",
+   "to pursue"
+  ],
+  [
+   "生活质量",
+   "shēng huó zhì liàng",
+   "quality of life"
+  ],
+  [
+   "个人自由",
+   "gè rén zì yóu",
+   "personal freedom"
+  ],
+  [
+   "影响",
+   "yǐng xiǎng",
+   "to influence; impact"
+  ],
+  [
+   "与此同时",
+   "yǔ cǐ tóng shí",
+   "at the same time; meanwhile"
+  ],
+  [
+   "留守家庭",
+   "liú shǒu jiā tíng",
+   "left-behind family"
+  ],
+  [
+   "农村人口",
+   "nóng cūn rén kǒu",
+   "rural population"
+  ],
+  [
+   "流动",
+   "liú dòng",
+   "to migrate; flow"
+  ],
+  [
+   "儿童",
+   "ér tóng",
+   "children"
+  ],
+  [
+   "照顾",
+   "zhào gù",
+   "to care for; look after"
+  ],
+  [
+   "亲戚",
+   "qīn qi",
+   "relative"
+  ],
+  [
+   "家庭成员",
+   "jiā tíng chéng yuán",
+   "family members"
+  ],
+  [
+   "深远",
+   "shēn yuǎn",
+   "far-reaching; profound"
+  ],
+  [
+   "功能",
+   "gōng néng",
+   "function"
+  ],
+  [
+   "基本职能",
+   "jī běn zhí néng",
+   "basic function"
+  ],
+  [
+   "社会福利体系",
+   "shè huì fú lì tǐ xì",
+   "social welfare system"
+  ],
+  [
+   "市场经济",
+   "shì chǎng jīng jì",
+   "market economy"
+  ],
+  [
+   "情感支持",
+   "qíng gǎn zhī chí",
+   "emotional support"
+  ],
+  [
+   "文化传承",
+   "wén huà chuán chéng",
+   "cultural transmission"
+  ],
+  [
+   "女性",
+   "nǚ xìng",
+   "women; female"
+  ],
+  [
+   "受教育程度",
+   "shòu jiào yù chéng dù",
+   "educational attainment"
+  ],
+  [
+   "就业机会",
+   "jiù yè jī huì",
+   "employment opportunities"
+  ],
+  [
+   "地位",
+   "dì wèi",
+   "status; position"
+  ],
+  [
+   "性别角色分工",
+   "xìng bié jué sè fēn gōng",
+   "gender role division"
+  ],
+  [
+   "重新定义",
+   "chóng xīn dìng yì",
+   "to redefine"
+  ],
+  [
+   "深刻变革",
+   "shēn kè biàn gé",
+   "profound transformation"
+  ],
+  [
+   "视角",
+   "shì jiǎo",
+   "perspective"
+  ]
+ ],
+ "patterns": [
+  [
+   "自……以来",
+   "zì … yǐ lái",
+   "since … (used with a starting point in time)"
+  ],
+  [
+   "随着……",
+   "suí zhe …",
+   "with … ; as … (introduces a developing trend/factor)"
+  ],
+  [
+   "不仅……，也……",
+   "bù jǐn …, yě …",
+   "not only …, but also …"
+  ],
+  [
+   "除了……（外）",
+   "chú le … (wài)",
+   "in addition to … ; apart from …"
+  ],
+  [
+   "对……产生深远的影响",
+   "duì … chǎn shēng shēn yuǎn de yǐng xiǎng",
+   "to have a far-reaching influence on …"
+  ]
+ ]
+}

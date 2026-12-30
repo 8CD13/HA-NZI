@@ -1,0 +1,368 @@
+{
+ "id": 200,
+ "ref": "v1-6.2",
+ "title": "追风少年",
+ "en": "The Boy Chasing the Wind",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "学生议题",
+ "themeEn": [
+  "Student issues"
+ ],
+ "edx": 1,
+ "sub": "1B",
+ "level": "HSK 5–6",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "2023年6月15日，在北京工人体育场举办的国际足球邀请赛中，一位18岁的少年充满热情地跳下看台，突破保安，冲向球场，直奔足球巨星梅西（Messi）。他与梅西的拥抱和随后与其他阿根廷（Argentina）球员的击掌让全场沸腾，成为这场比赛的焦点。这场比赛本就是一次狂欢，由梅西领衔的阿根廷队与澳大利亚队对决，但这位少年的举动超越了所有预期。"
+  ],
+  [
+   "p",
+   "梅西在社交媒体上分享了这一事件，引发广泛关注。网友们纷纷赞扬这位少年的勇气和对梦想的追求。现场许多观众也被他的行为所感染，他们认为这个少年做了他们想做但是不敢做的事。有人甚至评论说，这位少年的速度和敏捷性完全可以让他加入国家足球队。"
+  ],
+  [
+   "p",
+   "这个少年的行为虽冒险，却体现了周密的计划和智慧。他提前一周训练1500米跑步，研究了国外冲场案例，甚至咨询了律师，并安排了同伴协助（尽管他的同伴临阵退缩了）。他利用比赛暂停的间隙跳下看台，迅速突破保安，实现了与偶像的亲密接触。"
+  ],
+  [
+   "p",
+   "然而，这也暴露了中国保安的不足。如果不是一位光头外国男子的及时介入，少年可能会在场上继续奔跑。这一事件不仅是娱乐性的，也引发了对中国足球和社会规则的深思。"
+  ],
+  [
+   "p",
+   "这一幕展示了中国球迷的热情，同时也揭示了人与人在遵守社会规则方面的差异。年轻人的冒险精神虽令人激动，但也提醒我们需在普遍行为准则下行动。希望这位少年能在保持热情和活力的同时，认识到规则和社会责任的重要性。这件事反映了社会进步需要年轻人的勇气和创新精神，但也需要在规则和责任感的框架内进行。"
+  ]
+ ],
+ "qa": [
+  [
+   "Where was the venue for this competition?",
+   "Beijing Workers’ Stadium."
+  ],
+  [
+   "Who is Messi?",
+   "A football superstar (from Argentina)."
+  ],
+  [
+   "What event became the focus of this competition?",
+   "A young man ran onto the field and hugged Messi."
+  ],
+  [
+   "How did netizens view this young person? (Write two details)",
+   "They praised his courage; admired his pursuit of dreams."
+  ],
+  [
+   "Why did this young person’s behaviour resonate with the audience on site?",
+   "because he did something that many people wanted to do but did not dare to do."
+  ],
+  [
+   "How did this young person prepare for his action? (Write any two details)",
+   "Training for running/ Studying similar cases / consulting a lawyer/ arranging help from a friend."
+  ],
+  [
+   "Who stopped this young person from running onto the field?",
+   "A bald foreign man."
+  ],
+  [
+   "What difference between people does this behaviour reveal?",
+   "Divergent attitudes toward social rules."
+  ],
+  [
+   "What does this situation require from young people in terms of demonstrating their courage and innovation?",
+   "Show courage and innovation while also respecting rules and having a sense of responsibility."
+  ]
+ ],
+ "glossary": [
+  [
+   "击掌",
+   "to high-five",
+   "jī zhǎng"
+  ],
+  [
+   "对决",
+   "to contest; to face off",
+   "duì jué"
+  ],
+  [
+   "梅西",
+   "Lionel Messi (1987-), Argentine footballer",
+   "Méixī"
+  ],
+  [
+   "阿根廷",
+   "Argentina",
+   "Āgēntíng"
+  ],
+  [
+   "领衔",
+   "to lead; to head the line-up",
+   "lǐng xián"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "工人体育场",
+   "gōng rén tǐ yù chǎng",
+   "Workers' Stadium (Beijing)"
+  ],
+  [
+   "国际足球邀请赛",
+   "guó jì zú qiú yāo qǐng sài",
+   "international football invitation match"
+  ],
+  [
+   "跳下看台",
+   "tiào xià kàn tái",
+   "jump down from the stands"
+  ],
+  [
+   "突破保安",
+   "tū pò bǎo ān",
+   "break past security guards"
+  ],
+  [
+   "球场",
+   "qiú chǎng",
+   "football pitch; field"
+  ],
+  [
+   "足球巨星",
+   "zú qiú jù xīng",
+   "football superstar"
+  ],
+  [
+   "拥抱",
+   "yōng bào",
+   "to hug; embrace"
+  ],
+  [
+   "击掌",
+   "jī zhǎng",
+   "to high-five"
+  ],
+  [
+   "全场沸腾",
+   "quán chǎng fèi téng",
+   "the whole crowd erupts"
+  ],
+  [
+   "焦点",
+   "jiāo diǎn",
+   "focus; centre of attention"
+  ],
+  [
+   "狂欢",
+   "kuáng huān",
+   "carnival; revelry"
+  ],
+  [
+   "领衔",
+   "lǐng xián",
+   "to lead; to head the line-up"
+  ],
+  [
+   "对决",
+   "duì jué",
+   "to contest; to face off"
+  ],
+  [
+   "举动",
+   "jǔ dòng",
+   "action; move"
+  ],
+  [
+   "预期",
+   "yù qī",
+   "expectation"
+  ],
+  [
+   "社交媒体",
+   "shè jiāo méi tǐ",
+   "social media"
+  ],
+  [
+   "广泛关注",
+   "guǎng fàn guān zhù",
+   "widespread attention"
+  ],
+  [
+   "网友",
+   "wǎng yǒu",
+   "netizen"
+  ],
+  [
+   "赞扬",
+   "zàn yáng",
+   "to praise; commend"
+  ],
+  [
+   "梦想",
+   "mèng xiǎng",
+   "dream"
+  ],
+  [
+   "观众",
+   "guān zhòng",
+   "audience; spectator"
+  ],
+  [
+   "感染",
+   "gǎn rǎn",
+   "to inspire; to move (emotionally)"
+  ],
+  [
+   "敏捷性",
+   "mǐn jié xìng",
+   "agility; nimbleness"
+  ],
+  [
+   "国家队",
+   "guó jiā duì",
+   "national team"
+  ],
+  [
+   "冒险",
+   "mào xiǎn",
+   "to take risks; adventure"
+  ],
+  [
+   "周密计划",
+   "zhōu mì jì huà",
+   "careful; thorough planning"
+  ],
+  [
+   "智慧",
+   "zhì huì",
+   "wisdom"
+  ],
+  [
+   "训练",
+   "xùn liàn",
+   "to train"
+  ],
+  [
+   "案例",
+   "àn lì",
+   "case; example"
+  ],
+  [
+   "咨询律师",
+   "zī xún lǜ shī",
+   "to consult a lawyer"
+  ],
+  [
+   "同伴",
+   "tóng bàn",
+   "companion; partner"
+  ],
+  [
+   "协助",
+   "xié zhù",
+   "to assist; help"
+  ],
+  [
+   "临阵退缩",
+   "lín zhèn tuì suō",
+   "to shrink back at the last moment"
+  ],
+  [
+   "间隙",
+   "jiàn xì",
+   "gap; interval"
+  ],
+  [
+   "偶像",
+   "ǒu xiàng",
+   "idol"
+  ],
+  [
+   "亲密接触",
+   "qīn mì jiē chǔ",
+   "close encounter"
+  ],
+  [
+   "暴露",
+   "bào lù",
+   "to expose; reveal"
+  ],
+  [
+   "介入",
+   "jiè rù",
+   "to intervene; step in"
+  ],
+  [
+   "社会规则",
+   "shè huì guī zé",
+   "social rules"
+  ],
+  [
+   "深思",
+   "shēn sī",
+   "deep reflection"
+  ],
+  [
+   "球迷",
+   "qiú mí",
+   "football fan"
+  ],
+  [
+   "遵守",
+   "zūn shǒu",
+   "to obey; abide by"
+  ],
+  [
+   "差异",
+   "chā yì",
+   "difference"
+  ],
+  [
+   "冒险精神",
+   "mào xiǎn jīng shén",
+   "adventurous spirit"
+  ],
+  [
+   "行为准则",
+   "xíng wéi zhǔn zé",
+   "code of conduct"
+  ],
+  [
+   "活力",
+   "huó lì",
+   "vitality; energy"
+  ],
+  [
+   "社会责任",
+   "shè huì zé rèn",
+   "social responsibility"
+  ],
+  [
+   "社会进步",
+   "shè huì jìn bù",
+   "social progress"
+  ],
+  [
+   "责任感",
+   "zé rèn gǎn",
+   "sense of responsibility"
+  ],
+  [
+   "框架",
+   "kuàng jià",
+   "framework"
+  ]
+ ],
+ "patterns": [
+  [
+   "如果 / 假如 / 要是……，就……",
+   "rú guǒ / jiǎ rú / yào shi……, jiù……",
+   "If …, then …; 就 may be omitted, and 如果/假如/要是 are interchangeable"
+  ],
+  [
+   "形容词重叠：AA + 的 / AABB + 的 / AABB + 地 + Verb",
+   "xíng róng cí chóng dié: AA + de / AABB + de / AABB + de + dòng cí",
+   "Reduplication of adjectives: one-syllable AA (高高的), two-syllable AABB (安安静静的); AABB+地 modifies a verb (清清楚楚地解释)"
+  ]
+ ]
+}

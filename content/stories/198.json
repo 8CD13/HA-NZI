@@ -1,0 +1,313 @@
+{
+ "id": 198,
+ "ref": "v1-5.4",
+ "title": "庞众望——新时代的寒门贵子",
+ "en": "Pang Zhongwang: a Gifted Student from a Poor Family",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "学校生活",
+ "themeEn": [
+  "School life"
+ ],
+ "edx": 1,
+ "sub": "1B",
+ "level": "HSK 5–6",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "庞众望，这个名字对于很多人来说可能并不熟悉，然而他的故事却令人感动。"
+  ],
+  [
+   "p",
+   "庞众望出生在一个贫困的家庭，患病的父亲和瘫痪的母亲没能为他创造一个无忧无虑的童年。他从小就肩负起家庭的重担，照顾瘫痪的母亲，成为家中的小大人。"
+  ],
+  [
+   "p",
+   "大约六岁左右，庞众望被查出患有严重的先天性心脏病，需要进行手术。高昂的手术费让这个贫困的家庭更加雪上加霜，母亲庞志琴只能坐着轮椅带着庞众望四处借钱。终于，庞众望得以成功接受手术。然而，这并不是终点，更大的困难还在后面等着他。"
+  ],
+  [
+   "p",
+   "初中时期，他的母亲因长期劳累住进了医院，他不得不再次为家庭四处奔波。每天清晨，他去菜市场捡菜叶，为家里筹集一点点生活费用。那段时间，他写下了一句感人至深的话：“既然苦难选择了你，你可以把背影留给苦难，把笑容交给阳光。”"
+  ],
+  [
+   "p",
+   "高中时，庞众望的努力终于有了回报。他凭借自己的才华和毅力考入了中国最好的大学之一——清华大学。面对社会的善意捐助，他坚定地拒绝了，选择靠自己的双手努力生活。"
+  ],
+  [
+   "p",
+   "2020年，最痛心的事情发生了：庞众望的母亲去世了，没能看到他大学毕业。但庞众望深知，母亲给他的不仅仅是生命，更是坚韧和勇气。他说：“我感觉我比有的孩子还要幸运，我的妈妈，我随时都可以见到。”"
+  ],
+  [
+   "p",
+   "他的故事告诉我们，真正的陪伴是父母对孩子的关心和鼓励。我们可能不能为孩子提供最好的物质条件，但乐观的人生观、积极的心态和无私的爱是我们可以给予孩子的最大财富。"
+  ]
+ ],
+ "qa": [
+  [
+   "Why was Pang Zhongwang’s childhood difficult? (Write two details)",
+   "His father was ill, and his mother was paralysed."
+  ],
+  [
+   "When was Pang Zhongwang diagnosed with congenital heart disease?",
+   "Around age six."
+  ],
+  [
+   "Where did the money come from for Pang Zhongwang’s medical treatment?",
+   "His mother borrowed money from others."
+  ],
+  [
+   "Why did Pang Zhongwang go to the vegetable market to pick up vegetable leaves every morning?",
+   "To help earn a little money for the family’s living expenses."
+  ],
+  [
+   "What kind of university is Tsinghua University?",
+   "One of China’s top universities."
+  ],
+  [
+   "Why did Pang Zhongwang refuse the well-meaning donations from society?",
+   "Because he wanted to rely on his own efforts to live."
+  ],
+  [
+   "What does this story tell us about the greatest wealth parents can give their children? (Write three details)",
+   "An optimistic outlook on life, a positive mindset, and selfless love."
+  ]
+ ],
+ "glossary": [
+  [
+   "人生观",
+   "outlook on life",
+   "rén shēng guān"
+  ],
+  [
+   "众望",
+   "people's expectations",
+   "zhòngwàng"
+  ],
+  [
+   "庞",
+   "(bound form) huge; (bound form) numerous and disordered; (bound form) face",
+   "páng"
+  ],
+  [
+   "深知",
+   "to know well; to be fully aware of",
+   "shēnzhī"
+  ],
+  [
+   "清华大学",
+   "Tsinghua University",
+   "qīng huá dà xué"
+  ],
+  [
+   "背影",
+   "rear view; figure seen from behind; view of the back (of a person or object)",
+   "bèiyǐng"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "贫困",
+   "pín kùn",
+   "poverty-stricken"
+  ],
+  [
+   "瘫痪",
+   "tān huàn",
+   "paralysed"
+  ],
+  [
+   "无忧无虑",
+   "wú yōu wú lǜ",
+   "carefree"
+  ],
+  [
+   "童年",
+   "tóng nián",
+   "childhood"
+  ],
+  [
+   "肩负",
+   "jiān fù",
+   "to shoulder; to bear"
+  ],
+  [
+   "重担",
+   "zhòng dàn",
+   "heavy burden"
+  ],
+  [
+   "先天性心脏病",
+   "xiān tiān xìng xīn zàng bìng",
+   "congenital heart disease"
+  ],
+  [
+   "手术",
+   "shǒu shù",
+   "operation; surgery"
+  ],
+  [
+   "高昂",
+   "gāo áng",
+   "high (of cost)"
+  ],
+  [
+   "手术费",
+   "shǒu shù fèi",
+   "surgical fees"
+  ],
+  [
+   "雪上加霜",
+   "xuě shàng jiā shuāng",
+   "to make matters worse"
+  ],
+  [
+   "轮椅",
+   "lún yǐ",
+   "wheelchair"
+  ],
+  [
+   "四处借钱",
+   "sì chù jiè qián",
+   "to borrow money everywhere"
+  ],
+  [
+   "劳累",
+   "láo lèi",
+   "worn out from hard work"
+  ],
+  [
+   "住院",
+   "zhù yuàn",
+   "to be hospitalised"
+  ],
+  [
+   "奔波",
+   "bēn bō",
+   "to rush around; to hustle"
+  ],
+  [
+   "清晨",
+   "qīng chén",
+   "early morning"
+  ],
+  [
+   "菜市场",
+   "cài shì chǎng",
+   "vegetable market"
+  ],
+  [
+   "筹集",
+   "chóu jí",
+   "to raise (money)"
+  ],
+  [
+   "生活费用",
+   "shēng huó fèi yòng",
+   "living expenses"
+  ],
+  [
+   "感人至深",
+   "gǎn rén zhì shēn",
+   "deeply moving"
+  ],
+  [
+   "苦难",
+   "kǔ nàn",
+   "suffering"
+  ],
+  [
+   "回报",
+   "huí bào",
+   "reward; payoff"
+  ],
+  [
+   "才华",
+   "cái huá",
+   "talent"
+  ],
+  [
+   "毅力",
+   "yì lì",
+   "perseverance"
+  ],
+  [
+   "考入",
+   "kǎo rù",
+   "to gain admission to"
+  ],
+  [
+   "清华大学",
+   "qīng huá dà xué",
+   "Tsinghua University"
+  ],
+  [
+   "捐助",
+   "juān zhù",
+   "donation"
+  ],
+  [
+   "拒绝",
+   "jù jué",
+   "to refuse"
+  ],
+  [
+   "坚韧",
+   "jiān rèn",
+   "resilience"
+  ],
+  [
+   "陪伴",
+   "péi bàn",
+   "companionship"
+  ],
+  [
+   "物质条件",
+   "wù zhì tiáo jiàn",
+   "material conditions"
+  ],
+  [
+   "乐观",
+   "lè guān",
+   "optimistic"
+  ],
+  [
+   "人生观",
+   "rén shēng guān",
+   "outlook on life"
+  ],
+  [
+   "心态",
+   "xīn tài",
+   "mindset"
+  ],
+  [
+   "无私",
+   "wú sī",
+   "selfless"
+  ],
+  [
+   "财富",
+   "cái fù",
+   "wealth"
+  ],
+  [
+   "幸运",
+   "xìng yùn",
+   "lucky"
+  ]
+ ],
+ "patterns": [
+  [
+   "（主语 +）动词/形容词 + 的时候，……",
+   "（zhǔ yǔ +）dòng cí / xíng róng cí + de shí hou, ……",
+   "Used to set a time reference ('when / at the time of'); 的时候 attaches to the verb phrase."
+  ],
+  [
+   "主语 + 动词 + 得 + 可能补语",
+   "zhǔ yǔ + dòng cí + de + kě néng bǔ yǔ",
+   "Potential complement with 得, expressing whether an action can be achieved (e.g. 看得见, 听得明白)."
+  ]
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "id": 195,
+ "ref": "v1-5.1",
+ "title": "中国的学校生活",
+ "en": "School Life in China",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "学校生活",
+ "themeEn": [
+  "School life"
+ ],
+ "edx": 1,
+ "sub": "1B",
+ "level": "HSK 5–6",
+ "mins": "8 min",
+ "body": [
+  [
+   "p",
+   "中国的学校生活从幼儿园开始一直延伸到高中，每个阶段的设计都是为了促进学生的全面发展。幼儿园阶段，孩子们通过参与游戏和有趣的活动，初步接触到知识，并且开始培养社交技能和好奇心。这一时期，学校通过寓教于乐的方式激发孩子们的学习兴趣和探索世界的欲望。"
+  ],
+  [
+   "p",
+   "进入小学，学生们开始系统地学习语文、数学、英语等基础科目，并通过参加运动会、文艺演出等课外活动锻炼身体，提高团队合作能力和集体荣誉感。小学不仅注重知识的积累，也强调发展学生的自我管理和自律能力，为他们未来的学习生活打下基础。"
+  ],
+  [
+   "p",
+   "初中阶段，学生们接触的课程内容更加广泛和深入，包括历史、地理、物理和化学等。学生们需要适应更紧凑的学习节奏和更高的学习要求，同时，这也是他们形成独立性和自主性的关键时期。初中教育不仅会推动知识的积累，还会促进学生个性的独立发展和价值观的形成。"
+  ],
+  [
+   "p",
+   "高中是学生学习生涯的高峰期，学习变得更加专业化，课程设置旨在深化知识和技能，为大学及未来职业生涯做准备。高中学生除了应对严格的学习课程外，还有机会参与实验室研究、社会调查等实践活动，这些都有助于他们在真实的环境中应用所学知识，培养解决问题的能力。"
+  ],
+  [
+   "p",
+   "然而，中国的学校生活也存在一些挑战和不足。随着学业压力的不断增加，学生的课余时间被压缩，影响到了他们探索个人兴趣和发展特长的机会。此外，传统的应试教育模式有时候可能限制了学生创造力和批判性思维能力的发展。尽管如此，学校和教育部门正在不断尝试改革，通过引入更多创新的教学方法、采取措施减轻考试负担，来努力创造一个更加平衡、丰富的学习环境。"
+  ],
+  [
+   "p",
+   "总之，从幼儿园到高中，中国的校园生活既充实又多彩，为学生们的全面发展提供了良好的环境和机会。通过这些丰富的校园活动，学生们不仅为未来的学术和职业打下了坚实的基础，更在青春的岁月里留下了美好的回忆。"
+  ]
+ ],
+ "qa": [],
+ "glossary": [
+  [
+   "多彩",
+   "colorful; flamboyant",
+   "duōcǎi"
+  ],
+  [
+   "寓教于乐",
+   "combining education with play",
+   "yù jiào yú lè"
+  ],
+  [
+   "自律",
+   "self-discipline",
+   "zì lǜ"
+  ],
+  [
+   "语文",
+   "literature and language; (PRC) Chinese (as a school subject)",
+   "yǔwén"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "幼儿园",
+   "yòu ér yuán",
+   "kindergarten"
+  ],
+  [
+   "参与",
+   "cān yù",
+   "to take part in"
+  ],
+  [
+   "好奇心",
+   "hào qí xīn",
+   "curiosity"
+  ],
+  [
+   "社交技能",
+   "shè jiāo jì néng",
+   "social skills"
+  ],
+  [
+   "寓教于乐",
+   "yù jiào yú lè",
+   "combining education with play"
+  ],
+  [
+   "激发",
+   "jī fā",
+   "to stimulate; to spark"
+  ],
+  [
+   "探索世界",
+   "tàn suǒ shì jiè",
+   "to explore the world"
+  ],
+  [
+   "基础科目",
+   "jī chǔ kè mù",
+   "fundamental subjects"
+  ],
+  [
+   "课外活动",
+   "kè wài huó dòng",
+   "extracurricular activities"
+  ],
+  [
+   "运动会",
+   "yùn dòng huì",
+   "sports meet"
+  ],
+  [
+   "文艺演出",
+   "wén yì yǎn chū",
+   "cultural performance"
+  ],
+  [
+   "团队合作",
+   "tuán duì hé zuò",
+   "teamwork"
+  ],
+  [
+   "集体荣誉感",
+   "jí tǐ róng yù gǎn",
+   "collective sense of honour"
+  ],
+  [
+   "自我管理",
+   "zì wǒ guǎn lǐ",
+   "self-management"
+  ],
+  [
+   "自律",
+   "zì lǜ",
+   "self-discipline"
+  ],
+  [
+   "打下基础",
+   "dǎ xià jī chǔ",
+   "to lay a foundation"
+  ],
+  [
+   "课程内容",
+   "kè chéng nèi róng",
+   "course content"
+  ],
+  [
+   "独立性",
+   "dú lì xìng",
+   "independence"
+  ],
+  [
+   "自主性",
+   "zì zhǔ xìng",
+   "self-reliance"
+  ],
+  [
+   "价值观",
+   "jià zhí guān",
+   "values"
+  ],
+  [
+   "学习节奏",
+   "xué xí jié zǒu",
+   "learning pace"
+  ],
+  [
+   "职业生涯",
+   "zhí yè shēng yá",
+   "career"
+  ],
+  [
+   "实践活动",
+   "shí jiàn huó dòng",
+   "practical activities"
+  ],
+  [
+   "实验室研究",
+   "shí yàn shì yán jiū",
+   "laboratory research"
+  ],
+  [
+   "社会调查",
+   "shè huì diào chá",
+   "social survey"
+  ],
+  [
+   "挑战",
+   "tiǎo zhàn",
+   "challenge"
+  ],
+  [
+   "学业压力",
+   "xué yè yā lì",
+   "academic pressure"
+  ],
+  [
+   "课余时间",
+   "kè yú shí jiān",
+   "free time after class"
+  ],
+  [
+   "特长",
+   "tè cháng",
+   "special talent"
+  ],
+  [
+   "应试教育",
+   "yìng shì jiào yù",
+   "exam-oriented education"
+  ],
+  [
+   "创造力",
+   "chuàng zào lì",
+   "creativity"
+  ],
+  [
+   "批判性思维",
+   "pī pàn xìng sī wéi",
+   "critical thinking"
+  ],
+  [
+   "改革",
+   "gǎi gé",
+   "reform"
+  ],
+  [
+   "创新",
+   "chuàng xīn",
+   "innovation"
+  ],
+  [
+   "考试负担",
+   "kǎo shì fù dān",
+   "exam burden"
+  ],
+  [
+   "全面发展",
+   "quán miàn fā zhǎn",
+   "holistic development"
+  ],
+  [
+   "学术",
+   "xué shù",
+   "academic"
+  ],
+  [
+   "课程",
+   "kè chéng",
+   "course; curriculum"
+  ],
+  [
+   "培养",
+   "péi yǎng",
+   "to foster; to cultivate"
+  ],
+  [
+   "积累",
+   "jī lěi",
+   "accumulation"
+  ]
+ ],
+ "patterns": [
+  [
+   "因为……，所以……",
+   "yīn wèi……, suǒ yǐ……",
+   "Cause-and-effect: 因为 introduces the cause, 所以 the result ('Because…, so/therefore…')."
+  ],
+  [
+   "（零）+ 点 + 数字",
+   "（líng）+ diǎn + shù zì",
+   "Decimals: the decimal point is 点; digits after it are read one by one (e.g. 七十八点六 78.6)."
+  ],
+  [
+   "主语 + 动词 + 得 + 程度补语",
+   "zhǔ yǔ + dòng cí + de + chéng dù bǔ yǔ",
+   "Degree complement introduced by 得 after a verb/adjective (e.g. 穿得非常漂亮, 踢得好得不得了)."
+  ]
+ ]
+}

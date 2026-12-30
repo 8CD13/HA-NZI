@@ -1,0 +1,284 @@
+{
+ "id": 197,
+ "ref": "v1-5.3",
+ "title": "线上校园时光",
+ "en": "Online School Days",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "学校生活",
+ "themeEn": [
+  "School life"
+ ],
+ "edx": 1,
+ "sub": "1B",
+ "level": "HSK 5–6",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "王军一直是个阳光的少年，喜欢与人交往，有着强烈的好奇心。走在校园里，你总能听到他与同学们欢笑的声音。然而，当新冠疫情（COVID-19 pandemic）来临，这一切都发生了变化。"
+  ],
+  [
+   "p",
+   "新冠疫情的暴发让学校被迫停课，所有学生都转向了线上学习。起初，王军对网课感到非常新奇和兴奋。他觉得这种形式的学习既自由又舒适，不必每天走那么长的路去学校，也不必背那沉重的书包。然而，很快王军就开始体验到了上网课的挑战。"
+  ],
+  [
+   "p",
+   "家里和学校的环境大相径庭。家里有电视，有游戏，有零食，有各种吸引人的事物。王军开始发现自己时常被这些东西分散注意力。有时，他打开电脑上课，但眼睛却不时地看向窗外或是手机，因此错过了老师的重点讲解。他的学习成绩逐渐受到了影响。"
+  ],
+  [
+   "p",
+   "家长和老师也注意到了这个问题。为了鼓励学生们更加认真地投入学习中，学校推出了一个新的方案，那就是学生每天录制一个五分钟的学习分享视频。王军非常支持这个方案。从第一天开始，他就积极参与其中，分享自己的学习心得和笔记。"
+  ],
+  [
+   "p",
+   "渐渐地，王军发现自己受到了大家的关注。很多同学对他的学习方法表示赞赏，说他的分享对他们很有帮助。王军也开始和其他同学建立线上学习小组，大家每天在线上讨论问题，互相鼓励。王军发现，这种方式不仅能够帮助他更好地学习，还能够与同学们保持亲近的关系。"
+  ],
+  [
+   "p",
+   "这段特殊的网课时光让王军体验到了很多。他从最初的新奇和兴奋，到后来的困惑和迷茫，再到现在的积极和自律，经历了巨大的转变。他深知，真正的学习不仅仅是知识的积累，更是个人性格和意志的锻炼。"
+  ]
+ ],
+ "qa": [
+  [
+   "What kind of person is Wang Jun?",
+   "A cheerful and sociable boy with a strong curiosity."
+  ],
+  [
+   "What event changed Wang Jun’s school life?",
+   "The COVID-19 pandemic forced online learning."
+  ],
+  [
+   "Why did Wang Jun initially find online courses novel and exciting? (Write two details)",
+   "Because it was flexible and comfortable."
+  ],
+  [
+   "What distractions did Wang Jun face during online classes? (Write two details)",
+   "TV / video games / snacks (any two)."
+  ],
+  [
+   "What new method did the school propose to make students more engaged in online learning?",
+   "Students record a five-minute learning-sharing video every day."
+  ],
+  [
+   "What benefits did Wang Jun experience from the new learning method? (Write two details)",
+   "It helped him learn better; it helped him stay connected with classmates."
+  ],
+  [
+   "Besides accumulating knowledge, what does Wang Jun believe learning should also be about?",
+   "Training and strengthening a person’s character and willpower."
+  ]
+ ],
+ "glossary": [
+  [
+   "大相径庭",
+   "totally different; poles apart",
+   "dà xiāng jìng tíng"
+  ],
+  [
+   "新冠",
+   "novel coronavirus (abbr. for  (xīnxíngguānzhuàngbìngdú)) (esp. SARS-CoV-2, the virus causing COVID-19)",
+   "xīnguān"
+  ],
+  [
+   "暴发",
+   "outbreak",
+   "bào fā"
+  ],
+  [
+   "深知",
+   "to know well; to be fully aware of",
+   "shēnzhī"
+  ],
+  [
+   "疫情",
+   "epidemic; pandemic",
+   "yì qíng"
+  ],
+  [
+   "自律",
+   "self-discipline",
+   "zì lǜ"
+  ],
+  [
+   "迷茫",
+   "lost; perplexed",
+   "mí máng"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "疫情",
+   "yì qíng",
+   "epidemic; pandemic"
+  ],
+  [
+   "暴发",
+   "bào fā",
+   "outbreak"
+  ],
+  [
+   "停课",
+   "tíng kè",
+   "to suspend classes"
+  ],
+  [
+   "线上学习",
+   "xiàn shàng xué xí",
+   "online learning"
+  ],
+  [
+   "网课",
+   "wǎng kè",
+   "online course"
+  ],
+  [
+   "新奇",
+   "xīn qí",
+   "novel"
+  ],
+  [
+   "兴奋",
+   "xīng fèn",
+   "excited"
+  ],
+  [
+   "书包",
+   "shū bāo",
+   "schoolbag"
+  ],
+  [
+   "大相径庭",
+   "dà xiāng jìng tíng",
+   "to be poles apart"
+  ],
+  [
+   "零食",
+   "líng shí",
+   "snacks"
+  ],
+  [
+   "吸引人",
+   "xī yǐn rén",
+   "attractive"
+  ],
+  [
+   "分散注意力",
+   "fēn sàn zhù yì lì",
+   "to distract one's attention"
+  ],
+  [
+   "错过",
+   "cuò guò",
+   "to miss"
+  ],
+  [
+   "重点讲解",
+   "zhòng diǎn jiǎng jiě",
+   "key explanation"
+  ],
+  [
+   "成绩",
+   "chéng jì",
+   "academic results"
+  ],
+  [
+   "投入",
+   "tóu rù",
+   "to devote oneself to"
+  ],
+  [
+   "方案",
+   "fāng àn",
+   "plan; scheme"
+  ],
+  [
+   "录制",
+   "lù zhì",
+   "to record (video)"
+  ],
+  [
+   "分享视频",
+   "fēn xiǎng shì pín",
+   "sharing video"
+  ],
+  [
+   "心得",
+   "xīn dé",
+   "reflections; insights"
+  ],
+  [
+   "笔记",
+   "bǐ jì",
+   "notes"
+  ],
+  [
+   "渐渐地",
+   "jiàn jiàn de",
+   "gradually"
+  ],
+  [
+   "赞赏",
+   "zàn shǎng",
+   "to praise; to appreciate"
+  ],
+  [
+   "学习方法",
+   "xué xí fāng fǎ",
+   "study method"
+  ],
+  [
+   "线上学习小组",
+   "xiàn shàng xué xí xiǎo zǔ",
+   "online study group"
+  ],
+  [
+   "讨论",
+   "tǎo lùn",
+   "to discuss"
+  ],
+  [
+   "转变",
+   "zhuǎn biàn",
+   "transformation"
+  ],
+  [
+   "意志",
+   "yì zhì",
+   "willpower"
+  ],
+  [
+   "锻炼",
+   "duàn liàn",
+   "to temper; to exercise"
+  ],
+  [
+   "困惑",
+   "kùn huò",
+   "confused"
+  ],
+  [
+   "迷茫",
+   "mí máng",
+   "lost; perplexed"
+  ]
+ ],
+ "patterns": [
+  [
+   "（主语 +）动词/形容词 + 的时候，……",
+   "（zhǔ yǔ +）dòng cí / xíng róng cí + de shí hou, ……",
+   "Time reference: 'when / while doing sth'; 的时候 follows the time word or verb phrase."
+  ],
+  [
+   "又 + 动词（过去再一次）/ 再 + 动词（未来再一次）",
+   "yòu + dòng cí / zài + dòng cí",
+   "又 indicates an action repeated in the past; 再 indicates a repetition expected in the future."
+  ],
+  [
+   "主语 + 动词 + 得 + 程度补语",
+   "zhǔ yǔ + dòng cí + de + chéng dù bǔ yǔ",
+   "Degree complement after a verb, expressing how intensely an action is performed."
+  ]
+ ]
+}

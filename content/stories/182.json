@@ -1,0 +1,307 @@
+{
+ "id": 182,
+ "ref": "v1-1.4",
+ "title": "三口之家",
+ "en": "A Three-Person Family",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "家庭结构",
+ "themeEn": [
+  "Family structure"
+ ],
+ "edx": 1,
+ "sub": "1A",
+ "level": "HSK 5–6",
+ "mins": "5 min",
+ "body": [
+  [
+   "p",
+   "小婷一家是由父亲李明、母亲王霞以及独生女儿小婷组成的核心家庭。李明是一名IT工程师，工作忙碌，但他总是抽出时间陪伴家人。王霞是一名会计师，她既是事业型女性，又是贴心的妻子和母亲。"
+  ],
+  [
+   "p",
+   "小婷是个聪明活泼的小学生，她是这个家庭的中心和快乐源泉。她喜欢画画、阅读和弹钢琴，每天放学回家后，总是会和爸爸妈妈分享她的所见所闻。"
+  ],
+  [
+   "p",
+   "这个核心家庭每天都充满着各种美好的时刻。早晨，李明会亲自为家人准备丰盛的早餐，王霞则会帮小婷整理书包、送她上学。晚上，一家人会坐在餐桌旁分享一天的心情，一起谈笑风生。"
+  ],
+  [
+   "p",
+   "周末，他们会一起外出郊游，探索城市的角落，享受亲子时光。有时候，他们也会待在家中，一起看电影、做手工，度过一个轻松愉快的周末。"
+  ],
+  [
+   "p",
+   "然而，这个家庭也曾经面临困难和挑战。李明的工作压力常常让他非常疲惫，王霞也会为如何平衡工作和家庭而感到困扰。但他们总是能一起克服困难，相互扶持，共同前行。"
+  ],
+  [
+   "p",
+   "李明和王霞非常关注小婷的成长。小婷的成绩一直在班里名列前茅，她还发展了各种兴趣爱好。如果她遇到学习和生活上的困难，父母会温柔地鼓励她，告诉她要勇敢面对挑战，相信自己的能力。"
+  ],
+  [
+   "p",
+   "通过他们的努力和坚持，这个核心家庭建立了一个充满爱和支持的港湾。每一个成员都在自己的位置上努力，共同营造了温馨、和谐的家庭氛围。"
+  ]
+ ],
+ "qa": [
+  [
+   "Who are the three core members of the Li family?",
+   "Li Ming, Wang Xia, and Xiaoting."
+  ],
+  [
+   "What are the professions of Li Ming and Wang Xia? (Write two details)",
+   "Li Ming is an IT engineer; Wang Xia is an accountant."
+  ],
+  [
+   "What are Xiaoting's hobbies? (Write three details)",
+   "Drawing, reading, and playing the piano."
+  ],
+  [
+   "Who prepares breakfast for the Li family every day?",
+   "Li Ming."
+  ],
+  [
+   "What do they often do on weekends? (Write two details)",
+   "They go on outings or watch movies/ make crafts at home."
+  ],
+  [
+   "What was Wang Xia worried about?",
+   "Balancing work and family life."
+  ],
+  [
+   "How are Xiaoting's academic grades?",
+   "She ranks top in her class."
+  ],
+  [
+   "How do the members of the Li family each contribute to creating a warm and harmonious family atmosphere?",
+   "Each family member works hard in their own role to create a warm and harmonious family."
+  ]
+ ],
+ "glossary": [
+  [
+   "会计师",
+   "accountant",
+   "kuài jì shī"
+  ],
+  [
+   "名列前茅",
+   "rank among the best",
+   "míng liè qián máo"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "独生",
+   "dú shēng",
+   "only (child)"
+  ],
+  [
+   "工程师",
+   "gōng chéng shī",
+   "engineer"
+  ],
+  [
+   "忙碌",
+   "máng lù",
+   "busy; occupied"
+  ],
+  [
+   "会计师",
+   "kuài jì shī",
+   "accountant"
+  ],
+  [
+   "事业型",
+   "shì yè xíng",
+   "career-oriented"
+  ],
+  [
+   "贴心",
+   "tiē xīn",
+   "considerate; caring"
+  ],
+  [
+   "妻子",
+   "qī zi",
+   "wife"
+  ],
+  [
+   "活泼",
+   "huó pō",
+   "lively; outgoing"
+  ],
+  [
+   "源泉",
+   "yuán quán",
+   "source"
+  ],
+  [
+   "画画",
+   "huà huà",
+   "paint; draw"
+  ],
+  [
+   "阅读",
+   "yuè dú",
+   "reading"
+  ],
+  [
+   "弹钢琴",
+   "tán gāng qín",
+   "play the piano"
+  ],
+  [
+   "所见所闻",
+   "suǒ jiàn suǒ wén",
+   "what one saw and heard"
+  ],
+  [
+   "亲自",
+   "qīn zì",
+   "personally; in person"
+  ],
+  [
+   "丰盛",
+   "fēng shèng",
+   "hearty; abundant"
+  ],
+  [
+   "整理",
+   "zhěng lǐ",
+   "tidy up; arrange"
+  ],
+  [
+   "心情",
+   "xīn qíng",
+   "mood; feelings"
+  ],
+  [
+   "谈笑风生",
+   "tán xiào fēng shēng",
+   "talk cheerfully and wittily"
+  ],
+  [
+   "郊游",
+   "jiāo yóu",
+   "outing; excursion"
+  ],
+  [
+   "角落",
+   "jiǎo luò",
+   "corner"
+  ],
+  [
+   "亲子",
+   "qīn zǐ",
+   "parent-child"
+  ],
+  [
+   "手工",
+   "shǒu gōng",
+   "handcraft; DIY"
+  ],
+  [
+   "轻松",
+   "qīng sōng",
+   "relaxed; easy"
+  ],
+  [
+   "疲惫",
+   "pí bèi",
+   "exhausted; worn out"
+  ],
+  [
+   "困扰",
+   "kùn rǎo",
+   "trouble; perplex"
+  ],
+  [
+   "克服",
+   "kè fú",
+   "overcome"
+  ],
+  [
+   "相互扶持",
+   "xiāng hù fú chí",
+   "support each other"
+  ],
+  [
+   "共同前行",
+   "gòng tóng qián xíng",
+   "move forward together"
+  ],
+  [
+   "成绩",
+   "chéng jì",
+   "grades; achievement"
+  ],
+  [
+   "名列前茅",
+   "míng liè qián máo",
+   "rank among the best"
+  ],
+  [
+   "温柔",
+   "wēn róu",
+   "gentle; tender"
+  ],
+  [
+   "勇敢",
+   "yǒng gǎn",
+   "brave"
+  ],
+  [
+   "港湾",
+   "gǎng wān",
+   "harbour; refuge"
+  ],
+  [
+   "成员",
+   "chéng yuán",
+   "member"
+  ],
+  [
+   "位置",
+   "wèi zhì",
+   "position; place"
+  ],
+  [
+   "营造",
+   "yíng zào",
+   "create; build up"
+  ],
+  [
+   "温馨",
+   "wēn xīn",
+   "warm and cosy"
+  ],
+  [
+   "和谐",
+   "hé xié",
+   "harmonious"
+  ],
+  [
+   "氛围",
+   "fēn wéi",
+   "atmosphere"
+  ]
+ ],
+ "patterns": [
+  [
+   "主语 + 都 + 动词短语",
+   "zhǔ yǔ + dōu + dòng cí duǎn yǔ",
+   "都 follows the subject to mean \"all\" or \"both\"."
+  ],
+  [
+   "名词1 + 和/跟 + 名词2 + 一样/不一样 (+ 形容词)",
+   "míng cí yī + hé / gēn + míng cí èr + yí yàng / bù yī yàng (+ xíng róng cí)",
+   "Compare two things for similarity (一样) or difference (不一样)."
+  ],
+  [
+   "……，尤其……",
+   "……，yóu qí……",
+   "Particularly; especially; emphasises something that stands out."
+  ]
+ ]
+}
