@@ -1,0 +1,244 @@
+{
+ "id": 274,
+ "ref": "v1-13.4",
+ "title": "中国民间艺术",
+ "en": "Chinese Folk Art",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "习俗",
+ "themeEn": [
+  "Customs"
+ ],
+ "edx": 2,
+ "sub": "2A",
+ "level": "HSK 5–6",
+ "mins": "5 min",
+ "body": [
+  [
+   "p",
+   "中国的民间艺术拥有悠久的历史，它不仅展示了民众的日常生活艺术，而且代表了中华文明的智慧和财富。常见的剪纸、年画、刺绣和陶瓷等艺术形式，都是劳动人民智慧和才能的体现，展现了中国文化的多样性。"
+  ],
+  [
+   "p",
+   "剪纸，这种在纸上剪出各种花纹的艺术，是国家非物质文化遗产（National Intangible Cultural Heritage），包含了丰富的历史和文化内容。陶瓷艺术则以其美观性和实用性闻名。"
+  ],
+  [
+   "p",
+   "民间艺术在中国文化中占有极其重要的地位。它不仅是文化认同的象征，而且在国家文化建设中起着重要作用。在春节庙会等节日活动中，民间艺术不仅增添了节日气氛，还促进了人们之间的友谊和团结。"
+  ],
+  [
+   "p",
+   "目前，民间艺术在商业上也越来越受到重视。很多传统的艺术，比如刺绣和陶瓷，正与现代设计结合起来，吸引了很多年轻人的目光。在互联网时代，民间艺术通过网络和社交媒体得到了更广泛的传播。这些艺术形式已经成了国家文化资源，为文化旅游和手工艺品市场带来了新的机会。"
+  ],
+  [
+   "p",
+   "随着文化创意产业的发展，民间艺术的商业价值也在提升。它不仅连接着过去和现在，还促进了文化和商业上的创新，为社会带来了丰富的文化体验和可观的经济收益。保护和发展民间艺术，不仅能够促进文化多样性，也为当代文化建设提供了重要资源。"
+  ],
+  [
+   "p",
+   "总之，中国的民间艺术正处在一个新的发展机会中。它不仅保持着传统的魅力，还成了连接过去和未来的重要桥梁。"
+  ]
+ ],
+ "qa": [
+  [
+   "Besides showcasing the art of daily life, what else does Chinese folk art reflect about Chinese culture? (Write two details)",
+   "The wisdom and cultural wealth of Chinese civilisation."
+  ],
+  [
+   "Based on the text, list three types of Chinese folk art.",
+   "Paper-cutting, New Year paintings, and embroidery."
+  ],
+  [
+   "What type of cultural heritage is paper-cutting art in the country?",
+   "National Intangible Cultural Heritage."
+  ],
+  [
+   "Why is ceramic art famous? (Write two details)",
+   "Its beauty and practicality."
+  ],
+  [
+   "What are two important roles of folk art in Chinese culture?",
+   "A symbol of cultural identity and an important part of national cultural development."
+  ],
+  [
+   "What role does folk art play in relationships among people?",
+   "Fosters friendship and unity."
+  ],
+  [
+   "How has traditional art attracted the attention of many young people?",
+   "By combining traditional art with modern design."
+  ],
+  [
+   "Through which channels has folk art become more widely popular? (Write two details)",
+   "Internet and social media."
+  ],
+  [
+   "Which two markets does folk art provide commercial opportunities for?",
+   "Cultural tourism and handicraft markets."
+  ],
+  [
+   "Which industry has enhanced the commercial value of Chinese folk art?",
+   "Cultural and creative industries."
+  ],
+  [
+   "What are the two benefits of protecting and developing folk art?",
+   "Promoting cultural diversity and providing important resources for contemporary cultural development."
+  ]
+ ],
+ "glossary": [],
+ "source": "teacher",
+ "vocab": [
+  [
+   "民间艺术",
+   "mín jiān yì shù",
+   "folk art"
+  ],
+  [
+   "悠久",
+   "yōu jiǔ",
+   "long-standing; age-old"
+  ],
+  [
+   "民众",
+   "mín zhòng",
+   "common people; populace"
+  ],
+  [
+   "中华文明",
+   "Zhōng huá wén míng",
+   "Chinese civilisation"
+  ],
+  [
+   "智慧",
+   "zhì huì",
+   "wisdom"
+  ],
+  [
+   "陶瓷",
+   "táo cí",
+   "ceramics; pottery"
+  ],
+  [
+   "艺术形式",
+   "yì shù xíng shì",
+   "art form"
+  ],
+  [
+   "劳动人民",
+   "láo dòng rén mín",
+   "working people"
+  ],
+  [
+   "才能",
+   "cái néng",
+   "talent; ability"
+  ],
+  [
+   "花纹",
+   "huā wén",
+   "patterns; designs"
+  ],
+  [
+   "非物质文化遗产",
+   "fēi wù zhì wén huà yí chǎn",
+   "intangible cultural heritage"
+  ],
+  [
+   "美观性",
+   "měi guān xìng",
+   "aesthetic appeal"
+  ],
+  [
+   "实用性",
+   "shí yòng xìng",
+   "practicality; usefulness"
+  ],
+  [
+   "闻名",
+   "wén míng",
+   "famous; renowned"
+  ],
+  [
+   "地位",
+   "dì wèi",
+   "position; status"
+  ],
+  [
+   "文化建设",
+   "wén huà jiàn shè",
+   "cultural development"
+  ],
+  [
+   "友谊",
+   "yǒu yì",
+   "friendship"
+  ],
+  [
+   "团结",
+   "tuán jié",
+   "solidarity; unity"
+  ],
+  [
+   "现代设计",
+   "xiàn dài shè jì",
+   "modern design"
+  ],
+  [
+   "文化资源",
+   "wén huà zī yuán",
+   "cultural resources"
+  ],
+  [
+   "文化旅游",
+   "wén huà lǚ yóu",
+   "cultural tourism"
+  ],
+  [
+   "文化创意产业",
+   "wén huà chuàng yì chǎn yè",
+   "cultural and creative industries"
+  ],
+  [
+   "商业价值",
+   "shāng yè jià zhí",
+   "commercial value"
+  ],
+  [
+   "创新",
+   "chuàng xīn",
+   "innovation; to innovate"
+  ],
+  [
+   "经济收益",
+   "jīng jì shōu yì",
+   "economic returns"
+  ],
+  [
+   "文化体验",
+   "wén huà tǐ yàn",
+   "cultural experience"
+  ],
+  [
+   "桥梁",
+   "qiáo liáng",
+   "bridge (link between two sides)"
+  ]
+ ],
+ "patterns": [
+  [
+   "主语1 + 谓语1，主语2 + 则 + 谓语2",
+   "zhǔ yǔ yī + wèi yǔ yī, zhǔ yǔ èr + zé + wèi yǔ èr",
+   "Contrast: 则 introduces the second, contrasting element, marking the difference between the two subjects being compared."
+  ],
+  [
+   "一 + 事件1，就 + 事件2",
+   "yī + shì jiàn yī, jiù + shì jiàn èr",
+   "Immediate succession: once the first event happens, the second follows at once; both 一 and 就 are placed before verbs."
+  ],
+  [
+   "真 + 形容词/助动词/心理动词",
+   "zhēn + xíng róng cí / zhù dòng cí / xīn lǐ dòng cí",
+   "真 means 'really/truly' and can intensify adjectives, auxiliary verbs (能、会) and psychological verbs (喜欢、讨厌) in exclamatory statements."
+  ]
+ ]
+}

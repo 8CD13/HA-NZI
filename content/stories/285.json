@@ -1,0 +1,440 @@
+{
+ "id": 285,
+ "ref": "v1-16.3",
+ "title": "中国传统乐器与曲目",
+ "en": "Traditional Chinese instruments and repertoire",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "音乐",
+ "themeEn": [
+  "Music"
+ ],
+ "edx": 2,
+ "sub": "2B",
+ "level": "HSK 6+",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "在中国传统音乐里，乐器根据演奏方式可分为吹、弹、拉、打四大类。比较常见的乐器有古筝、笛子、古琴、二胡、琵琶、唢呐等。"
+  ],
+  [
+   "p",
+   "古筝是一种有2500多年历史的中国拨弦乐器。它通常有21根弦，用梧桐木做成，大概有64英寸长。演奏者常在手上戴指甲套来弹奏。《渔舟唱晚》是一首著名的古筝曲，描绘了渔民在夕阳下悠闲的情景，是古筝音乐中的经典之作。"
+  ],
+  [
+   "p",
+   "笛子是中国的一种重要乐器，在民间音乐、戏曲及现代交响乐中广泛使用。它一般由竹子制成，因此有时被称作“中国竹笛”。《牧民新歌》是以内蒙古民歌为素材创作的笛子曲目，它展现了大草原的美景和牧民的生活。"
+  ],
+  [
+   "p",
+   "古琴是一种七弦筝，很受读书人的喜爱。它原本是宫廷里的乐器，后来成了学者们用来思考和调整心情的工具。《高山流水》是一首很出名的古琴曲，讲述了伯牙和钟子期之间的故事，展现了演奏者与听众之间深刻的心灵交流。"
+  ],
+  [
+   "p",
+   "二胡是一种两弦的拉弦乐器，有时候在西方也被称为“中国小提琴”。它可以独奏，也可以和乐队一起演奏。《二泉映月》是一首非常著名的二胡曲目，由艺术家华彦钧创作，反映了作者曲折的人生经历和深沉的情感。"
+  ],
+  [
+   "p",
+   "琵琶作为中国受欢迎的乐器之一，拥有近2000年的演奏历史。它有四根弦，琴身像梨子一样。《十面埋伏》是一首大型琵琶曲，通过音乐展现了古代战场的场景。"
+  ],
+  [
+   "p",
+   "唢呐有时也被叫作“中国小号”，在婚礼和戏剧中经常出现。《百鸟朝凤》是一个著名的音乐作品，用唢呐的音乐结构模仿鸟叫声，展示了唢呐的独特之处。"
+  ],
+  [
+   "p",
+   "这些传统乐器及其代表作品不仅体现了中国音乐的多样性，也反映了中国悠久的文化和艺术传统。它们不只是中国传统文化的一部分，也是世界音乐的宝贵财富。"
+  ]
+ ],
+ "qa": [
+  [
+   "List four playing techniques of traditional Chinese instruments.",
+   "Blowing, plucking, bowing, and striking."
+  ],
+  [
+   "How many years of history does guzheng have?",
+   "Over 2,500 years."
+  ],
+  [
+   "What scene does “Fisherman’s Song at Dusk” depict?",
+   "Fishermen relaxing at sunset."
+  ],
+  [
+   "In what occasions is dizi typically used? (Write three details)",
+   "Folk music, opera, and modern symphony orchestras."
+  ],
+  [
+   "Why is dizi also called the “Chinese bamboo flute”?",
+   "It is made of bamboo."
+  ],
+  [
+   "What scenery does “New Song of the Herdsmen” describe? (Write two details)",
+   "The beauty of the grasslands and the lives of herdsmen."
+  ],
+  [
+   "Who used guqin to think and adjust their mood?",
+   "Scholars."
+  ],
+  [
+   "What story is told through the famous guqin piece “High Mountains and Flowing Water”?",
+   "The friendship between Boya and Zhong Ziqi."
+  ],
+  [
+   "Which instrument is also called the “Chinese violin”?",
+   "The erhu."
+  ],
+  [
+   "What did Hua Yanjun express through “The Moon Reflected in Er-Quan”? (Write two details)",
+   "His difficult life experiences and deep emotions."
+  ],
+  [
+   "What fruit does the shape of pipa resemble?",
+   "A pear."
+  ],
+  [
+   "What scene does “Ambush from Ten Sides” depict?",
+   "An ancient battlefield."
+  ],
+  [
+   "In which types of events is suona commonly used? (Write two details)",
+   "Weddings and theatrical performances."
+  ],
+  [
+   "How does the piece “Hundred Birds Paying Homage to the Phoenix” showcase the uniqueness of suona?",
+   "By using the suona’s musical structure to imitate bird calls."
+  ]
+ ],
+ "glossary": [
+  [
+   "七弦筝",
+   "seven-string zither",
+   "qī xián zhēng"
+  ],
+  [
+   "二胡",
+   "erhu (two-string fiddle)",
+   "èr hú"
+  ],
+  [
+   "伯牙",
+   "Bo Ya (legendary musician)",
+   "Bó Yá"
+  ],
+  [
+   "古筝",
+   "guzheng (large zither with 13 to 25 strings, developed from the guqin  (gǔqín) during Tang and Song times)",
+   "gǔzhēng"
+  ],
+  [
+   "唢呐",
+   "suona (double-reed horn)",
+   "suǒ nà"
+  ],
+  [
+   "曲目",
+   "repertoire; program; song",
+   "qǔmù"
+  ],
+  [
+   "木",
+   "(bound form) tree; (bound form) wood; unresponsive",
+   "mù"
+  ],
+  [
+   "梧桐",
+   "wutong (Firmiana platanifolia); Chinese parasol tree",
+   "wútóng"
+  ],
+  [
+   "渔舟唱晚",
+   "Fisherman's Song at Dusk (guzheng piece)",
+   "Yú zhōu chàng wǎn"
+  ],
+  [
+   "琴身",
+   "body of the instrument",
+   "qín shēn"
+  ],
+  [
+   "琵琶",
+   "pipa lute",
+   "pí pa"
+  ],
+  [
+   "百鸟朝凤",
+   "Hundred Birds Paying Homage to the Phoenix (suona piece)",
+   "Bǎi niǎo cháo fèng"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "演奏方式",
+   "yǎn zòu fāng shì",
+   "playing technique/method"
+  ],
+  [
+   "拨弦乐器",
+   "bō xián yuè qì",
+   "plucked-string instrument"
+  ],
+  [
+   "弦",
+   "xián",
+   "string (of an instrument)"
+  ],
+  [
+   "梧桐木",
+   "wú tóng mù",
+   "parasol wood (used for instruments)"
+  ],
+  [
+   "指甲套",
+   "zhǐ jiǎ tào",
+   "finger picks/plectrum worn on nails"
+  ],
+  [
+   "弹奏",
+   "tán zòu",
+   "to pluck and play"
+  ],
+  [
+   "渔舟唱晚",
+   "Yú zhōu chàng wǎn",
+   "Fisherman's Song at Dusk (guzheng piece)"
+  ],
+  [
+   "渔民",
+   "yú mín",
+   "fisherman"
+  ],
+  [
+   "情景",
+   "qíng jǐng",
+   "scene; situation"
+  ],
+  [
+   "经典之作",
+   "jīng diǎn zhī zuò",
+   "classic work"
+  ],
+  [
+   "笛子",
+   "dí zi",
+   "dizi flute"
+  ],
+  [
+   "交响乐",
+   "jiāo xiǎng yuè",
+   "symphony; orchestral music"
+  ],
+  [
+   "竹子",
+   "zhú zi",
+   "bamboo"
+  ],
+  [
+   "中国竹笛",
+   "zhōng guó zhú dí",
+   "Chinese bamboo flute"
+  ],
+  [
+   "牧民新歌",
+   "Mù mín xīn gē",
+   "New Song of the Herdsmen (dizi piece)"
+  ],
+  [
+   "内蒙古民歌",
+   "Nèi Méng gǔ mín gē",
+   "Inner Mongolian folk song"
+  ],
+  [
+   "素材",
+   "sù cái",
+   "source material"
+  ],
+  [
+   "大草原",
+   "dà cǎo yuán",
+   "vast grassland"
+  ],
+  [
+   "美景",
+   "měi jǐng",
+   "beautiful scenery"
+  ],
+  [
+   "牧民",
+   "mù mín",
+   "herdsman"
+  ],
+  [
+   "古琴",
+   "gǔ qín",
+   "guqin (seven-string zither)"
+  ],
+  [
+   "七弦筝",
+   "qī xián zhēng",
+   "seven-string zither"
+  ],
+  [
+   "读书人",
+   "dú shū rén",
+   "scholar; educated person"
+  ],
+  [
+   "心情",
+   "xīn qíng",
+   "mood; state of mind"
+  ],
+  [
+   "高山流水",
+   "Gāo shān liú shuǐ",
+   "High Mountains and Flowing Water (guqin piece)"
+  ],
+  [
+   "伯牙",
+   "Bó Yá",
+   "Bo Ya (legendary musician)"
+  ],
+  [
+   "钟子期",
+   "Zhōng Zǐ qī",
+   "Zhong Ziqi (Bo Ya's listener)"
+  ],
+  [
+   "心灵交流",
+   "xīn líng jiāo liú",
+   "spiritual communication"
+  ],
+  [
+   "二胡",
+   "èr hú",
+   "erhu (two-string fiddle)"
+  ],
+  [
+   "两弦",
+   "liǎng xián",
+   "two strings"
+  ],
+  [
+   "拉弦乐器",
+   "lā xián yuè qì",
+   "bowed-string instrument"
+  ],
+  [
+   "独奏",
+   "dú zòu",
+   "solo performance"
+  ],
+  [
+   "乐队",
+   "yuè duì",
+   "band; orchestra"
+  ],
+  [
+   "二泉映月",
+   "Èr Quán yìng yuè",
+   "The Moon Reflected in Er-Quan (erhu piece)"
+  ],
+  [
+   "曲折",
+   "qū zhé",
+   "tortuous; eventful"
+  ],
+  [
+   "人生经历",
+   "rén shēng jīng lì",
+   "life experience"
+  ],
+  [
+   "深沉",
+   "shēn chén",
+   "deep; profound"
+  ],
+  [
+   "琵琶",
+   "pí pa",
+   "pipa lute"
+  ],
+  [
+   "四根弦",
+   "sì gēn xián",
+   "four strings"
+  ],
+  [
+   "琴身",
+   "qín shēn",
+   "body of the instrument"
+  ],
+  [
+   "十面埋伏",
+   "Shí miàn mái fú",
+   "Ambush from Ten Sides (pipa piece)"
+  ],
+  [
+   "战场",
+   "zhàn chǎng",
+   "battlefield"
+  ],
+  [
+   "唢呐",
+   "suǒ nà",
+   "suona (double-reed horn)"
+  ],
+  [
+   "中国小号",
+   "zhōng guó xiǎo hào",
+   "Chinese trumpet"
+  ],
+  [
+   "戏剧",
+   "xì jù",
+   "drama; play"
+  ],
+  [
+   "百鸟朝凤",
+   "Bǎi niǎo cháo fèng",
+   "Hundred Birds Paying Homage to the Phoenix (suona piece)"
+  ],
+  [
+   "模仿",
+   "mó fǎng",
+   "to imitate; to mimic"
+  ],
+  [
+   "鸟叫声",
+   "niǎo jiào shēng",
+   "birds' calls"
+  ],
+  [
+   "独特之处",
+   "dú tè zhī chù",
+   "unique feature"
+  ],
+  [
+   "宝贵财富",
+   "bǎo guì cái fù",
+   "precious treasure"
+  ]
+ ],
+ "patterns": [
+  [
+   "Place 1 + 离 + Place 2 + Adv + 近/远",
+   "diàn yǐng yuàn lí wǒ jiā fēi cháng jìn; yīn yuè xué yuàn lí shì zhōng xīn tài yuǎn le",
+   "电影院离我家非常近。音乐学院离市中心太远了。 离 expresses whether one place is near or far from another."
+  ],
+  [
+   "Place 1 + 离 + Place 2 (+有) + 多远?",
+   "nǐ jiā lí yīn yuè huì chǎng dì yǒu duō yuǎn?",
+   "你家离音乐会场地有多远？ How far is it from one place to another?"
+  ],
+  [
+   "A1, A2, …… 等等",
+   "wǒ xǐ huan de yuè qì yǒu gāng qín, jí tā, xiǎo tí qín, děng děng",
+   "我喜欢的乐器有钢琴、吉他、小提琴，等等。 等等 = and so on; a list ending marker."
+  ]
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "id": 265,
+ "ref": "v1-11.3",
+ "title": "不同的“粽”情，一样的传承",
+ "en": "Different zongzi tastes, the same heritage",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "端午节",
+ "themeEn": [
+  "Dragon Boat Festival"
+ ],
+ "edx": 2,
+ "sub": "2A",
+ "level": "HSK 5–6",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "志远出生于一个美国华人家庭。因为他们是中国移民的后代，所以志远的父母十分注重中国文化和传统的传承，特别是在庆祝传统节日的时候。"
+  ],
+  [
+   "p",
+   "每年端午节，志远的妈妈会用粽叶包裹糯米和各种馅料来制作各式粽子，有甜味的，有咸味的，有豆沙的，有鲜肉的。志远最爱吃妈妈做的红枣粽子，那独特的香味和糯米的搭配总是让他吃个不停。爸爸会给志远讲屈原的故事，解释赛龙舟的意义，让他更深地理解这个节日背后的文化和历史。"
+  ],
+  [
+   "p",
+   "在一次端午节期间，志远的父母带他参加了当地华人社区举办的庆祝活动。这是志远第一次在国外体验这样的端午节庆典。活动现场有色彩鲜艳的龙舟模型、激动人心的鼓声和欢笑声。志远看到了许多不同种类的粽子，其中咸蛋黄口味的粽子尤其引起了他的兴趣，这是他第一次尝试这种口味，他感到非常新奇。"
+  ],
+  [
+   "p",
+   "通过参加这些活动，志远不仅吃到了很多好吃的粽子，还更深入地了解了自己民族的文化传承。他意识到，虽然身在海外，但这些传统习俗让他和中国的文化保持着紧密的联系。每次吃粽子，他都会想起家乡的味道和父母讲述的端午节故事。"
+  ],
+  [
+   "p",
+   "随着时间的流逝，志远对端午节有了更深的理解。他开始尝试自己制作粽子，还学习了赛龙舟的历史和端午节的风俗。端午节不仅仅是一个节日，更是他与家庭、文化和传统的重要联系。"
+  ],
+  [
+   "p",
+   "志远还开始向他的非华裔朋友介绍端午节的传统和粽子的故事，这让他更加自豪地认同自己的文化身份，并在多元文化的环境中找到了自己的位置。"
+  ]
+ ],
+ "qa": [
+  [
+   "Where does Zhiyuan live?",
+   "In the United States."
+  ],
+  [
+   "Why do Zhiyuan’s parents place importance on passing down Chinese culture and traditions?",
+   "As descendants of Chinese immigrants, they value cultural heritage."
+  ],
+  [
+   "What are the two flavours of zongzi that Zhiyuan’s mother makes?",
+   "Sweet and savoury."
+  ],
+  [
+   "Why does Zhiyuan prefer eating red date zongzi?",
+   "Because of its unique aroma and its combination with glutinous rice."
+  ],
+  [
+   "How does Zhiyuan’s father help him understand the culture and history of the Dragon Boat Festival? (Write two details)",
+   "By telling him the story of Qu Yuan and explaining the meaning of dragon boat racing."
+  ],
+  [
+   "Who organised the celebration that Zhiyuan and his parents attended?",
+   "The local Chinese community."
+  ],
+  [
+   "Why was Zhiyuan particularly interested in the salty egg flavour of zongzi?",
+   "It was his first time trying this flavour."
+  ],
+  [
+   "Besides enjoying lots of zongzi, what was another benefit of participating in the Dragon Boat Festival activities?",
+   "A deeper understanding of his cultural heritage."
+  ],
+  [
+   "What important connections does the Dragon Boat Festival represent for Zhiyuan?",
+   "Connections with his family, culture, and traditions."
+  ],
+  [
+   "Why does Zhiyuan introduce the Dragon Boat Festival and zongzi to his non-Chinese friends? (Write two details)",
+   "To feel prouder of his cultural identity and to find his place in a multicultural society."
+  ]
+ ],
+ "glossary": [
+  [
+   "咸味",
+   "savoury flavour",
+   "xiánwèi"
+  ],
+  [
+   "屈原",
+   "Qu Yuan",
+   "Qū Yuán"
+  ],
+  [
+   "流逝",
+   "(of time) to pass by",
+   "liú shì"
+  ],
+  [
+   "甜味",
+   "sweet flavour",
+   "tiánwèi"
+  ],
+  [
+   "粽叶",
+   "leaf (usually bamboo or reed leaf) used to wrap sticky rice dumplings  (zòngzi)",
+   "zòngyè"
+  ],
+  [
+   "糯米",
+   "glutinous rice",
+   "nuò mǐ"
+  ],
+  [
+   "馅料",
+   "filling",
+   "xiànliào"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "美国华人家庭",
+   "měiguó huárén jiātíng",
+   "American Chinese family"
+  ],
+  [
+   "移民后代",
+   "yímín hòudài",
+   "descendants of immigrants"
+  ],
+  [
+   "馅料",
+   "xiànliào",
+   "filling"
+  ],
+  [
+   "各式粽子",
+   "gèshì zòngzi",
+   "various kinds of zongzi"
+  ],
+  [
+   "甜味",
+   "tiánwèi",
+   "sweet flavour"
+  ],
+  [
+   "咸味",
+   "xiánwèi",
+   "savoury flavour"
+  ],
+  [
+   "鲜肉",
+   "xiānròu",
+   "fresh meat"
+  ],
+  [
+   "独特",
+   "dútè",
+   "unique"
+  ],
+  [
+   "搭配",
+   "dāpèi",
+   "combination; pairing"
+  ],
+  [
+   "意义",
+   "yìyì",
+   "meaning; significance"
+  ],
+  [
+   "华人社区",
+   "huárén shèqū",
+   "Chinese community"
+  ],
+  [
+   "庆典",
+   "qìngdiǎn",
+   "celebration"
+  ],
+  [
+   "色彩鲜艳",
+   "sècǎi xiānyàn",
+   "brightly coloured"
+  ],
+  [
+   "龙舟模型",
+   "lóngzhōu móxíng",
+   "model dragon boat"
+  ],
+  [
+   "激动人心",
+   "jīdòng rénxīn",
+   "exciting; thrilling"
+  ],
+  [
+   "鼓声",
+   "gǔshēng",
+   "drumbeats"
+  ],
+  [
+   "欢笑声",
+   "huānxiàoshēng",
+   "laughter and cheers"
+  ],
+  [
+   "口味",
+   "kǒuwèi",
+   "flavour"
+  ],
+  [
+   "引起兴趣",
+   "yǐnqǐ xìngqù",
+   "arouse one's interest"
+  ],
+  [
+   "新奇",
+   "xīnqí",
+   "novel; new and unusual"
+  ],
+  [
+   "民族",
+   "mínzú",
+   "ethnic group; nation"
+  ],
+  [
+   "身在海外",
+   "shēn zài hǎiwài",
+   "being overseas"
+  ],
+  [
+   "紧密联系",
+   "jǐnmì liánxì",
+   "close connection"
+  ],
+  [
+   "家乡的味道",
+   "jiāxiāng de wèidào",
+   "taste of hometown"
+  ],
+  [
+   "时间流逝",
+   "shíjiān liúshì",
+   "the passage of time"
+  ],
+  [
+   "文化身份",
+   "wénhuà shēnfèn",
+   "cultural identity"
+  ],
+  [
+   "多元文化环境",
+   "duōyuán wénhuà huánjìng",
+   "multicultural environment"
+  ],
+  [
+   "位置",
+   "wèizhi",
+   "place; position"
+  ]
+ ],
+ "patterns": [
+  [
+   "其实 + 主语/动词",
+   "Qíshí + zhǔyǔ/dòngcí",
+   "“Actually / in fact”: states a truth others may not be aware of."
+  ],
+  [
+   "形容词 + 地 + 动词",
+   "Xíngróngcí + de + dòngcí",
+   "“Adj + -ly”: the adverbial particle 地 turns an adjective into an adverb before the verb."
+  ]
+ ]
+}

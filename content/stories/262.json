@@ -1,0 +1,305 @@
+{
+ "id": 262,
+ "ref": "v1-10.4",
+ "title": "亲子一日游",
+ "en": "A Parent-Child Day Trip",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "清明节",
+ "themeEn": [
+  "Qingming Festival"
+ ],
+ "edx": 2,
+ "sub": "2A",
+ "level": "HSK 5–6",
+ "mins": "5 min",
+ "body": [
+  [
+   "p",
+   "清明节那天，小鹏和父母计划了一次特殊的亲子一日游。他们平时都很忙，很少有机会静下心来享受大自然的美好。因此，这次他们决定先去郊外的老村子祭祖，再前往北海公园赏花。"
+  ],
+  [
+   "p",
+   "一大早，小鹏的父亲开车带他们来到了郊外的竹林。小鹏的祖先被安葬在竹林一个安静的地方。小鹏和父母献上了鲜花，并做了传统的祭祀。"
+  ],
+  [
+   "p",
+   "祭拜完，他们在附近的村子里走走看看，发现了很多古老的建筑。小鹏的妈妈还买了清明节的传统食物——清明粑粑。中午，他们在一个老式的农家乐吃饭，品尝了当地的美食。"
+  ],
+  [
+   "p",
+   "下午，他们去了北海公园，看到了很多美丽的玉兰花和桃花。玉兰花盛开着，它们那洁白的大花瓣显得格外纯净；而粉红色的桃花也同样迷人。小鹏被这些漂亮的花吸引，在爸爸的帮助下拍了很多好看的照片。"
+  ],
+  [
+   "p",
+   "傍晚，他们在公园里划船。小鹏的父亲负责划船，小鹏戴着耳机听着音乐，小鹏的妈妈则在船尾静静地欣赏着夕阳的美景。偶尔，他们还能看到几只鸭子悠闲地在湖面上游荡，或是听到湖边的鸟儿欢快地鸣叫。"
+  ],
+  [
+   "p",
+   "这次一日游不仅让他们体验了传统文化，还让他们在春天的花海中感受到了家庭的温暖和亲密。小鹏期待着明年春天再来这里，继续享受一家人在一起度过的快乐时光。"
+  ]
+ ],
+ "qa": [
+  [
+   "Why do Xiaopeng and his parents hardly have time to enjoy the beauty of nature?",
+   "They are usually busy."
+  ],
+  [
+   "What was their plan for the day trip? (Write two details)",
+   "Ancestor worship and flower viewing."
+  ],
+  [
+   "Where did Xiaopeng and his parents pay respects to their ancestors?",
+   "At their ancestors’ graves in a bamboo grove."
+  ],
+  [
+   "What did they discover in the village?",
+   "Ancient buildings."
+  ],
+  [
+   "What is the traditional food for Qingming Festival?",
+   "Qingming cakes (Qingming baba)."
+  ],
+  [
+   "Where did they have lunch?",
+   "A traditional farmhouse restaurant."
+  ],
+  [
+   "What flowers are in Beihai Park, and what colours are they? (Write two details)",
+   "White magnolias and pink peach blossoms."
+  ],
+  [
+   "What activities did they have in the evening?",
+   "They went boating on the lake."
+  ],
+  [
+   "What was Xiaopeng doing while his father was rowing the boat?",
+   "He was listening to music."
+  ],
+  [
+   "What animals were on the lake?",
+   "Ducks and birds."
+  ],
+  [
+   "What were the two functions of this day trip?",
+   "Experiencing traditions and strengthening family bonds."
+  ]
+ ],
+ "glossary": [
+  [
+   "农家乐",
+   "farmhouse restaurant; rural inn",
+   "nóng jiā lè"
+  ],
+  [
+   "洁白",
+   "spotlessly white; pure white",
+   "jiébái"
+  ],
+  [
+   "游荡",
+   "drift around; roam",
+   "yóu dàng"
+  ],
+  [
+   "玉兰花",
+   "magnolia",
+   "yùlánhuā"
+  ],
+  [
+   "祭拜",
+   "to offer sacrifice (to one's ancestors)",
+   "jìbài"
+  ],
+  [
+   "祭祖",
+   "ancestor worship",
+   "jì zǔ"
+  ],
+  [
+   "粑",
+   "a round flat cake (dialect)",
+   "bā"
+  ],
+  [
+   "船尾",
+   "stern of a boat",
+   "chuán wěi"
+  ],
+  [
+   "鸟儿",
+   "bird",
+   "niǎor"
+  ],
+  [
+   "鸣叫",
+   "chirp; call (of birds)",
+   "míng jiào"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "亲子",
+   "qīn zǐ",
+   "parent and child"
+  ],
+  [
+   "一日游",
+   "yí rì yóu",
+   "one-day trip"
+  ],
+  [
+   "静下心",
+   "jìng xià xīn",
+   "calm down and focus"
+  ],
+  [
+   "赏花",
+   "shǎng huā",
+   "admire flowers"
+  ],
+  [
+   "竹林",
+   "zhú lín",
+   "bamboo grove"
+  ],
+  [
+   "安葬",
+   "ān zàng",
+   "bury; lay to rest"
+  ],
+  [
+   "献上",
+   "xiàn shàng",
+   "present; offer respectfully"
+  ],
+  [
+   "古老建筑",
+   "gǔ lǎo jiàn zhù",
+   "old architecture; historic buildings"
+  ],
+  [
+   "清明粑粑",
+   "qīng míng bā ba",
+   "Qingming glutinous rice cake"
+  ],
+  [
+   "农家乐",
+   "nóng jiā lè",
+   "farmhouse restaurant; rural inn"
+  ],
+  [
+   "品尝",
+   "pǐn cháng",
+   "taste; sample"
+  ],
+  [
+   "当地",
+   "dāng dì",
+   "local; the area"
+  ],
+  [
+   "美食",
+   "měi shí",
+   "delicious food; local delicacies"
+  ],
+  [
+   "玉兰",
+   "yù lán",
+   "magnolia"
+  ],
+  [
+   "桃花",
+   "táo huā",
+   "peach blossom"
+  ],
+  [
+   "花瓣",
+   "huā bàn",
+   "flower petal"
+  ],
+  [
+   "纯净",
+   "chún jìng",
+   "pure; clean"
+  ],
+  [
+   "迷人",
+   "mí rén",
+   "charming; enchanting"
+  ],
+  [
+   "划船",
+   "huá chuán",
+   "row a boat"
+  ],
+  [
+   "耳机",
+   "ěr jī",
+   "earphones"
+  ],
+  [
+   "船尾",
+   "chuán wěi",
+   "stern of a boat"
+  ],
+  [
+   "夕阳",
+   "xī yáng",
+   "setting sun"
+  ],
+  [
+   "悠闲",
+   "yōu xián",
+   "leisurely; relaxed"
+  ],
+  [
+   "游荡",
+   "yóu dàng",
+   "drift around; roam"
+  ],
+  [
+   "鸣叫",
+   "míng jiào",
+   "chirp; call (of birds)"
+  ],
+  [
+   "花海",
+   "huā hǎi",
+   "sea of flowers"
+  ],
+  [
+   "亲密",
+   "qīn mì",
+   "close; intimate"
+  ],
+  [
+   "期待",
+   "qī dài",
+   "look forward to; expect"
+  ],
+  [
+   "体验",
+   "tǐ yàn",
+   "experience"
+  ]
+ ],
+ "patterns": [
+  [
+   "Subj + 又 + Adj1/V1 + 又 + Adj2/V2",
+   "……yòu……yòu……",
+   "'Both … and …': the day was both culturally enriching and close as a family"
+  ],
+  [
+   "Subj + 是 + emphasised info + Verb + 的",
+   "……shì……de",
+   "Emphasis: it was in Beihai Park that they saw the magnolias and peach blossoms"
+  ],
+  [
+   "大约 / 大概 + Number",
+   "dà yuē / dà gài + ……",
+   "'Approximately; probably' before an estimated quantity or time"
+  ]
+ ]
+}

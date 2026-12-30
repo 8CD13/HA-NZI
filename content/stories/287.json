@@ -1,0 +1,387 @@
+{
+ "id": 287,
+ "ref": "v1-17.1",
+ "title": "中国文学",
+ "en": "Chinese Literature",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "阅读",
+ "themeEn": [
+  "Reading"
+ ],
+ "edx": 2,
+ "sub": "2B",
+ "level": "HSK 5–6",
+ "mins": "7 min",
+ "body": [
+  [
+   "p",
+   "阅读文学作品不仅是获取知识的途径，更是丰富和提升精神世界的重要方式。通过阅读，读者可以深入了解历史书籍中的人物和事件，欣赏小说中的曲折故事和离奇情节，以及感受诗歌和散文中的浪漫情怀和深刻思想。无论是经典著作还是百科全书，它们都为读者提供了丰富的内容和知识，使他们在阅读中获得精神的满足和启迪。"
+  ],
+  [
+   "p",
+   "中国文学有着悠久的历史和丰富的内容，从古代经典到现代作品，各个阶段都涌现出了众多优秀的作家和作品，成为读者们的精神食粮。"
+  ],
+  [
+   "h",
+   "古代文学"
+  ],
+  [
+   "p",
+   "中国古代文学以诗歌、散文和小说为主要形式。经典著作如《诗经》《楚辞》奠定了中国古代诗歌的基础。唐诗和宋词是中国古代文学的两大高峰，李白、杜甫、苏轼等诗人的作品至今仍被广泛传颂。古代小说如《红楼梦》《西游记》《水浒传》和《三国演义》，以其曲折的故事和深刻的思想内涵，被誉为中国古代文学的四大名著。"
+  ],
+  [
+   "h",
+   "近代文学"
+  ],
+  [
+   "p",
+   "进入近代，中国文学迎来了巨大的变革和发展。五四运动期间，文学家们提倡白话文，打破了古代文言文的束缚。鲁迅、巴金、茅盾等作家的小说和散文作品揭示了社会问题，呼唤民族觉醒。这个时期的文学作品内容丰富、题材广泛，既有对爱情和浪漫的描写，也有对社会现实的讽刺和批判。"
+  ],
+  [
+   "h",
+   "现代文学"
+  ],
+  [
+   "p",
+   "现代中国文学更加多样化，小说、散文、诗歌、传记、童话、漫画和连环画等各种形式的作品层出不穷。科幻小说如刘慈欣的《三体》系列，武侠小说如金庸的《射雕英雄传》，都吸引了大量读者。现代文学不仅注重故事的曲折和离奇，还强调内容的深度和思想性。幽默、讽刺和夸张等表现手法，使现代文学作品更具吸引力和感染力。"
+  ],
+  [
+   "p",
+   "总之，中国文学如同一座充满宝藏的博物馆，它不仅以其丰富多彩的内容展示了深厚的文化底蕴，还持续吸引着一代又一代的读者。从古至今，这些文学作品不断被赋予新的生命，成为无数人心中不朽的经典。"
+  ]
+ ],
+ "qa": [],
+ "glossary": [
+  [
+   "三体",
+   "trisomy",
+   "sāntǐ"
+  ],
+  [
+   "三国演义",
+   "Romance of the Three Kingdoms by Luo Guanzhong  (LuóGuànzhōng), one of the Four Classic Novels of Chinese l",
+   "SānguóYǎnyì"
+  ],
+  [
+   "不朽",
+   "immortal; enduring",
+   "bù xiǔ"
+  ],
+  [
+   "传颂",
+   "to be widely praised and handed down",
+   "chuán sòng"
+  ],
+  [
+   "刘慈欣",
+   "Liu Cixin (1963-), Chinese science fiction writer",
+   "LiúCíxīn"
+  ],
+  [
+   "唐诗",
+   "Tang dynasty poetry",
+   "táng shī"
+  ],
+  [
+   "宋词",
+   "Song dynasty ci poetry",
+   "sòng cí"
+  ],
+  [
+   "巴金",
+   "Ba Jin (1904–2005), novelist, author of the trilogy  (JiāChūnQiū)",
+   "BāJīn"
+  ],
+  [
+   "文言文",
+   "classical written Chinese",
+   "wén yán wén"
+  ],
+  [
+   "杜甫",
+   "Du Fu (712-770), great Tang dynasty poet",
+   "DùFǔ"
+  ],
+  [
+   "楚辞",
+   "Songs of Chu, an anthology of poetic songs, many from the state of Chu  (Chǔ), collected in the Han dynasty",
+   "Chǔcí"
+  ],
+  [
+   "水浒传",
+   "Water Margin or Outlaws of the Marsh by Shi Nai'an  (ShīNài'ān), one of the Four Classic Novels of Chinese",
+   "ShuǐhǔZhuàn"
+  ],
+  [
+   "精神食粮",
+   "spiritual nourishment",
+   "jīng shén shí liáng"
+  ],
+  [
+   "苏轼",
+   "Su Shi (1037-1101), aka Su Dongpo  (SūDōngpō), Song dynasty writer, calligrapher and public official, one o",
+   "SūShì"
+  ],
+  [
+   "茅盾",
+   "Mao Dun (1896-1981), Chinese novelist",
+   "MáoDùn"
+  ],
+  [
+   "金庸",
+   "Jin Yong, pen name of Louis Cha (1924-2018), wuxia  (wǔxiá) novelist, author of the 1957-1961 Condor Trilogy",
+   "JīnYōng"
+  ],
+  [
+   "鲁迅",
+   "Lu Xun (1881-1936), one of the earliest and best-known modern Chinese writers",
+   "LǔXùn"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "文学",
+   "wén xué",
+   "literature"
+  ],
+  [
+   "读者",
+   "dú zhě",
+   "reader"
+  ],
+  [
+   "作家",
+   "zuò jiā",
+   "writer; author"
+  ],
+  [
+   "作者",
+   "zuò zhě",
+   "author; writer"
+  ],
+  [
+   "历史书籍",
+   "lì shǐ shū jí",
+   "historical book"
+  ],
+  [
+   "小说",
+   "xiǎo shuō",
+   "novel"
+  ],
+  [
+   "诗歌",
+   "shī gē",
+   "poetry; poem"
+  ],
+  [
+   "散文",
+   "sǎn wén",
+   "prose"
+  ],
+  [
+   "浪漫",
+   "làng màn",
+   "romantic"
+  ],
+  [
+   "爱情",
+   "ài qíng",
+   "love"
+  ],
+  [
+   "经典著作",
+   "jīng diǎn zhù zuò",
+   "classical work"
+  ],
+  [
+   "百科全书",
+   "bǎi kē quán shū",
+   "encyclopaedia"
+  ],
+  [
+   "精神食粮",
+   "jīng shén shí liáng",
+   "spiritual nourishment"
+  ],
+  [
+   "古代哲学",
+   "gǔ dài zhé xué",
+   "ancient philosophy"
+  ],
+  [
+   "唐诗",
+   "táng shī",
+   "Tang dynasty poetry"
+  ],
+  [
+   "宋词",
+   "sòng cí",
+   "Song dynasty ci poetry"
+  ],
+  [
+   "高峰",
+   "gāo fēng",
+   "peak; summit"
+  ],
+  [
+   "传颂",
+   "chuán sòng",
+   "to be widely praised and handed down"
+  ],
+  [
+   "名著",
+   "míng zhù",
+   "famous book; classic masterpiece"
+  ],
+  [
+   "近代",
+   "jìn dài",
+   "modern times; recent period"
+  ],
+  [
+   "变革",
+   "biàn gé",
+   "transformation; reform"
+  ],
+  [
+   "五四运动",
+   "Wǔ sì Yùn dòng",
+   "the May Fourth Movement"
+  ],
+  [
+   "白话文",
+   "bái huà wén",
+   "vernacular Chinese"
+  ],
+  [
+   "文言文",
+   "wén yán wén",
+   "classical written Chinese"
+  ],
+  [
+   "束缚",
+   "shù fù",
+   "bondage; restraint"
+  ],
+  [
+   "揭示",
+   "jiē shì",
+   "reveal; expose"
+  ],
+  [
+   "民族觉醒",
+   "mín zú jué xǐng",
+   "national awakening"
+  ],
+  [
+   "内容",
+   "nèi róng",
+   "content"
+  ],
+  [
+   "讽刺",
+   "fěng cì",
+   "satire; sarcasm"
+  ],
+  [
+   "批判",
+   "pī pàn",
+   "critique; condemn"
+  ],
+  [
+   "传记",
+   "zhuàn jì",
+   "biography"
+  ],
+  [
+   "童话",
+   "tóng huà",
+   "fairy tale"
+  ],
+  [
+   "漫画",
+   "màn huà",
+   "comic; cartoon"
+  ],
+  [
+   "连环画",
+   "lián huán huà",
+   "picture book; graphic novel"
+  ],
+  [
+   "科幻小说",
+   "kē huàn xiǎo shuō",
+   "science fiction novel"
+  ],
+  [
+   "武侠小说",
+   "wǔ xiá xiǎo shuō",
+   "martial arts novel"
+  ],
+  [
+   "离奇",
+   "lí qí",
+   "bizarre; strange"
+  ],
+  [
+   "幽默感",
+   "yōu mò gǎn",
+   "sense of humour"
+  ],
+  [
+   "夸张",
+   "kuā zhāng",
+   "exaggeration"
+  ],
+  [
+   "表现手法",
+   "biǎo xiàn shǒu fǎ",
+   "expressive technique"
+  ],
+  [
+   "吸引力",
+   "xī yǐn lì",
+   "appeal; attraction"
+  ],
+  [
+   "感染力",
+   "gǎn rǎn lì",
+   "emotive power; moving appeal"
+  ],
+  [
+   "宝藏",
+   "bǎo zàng",
+   "treasure"
+  ],
+  [
+   "底蕴",
+   "dǐ yùn",
+   "depth; profound cultural foundation"
+  ],
+  [
+   "不朽",
+   "bù xiǔ",
+   "immortal; enduring"
+  ]
+ ],
+ "patterns": [
+  [
+   "Subj + 同时 + VP2",
+   "wǒ xǐ huān yuè dú lì shǐ shū jí, tóng shí yě ài kàn kē huàn xiǎo shuō.",
+   "at the same time; simultaneously — links two actions performed by the same subject"
+  ],
+  [
+   "尽管 (可是/但是+) + Subj + 还是……",
+   "jǐn guǎn zhè běn shū hěn nán dǒng, dàn shì wǒ jué dìng jiān chí kàn wán tā.",
+   "although / even though; a stronger contrast than 虽然, often paired with 可是/但是"
+  ],
+  [
+   "Subj + Verb + 了 + Duration + 的 + Obj",
+   "tā dú le sān gè xiǎo shí de xiǎo shuō.",
+   "expresses how long a completed action lasted; 的 links the duration to the object"
+  ]
+ ]
+}

@@ -18,3 +18,9 @@
 
 ## Study notes and exam questions on public pages
 - Useful phrases, topic notes with model answers and the essay toolkit each have a page; past-paper and practice questions are on the set-work page.
+
+## Teacher's resources
+- 177 articles tagged A-Level Example, with the teacher's questions, vocabulary lists and key patterns. App only, not on the static pages.
+- 58 listening passages (33 with real recordings) and 58 translation passages, all at level 4 (A-Level Passage).
+- 59 grammar patterns (A-Level Extra), 59 classic idioms, and essay and research guidance.
+- Held back: 灰尘的旅行 (looks like a published essay by another author).

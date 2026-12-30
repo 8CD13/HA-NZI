@@ -1,0 +1,364 @@
+{
+ "id": 270,
+ "ref": "v1-12.4",
+ "title": "钱塘江观潮",
+ "en": "Watching the Qiantang River tidal bore",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "中秋节",
+ "themeEn": [
+  "Mid-Autumn Festival"
+ ],
+ "edx": 2,
+ "sub": "2A",
+ "level": "HSK 6+",
+ "mins": "5 min",
+ "body": [
+  [
+   "p",
+   "钱塘江（Qiantang River）观潮是浙江一带人民在中秋节的传统习俗，因为钱塘江潮的最佳观赏时间是在中秋节前后。钱塘江的涌潮被誉为世界自然奇观，它的形成与地形、气候和天体运动有关。钱塘江入海口比较窄，所以潮水来了就不容易退去。有时候浪潮高达三到五米，潮水的高度变化可达九到十米。"
+  ],
+  [
+   "p",
+   "观潮点有不同的景色，比如在塔旁可以看到“一线潮”（Frontline），在八堡可以看到“汇合潮”（Confluence Tide），在老盐仓可以欣赏“回头潮”（Returning Tide）。全世界只有两处可以观赏到这种奇特的潮流景观，一处是南美洲的亚马孙河（Amazon River），另一处就是中国的钱塘江。"
+  ],
+  [
+   "p",
+   "中秋节的时候，很多游客都会来到杭州附近的海宁盐官镇（Yanguan Town, Haining）观潮，因为这里是观看钱塘江大潮最好的地方。选对观潮的地点非常重要，这样才能看到最壮观的潮流。"
+  ],
+  [
+   "p",
+   "钱塘江的大潮不仅吸引了游客，还激发了很多文人的创作灵感。比如陈鸣楼花了十年时间绘制了名为《南宋皇城图》（Picture of the Southern Song Imperial City）的画作，里面有皇宫人员的观潮场景；唐代白居易的《咏潮》（Ode to the Tide）描绘了潮水变化的美妙景象。"
+  ],
+  [
+   "p",
+   "近年来，钱塘江的大潮不只是一个观赏的景象，它还吸引了喜欢运动的人。2008年开始，钱塘江冲浪成了观潮节的一个表演项目，创造了“内河冲浪”的概念。2009年还举办了钱塘江国际冲浪挑战赛。"
+  ],
+  [
+   "p",
+   "从观潮到参与冲浪运动，钱塘江大潮已成为浙江地区中秋传统的一个重要组成部分。"
+  ]
+ ],
+ "qa": [
+  [
+   "Where is the custom of watching the Qiantang River tidal bore practised?",
+   "In Zhejiang Province."
+  ],
+  [
+   "When is the best time to watch the tidal bore?",
+   "Around the Mid-Autumn Festival."
+  ],
+  [
+   "What factors contribute to the formation of the Qiantang River tidal bore? (Write three details)",
+   "Geography, climate, and celestial mechanics."
+  ],
+  [
+   "Why is it difficult for the tide to recede once it enters the Qiantang River?",
+   "Because the mouth of the Qiantang River is narrow."
+  ],
+  [
+   "What three types of tidal bore scenery are mentioned in the text?",
+   "Frontline Tide, Confluence Tide, and Returning Tide."
+  ],
+  [
+   "Besides the Qiantang River, where else in the world can this unique tidal bore phenomenon be found?",
+   "The Amazon River."
+  ],
+  [
+   "Where is the best location to watch the Qiantang River tidal bore?",
+   "Yanguan Town, Haining."
+  ],
+  [
+   "Why is choosing the location to watch the tidal bore very important?",
+   "To witness the most spectacular views."
+  ],
+  [
+   "How long did it take Chen Minglou to paint “Picture of the Southern Song Imperial City”?",
+   "Ten years."
+  ],
+  [
+   "What kind of scenery is described in “Ode to the Tide”?",
+   "The beautiful changes in the tides."
+  ],
+  [
+   "From which year did Qiantang River surfing become a part of the Tide-Watching Festival?",
+   "From 2008."
+  ],
+  [
+   "What concept did Qiantang River surfing pioneer?",
+   "Inland river surfing."
+  ]
+ ],
+ "glossary": [
+  [
+   "亚马孙河",
+   "Amazon River",
+   "Yàmǎsūn hé"
+  ],
+  [
+   "仓",
+   "barn; granary; storehouse",
+   "cāng"
+  ],
+  [
+   "南宋",
+   "the Southern Song dynasty (1127-1279)",
+   "Nánsòng"
+  ],
+  [
+   "南美洲",
+   "South America",
+   "Nánměi zhōu"
+  ],
+  [
+   "唐代",
+   "Tang dynasty (618–907)",
+   "Tángdài"
+  ],
+  [
+   "天体",
+   "celestial body; nude body",
+   "tiāntǐ"
+  ],
+  [
+   "奇观",
+   "spectacle; impressive sight",
+   "qíguān"
+  ],
+  [
+   "杭州",
+   "= : Hangzhou, sub-provincial city and capital of Zhejiang Province  (ZhèjiāngShěng)",
+   "Hángzhōu"
+  ],
+  [
+   "浙江",
+   "= : Zhejiang Province, capital Hangzhou  (HángzhōuShì) (short name  (Zhè))",
+   "Zhèjiāng"
+  ],
+  [
+   "白居易",
+   "Bai Juyi",
+   "Bái Jūyì"
+  ],
+  [
+   "皇城",
+   "Imperial City, inner part of Beijing, with the Forbidden City at its center",
+   "Huángchéng"
+  ],
+  [
+   "绘制",
+   "to draw; to draft (a map, blueprint, diagram, illustration etc)",
+   "huìzhì"
+  ],
+  [
+   "观潮",
+   "watch the tidal bore",
+   "guāncháo"
+  ],
+  [
+   "钱塘江",
+   "Qiantang River, the principal river of Zhejiang Province, eastern China, flowing through Hangzhou and into Han",
+   "QiántángJiāng"
+  ],
+  [
+   "高达",
+   "Gundam, Japanese animation franchise; (Tw) Gouda (cheese)",
+   "Gāodá"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "观潮",
+   "guāncháo",
+   "watch the tidal bore"
+  ],
+  [
+   "浙江一带",
+   "Zhèjiāng yídài",
+   "Zhejiang region"
+  ],
+  [
+   "最佳观赏时间",
+   "zuìjiā guānshǎng shíjiān",
+   "best viewing time"
+  ],
+  [
+   "涌潮",
+   "yǒngcháo",
+   "tidal bore; surging tide"
+  ],
+  [
+   "自然奇观",
+   "zìrán qíguān",
+   "natural wonder"
+  ],
+  [
+   "地形",
+   "dìxíng",
+   "landform; terrain"
+  ],
+  [
+   "气候",
+   "qìhòu",
+   "climate"
+  ],
+  [
+   "天体运动",
+   "tiāntǐ yùndòng",
+   "celestial movement"
+  ],
+  [
+   "入海口",
+   "rùhǎikǒu",
+   "estuary; river mouth"
+  ],
+  [
+   "退去",
+   "tuìqù",
+   "recede; retreat"
+  ],
+  [
+   "浪潮",
+   "làngcháo",
+   "wave; tide"
+  ],
+  [
+   "观潮点",
+   "guāncháodiǎn",
+   "tide-watching spot"
+  ],
+  [
+   "一线潮",
+   "yíxiàncháo",
+   "“one-line tide”"
+  ],
+  [
+   "汇合潮",
+   "huìhécháo",
+   "confluence tide"
+  ],
+  [
+   "回头潮",
+   "huítóucháo",
+   "returning tide"
+  ],
+  [
+   "奇特",
+   "qítè",
+   "strange; extraordinary"
+  ],
+  [
+   "景观",
+   "jǐngguān",
+   "scenery; landscape"
+  ],
+  [
+   "南美洲",
+   "Nánměi zhōu",
+   "South America"
+  ],
+  [
+   "亚马孙河",
+   "Yàmǎsūn hé",
+   "Amazon River"
+  ],
+  [
+   "游客",
+   "yóukè",
+   "tourists"
+  ],
+  [
+   "盐官镇",
+   "Yánguān zhèn",
+   "Yanguan Town"
+  ],
+  [
+   "激发",
+   "jīfā",
+   "inspire; trigger"
+  ],
+  [
+   "灵感",
+   "línggǎn",
+   "inspiration"
+  ],
+  [
+   "文人",
+   "wénrén",
+   "men of letters; scholars"
+  ],
+  [
+   "创作",
+   "chuàngzuò",
+   "creation; writing"
+  ],
+  [
+   "皇宫人员",
+   "huánggōng rényuán",
+   "palace personnel"
+  ],
+  [
+   "观潮场景",
+   "guāncháo chǎngjǐng",
+   "tide-watching scene"
+  ],
+  [
+   "白居易",
+   "Bái Jūyì",
+   "Bai Juyi"
+  ],
+  [
+   "美妙景象",
+   "měimiào jǐngxiàng",
+   "wonderful sight"
+  ],
+  [
+   "观赏",
+   "guānshǎng",
+   "view; admire"
+  ],
+  [
+   "冲浪",
+   "chōnglàng",
+   "surf"
+  ],
+  [
+   "表演项目",
+   "biǎoyǎn xiàngmù",
+   "performance event"
+  ],
+  [
+   "内河冲浪",
+   "nèihé chōnglàng",
+   "inland river surfing"
+  ],
+  [
+   "概念",
+   "gàiniàn",
+   "concept"
+  ],
+  [
+   "国际冲浪挑战赛",
+   "guójì chōnglàng tiǎozhàsài",
+   "international surfing challenge"
+  ],
+  [
+   "组成部分",
+   "zǔchéng bùfen",
+   "component; part"
+  ]
+ ],
+ "patterns": [
+  [
+   "时间短语 + 坐/骑 + 交通工具 + 去某地",
+   "Shíjiān duǎnyǔ + zuò/qí + jiāotōng gōngjù + qù mǒudì",
+   "“By …”: means of transport; 骑 is used for bikes and horses."
+  ],
+  [
+   "只有 + 条件 + 才(能) + 结果",
+   "Zhǐyǒu + tiáojiàn + cái (néng) + jiéguǒ",
+   "“Only if … can …”: the result can only be achieved under this condition."
+  ]
+ ]
+}

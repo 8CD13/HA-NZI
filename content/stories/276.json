@@ -1,0 +1,303 @@
+{
+ "id": 276,
+ "ref": "v1-14.2",
+ "title": "家庭电影杂谈",
+ "en": "Family Chats about Films",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "电影",
+ "themeEn": [
+  "Film"
+ ],
+ "edx": 2,
+ "sub": "2B",
+ "level": "HSK 5–6",
+ "mins": "5 min",
+ "body": [
+  [
+   "p",
+   "为了写一篇关于不同年龄阶层喜爱的电影类型的作文，秀琴采访了家庭成员对于电影的偏好。"
+  ],
+  [
+   "p",
+   "奶奶是一个安静的老人，特别喜欢看古装戏。“那些漂亮的衣服和皇宫里的故事，好像把我带回了过去。”她边看电视边说。"
+  ],
+  [
+   "p",
+   "爷爷是20世纪50年代出生的影迷，特别爱看战争片和谍战片。“那时候，看电影不只是为了好玩儿，还能学到历史。”他会回忆起以前看的《董存瑞》（Dong Cunrui）和《小兵张嘎》（Zhang Ga the Soldier Boy），说这些电影让他感到很自豪。"
+  ],
+  [
+   "p",
+   "妈妈生在20世纪70年代，最喜欢美国电影。她觉得好莱坞电影创意多，特效也很棒。“美国的电影总是让我惊喜，故事很精彩。”妈妈兴奋地说。"
+  ],
+  [
+   "p",
+   "爸爸则更喜欢看港台的警匪片和动作片。“那个时候，周星驰（Stephen Chow）和李连杰（Jet Li）的电影是我们的最爱，它们不仅有趣，还充满了刺激和激情。”他回忆道。"
+  ],
+  [
+   "p",
+   "姐姐秀兰是Z世代的代表，喜欢看喜剧、科幻和青春类电影。“这些类型的电影代表了我们这一代人的态度和梦想，既轻松又充满想象力。”她分享着自己的看法。"
+  ],
+  [
+   "p",
+   "秀琴建议大家也可以看一些动画片。在现代生活的压力之下，动画片能够带来放松和乐趣。她特别提到，《哪吒》（Nezha）等国产动画片取得了巨大成功，显示出中国动画产业的飞速发展。"
+  ],
+  [
+   "p",
+   "虽然每个人喜欢的电影类型都不一样，但是作为共同的话题和记忆，电影让秀琴一家感觉彼此更亲近了。"
+  ]
+ ],
+ "qa": [
+  [
+   "Why does Xiuqin want to interview family members about their views on movies?",
+   "To write an essay about the movie preferences of different generations."
+  ],
+  [
+   "What is the reason Grandma likes watching costume dramas?",
+   "Because they make her feel as if she has gone back to the past."
+  ],
+  [
+   "When was Grandpa born?",
+   "In the 1950s."
+  ],
+  [
+   "What does Grandpa think can be learned from war movies and spy movies?",
+   "Historical knowledge."
+  ],
+  [
+   "Which country’s movies does Mom like the most? Why? (Write two details)",
+   "American films, because they have creative stories and impressive special effects."
+  ],
+  [
+   "What types of movies does Dad like to watch? (Write two details)",
+   "Hong Kong and Taiwanese crime films and action films."
+  ],
+  [
+   "Why does Dad like watching Stephen Chow’s and Jet Li’s movies? (Write two details)",
+   "Because they are entertaining and full of excitement and passion."
+  ],
+  [
+   "Why does Generation Z like watching comedy, sci-fi, and youth movies?",
+   "Because these films represent the attitudes and dreams of their generation."
+  ],
+  [
+   "Why does Xiuqin suggest everyone should watch animated movies? (Write two details)",
+   "Because they provide relaxation and enjoyment."
+  ],
+  [
+   "Which country produced the animated movie “Nezha”?",
+   "China."
+  ],
+  [
+   "Why do movies make Xiuqin’s family feel closer?",
+   "Because movies provide shared topics and memories."
+  ]
+ ],
+ "glossary": [
+  [
+   "周星驰",
+   "Stephen Chow (1962-), Hong Kong actor, comedian, screenwriter and film director, known for his mo lei tau",
+   "ZhōuXīngchí"
+  ],
+  [
+   "好莱坞",
+   "Hollywood",
+   "Hǎo lái wù"
+  ],
+  [
+   "李连杰",
+   "Jet Li (1963–), Chinese martial artist, actor and film director",
+   "LǐLiánjié"
+  ],
+  [
+   "特效",
+   "special effects",
+   "tè xiào"
+  ],
+  [
+   "警匪片",
+   "crime film; police thriller",
+   "jǐng fěi piān"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "年龄阶层",
+   "nián líng jiē céng",
+   "age group"
+  ],
+  [
+   "采访",
+   "cǎi fǎng",
+   "to interview; interview"
+  ],
+  [
+   "家庭成员",
+   "jiā tíng chéng yuán",
+   "family members"
+  ],
+  [
+   "偏好",
+   "piān hào",
+   "preference; to prefer"
+  ],
+  [
+   "古装戏",
+   "gǔ zhuāng xì",
+   "costume drama"
+  ],
+  [
+   "皇宫",
+   "huáng gōng",
+   "imperial palace"
+  ],
+  [
+   "谍战片",
+   "dié zhàn piān",
+   "spy film"
+  ],
+  [
+   "自豪",
+   "zì háo",
+   "proud; pride"
+  ],
+  [
+   "好莱坞",
+   "Hǎo lái wù",
+   "Hollywood"
+  ],
+  [
+   "创意",
+   "chuàng yì",
+   "creativity; originality"
+  ],
+  [
+   "惊喜",
+   "jīng xǐ",
+   "surprise; to be pleasantly surprised"
+  ],
+  [
+   "兴奋",
+   "xīng fèn",
+   "excited; excitedness"
+  ],
+  [
+   "港台",
+   "Gǎng-Tái",
+   "Hong Kong and Taiwan"
+  ],
+  [
+   "警匪片",
+   "jǐng fěi piān",
+   "crime film; police thriller"
+  ],
+  [
+   "动作片",
+   "dòng zuò piān",
+   "action film"
+  ],
+  [
+   "刺激",
+   "cì jī",
+   "thrill; excitement"
+  ],
+  [
+   "激情",
+   "jī qíng",
+   "passion; fervour"
+  ],
+  [
+   "回忆",
+   "huí yì",
+   "to recall; reminisce; memory"
+  ],
+  [
+   "Z世代",
+   "Z shì dài",
+   "Generation Z"
+  ],
+  [
+   "青春片",
+   "qīng chūn piān",
+   "youth film"
+  ],
+  [
+   "一代",
+   "yí dài",
+   "generation"
+  ],
+  [
+   "态度",
+   "tài dù",
+   "attitude"
+  ],
+  [
+   "想象力",
+   "xiǎng xiàng lì",
+   "imagination"
+  ],
+  [
+   "看法",
+   "kàn fǎ",
+   "opinion; point of view"
+  ],
+  [
+   "动画片",
+   "dòng huà piān",
+   "animated film"
+  ],
+  [
+   "乐趣",
+   "lè qù",
+   "enjoyment; pleasure"
+  ],
+  [
+   "国产动画片",
+   "guó chǎn dòng huà piān",
+   "domestic animation film"
+  ],
+  [
+   "动画产业",
+   "dòng huà chǎn yè",
+   "animation industry"
+  ],
+  [
+   "飞速发展",
+   "fēi sù fā zhǎn",
+   "rapid development"
+  ],
+  [
+   "共同话题",
+   "gòng tóng huà tí",
+   "shared topic"
+  ],
+  [
+   "记忆",
+   "jì yì",
+   "memory"
+  ],
+  [
+   "亲近",
+   "qīn jìn",
+   "closeness; to be close to"
+  ]
+ ],
+ "patterns": [
+  [
+   "主语 + 跟 + 人 + 动词 + 宾语",
+   "zhǔ yǔ + gēn + rén + dòng cí + bīn yǔ",
+   "跟 means 'with'; the 'with' phrase is placed before the verb; 跟 can often be replaced by 和."
+  ],
+  [
+   "主语 + 跟 + 人 + 一起 + 动词 + 宾语",
+   "zhǔ yǔ + gēn + rén + yì qǐ + dòng cí + bīn yǔ",
+   "跟…一起 means doing something together with somebody."
+  ],
+  [
+   "跟……见面/结婚/聊天儿",
+   "gēn … jiàn miàn / jié hūn / liáo tiānr",
+   "Reciprocal verbs such as 见面、结婚、聊天儿 require 跟 before the person, e.g. 跟主演见面、跟朋友聊天儿."
+  ]
+ ]
+}

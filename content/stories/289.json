@@ -1,0 +1,281 @@
+{
+ "id": 289,
+ "ref": "v1-17.3",
+ "title": "诺贝尔奖得主——莫言",
+ "en": "Nobel Laureate Mo Yan",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "阅读",
+ "themeEn": [
+  "Reading"
+ ],
+ "edx": 2,
+ "sub": "2B",
+ "level": "HSK 5–6",
+ "mins": "5 min",
+ "body": [
+  [
+   "p",
+   "莫言是中国非常著名的作家。他的童年在中国的“三年困难时期”中度过，这段艰苦的岁月深刻地影响了他的人生观和写作风格。他的作品主要围绕着中国农村和边缘群体的生活展开。"
+  ],
+  [
+   "p",
+   "2012年，莫言因他的作品独特地把魔幻现实主义与民间故事、历史和当代社会结合在一起，获得了诺贝尔文学奖，成为首位获得这个奖的中国籍作家。这不仅是对他个人才华的认可，也是对中国文学在国际上的肯定。"
+  ],
+  [
+   "p",
+   "到了2021年，莫言的事业更加多元化。他参加了一个叫《朗读者》（The Reader）的电视节目，通过朗读各种故事，将文学的魅力传递给了更多人。同年，他还演了一部电影叫《一直游到海水变蓝》，这部电影在9月19日上映，展示了他在影视领域的尝试。当年的12月，莫言还被选为中国作家协会副主席，同时还成为河北大学的特聘教授。这些都说明莫言在中国文学界的重要地位。"
+  ],
+  [
+   "p",
+   "到了2023年，由于在文化领域的杰出贡献，莫言被《中国新闻周刊》评为“年度影响力人物”。他的作品常常探讨现实与幻想的界限，这使得他的写作风格在中国乃至全世界范围内都受到了欢迎。"
+  ],
+  [
+   "p",
+   "总而言之，莫言的作品不仅情节丰富，更重要的是，他通过这些故事深入探讨了文学与社会的关系。他的书不仅丰富了中国的文学，也让世界各地的读者能够感受到中华文化的魅力。"
+  ]
+ ],
+ "qa": [
+  [
+   "What childhood experiences influenced writer Mo Yan’s writing style?",
+   "Hardships during China’s \"Three Years of Difficulty\" period."
+  ],
+  [
+   "Mo Yan’s works mainly focus on the lives of which two groups of people in China?",
+   "Rural people and marginalised groups."
+  ],
+  [
+   "What four elements do Mo Yan’s Nobel Prize-winning works uniquely combine?",
+   "Magical realism, folktales, history, and contemporary society."
+  ],
+  [
+   "Who was the first Chinese writer to win the Nobel Prize in Literature?",
+   "Mo Yan."
+  ],
+  [
+   "Which event signifies the international recognition of Chinese literature?",
+   "Mo Yan winning the Nobel Prize in Literature."
+  ],
+  [
+   "How did Mo Yan bring the charm of literature to everyone while participating in the TV programme “The Reader”?",
+   "By reading various stories aloud."
+  ],
+  [
+   "In which year did Mo Yan appear in the film “Swimming Out till the Sea Turns Blue”?",
+   "2021."
+  ],
+  [
+   "What two identities prove Mo Yan’s significant position in the Chinese literary world?",
+   "Vice-chairman of the Chinese Writers Association and distinguished professor at Hebei University."
+  ],
+  [
+   "Why was Mo Yan named “Person of the Year” by China Newsweek in 2023?",
+   "Because of his outstanding contributions to culture."
+  ],
+  [
+   "Why is it said that Mo Yan’s writing style is welcomed both domestically and internationally?",
+   "Because his works explore the boundary between reality and fantasy."
+  ],
+  [
+   "Through his stories, what two relationships does Mo Yan’s work explore?",
+   "The relationship between literature and society."
+  ]
+ ],
+ "glossary": [
+  [
+   "中国籍",
+   "Chinese nationality",
+   "Zhōng guó jí"
+  ],
+  [
+   "人生观",
+   "outlook on life",
+   "rén shēng guān"
+  ],
+  [
+   "新闻周刊",
+   "Newsweek magazine",
+   "XīnwénZhōukān"
+  ],
+  [
+   "朗",
+   "clear; bright",
+   "lǎng"
+  ],
+  [
+   "莫言",
+   "Mo Yan (1955-), Chinese novelist, winner of 2012 Nobel Prize in Literature",
+   "MòYán"
+  ],
+  [
+   "诺贝尔文学奖",
+   "Nobel Prize in Literature",
+   "Nuò bèi ěr wén xué jiǎng"
+  ],
+  [
+   "魔幻现实主义",
+   "magical realism",
+   "mó huàn xiàn shí zhǔ yì"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "得主",
+   "dé zhǔ",
+   "winner; laureate"
+  ],
+  [
+   "童年",
+   "tóng nián",
+   "childhood"
+  ],
+  [
+   "三年困难时期",
+   "sān nián kùn nán shí qī",
+   "the three-year hard times"
+  ],
+  [
+   "艰苦",
+   "jiān kǔ",
+   "arduous; hard"
+  ],
+  [
+   "岁月",
+   "suì yuè",
+   "years; times"
+  ],
+  [
+   "人生观",
+   "rén shēng guān",
+   "outlook on life"
+  ],
+  [
+   "写作风格",
+   "xiě zuò fēng gé",
+   "writing style"
+  ],
+  [
+   "边缘群体",
+   "biān yuán qún tǐ",
+   "marginalized groups"
+  ],
+  [
+   "魔幻现实主义",
+   "mó huàn xiàn shí zhǔ yì",
+   "magical realism"
+  ],
+  [
+   "民间故事",
+   "mín jiān gù shi",
+   "folk tale"
+  ],
+  [
+   "当代社会",
+   "dāng dài shè huì",
+   "contemporary society"
+  ],
+  [
+   "诺贝尔文学奖",
+   "Nuò bèi ěr wén xué jiǎng",
+   "Nobel Prize in Literature"
+  ],
+  [
+   "中国籍",
+   "Zhōng guó jí",
+   "Chinese nationality"
+  ],
+  [
+   "肯定",
+   "kěn dìng",
+   "affirmation; recognition"
+  ],
+  [
+   "电视节目",
+   "diàn shì jié mù",
+   "TV programme"
+  ],
+  [
+   "朗读",
+   "lǎng dú",
+   "to read aloud"
+  ],
+  [
+   "影视领域",
+   "yǐng shì lǐng yù",
+   "film and television field"
+  ],
+  [
+   "协会",
+   "xié huì",
+   "association"
+  ],
+  [
+   "副主席",
+   "fù zhǔ xí",
+   "vice-chairperson"
+  ],
+  [
+   "特聘教授",
+   "tè pìn jiào shòu",
+   "specially appointed professor"
+  ],
+  [
+   "文学界",
+   "wén xué jiè",
+   "literary circle"
+  ],
+  [
+   "杰出贡献",
+   "jié chū gòng xiàn",
+   "outstanding contribution"
+  ],
+  [
+   "影响力人物",
+   "yǐng xiǎng lì rén wù",
+   "influential figure"
+  ],
+  [
+   "幻想",
+   "huàn xiǎng",
+   "fantasy"
+  ],
+  [
+   "界限",
+   "jiè xiàn",
+   "boundary; dividing line"
+  ],
+  [
+   "乃至",
+   "nǎi zhì",
+   "and even; down to"
+  ],
+  [
+   "范围",
+   "fàn wéi",
+   "scope; range"
+  ],
+  [
+   "关系",
+   "guān xì",
+   "relationship"
+  ]
+ ],
+ "patterns": [
+  [
+   "Subj + 即将 + VP",
+   "gē shǒu jí jiāng shàng tái yǎn chū, dàn shì yīn xiǎng shè bèi hái méi tiáo shì hǎo.",
+   "about to / going to; refers to an imminent future action, akin to 将要/快要"
+  ],
+  [
+   "Subj + VP1, 同时 + VP2",
+   "wǒ zài xué gāng qín, tóng shí yě zài cháng shì zuò qǔ.",
+   "at the same time; the second action belongs to the same subject"
+  ],
+  [
+   "Subj + (已经+) Duration + 没 + Verb + 了",
+   "tā yǐ jīng liǎng nián méi dú nà běn shū le.",
+   "expresses how long since an action last occurred; verb negated with 没, sentence ends with 了"
+  ]
+ ]
+}

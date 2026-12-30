@@ -1,0 +1,311 @@
+{
+ "id": 269,
+ "ref": "v1-12.3",
+ "title": "嫦娥登月计划",
+ "en": "The Chang'e lunar mission",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "中秋节",
+ "themeEn": [
+  "Mid-Autumn Festival"
+ ],
+ "edx": 2,
+ "sub": "2A",
+ "level": "HSK 5–6",
+ "mins": "5 min",
+ "body": [
+  [
+   "p",
+   "中国的太空计划被命名为“嫦娥工程”，这个名字来自一个与中秋节有关的美丽传说——嫦娥奔月。这个名字不仅有着浓厚的中国文化特色，还寄托了中国人对于太空探索的梦想和希望。"
+  ],
+  [
+   "p",
+   "2004年，中国正式启动了嫦娥工程。这个计划包括三个部分：首先是发送无人飞船去月球，然后是让宇航员登上月球，最后是建立月球基地。自2007年以来，中国已经成功发射了多个嫦娥系列的探测器。特别值得一提的是，“嫦娥三号”在2013年带着“玉兔号”月球车成功降落在月球表面，这是继1973年之后首次有探测器在月球上行驶。"
+  ],
+  [
+   "p",
+   "更令人惊奇的是，“嫦娥四号”在2019年成功降落在月球的背面，这是人类历史上的第一次！这个成就非常不容易，因为从月球背面到地球之间不能直接进行无线电通信。中国通过发射一颗名为“鹊桥”的卫星解决了这个问题。这些成功展示了中国在太空探索方面的进步和实力。"
+  ],
+  [
+   "p",
+   "2020年，“嫦娥五号”完成了一个特别的任务：它从月球上采集了岩石和土壤样本，并安全地带回地球。这让中国成为继美国和苏联之后，第三个能够从月球带回样本的国家。探月不仅仅是科学上的挑战，还代表了一个国家的技术和经济实力。"
+  ],
+  [
+   "p",
+   "中国还有更大的太空梦想，包括建造自己的载人太空站，甚至计划在2030年前实现中国宇航员首次登陆月球。在全球航天竞赛中，中国正迅速崛起，与美国、俄罗斯等国家一起，共同书写航天历史的新篇章。"
+  ]
+ ],
+ "qa": [
+  [
+   "What do the Chinese call their space programme?",
+   "The Chang’e Project."
+  ],
+  [
+   "Which legend associated with the Mid-Autumn Festival is related to the name of the space programme?",
+   "The legend of Chang’e flying to the moon."
+  ],
+  [
+   "Why did the Chinese choose this name? (Write two details)",
+   "It reflects Chinese cultural identity and expresses China’s dreams and hopes for space exploration."
+  ],
+  [
+   "What are the three phases of the Chang’e Project?",
+   "Unmanned lunar missions, astronaut moon landings, and the construction of a lunar base."
+  ],
+  [
+   "What is the significance of the “Yutu” rover’s successful landing on the moon’s surface?",
+   "It was the first time since 1973 that a probe had operated on the moon’s surface."
+  ],
+  [
+   "What achievement did Chang’e-4 accomplish for the first time in human history in 2019?",
+   "First soft landing on the moon’s far side."
+  ],
+  [
+   "Why is it said to be very challenging for Chang’e-4 to land on the far side of the moon?",
+   "Because direct radio communication between the far side of the moon and Earth is impossible."
+  ],
+  [
+   "What mission did Chang’e-5 complete in 2020?",
+   "It collected rock and soil samples from the moon and safely returned them to Earth."
+  ],
+  [
+   "Besides China, which two other countries have brought moon samples back to Earth?",
+   "The US and the Soviet Union."
+  ],
+  [
+   "What kind of national power does a lunar exploration programme reflect?",
+   "Technological and economic strength."
+  ],
+  [
+   "What goal does China aim to achieve before 2030?",
+   "Sending Chinese astronauts to the moon."
+  ]
+ ],
+ "glossary": [
+  [
+   "俄罗斯",
+   "Russia",
+   "Éluósī"
+  ],
+  [
+   "探测器",
+   "space probe",
+   "tàncèqì"
+  ],
+  [
+   "苏联",
+   "Soviet Union, 1922-1991; abbr. for Union of Soviet Socialist Republics (USSR)  (Sūwéi'āiShèhuìzhǔy",
+   "Sūlián"
+  ],
+  [
+   "载人",
+   "to carry a passenger; (of spaceships etc) manned",
+   "zàirén"
+  ],
+  [
+   "鹊桥",
+   "Magpie Bridge (satellite name)",
+   "Quèqiáo"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "太空计划",
+   "tàikōng jìhuà",
+   "space programme"
+  ],
+  [
+   "命名",
+   "mìngmíng",
+   "name"
+  ],
+  [
+   "嫦娥工程",
+   "Cháng'é gōngchéng",
+   "Chang'e Project"
+  ],
+  [
+   "浓厚",
+   "nónghòu",
+   "strong; profound"
+  ],
+  [
+   "文化特色",
+   "wénhuà tèse",
+   "cultural characteristic"
+  ],
+  [
+   "寄托",
+   "jìtuō",
+   "place (hope or feeling) on"
+  ],
+  [
+   "太空探索",
+   "tàikōng tànsuǒ",
+   "space exploration"
+  ],
+  [
+   "梦想",
+   "mèngxiǎng",
+   "dream; aspiration"
+  ],
+  [
+   "希望",
+   "xīwàng",
+   "hope"
+  ],
+  [
+   "正式启动",
+   "zhèngshì qǐdòng",
+   "officially launch"
+  ],
+  [
+   "无人飞船",
+   "wúrén fēichuán",
+   "unmanned spacecraft"
+  ],
+  [
+   "宇航员",
+   "yǔhángyuán",
+   "astronaut"
+  ],
+  [
+   "月球基地",
+   "yuèqiú jīdì",
+   "lunar base"
+  ],
+  [
+   "探测器",
+   "tàncèqì",
+   "space probe"
+  ],
+  [
+   "值得一提",
+   "zhídé yìtí",
+   "worth mentioning"
+  ],
+  [
+   "月球车",
+   "yuèqiú chē",
+   "lunar rover"
+  ],
+  [
+   "降落",
+   "jiàngluò",
+   "land"
+  ],
+  [
+   "月球表面",
+   "yuèqiú biǎomiàn",
+   "lunar surface"
+  ],
+  [
+   "月球背面",
+   "yuèqiú bèimiàn",
+   "far side of the moon"
+  ],
+  [
+   "人类历史",
+   "rénlèi lìshǐ",
+   "human history"
+  ],
+  [
+   "成就",
+   "chéngjiù",
+   "achievement"
+  ],
+  [
+   "无线电通信",
+   "wúxiàndiàn tōngxìn",
+   "radio communication"
+  ],
+  [
+   "鹊桥",
+   "Quèqiáo",
+   "Magpie Bridge (satellite name)"
+  ],
+  [
+   "解决",
+   "jiějué",
+   "solve"
+  ],
+  [
+   "进步",
+   "jìnbù",
+   "progress"
+  ],
+  [
+   "实力",
+   "shílì",
+   "strength; capability"
+  ],
+  [
+   "岩石",
+   "yánshí",
+   "rock"
+  ],
+  [
+   "土壤",
+   "tǔrǎng",
+   "soil"
+  ],
+  [
+   "样本",
+   "yàngběn",
+   "sample"
+  ],
+  [
+   "带回地球",
+   "dàihuí Dìqiú",
+   "bring back to Earth"
+  ],
+  [
+   "技术",
+   "jìshù",
+   "technology"
+  ],
+  [
+   "载人太空站",
+   "zàirén tàikōngzhàn",
+   "manned space station"
+  ],
+  [
+   "登陆月球",
+   "dēnglù yuèqiú",
+   "land on the moon"
+  ],
+  [
+   "航天竞赛",
+   "hángtiān jìngsài",
+   "space race"
+  ],
+  [
+   "迅速崛起",
+   "xùnsù juéqǐ",
+   "rise rapidly"
+  ],
+  [
+   "新篇章",
+   "xīn piānzhāng",
+   "new chapter"
+  ]
+ ],
+ "patterns": [
+  [
+   "不断(+地) + 动词/动词短语",
+   "Bùduàn (+de) + dòngcí/dòngcí duǎnyǔ",
+   "“Continuously / incessantly”: something persists without stopping."
+  ],
+  [
+   "再三 + 动词短语",
+   "Zàisān + dòngcí duǎnyǔ",
+   "“Repeatedly / time and again”: formal, often referring to past events."
+  ],
+  [
+   "主语 + 动词 + 过 + 宾语",
+   "Zhǔyǔ + dòngcí + guò + bīnyǔ",
+   "Experience aspect 过: the action has happened at least once in the past."
+  ]
+ ]
+}

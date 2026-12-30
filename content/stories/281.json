@@ -1,0 +1,265 @@
+{
+ "id": 281,
+ "ref": "v1-15.3",
+ "title": "一部关于华人家庭的美剧《初来乍到》",
+ "en": "Fresh Off the Boat — an American TV series about a Chinese family",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "电视",
+ "themeEn": [
+  "Television"
+ ],
+ "edx": 2,
+ "sub": "2B",
+ "level": "HSK 5–6",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "《初来乍到》（Fresh Off the Boat）是一部在2015年播出的美国电视剧，它讲述了一个华人家庭在美国的生活故事。剧中的内容跟中国文化有很大关系，包括家长的教育观念、迷信行为以及为人处世的方式等。这些都体现了这部电视剧的中心主题——生活在美国的中国家庭。"
+  ],
+  [
+   "p",
+   "剧中对中国家庭的描写展现了正反两面。比如，剧中的妈妈Jessica对大儿子Eddie学习的要求很严格，展示了中国家长对孩子教育的高期望，但同时也反映了过分强调成绩的盲目性。这样的设定不仅让剧情更有趣，也让人看到了中美文化在家庭教育观念上的差异。"
+  ],
+  [
+   "p",
+   "剧中也展现了文化的碰撞和融合，特别是在Jessica和Louis这两个角色上很明显。他们作为移民，一边追求美国梦，一边又保持着自身的文化特征。例如，剧中妈妈Jessica的迷信行为在中国文化里可能比较常见，但在美国则可能不太容易被理解。这些故事情节不仅向观众展示了不同的文化背景，还加深了观众对中美文化差异的理解。"
+  ],
+  [
+   "p",
+   "《初来乍到》这部电视剧不仅有趣，还深入探讨了文化差异、家庭教育和种族身份等重要话题。它打破了亚洲演员在美国电视剧中被边缘化的现象，还让人们对文化有了更深的思考。这部剧不只是一部引入发笑的喜剧，更是一部有深意、让人思考的作品。"
+  ],
+  [
+   "p",
+   "总之，《初来乍到》讲述了一个亚洲家庭的故事，更深刻探讨了中美文化的差异，展现了那些在追求梦想的道路上努力奋斗的人的真实生活。通过这部剧，观众不仅能看到中国家庭在异国他乡的生活状态，还能体会到每个努力追梦的人背后的故事。"
+  ]
+ ],
+ "qa": [
+  [
+   "Which country produced the TV series “Fresh Off the Boat”?",
+   "The United States."
+  ],
+  [
+   "What story does the TV series “Fresh Off the Boat” tell?",
+   "The story of a Chinese family living in the United States."
+  ],
+  [
+   "How is the relationship between the content of the TV series and Chinese culture shown? (Write three details)",
+   "Through views on education, superstitions, and ways of dealing with people."
+  ],
+  [
+   "How are the pros and cons of Jessica’s education for her eldest son Eddie reflected? (Write two details)",
+   "High expectations for education and an excessive emphasis on grades."
+  ],
+  [
+   "While pursuing the American Dream, what do Jessica and Louis also insist on?",
+   "Maintaining their own cultural identity."
+  ],
+  [
+   "What behaviour of Jessica is part of Chinese culture but not well understood by Americans?",
+   "Her superstitious behaviour."
+  ],
+  [
+   "What topics are explored in the TV series? (Write three details)",
+   "Cultural differences, family education, and racial identity."
+  ],
+  [
+   "What stereotype about Asian actors in American TV series does this show challenge?",
+   "The marginalisation of Asian actors in American television series."
+  ],
+  [
+   "What kind of TV series is “Fresh Off the Boat”?",
+   "A humorous and thought-provoking comedy."
+  ],
+  [
+   "Between which two countries does “Fresh Off the Boat” explore cultural differences?",
+   "China and the United States."
+  ],
+  [
+   "Whose real-life stories does this TV series depict?",
+   "The real lives of people striving to achieve their dreams."
+  ],
+  [
+   "Besides depicting the life of a Chinese family abroad, what other themes are explored in this TV series?",
+   "The stories behind people striving to achieve their dreams."
+  ]
+ ],
+ "glossary": [
+  [
+   "为人处世",
+   "conduct in dealing with others",
+   "wéi rén chǔ shì"
+  ],
+  [
+   "初来乍到",
+   "to be a newcomer; just off the boat",
+   "chūláizhàdào"
+  ],
+  [
+   "异国他乡",
+   "a foreign land",
+   "yì guó tā xiāng"
+  ],
+  [
+   "深意",
+   "deep meaning; profound message",
+   "shēn yì"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "华人家庭",
+   "huá rén jiā tíng",
+   "Chinese family (overseas)"
+  ],
+  [
+   "教育观念",
+   "jiào yù guān niàn",
+   "attitudes towards education"
+  ],
+  [
+   "迷信行为",
+   "mí xìn xíng wéi",
+   "superstitious behaviour"
+  ],
+  [
+   "为人处世",
+   "wéi rén chǔ shì",
+   "conduct in dealing with others"
+  ],
+  [
+   "中心主题",
+   "zhōng xīn zhǔ tí",
+   "central theme"
+  ],
+  [
+   "描写",
+   "miáo xiě",
+   "to describe; depiction"
+  ],
+  [
+   "正反两面",
+   "zhèng fǎn liǎng miàn",
+   "pros and cons; two sides"
+  ],
+  [
+   "严格",
+   "yán gé",
+   "strict; demanding"
+  ],
+  [
+   "高期望",
+   "gāo qī wàng",
+   "high expectations"
+  ],
+  [
+   "过分强调",
+   "guò fèn qiáng diào",
+   "to over-emphasise"
+  ],
+  [
+   "成绩",
+   "chéng jì",
+   "exam results; achievement"
+  ],
+  [
+   "盲目性",
+   "máng mù xìng",
+   "blindness; lack of judgement"
+  ],
+  [
+   "设定",
+   "shè dìng",
+   "setting; premise (of a drama)"
+  ],
+  [
+   "文化碰撞",
+   "wén huà pèng zhuàng",
+   "cultural clash"
+  ],
+  [
+   "移民",
+   "yí mín",
+   "immigrant"
+  ],
+  [
+   "美国梦",
+   "Měi guó mèng",
+   "American Dream"
+  ],
+  [
+   "文化特征",
+   "wén huà tè zhēng",
+   "cultural characteristics"
+  ],
+  [
+   "文化背景",
+   "wén huà bèi jǐng",
+   "cultural background"
+  ],
+  [
+   "文化差异",
+   "wén huà chā yì",
+   "cultural differences"
+  ],
+  [
+   "家庭教育",
+   "jiā tíng jiào yù",
+   "family education"
+  ],
+  [
+   "种族身份",
+   "zhǒng zú shēn fèn",
+   "ethnic identity"
+  ],
+  [
+   "边缘化",
+   "biān yuán huà",
+   "marginalisation"
+  ],
+  [
+   "现象",
+   "xiàn xiàng",
+   "phenomenon"
+  ],
+  [
+   "深意",
+   "shēn yì",
+   "deep meaning; profound message"
+  ],
+  [
+   "异国他乡",
+   "yì guó tā xiāng",
+   "a foreign land"
+  ],
+  [
+   "追梦",
+   "zhuī mèng",
+   "to pursue one's dreams"
+  ],
+  [
+   "奋斗",
+   "fèn dòu",
+   "to strive; to struggle"
+  ]
+ ],
+ "patterns": [
+  [
+   "连 + Obj + 都/也 (+不/没) + Verb",
+   "nǐ lián zì jǐ de péng you dōu huái yí ma?",
+   "你连自己的朋友都怀疑吗？ The object is fronted before 连; even that object is affected by the verb."
+  ],
+  [
+   "此外, S2",
+   "wǒ měi tiān dōu yào chǔ lǐ dà liàng de diàn zǐ yóu jiàn. Cǐ wài, wǒ hái xū yào guǎn lǐ wǒ de tuán duì",
+   "我每天都要处理大量的电子邮件。此外，我还需要管理我的团队。 In addition; as well as this."
+  ],
+  [
+   "Subj + Verb + 了 (action completed)",
+   "shàng gè yuè wǒ dú wán le yī běn xiǎo shuō",
+   "上个月我读完了一本小说。 The 了 after the verb phrase marks a completed action."
+  ]
+ ]
+}

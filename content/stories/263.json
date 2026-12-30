@@ -1,0 +1,316 @@
+{
+ "id": 263,
+ "ref": "v1-11.1",
+ "title": "端午节",
+ "en": "Dragon Boat Festival",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "端午节",
+ "themeEn": [
+  "Dragon Boat Festival"
+ ],
+ "edx": 2,
+ "sub": "2A",
+ "level": "HSK 6+",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "端午节，又称端阳节、龙舟节，是中华民族的传统佳节，在每年的农历五月初五。这个节日是为了纪念伟大的爱国诗人屈原，他以其爱国主义精神和感人事迹深受人们的敬仰。端午节有许多独特的风俗和习惯，如吃粽子、赛龙舟、挂香包等，世代相传。"
+  ],
+  [
+   "p",
+   "粽子是端午节最具代表性的食品。粽子多用竹叶包裹糯米，内馅有红枣、豆沙、咸蛋黄等，蒸熟后散发出竹叶的清香。相传，屈原投江后，当地百姓为了保护他的身体不被鱼虾吃掉，纷纷将糯米包成粽子投入江中。这一传统一直延续至今，粽子成为端午节的重要象征。"
+  ],
+  [
+   "p",
+   "赛龙舟是端午节另一项重要活动。每年端午节期间，许多地方都会举行龙舟比赛。人们在河上划着装饰华丽的龙舟，打鼓助威，场面非常壮观。据说，这项活动同样是为了纪念屈原，人们划船是为了寻找他的遗体。如今，赛龙舟不仅是一种纪念方式，更是一项团结协作、充满乐趣的体育活动。"
+  ],
+  [
+   "p",
+   "挂香包和喝雄黄酒也是端午节的传统习俗。香包里装有各种香草，佩戴在身上可以防病辟邪。雄黄酒则是一种用雄黄泡制的酒，据说饮用后可以驱毒避邪。此外，端午节还有挂艾草的习惯。艾草具有特殊的香味，被认为能驱虫避害。人们在端午节这天将艾草挂在门口，祈求家庭平安和健康。这些传统习俗不仅丰富了节日的内涵，也体现了古人对健康的重视和对美好生活的祈求。"
+  ],
+  [
+   "p",
+   "总的来说，端午节是一个充满历史意义和文化底蕴的节日。它不仅是中国人怀念伟大爱国诗人屈原的日子，也是一个让人们通过丰富多彩的活动感受传统文化魅力的节日。端午节在世代相传中不断焕发新的生机和活力。"
+  ]
+ ],
+ "qa": [],
+ "glossary": [
+  [
+   "佩戴",
+   "wear (on the body)",
+   "pèidài"
+  ],
+  [
+   "内馅",
+   "filling",
+   "nèixiàn"
+  ],
+  [
+   "屈原",
+   "Qu Yuan",
+   "Qū Yuán"
+  ],
+  [
+   "祈求",
+   "pray for",
+   "qíqiú"
+  ],
+  [
+   "端阳节",
+   "alternate name for the Dragon Boat Festival",
+   "duān yáng jié"
+  ],
+  [
+   "竹叶",
+   "bamboo leaves",
+   "zhúyè"
+  ],
+  [
+   "糯米",
+   "glutinous rice",
+   "nuò mǐ"
+  ],
+  [
+   "艾草",
+   "mugwort",
+   "àicǎo"
+  ],
+  [
+   "辟邪",
+   "to ward off evil spirits; mythical lion-like animal that wards off evil (also called  (píxiū))",
+   "bìxié"
+  ],
+  [
+   "雄黄",
+   "realgar; red orpiment",
+   "xiónghuáng"
+  ],
+  [
+   "雄黄酒",
+   "realgar wine",
+   "xiónghuángjiǔ"
+  ],
+  [
+   "饮用",
+   "drink; drinking or drinkable (water)",
+   "yǐnyòng"
+  ],
+  [
+   "驱虫",
+   "to repel insects; to deworm",
+   "qūchóng"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "端午节",
+   "duān wǔ jié",
+   "Dragon Boat Festival"
+  ],
+  [
+   "端阳节",
+   "duān yáng jié",
+   "alternate name for the Dragon Boat Festival"
+  ],
+  [
+   "龙舟节",
+   "lóng zhōu jié",
+   "Dragon Boat Festival (alternate name)"
+  ],
+  [
+   "农历五月初五",
+   "nónglì wǔ yuè chū wǔ",
+   "the fifth day of the fifth lunar month"
+  ],
+  [
+   "爱国诗人",
+   "àiguó shīrén",
+   "patriotic poet"
+  ],
+  [
+   "屈原",
+   "Qū Yuán",
+   "Qu Yuan"
+  ],
+  [
+   "爱国主义精神",
+   "àiguó zhǔyì jīngshén",
+   "spirit of patriotism"
+  ],
+  [
+   "感人事迹",
+   "gǎnrén shìjì",
+   "touching deeds"
+  ],
+  [
+   "敬仰",
+   "jìngyǎng",
+   "revere and admire"
+  ],
+  [
+   "粽子",
+   "zòngzi",
+   "rice dumpling"
+  ],
+  [
+   "赛龙舟",
+   "sài lóngzhōu",
+   "dragon boat racing"
+  ],
+  [
+   "香包",
+   "xiāngbāo",
+   "scented sachet"
+  ],
+  [
+   "世代相传",
+   "shìdài xiāngchuán",
+   "passed down through generations"
+  ],
+  [
+   "竹叶",
+   "zhúyè",
+   "bamboo leaves"
+  ],
+  [
+   "内馅",
+   "nèixiàn",
+   "filling"
+  ],
+  [
+   "红枣",
+   "hóngzǎo",
+   "red dates"
+  ],
+  [
+   "豆沙",
+   "dòushā",
+   "sweet bean paste"
+  ],
+  [
+   "咸蛋黄",
+   "xián dàohuáng",
+   "salted egg yolk"
+  ],
+  [
+   "清香",
+   "qīngxiāng",
+   "delicate fragrance"
+  ],
+  [
+   "投江",
+   "tóu jiāng",
+   "throw oneself into the river"
+  ],
+  [
+   "百姓",
+   "bǎixìng",
+   "common people"
+  ],
+  [
+   "鱼虾",
+   "yúxiā",
+   "fish and shrimp"
+  ],
+  [
+   "装饰华丽",
+   "zhuāngshì huálì",
+   "elaborately decorated"
+  ],
+  [
+   "打鼓助威",
+   "dǎ gǔ zhùwēi",
+   "beat drums to cheer on the rowers"
+  ],
+  [
+   "壮观",
+   "zhuàngguān",
+   "spectacular"
+  ],
+  [
+   "遗体",
+   "yítǐ",
+   "remains; body"
+  ],
+  [
+   "团结协作",
+   "tuánjié xiézuò",
+   "teamwork and cooperation"
+  ],
+  [
+   "雄黄酒",
+   "xiónghuángjiǔ",
+   "realgar wine"
+  ],
+  [
+   "香草",
+   "xiāngcǎo",
+   "fragrant herbs"
+  ],
+  [
+   "佩戴",
+   "pèidài",
+   "wear (on the body)"
+  ],
+  [
+   "防病辟邪",
+   "fáng bìng bì xié",
+   "prevent disease and ward off evil"
+  ],
+  [
+   "泡制",
+   "pàozhì",
+   "infuse; brew"
+  ],
+  [
+   "驱毒避邪",
+   "qū dú bì xié",
+   "drive away poison and evil"
+  ],
+  [
+   "艾草",
+   "àicǎo",
+   "mugwort"
+  ],
+  [
+   "驱虫避害",
+   "qūchóng bì hài",
+   "repel insects and harm"
+  ],
+  [
+   "祈求",
+   "qíqiú",
+   "pray for"
+  ],
+  [
+   "内涵",
+   "nèihán",
+   "connotation; meaning"
+  ],
+  [
+   "重视",
+   "zhòngshì",
+   "attach importance to"
+  ]
+ ],
+ "patterns": [
+  [
+   "既然 + 事实 + 就/那/那就 + 建议/推断",
+   "Jìrán + shìshí + jiù/nà/nà jiù + jiànyì/tuīduàn",
+   "“Since … then …”: based on an initial fact, make a suggestion or draw an inference."
+  ],
+  [
+   "从 + 时间/地点A + 到 + 时间/地点B",
+   "Cóng + shíjiān/dìdiǎn A + dào + shíjiān/dìdiǎn B",
+   "“From … to …”: a range spanning time or physical distance."
+  ],
+  [
+   "原因 + 因此 + 结果",
+   "Yuányīn + yīncǐ + jiéguǒ",
+   "“Therefore”: formal conjunction showing cause and effect."
+  ]
+ ]
+}

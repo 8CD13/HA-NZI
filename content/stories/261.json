@@ -1,0 +1,345 @@
+{
+ "id": 261,
+ "ref": "v1-10.3",
+ "title": "文明祭祀",
+ "en": "Civilised Ways of Commemorating the Dead",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "清明节",
+ "themeEn": [
+  "Qingming Festival"
+ ],
+ "edx": 2,
+ "sub": "2A",
+ "level": "HSK 5–6",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "清明节，作为中华民族古老的节日，不仅是对先人的怀念，也反映了对生命和自然的深思。随着社会的发展和人们环保意识的提高，一些年轻人开始放弃焚烧香蜡、纸钱的旧俗，转而采用更加绿色环保的方式来纪念逝去的亲人。"
+  ],
+  [
+   "p",
+   "大伟是一个热爱自然的年轻人。今年的清明节他选择了用鲜花祭扫。他挑选了象征纯洁和尊敬的菊花、康乃馨和百合，静静地将它们放在祖坟前，心中充满对先人的怀念。"
+  ],
+  [
+   "p",
+   "小玲是一位积极参与公益的女孩。她参加了当地组织的清明节植树活动，并将这一活动作为对逝去亲人的一种特别纪念。她和朋友们一起在公园种下了几棵树苗，希望它们能成长为茂盛的大树，象征着生命的延续，也显示出对自然的尊重。"
+  ],
+  [
+   "p",
+   "阿强是一名计算机工程师，对互联网技术非常熟悉。他选择了网上祭祀作为纪念逝者的方式。他在一个网络纪念馆为已故的亲人点亮了虚拟蜡烛，并写了一篇深情的追思文章。尽管这种方式是无形的，阿强却觉得它更符合现代生活的节奏，使他能够随时随地表达哀思。"
+  ],
+  [
+   "p",
+   "晨光是一个注重家庭的年轻人。他在家中为逝去的祖父设立了一个小型祭祀台，摆放了祖父生前喜欢的水果和鲜花，还放上了一些家庭老照片。晨光和家人一起回忆祖父生前的点点滴滴，共同度过了一个充满情感和回忆的夜晚。"
+  ],
+  [
+   "p",
+   "这些年轻人的做法在展示对逝者深切怀念的同时，也体现了对环境的保护和对现代生活方式的适应。通过这些文明祭扫的方式，他们传递了一种新的生活理念：在纪念过去的同时，也要珍惜现在和未来。"
+  ]
+ ],
+ "qa": [
+  [
+   "What are the two functions of the Qingming Festival for Chinese people?",
+   "Remembering ancestors and reflecting on life/nature."
+  ],
+  [
+   "Why do some young people give up the traditional customs of burning incense and paper money?",
+   "Increased environmental awareness."
+  ],
+  [
+   "What do chrysanthemums, carnations, and lilies represent? (Write two details)",
+   "Purity and respect."
+  ],
+  [
+   "What is Xiaoling’s purpose for participating in the Qingming Festival tree planting activity?",
+   "A unique tribute to deceased loved ones."
+  ],
+  [
+   "What do the saplings planted by Xiaoling and her friends represent? (Write two details)",
+   "Continuity of life and respect for nature."
+  ],
+  [
+   "How does Aqiang commemorate the deceased?",
+   "Online memorial services (virtual candles and essays)."
+  ],
+  [
+   "What does Aqiang see as the benefits of online memorial services? (Write two details)",
+   "Fits modern lifestyles and allows flexible mourning."
+  ],
+  [
+   "What kind of person is Chenguang?",
+   "A young person who values family relationships."
+  ],
+  [
+   "How does Chenguang commemorate his deceased grandfather at home? (Write two details)",
+   "He set up a small memorial altar and displayed fruits, flowers, and old family photos."
+  ],
+  [
+   "Besides remembering the deceased, what do these young people’s actions also reflect? (Write two details)",
+   "Environmental protection and adaptation to modern life."
+  ],
+  [
+   "What kind of life attitude do these civilised ways of tomb-sweeping express?",
+   "Honoring the past while valuing the present and future."
+  ]
+ ],
+ "glossary": [
+  [
+   "哀思",
+   "sorrow and grief for the dead",
+   "āi sī"
+  ],
+  [
+   "大伟",
+   "David (name)",
+   "Dàwěi"
+  ],
+  [
+   "康乃馨",
+   "carnation",
+   "kāi nǎi xīn"
+  ],
+  [
+   "植树",
+   "tree planting",
+   "zhí shù"
+  ],
+  [
+   "祖坟",
+   "ancestral grave",
+   "zǔ fén"
+  ],
+  [
+   "追思",
+   "mourn and remember the dead",
+   "zhuī sī"
+  ],
+  [
+   "逝去",
+   "to elapse; to pass away; to die",
+   "shìqù"
+  ],
+  [
+   "逝者",
+   "the deceased",
+   "shì zhě"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "深思",
+   "shēn sī",
+   "deep reflection"
+  ],
+  [
+   "环保意识",
+   "huán bǎo yì shí",
+   "environmental awareness"
+  ],
+  [
+   "放弃",
+   "fàng qì",
+   "give up; abandon"
+  ],
+  [
+   "焚烧",
+   "fén shāo",
+   "burn; incinerate"
+  ],
+  [
+   "香蜡",
+   "xiāng là",
+   "incense and candles"
+  ],
+  [
+   "纸钱",
+   "zhǐ qián",
+   "spirit money for the dead"
+  ],
+  [
+   "旧俗",
+   "jiù sú",
+   "old custom; outdated practice"
+  ],
+  [
+   "绿色环保",
+   "lǜ sè huán bǎo",
+   "green and eco-friendly"
+  ],
+  [
+   "逝去亲人",
+   "shì qù qīn rén",
+   "deceased relatives"
+  ],
+  [
+   "鲜花祭扫",
+   "xiān huā jì sǎo",
+   "memorial offering with flowers"
+  ],
+  [
+   "菊花",
+   "jú huā",
+   "chrysanthemum"
+  ],
+  [
+   "康乃馨",
+   "kāi nǎi xīn",
+   "carnation"
+  ],
+  [
+   "百合",
+   "bǎi hé",
+   "lily"
+  ],
+  [
+   "象征",
+   "xiàng zhēng",
+   "symbolise; signify"
+  ],
+  [
+   "纯洁",
+   "chún jié",
+   "purity; innocence"
+  ],
+  [
+   "尊敬",
+   "zūn jìng",
+   "respect; reverence"
+  ],
+  [
+   "祖坟",
+   "zǔ fén",
+   "ancestral grave"
+  ],
+  [
+   "公益",
+   "gōng yì",
+   "public welfare; charity"
+  ],
+  [
+   "植树",
+   "zhí shù",
+   "plant trees"
+  ],
+  [
+   "树苗",
+   "shù miáo",
+   "sapling; young tree"
+  ],
+  [
+   "茂盛",
+   "mào shèng",
+   "lush; flourishing"
+  ],
+  [
+   "延续",
+   "yán xù",
+   "continue; carry on"
+  ],
+  [
+   "计算机工程师",
+   "jì suàn jī gōng chéng shī",
+   "computer engineer"
+  ],
+  [
+   "熟悉",
+   "shú xī",
+   "familiar with; know well"
+  ],
+  [
+   "网上祭祀",
+   "wǎng shàng jì sì",
+   "online memorial rite"
+  ],
+  [
+   "网络纪念馆",
+   "wǎng luò jì niàn guǎn",
+   "online memorial hall"
+  ],
+  [
+   "已故",
+   "yǐ gù",
+   "deceased; late"
+  ],
+  [
+   "虚拟蜡烛",
+   "xū nǐ là zhú",
+   "virtual candle"
+  ],
+  [
+   "追思",
+   "zhuī sī",
+   "mourn and remember the dead"
+  ],
+  [
+   "无形",
+   "wú xíng",
+   "intangible; invisible"
+  ],
+  [
+   "节奏",
+   "jié zòu",
+   "rhythm; pace of life"
+  ],
+  [
+   "随时随地",
+   "suí shí suí dì",
+   "anytime, anywhere"
+  ],
+  [
+   "哀思",
+   "āi sī",
+   "sorrow and grief for the dead"
+  ],
+  [
+   "祭礼台",
+   "jì lǐ tái",
+   "home memorial altar"
+  ],
+  [
+   "生前",
+   "shēng qián",
+   "before one's death; in one's lifetime"
+  ],
+  [
+   "点点滴滴",
+   "diǎn diǎn dī dī",
+   "every little detail"
+  ],
+  [
+   "深切怀念",
+   "shēn qiè huái niàn",
+   "deep remembrance"
+  ],
+  [
+   "理念",
+   "lǐ niàn",
+   "concept; life philosophy"
+  ],
+  [
+   "珍惜",
+   "zhēn xī",
+   "cherish; value"
+  ]
+ ],
+ "patterns": [
+  [
+   "Subj + 又 + Adj1/V1 + 又 + Adj2/V2",
+   "……yòu……yòu……",
+   "'Both … and …' pairing two parallel positive or negative qualities"
+  ],
+  [
+   "Subj + 是 + emphasised info + Verb + 的",
+   "……shì……de",
+   "Emphasis: we commemorate them by tomb-sweeping and planting trees"
+  ],
+  [
+   "总而言之 / 总之",
+   "zǒng ér yán zhī / zǒng zhī",
+   "'In summary; in short' introducing a concluding attitude"
+  ]
+ ]
+}

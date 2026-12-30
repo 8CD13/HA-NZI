@@ -1,0 +1,284 @@
+{
+ "id": 294,
+ "ref": "v1-9.4",
+ "title": "云团圆",
+ "en": "Virtual Reunion",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "春节",
+ "themeEn": [
+  "Spring Festival"
+ ],
+ "edx": 2,
+ "sub": "2A",
+ "level": "HSK 5–6",
+ "mins": "5 min",
+ "body": [
+  [
+   "p",
+   "2020年春节，由于疫情的影响，陈浩和他的家人无法像往常一样聚在一起过年。陈浩在广州工作，原本打算回山东的家乡庆祝春节，但疫情迫使他留在广州。同样地，他的父母和妹妹也各自留在了不同的城市。"
+  ],
+  [
+   "p",
+   "为了与家人共度春节，陈浩想到了一个方法——通过手机视频聊天。他提前在手机上安装好了视频软件，并教会了父母如何使用。大年三十晚上，他们约定好时间，通过视频一起享用了年夜饭。"
+  ],
+  [
+   "p",
+   "尽管他们分别在不同的地方，但通过视频，感觉就像坐在一起一样。他们一边吃饭，一边聊天，分享彼此的生活和趣事。"
+  ],
+  [
+   "p",
+   "吃过年夜饭后，陈浩和家人还一起在网络上看春节晚会。他的父母喜欢唱歌，所以他们在视频里还开了家庭KTV，轮流唱歌，很开心。"
+  ],
+  [
+   "p",
+   "他们还一起玩了游戏，并展示各自家里的装饰。尽管无法真正团聚，网络却带给了他们不同寻常的温暖。"
+  ],
+  [
+   "p",
+   "他们还试了“云旅游”，通过网络看了中国南方的一些景点和风俗，就像真的去那里旅游一样。"
+  ],
+  [
+   "p",
+   "晚上，陈浩在微信群里发了拜年的消息，祝大家新年快乐。他还在社交媒体上分享了他们家“云过年”的照片，得到了很多朋友的点赞和祝福。"
+  ],
+  [
+   "p",
+   "这个春节，虽然陈浩和家人不能在一起，但通过网络，他们依然可以体验到家庭团聚的氛围。他们用这种新方式过年，体会到了科技带来的便利。虽然他们短暂地分隔多地，但他们的心却因此变得更加紧密。"
+  ]
+ ],
+ "qa": [
+  [
+   "What prevented Chen Hao from going home for the New Year?",
+   "The COVID-19 pandemic."
+  ],
+  [
+   "Where did Chen Hao spend the Chinese New Year in 2020?",
+   "In Guangzhou."
+  ],
+  [
+   "How did Chen Hao celebrate the Chinese New Year with his family?",
+   "Through video calls on their mobile phones."
+  ],
+  [
+   "How did Chen Hao and his family have their New Year’s Eve dinner?",
+   "They had their New Year’s Eve dinner together over video call."
+  ],
+  [
+   "Where did they watch the Chinese New Year Gala?",
+   "Online."
+  ],
+  [
+   "Why did they set up a family KTV over video?",
+   "Because his parents enjoyed singing."
+  ],
+  [
+   "Besides playing games, what did they show to each other?",
+   "Their home decorations."
+  ],
+  [
+   "What places did they “travel” to virtually?",
+   "Scenic spots in southern China."
+  ],
+  [
+   "How did Chen Hao send New Year’s greetings to everyone?",
+   "Via WeChat group messages."
+  ],
+  [
+   "What benefits did they experience by celebrating the New Year online? (Write two details)",
+   "Maintained family bonds and embraced technological convenience."
+  ]
+ ],
+ "glossary": [
+  [
+   "点赞",
+   "give a like; praise online",
+   "diǎn zàn"
+  ],
+  [
+   "疫情",
+   "epidemic; pandemic",
+   "yì qíng"
+  ],
+  [
+   "趣事",
+   "amusing anecdotes",
+   "qù shì"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "疫情",
+   "yì qíng",
+   "epidemic; pandemic"
+  ],
+  [
+   "影响",
+   "yǐng xiǎng",
+   "influence; effect"
+  ],
+  [
+   "原本",
+   "yuán běn",
+   "originally; as planned"
+  ],
+  [
+   "迫使",
+   "pò shǐ",
+   "force; compel"
+  ],
+  [
+   "共度",
+   "gòng dù",
+   "spend (time) together"
+  ],
+  [
+   "视频聊天",
+   "shì pín liáo tiān",
+   "video chat"
+  ],
+  [
+   "安装",
+   "ān zhuāng",
+   "install (software)"
+  ],
+  [
+   "软件",
+   "ruǎn jiàn",
+   "software; app"
+  ],
+  [
+   "约定",
+   "yuē dìng",
+   "arrange; make an appointment"
+  ],
+  [
+   "享用",
+   "xiǎng yòng",
+   "enjoy (a meal)"
+  ],
+  [
+   "趣事",
+   "qù shì",
+   "amusing anecdotes"
+  ],
+  [
+   "轮流",
+   "lún liú",
+   "take turns"
+  ],
+  [
+   "家庭KTV",
+   "jiā tíng KTV",
+   "family KTV singing session"
+  ],
+  [
+   "装饰",
+   "zhuāng shì",
+   "decoration"
+  ],
+  [
+   "不同寻常",
+   "bù tóng xún cháng",
+   "unusual; extraordinary"
+  ],
+  [
+   "云旅游",
+   "yún lǚ yóu",
+   "virtual online travel tour"
+  ],
+  [
+   "景点",
+   "jǐng diǎn",
+   "scenic spot; place of interest"
+  ],
+  [
+   "风俗",
+   "fēng sú",
+   "local customs and traditions"
+  ],
+  [
+   "微信群",
+   "wēi xìn qún",
+   "WeChat group"
+  ],
+  [
+   "社交媒体",
+   "shè jiāo méi tǐ",
+   "social media"
+  ],
+  [
+   "点赞",
+   "diǎn zàn",
+   "give a like; praise online"
+  ],
+  [
+   "祝福",
+   "zhù fú",
+   "blessing; well-wishes"
+  ],
+  [
+   "氛围",
+   "fēn wéi",
+   "atmosphere"
+  ],
+  [
+   "体会",
+   "tǐ huì",
+   "experience; realise"
+  ],
+  [
+   "科技",
+   "kē jì",
+   "technology"
+  ],
+  [
+   "便利",
+   "biàn lì",
+   "convenience"
+  ],
+  [
+   "短暂",
+   "duǎn zàn",
+   "brief; short-lived"
+  ],
+  [
+   "分隔",
+   "fēn gé",
+   "be separated apart"
+  ],
+  [
+   "紧密",
+   "jǐn mì",
+   "close; tightly-knit"
+  ],
+  [
+   "云过年",
+   "yún guò nián",
+   "celebrating the New Year online"
+  ],
+  [
+   "分享",
+   "fēn xiǎng",
+   "share"
+  ]
+ ],
+ "patterns": [
+  [
+   "先……，再/然后……",
+   "xiān……, zài / ránhòu……",
+   "Sequence of actions: first install the app, then teach the parents"
+  ],
+  [
+   "Subj + 被(+Doer) + Verb + 了",
+   "……bèi……le",
+   "Passive voice: the epidemic forced him to stay in Guangzhou"
+  ],
+  [
+   "NP1 + 以及 + NP2",
+   "……yǐjí……",
+   "'As well as; and' linking phrases in written Chinese"
+  ]
+ ]
+}

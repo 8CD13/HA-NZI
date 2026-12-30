@@ -1,0 +1,230 @@
+{
+ "id": 273,
+ "ref": "v1-13.3",
+ "title": "吃在中国",
+ "en": "Eating in China: A Bite of China",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "习俗",
+ "themeEn": [
+  "Customs"
+ ],
+ "edx": 2,
+ "sub": "2A",
+ "level": "HSK 5–6",
+ "mins": "6 min",
+ "body": [
+  [
+   "p",
+   "《舌尖上的中国》是一部从2011年开始拍摄的纪录片，讲述了中国美食的丰富故事。这部纪录片不仅展示了中国各地的不同美食，还探讨了中国人和食物之间的特殊关系，以及这些食物如何体现中国的文化和历史变迁。"
+  ],
+  [
+   "p",
+   "第一季以轻松的方式向观众展示了中国人的日常饮食和人生价值观；第二季则更深入地探讨了中国的文化、家庭观念和生活方式，通过八集故事，让观众更加了解中国美食背后的文化；第三季讲述了食物如何在中国各地传播和融合，呈现了更加丰富和深刻的中国故事。"
+  ],
+  [
+   "p",
+   "这部纪录片不像普通的烹饪节目，它更多地关注普通人的日常生活和家常菜，表现了食物与人生的深刻联系。从山珍海味到家常小菜，片中的美食都体现了中国人对食物的情感和文化认同。"
+  ],
+  [
+   "p",
+   "《舌尖上的中国》不仅在中国很受欢迎，还吸引了世界各地的观众。它通过展示中国的自然风光和丰富的食材，让更多人对中国文化感兴趣。这部纪录片的成功也体现了中国纪录片在全球的影响力，展示了中国文化的魅力。"
+  ],
+  [
+   "p",
+   "这部纪录片用美丽的画面和深刻的内容，提醒人们反思现代生活中的饮食习惯，并提倡健康的饮食文化。同时，它也展示了中国美食的多样性和地方特色，唤起了海外华人对家乡味道的怀念。"
+  ],
+  [
+   "p",
+   "总的来说，这部纪录片不仅是对中国美食的一种赞美，也是对中国文化的深刻理解和展示。通过展现食物准备和享用的过程，它让全世界的观众了解了中国人的生活哲学和文化认同，使他们对中国文化有了更深入的理解。"
+  ]
+ ],
+ "qa": [
+  [
+   "What story does the documentary “A Bite of China” tell?",
+   "The rich stories of Chinese cuisine."
+  ],
+  [
+   "What relationship does this documentary explore?",
+   "The bond between Chinese people and their food."
+  ],
+  [
+   "What are the focuses of the first season of the documentary? (Write two details)",
+   "Daily eating habits and life values."
+  ],
+  [
+   "What three aspects does the second season of the documentary examine?",
+   "Culture, family values, and lifestyles."
+  ],
+  [
+   "How many parts is the second season of the documentary composed of?",
+   "Eight episodes."
+  ],
+  [
+   "What does the third season of the documentary showcase?",
+   "How food spreads and merges across different parts of China."
+  ],
+  [
+   "Why is it said that this documentary demonstrates the relationship between food and life?",
+   "Because it focuses on ordinary people’s daily lives and home-style cooking."
+  ],
+  [
+   "How does this documentary make more people interested in Chinese culture? (Write two details)",
+   "By showing China’s natural scenery and its rich variety of ingredients."
+  ],
+  [
+   "What kind of dietary culture does this documentary advocate?",
+   "Healthy eating habits."
+  ],
+  [
+   "How does this documentary evoke the nostalgia of Chinese people living overseas for the taste of their hometown? (Write two details)",
+   "By showing the diversity of Chinese food and its regional specialities."
+  ],
+  [
+   "How does this documentary help people around the world understand the life philosophy and cultural identity of the Chinese?",
+   "By showing the preparation and enjoyment of food."
+  ]
+ ],
+ "glossary": [
+  [
+   "山珍海味",
+   "delicacies of land and sea",
+   "shān zhēn hǎi wèi"
+  ],
+  [
+   "舌尖",
+   "tip of tongue; apical",
+   "shéjiān"
+  ],
+  [
+   "食材",
+   "ingredients",
+   "shí cái"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "拍摄",
+   "pāi shè",
+   "to film; to shoot"
+  ],
+  [
+   "探讨",
+   "tàn tǎo",
+   "to explore; to examine"
+  ],
+  [
+   "第一季",
+   "dì yī jì",
+   "first season"
+  ],
+  [
+   "家庭观念",
+   "jiā tíng guān niàn",
+   "family values; ideas about the family"
+  ],
+  [
+   "第二季",
+   "dì èr jì",
+   "second season"
+  ],
+  [
+   "融合",
+   "róng hé",
+   "to blend; to integrate"
+  ],
+  [
+   "烹饪",
+   "pēng rèn",
+   "cooking; culinary art"
+  ],
+  [
+   "家常菜",
+   "jiā cháng cài",
+   "home-style dishes"
+  ],
+  [
+   "山珍海味",
+   "shān zhēn hǎi wèi",
+   "delicacies of land and sea"
+  ],
+  [
+   "文化认同",
+   "wén huà rèn tóng",
+   "cultural identity"
+  ],
+  [
+   "自然风光",
+   "zì rán fēng guāng",
+   "natural scenery"
+  ],
+  [
+   "食材",
+   "shí cái",
+   "ingredients"
+  ],
+  [
+   "影响力",
+   "yǐng xiǎng lì",
+   "influence; impact"
+  ],
+  [
+   "反思",
+   "fǎn sī",
+   "to reflect on"
+  ],
+  [
+   "饮食习惯",
+   "yǐn shí xí guàn",
+   "dietary habits"
+  ],
+  [
+   "提倡",
+   "tí chàng",
+   "to advocate; to promote"
+  ],
+  [
+   "地方特色",
+   "dì fāng tè sè",
+   "local characteristics"
+  ],
+  [
+   "唤起",
+   "huàn qǐ",
+   "to evoke; to call forth"
+  ],
+  [
+   "家乡味道",
+   "jiā xiāng wèi dào",
+   "taste of one's hometown"
+  ],
+  [
+   "赞美",
+   "zàn měi",
+   "praise; to praise"
+  ],
+  [
+   "生活哲学",
+   "shēng huó zhé xué",
+   "philosophy of life"
+  ]
+ ],
+ "patterns": [
+  [
+   "动词1 + 着 + 动词2（伴随状态）",
+   "dòng cí yī + zhe + dòng cí èr",
+   "V1+着 expresses the accompanying state, V2 the main action; the first verb can be translated with an -ing suffix."
+  ],
+  [
+   "真 + 心理动词（喜欢/讨厌等）",
+   "zhēn + xīn lǐ dòng cí",
+   "真 intensifies psychological verbs such as 喜欢 and 讨厌 in emotional statements."
+  ],
+  [
+   "真 + 能/会（助动词）",
+   "zhēn + néng / huì",
+   "真 can also intensify auxiliary verbs such as 能 and 会, emphasising ability or capability."
+  ]
+ ]
+}

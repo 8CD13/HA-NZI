@@ -1,0 +1,297 @@
+{
+ "id": 293,
+ "ref": "v1-9.3",
+ "title": "不想回家过年",
+ "en": "Not Going Home for the New Year",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "春节",
+ "themeEn": [
+  "Spring Festival"
+ ],
+ "edx": 2,
+ "sub": "2A",
+ "level": "HSK 5–6",
+ "mins": "5 min",
+ "body": [
+  [
+   "p",
+   "吴芳是一位在上海工作的年轻女孩。她来自北方的一个小镇，在那里，春节总是非常热闹，到处都是亲朋好友相聚的欢声笑语，还有各种娱乐活动。但在这些欢乐背后，却也伴随着没完没了的询问和相互比较。随着她越来越适应大城市的生活，吴芳对回家过年开始变得矛盾和厌烦。"
+  ],
+  [
+   "p",
+   "每年春节回家时，她都会被问到各种问题，比如工资多少、何时结婚、是否有男朋友等。这些问题让她感到很不舒服，她甚至开始怀疑，回家是否只是为了满足家人的好奇心和传统期望。"
+  ],
+  [
+   "p",
+   "今年，吴芳选择了不回家过年。她告诉爸妈，因为工作太忙，需要加班。尽管父母有些失望，但她坚持了自己的选择。这个春节，她独自一人在租来的小房间里度过。在除夕那天，她并没有感到孤单，反而享受了那份安静和自由。她看电影、读书，体验了一种不同的宁静。"
+  ],
+  [
+   "p",
+   "吴芳逐渐发现，有时候独自一人也挺好。她不再追求那些无意义的社交活动，而是更愿意与志同道合的朋友深入交流。她明白，真正的快乐并非来自他人，而是源于内心的平静和满足。"
+  ],
+  [
+   "p",
+   "吴芳的故事反映了许多在大城市工作的年轻人的心声。他们可能对回家过年的烦琐和压力感到疲倦，渴望一种更简单、更自由的过年方式。尽管吴芳的选择可能与中国的传统观念不符，但这是她基于自己想法做出的决定。有时候，独自一人或许是一种更好的放松方式。"
+  ]
+ ],
+ "qa": [
+  [
+   "Where is Wu Fang’s hometown?",
+   "A small town in northern China."
+  ],
+  [
+   "Why is Chinese New Year always so lively? (Write two details)",
+   "Family gatherings and various festive activities."
+  ],
+  [
+   "Why has Wu Fang become ambivalent and weary about going home for the New Year?",
+   "Because of the pressure from endless questions and comparisons."
+  ],
+  [
+   "What questions make Wu Fang feel uncomfortable? (Write three details)",
+   "Questions about her salary, marriage plans, and whether she has a boyfriend."
+  ],
+  [
+   "What reason did Wu Fang give her parents for not coming home for the New Year?",
+   "She said that she was too busy with work and needed to work overtime."
+  ],
+  [
+   "Where did Wu Fang spend this Chinese New Year?",
+   "Alone in her rented apartment."
+  ],
+  [
+   "How did Wu Fang spend New Year’s Eve? (Write two details)",
+   "Watching movies and reading."
+  ],
+  [
+   "What kind of people does Wu Fang prefer to communicate with?",
+   "Like-minded friends."
+  ],
+  [
+   "Where does Wu Fang think happiness comes from?",
+   "Inner peace and fulfilment."
+  ],
+  [
+   "Why do young people working in big cities desire a simpler and freer way to celebrate the New Year? (Write two details)",
+   "Because they are tired of the hassle and pressure of going home for the New Year."
+  ]
+ ],
+ "glossary": [
+  [
+   "不符",
+   "not conform; inconsistent with",
+   "bù fú"
+  ],
+  [
+   "志同道合",
+   "like-minded; sharing the same goals",
+   "zhì tóng dào hé"
+  ],
+  [
+   "烦琐",
+   "tedious; bothersome",
+   "fán suǒ"
+  ],
+  [
+   "相聚",
+   "meet together; gather",
+   "xiāng jù"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "矛盾",
+   "máo dùn",
+   "ambivalent; contradictory"
+  ],
+  [
+   "厌烦",
+   "yàn fán",
+   "be fed up with; weary of"
+  ],
+  [
+   "询问",
+   "xún wèn",
+   "ask; inquire"
+  ],
+  [
+   "相互比较",
+   "xiāng hù bǐ jiào",
+   "compare with one another"
+  ],
+  [
+   "没完没了",
+   "méi wán méi liǎo",
+   "endless; non-stop"
+  ],
+  [
+   "工资",
+   "gōng zī",
+   "salary; wages"
+  ],
+  [
+   "结婚",
+   "jié hūn",
+   "get married"
+  ],
+  [
+   "男朋友",
+   "nán péng you",
+   "boyfriend"
+  ],
+  [
+   "不舒服",
+   "bù shū fu",
+   "uncomfortable; uneasy"
+  ],
+  [
+   "怀疑",
+   "huái yí",
+   "doubt; suspect"
+  ],
+  [
+   "满足",
+   "mǎn zú",
+   "satisfy; fulfil"
+  ],
+  [
+   "好奇心",
+   "hào qí xīn",
+   "curiosity"
+  ],
+  [
+   "期望",
+   "qī wàng",
+   "expectation; hope"
+  ],
+  [
+   "加班",
+   "jiā bān",
+   "work overtime"
+  ],
+  [
+   "失望",
+   "shī wàng",
+   "disappointed"
+  ],
+  [
+   "坚持",
+   "jiān chí",
+   "insist on; persist in"
+  ],
+  [
+   "租来的房间",
+   "zū lái de fáng jiān",
+   "rented room"
+  ],
+  [
+   "孤单",
+   "gū dān",
+   "lonely; alone"
+  ],
+  [
+   "宁静",
+   "níng jìng",
+   "peace; tranquillity"
+  ],
+  [
+   "社交活动",
+   "shè jiāo huó dòng",
+   "social activities"
+  ],
+  [
+   "志同道合",
+   "zhì tóng dào hé",
+   "like-minded; sharing the same goals"
+  ],
+  [
+   "深入交流",
+   "shēn rù jiāo liú",
+   "communicate in depth"
+  ],
+  [
+   "内心",
+   "nèi xīn",
+   "inner heart; mind"
+  ],
+  [
+   "平静",
+   "píng jìng",
+   "calm; peace of mind"
+  ],
+  [
+   "心声",
+   "xīn shēng",
+   "inner voice; true feelings"
+  ],
+  [
+   "烦琐",
+   "fán suǒ",
+   "tedious; bothersome"
+  ],
+  [
+   "疲倦",
+   "pí juàn",
+   "tired; weary"
+  ],
+  [
+   "渴望",
+   "kě wàng",
+   "long for; desire"
+  ],
+  [
+   "观念",
+   "guān niàn",
+   "concept; mindset"
+  ],
+  [
+   "不符",
+   "bù fú",
+   "not conform; inconsistent with"
+  ],
+  [
+   "决定",
+   "jué dìng",
+   "decision"
+  ],
+  [
+   "放松",
+   "fàng sōng",
+   "relax"
+  ],
+  [
+   "适应",
+   "shì yìng",
+   "adapt to; get used to"
+  ],
+  [
+   "小镇",
+   "xiǎo zhèn",
+   "small town"
+  ]
+ ],
+ "patterns": [
+  [
+   "除非 + Condition，否则/(要)不然 + Result",
+   "chúfēi……, fǒuzé / yàobùrán……",
+   "'Unless …, otherwise …' stating a condition"
+  ],
+  [
+   "除非 X，才 Y",
+   "chúfēi……, cái……",
+   "'Only if X, then Y' (unless X, Y will not happen)"
+  ],
+  [
+   "明明 + clause",
+   "míngmíng……",
+   "'Clearly; obviously' used for emphasis, often in a rhetorical contrast"
+  ],
+  [
+   "Subj + 被(+Doer) + Verb + 了",
+   "……bèi……le",
+   "Passive voice: she was asked about various questions"
+  ]
+ ]
+}

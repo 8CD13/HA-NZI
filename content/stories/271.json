@@ -1,0 +1,448 @@
+{
+ "id": 271,
+ "ref": "v1-13.1",
+ "title": "中国习俗",
+ "en": "Chinese Customs",
+ "type": "课本范文",
+ "typeEn": "A-Level Example",
+ "theme": "习俗",
+ "themeEn": [
+  "Customs"
+ ],
+ "edx": 2,
+ "sub": "2A",
+ "level": "HSK 5–6",
+ "mins": "8 min",
+ "body": [
+  [
+   "p",
+   "中国有着丰富多彩的习俗，体现了深厚的文化底蕴和中国人独特的生活方式。中国的习俗涉及宗教、婚礼、丧葬、饮食等方面，每一种习俗都蕴含着独特的文化价值和传统。"
+  ],
+  [
+   "p",
+   "首先，中国的宗教和哲学思想丰富多样。佛教、道教和儒家思想在中国社会中占据重要地位。佛教注重慈悲和因果，道教追求与自然和谐共生，儒家强调仁义礼智信。这些宗教和哲学思想深深影响了中国人的生活方式和价值观。"
+  ],
+  [
+   "p",
+   "在婚礼方面，中国的结婚礼俗独具特色。中国传统婚礼通常以红色为主，象征喜庆和吉祥。新郎和新娘在婚礼上穿着传统服饰，新娘穿红色的嫁衣，新郎则穿中式礼服。结婚仪式中有敬茶、婚宴、敬酒等环节，现场敲锣打鼓，场面十分热闹。新娘出嫁时会带着嫁妆，而新郎则需准备彩礼，这些都是传统婚俗的重要部分。"
+  ],
+  [
+   "p",
+   "丧葬仪式在中国也有独特的习俗。丧葬仪式通常以白色为主，象征着肃穆和哀悼。守孝是体现孝道的重要方式，家属在亲人去世后会守孝一段时间，以表示对逝者的尊重和怀念。丧葬习俗中的禁忌和迷信也不少，如避免在丧葬期间做大事，以免带来不幸。"
+  ],
+  [
+   "p",
+   "除了这些重要的仪式外，中国的民间习俗还体现在日常生活中。例如，满月宴是庆祝新生儿健康成长的重要活动，敲锣打鼓、舞龙舞狮等表演更是增添了喜庆气氛。少数民族的节日习俗更是独具特色，如苗族的鼓藏节、彝族的火把节、傣族的泼水节等，都展现了中华民族多元文化的魅力。"
+  ],
+  [
+   "p",
+   "在手工艺品方面，中国的刺绣和剪纸艺术闻名于世。这些手工艺品不仅体现了工匠们的高超技艺，也反映了中国传统文化的精髓。人们在重要节庆时会用剪纸装饰窗户，以增加喜庆气氛。"
+  ],
+  [
+   "p",
+   "然而，随着社会的快速发展和商业化的冲击，有些传统习俗逐渐变得铺张浪费，甚至滋生了不良风气。比如，有些地方在婚礼和宴会中讲究排场，导致经济负担加重。这些现象引起了社会的广泛关注，人们开始提倡文明简朴的生活方式，追求真正的文化价值。"
+  ],
+  [
+   "p",
+   "总之，中国的习俗多姿多彩，深刻地反映了中华民族的文化内涵和精神追求。了解和尊重这些习俗，有助于人们更好地认识和传承中华文化。"
+  ]
+ ],
+ "qa": [],
+ "glossary": [
+  [
+   "丧葬",
+   "funeral; burial",
+   "sāng zàng"
+  ],
+  [
+   "仁义",
+   "benevolence and righteousness",
+   "rényì"
+  ],
+  [
+   "傣族",
+   "the Dai people",
+   "Dǎi zú"
+  ],
+  [
+   "哀悼",
+   "to mourn; to grieve",
+   "āi dào"
+  ],
+  [
+   "因果",
+   "karma; cause and effect",
+   "yīn guǒ"
+  ],
+  [
+   "多姿多彩",
+   "colourful and varied",
+   "duō zī duō cǎi"
+  ],
+  [
+   "婚俗",
+   "wedding customs",
+   "hūn sú"
+  ],
+  [
+   "婚宴",
+   "wedding banquet",
+   "hūn yàn"
+  ],
+  [
+   "嫁衣",
+   "wedding dress",
+   "jià yī"
+  ],
+  [
+   "孝道",
+   "filial piety",
+   "xiào dào"
+  ],
+  [
+   "守孝",
+   "to observe mourning for one's deceased parent",
+   "shǒu xiào"
+  ],
+  [
+   "彝族",
+   "the Yi people",
+   "Yí zú"
+  ],
+  [
+   "彩礼",
+   "bride price",
+   "cǎi lǐ"
+  ],
+  [
+   "慈悲",
+   "compassion; mercy",
+   "cí bēi"
+  ],
+  [
+   "新生儿",
+   "newborn baby; neonate",
+   "xīnshēng'ér"
+  ],
+  [
+   "滋生",
+   "to breed; to flourish; to cause",
+   "zīshēng"
+  ],
+  [
+   "简朴",
+   "simple; frugal",
+   "jiǎn pǔ"
+  ],
+  [
+   "肃穆",
+   "solemn and reverent",
+   "sù mù"
+  ],
+  [
+   "舞狮",
+   "lion dance (traditional Chinese dance form)",
+   "wǔshī"
+  ],
+  [
+   "节庆",
+   "festival",
+   "jiéqìng"
+  ],
+  [
+   "逝者",
+   "the deceased",
+   "shì zhě"
+  ],
+  [
+   "闻名于世",
+   "world-famous",
+   "wénmíngyúshì"
+  ]
+ ],
+ "source": "teacher",
+ "vocab": [
+  [
+   "习俗",
+   "xí sú",
+   "custom"
+  ],
+  [
+   "宗教",
+   "zōng jiào",
+   "religion"
+  ],
+  [
+   "婚礼",
+   "hūn lǐ",
+   "wedding"
+  ],
+  [
+   "丧葬",
+   "sāng zàng",
+   "funeral; burial"
+  ],
+  [
+   "蕴含",
+   "yùn hán",
+   "to contain; to embody"
+  ],
+  [
+   "文化价值",
+   "wén huà jià zhí",
+   "cultural value"
+  ],
+  [
+   "哲学",
+   "zhé xué",
+   "philosophy"
+  ],
+  [
+   "佛教",
+   "Fó jiào",
+   "Buddhism"
+  ],
+  [
+   "道教",
+   "Dào jiào",
+   "Taoism"
+  ],
+  [
+   "儒家",
+   "Rú jiā",
+   "Confucianism"
+  ],
+  [
+   "慈悲",
+   "cí bēi",
+   "compassion; mercy"
+  ],
+  [
+   "因果",
+   "yīn guǒ",
+   "karma; cause and effect"
+  ],
+  [
+   "和谐共生",
+   "hé xié gòng shēng",
+   "harmonious coexistence"
+  ],
+  [
+   "仁义礼智信",
+   "rén yì lǐ zhì xìn",
+   "benevolence, righteousness, propriety, wisdom and fidelity"
+  ],
+  [
+   "价值观",
+   "jià zhí guān",
+   "values; value system"
+  ],
+  [
+   "结婚礼俗",
+   "jié hūn lǐ sú",
+   "marriage customs"
+  ],
+  [
+   "新郎",
+   "xīn láng",
+   "bridegroom"
+  ],
+  [
+   "新娘",
+   "xīn niáng",
+   "bride"
+  ],
+  [
+   "传统服饰",
+   "chuán tǒng fú shì",
+   "traditional attire"
+  ],
+  [
+   "嫁衣",
+   "jià yī",
+   "wedding dress"
+  ],
+  [
+   "敬茶",
+   "jìng chá",
+   "to serve tea (at a wedding)"
+  ],
+  [
+   "婚宴",
+   "hūn yàn",
+   "wedding banquet"
+  ],
+  [
+   "敬酒",
+   "jìng jiǔ",
+   "to propose a toast"
+  ],
+  [
+   "敲锣打鼓",
+   "qiāo luó dǎ gǔ",
+   "to beat drums and clang gongs"
+  ],
+  [
+   "热闹",
+   "rè nao",
+   "lively and bustling"
+  ],
+  [
+   "出嫁",
+   "chū jià",
+   "(of a woman) to get married"
+  ],
+  [
+   "嫁妆",
+   "jià zhuāng",
+   "dowry"
+  ],
+  [
+   "彩礼",
+   "cǎi lǐ",
+   "bride price"
+  ],
+  [
+   "婚俗",
+   "hūn sú",
+   "wedding customs"
+  ],
+  [
+   "肃穆",
+   "sù mù",
+   "solemn and reverent"
+  ],
+  [
+   "哀悼",
+   "āi dào",
+   "to mourn; to grieve"
+  ],
+  [
+   "守孝",
+   "shǒu xiào",
+   "to observe mourning for one's deceased parent"
+  ],
+  [
+   "孝道",
+   "xiào dào",
+   "filial piety"
+  ],
+  [
+   "禁忌",
+   "jìn jì",
+   "taboo"
+  ],
+  [
+   "迷信",
+   "mí xìn",
+   "superstition"
+  ],
+  [
+   "不幸",
+   "bú xìng",
+   "misfortune; ill luck"
+  ],
+  [
+   "民间习俗",
+   "mín jiān xí sú",
+   "folk customs"
+  ],
+  [
+   "满月宴",
+   "mǎn yuè yàn",
+   "banquet for a baby's first-month birthday"
+  ],
+  [
+   "少数民族",
+   "shǎo shù mín zú",
+   "ethnic minorities"
+  ],
+  [
+   "苗族",
+   "Miáo zú",
+   "the Miao people"
+  ],
+  [
+   "鼓藏节",
+   "Gǔ zàng Jié",
+   "the Guzang Festival of the Miao"
+  ],
+  [
+   "彝族",
+   "Yí zú",
+   "the Yi people"
+  ],
+  [
+   "火把节",
+   "Huǒ bǎ Jié",
+   "the Torch Festival of the Yi"
+  ],
+  [
+   "傣族",
+   "Dǎi zú",
+   "the Dai people"
+  ],
+  [
+   "泼水节",
+   "Pō shuǐ Jié",
+   "the Water-Splashing Festival"
+  ],
+  [
+   "中华民族",
+   "Zhōng huá mín zú",
+   "the Chinese nation"
+  ],
+  [
+   "魅力",
+   "mèi lì",
+   "charm; allure"
+  ],
+  [
+   "手工艺品",
+   "shǒu gōng yì pǐn",
+   "handicraft items"
+  ],
+  [
+   "刺绣",
+   "cì xiù",
+   "embroidery"
+  ],
+  [
+   "剪纸",
+   "jiǎn zhǐ",
+   "paper-cutting"
+  ],
+  [
+   "工匠",
+   "gōng jiàng",
+   "artisan; craftsman"
+  ],
+  [
+   "高超",
+   "gāo chāo",
+   "superb; masterly"
+  ],
+  [
+   "精髓",
+   "jīng suǐ",
+   "essence; core"
+  ]
+ ],
+ "patterns": [
+  [
+   "动词 + 着（表示持续状态）",
+   "dòng cí + zhe",
+   "V+着 marks a continuous state (e.g. wearing, lying down, open/closed); used mainly with state verbs such as 穿、戴、开、关、躺, rather than 在."
+  ],
+  [
+   "主语 + 在/正在 + 动词 + 宾语",
+   "zhǔ yǔ + zài / zhèng zài + dòng cí + bīn yǔ",
+   "Present continuous: the auxiliary 在/正在 precedes the main verb to show an action in progress at the moment, matching the English present continuous tense."
+  ],
+  [
+   "主语1 + 谓语1，主语2 + 则 + 谓语2",
+   "zhǔ yǔ yī + wèi yǔ yī, zhǔ yǔ èr + zé + wèi yǔ èr",
+   "Contrast: 则 links two items and highlights the contrast or difference between them, functioning like 却."
+  ]
+ ]
+}
