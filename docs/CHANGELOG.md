@@ -1,5 +1,8 @@
 # Changelog
 
+## Blood Orange
+- Forever's Blood Orange colours across the site, static pages and extension. The isometric grid is replaced by faint diagonal streaks. Shapes, glass and fire borders are unchanged.
+
 ## Speed: small HTML shell
 - The web build now keeps only styles and markup in `index.html` (about 1.8 MB down to 66 KB). Data and code are `packs/data.js` and `packs/app.js`, loaded with `defer` and a `?v=` content hash. `dist/single.html` is unchanged in shape.
 - Bricolage Grotesque is self-hosted (`assets/fonts/`, SIL OFL 1.1) and preloaded. Noto Sans SC still comes from Google Fonts but no longer blocks the first paint.

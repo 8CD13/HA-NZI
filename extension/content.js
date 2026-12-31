@@ -74,7 +74,7 @@ function doRep(w, a) {
   if (at < 0) return toast('Select the word itself to swap it');
   const hit = document.createRange(); hit.setStart(n, r.startOffset + at); hit.setEnd(n, r.startOffset + at + w.length);
   const s = document.createElement('span');
-  s.textContent = a; s.title = 'Click to undo this swap'; s.style.cssText = 'color:#DAA520;border-bottom:1px dotted #DAA520;cursor:pointer';
+  s.textContent = a; s.title = 'Click to undo this swap'; s.style.cssText = 'color:#FFA82E;border-bottom:1px dotted #FFA82E;cursor:pointer';
   s.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); s.replaceWith(w); toast('Swap undone'); });
   hit.deleteContents(); hit.insertNode(s);
   closePop(); getSelection().removeAllRanges(); toast('Swapped to ' + a + '. Click the gold word to undo');

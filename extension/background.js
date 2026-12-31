@@ -17,7 +17,7 @@ const edit = fn => (chain = chain.then(async () => {
   await chrome.storage.local.set({ queue: next });
   chrome.action.setBadgeText({ text: next.length ? String(next.length) : '' });
 }));
-chrome.action.setBadgeBackgroundColor({ color: '#AB2330' });
+chrome.action.setBadgeBackgroundColor({ color: '#C92A1E' });
 chrome.runtime.onMessage.addListener((m, sender, reply) => {
   const job = m.type === 'data' ? getData()
     : m.type === 'shard' ? (shards[m.n] || (shards[m.n] = getShard(m.n).catch(e => { delete shards[m.n]; throw e; })))

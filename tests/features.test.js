@@ -91,7 +91,7 @@ const server = http.createServer((q, r) => {
   await go(p, 'practice'); ok(await p.evaluate(() => !document.querySelector('.wip[href="#translate"],.wip[href="#listening"]') && document.querySelector('a.card[href="#listening"]') && document.querySelector('a.card[href="#translate"]')), 'practice: Listening and Translation are out of In Development');
   // home heading colours
   await go(p, 'home');
-  ok(await p.evaluate(() => { const c = q => getComputedStyle(document.querySelector(q)).color; return c('h1 .gd') === 'rgb(218, 165, 32)' && !document.querySelector('.hero p').textContent.includes('Edexcel') && document.querySelectorAll('.hero .rd').length === 2 && [...document.querySelectorAll('.hero .rd')].map(x => x.textContent).join() === 'A-Level Chinese,Highlight any Chinese'; }), 'home: gold A*, red A-Level Chinese and Highlight any Chinese, no "Edexcel"');
+  ok(await p.evaluate(() => { const c = q => getComputedStyle(document.querySelector(q)).color; return c('h1 .gd') === 'rgb(255, 168, 46)' && !document.querySelector('.hero p').textContent.includes('Edexcel') && document.querySelectorAll('.hero .rd').length === 2 && [...document.querySelectorAll('.hero .rd')].map(x => x.textContent).join() === 'A-Level Chinese,Highlight any Chinese'; }), 'home: amber A*, orange A-Level Chinese and Highlight any Chinese, no "Edexcel"');
   // exercises: gap fill and sentence ordering
   await go(p, 'exercises');
   ok(await p.evaluate(() => document.querySelectorAll('.setc').length === GFS.length + SOS.length && GFS.length === 60 + 28 && D.ex.reorderings.length === 100), 'exercises: 60 gap-fill sets and all 100 orderings listed');
@@ -140,7 +140,7 @@ const server = http.createServer((q, r) => {
   await p.waitForTimeout(900); await p.click('[data-p="sw"]'); await p.waitForTimeout(300);
   const before = await p.evaluate(K => document.querySelector('[data-sp="' + K + '"]').textContent, pick);
   await p.click('[data-rep]'); await p.waitForTimeout(200);
-  ok(await p.evaluate(() => { const e = document.querySelector('.swp'); return e && getComputedStyle(e).color === 'rgb(218, 165, 32)'; }), 'swap: replacement is shown in gold');
+  ok(await p.evaluate(() => { const e = document.querySelector('.swp'); return e && getComputedStyle(e).color === 'rgb(255, 168, 46)'; }), 'swap: replacement is shown in amber');
   ok((await p.evaluate(K => document.querySelector('[data-sp="' + K + '"]').textContent, pick)) !== before, 'swap: text on the page changed');
   await p.reload(); await p.waitForTimeout(500); ok((await p.$$('.swp')).length === 1, 'swap: persists after reload');
   await p.click('.swp'); await p.waitForTimeout(200);

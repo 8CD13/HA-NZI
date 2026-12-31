@@ -1,4 +1,4 @@
-const COL=['#ef7480','#f29a4e','#b697f2','#dfe85c'];
+const COL=['#FF6B57','#FF9152','#FFB13B','#FFD6A3'];
 const THEME_INFO=[
  ['Changes in contemporary Chinese society','Family, education and work: ageing, migration, marriage and job pressure.'],
  ['Chinese culture','Festivals, traditions, music, film and literature.'],

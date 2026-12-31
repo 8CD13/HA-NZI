@@ -61,7 +61,7 @@ const selIdx=()=>$$('[data-sel]:checked').map(b=>+b.dataset.sel);let UNE=false,S
 function selUpdate(){let bar=$('#selbar');if(!bar){if(!$('#vlist'))return;bar=document.createElement('div');bar.id='selbar';bar.className='selbar';bar.hidden=true;document.body.append(bar)}const n=selIdx().length;if(!n){bar.hidden=true;bar.innerHTML='';SELP=0;SELB.clear();return}bar.hidden=false;const bs=Object.entries(S.banks);
 bar.innerHTML=(SELP?`<div class="selp"><b>Add to bank</b>${bs.length?bs.map(([id,b])=>`<label><input type="checkbox" data-selbk="${id}" ${SELB.has(id)?'checked':''}> ${esc(b.name)}</label>`).join(''):'<small class="dim">No banks yet. Create one below.</small>'}<div class="selnew"><input id="selnew" placeholder="New bank name" maxlength="40"><button class="btn small" data-act="selcreate">Create</button></div><div class="fmf"><button class="btn small" data-act="selpx">Cancel</button><button class="btn small red" data-act="selpa">Add</button></div></div>`:'')+`<div class="selrow"><b>${n} selected</b><button class="btn small" data-act="seldel">Delete All</button><button class="btn small ${SELP?'on':''}" data-act="selbk">Add to Bank</button><button class="btn small" data-act="selcsv">Export CSV</button><button class="btn small red" data-act="selstudy">Study</button></div>`}
 /* Bank colours: b.col is a fixed colour, or empty for auto (a shade of the bank's theme colour; the theme is b.th for deck banks, else the commonest theme among its words). Unsorted stays glass. */
-const BKSW=['#ef7480','#f29a4e','#dfe85c','#b697f2','#7fd1b9','#6fa8f0','#e58fd0','#c9c3bb'];
+const BKSW=['#FF6B57','#FF9152','#FFB13B','#FFD6A3','#7fd1b9','#6fa8f0','#e58fd0','#c9c3bb'];
 function bkTheme(id){const b=S.banks[id];if(b?.th)return +b.th;const n={};S.vocab.forEach(v=>{if((v.bk||[]).includes(id)){const t=vTheme(v);if(t)n[t]=(n[t]||0)+1}});const top=Object.entries(n).sort((a,c)=>c[1]-a[1])[0];return top?+top[0]:0}
 function bkCol(id){const b=S.banks[id];if(!b)return'';if(b.col)return b.col;let h=0;for(const ch of id)h=(h*31+ch.charCodeAt(0))>>>0;const th=bkTheme(id)||(h%4)+1,pct=10+h%26;return `color-mix(in srgb,${COL[th-1]} ${100-pct}%,${h&1?'#fff':'#000'})`}
 function colourDlg(id){const b=S.banks[id];if(!b)return;BD?.remove();BD=document.createElement('div');BD.className='dlg';BD.innerHTML=`<div class="dlgb" role="dialog" aria-modal="true"><b>Colour for “${esc(b.name)}”</b><div class="bksw">${BKSW.map(c=>`<button type="button" class="swb ${b.col===c?'on':''}" style="background:${c}" data-bkcol="${c}" aria-label="Colour ${c}"></button>`).join('')}<button type="button" class="btn small ${b.col?'':'on'}" data-bkcol="">Auto</button></div><p class="dim"><small>Auto picks a shade of the bank's theme colour.</small></p><div class="fmf"><button class="btn red" data-ask="x">Done</button></div></div>`;
@@ -285,7 +285,7 @@ if(E.state==='ask')return `<section class="exq"><p class="dim">Tap the chunks in
 const ok=E.last.ok;return `<section class="exq ${ok?'right':'wrong'}"><p class="res-h">${ok?'Correct ✓':'Not Quite'}</p>${ok?'':`<p>Your order: <b lang="zh-Hans">${esc(E.last.mine)}</b></p>`}<p class="gp" lang="zh-Hans">${esc(it.fullSentence)}</p><p class="en">${esc(it.english)}</p>${gramLine(it.grammar)}<button class="btn red" data-exact="next">${E.i+1<E.items.length?'Next Question':'See Score'}</button></section>`}
 function exDone(){const E=EXS,t=E.items.length,wrong=E.log.filter(x=>!x.ok).map(x=>x.id),again=S.exd[E.id]&&E.id!=='mix'&&E.id!=='retry';
 return `<section style="text-align:center;padding:1.6rem"><p class="dim">Set Complete</p><p style="font-size:3rem;font-weight:800;margin:.2rem 0">${E.score} / ${t}</p><p class="dim">${E.score===t?'Perfect!':E.score>=t*.6?'Good work. Review the ones you missed.':'Keep going: mistakes are how it sticks.'}</p></section>
-${E.log.map(x=>{const q=EXI[x.id];return `<section style="border-left-color:${x.ok?'#4cc38a':'#f08790'}"><span class="${x.ok?'ok':'no'}">${x.ok?'✓':'✗'}</span> <span lang="zh-Hans">${esc(q.it.fullSentence)}</span><br><small>${esc(q.it.english)}</small></section>`}).join('')}
+${E.log.map(x=>{const q=EXI[x.id];return `<section style="border-left-color:${x.ok?'#4cc38a':'#FF7A63'}"><span class="${x.ok?'ok':'no'}">${x.ok?'✓':'✗'}</span> <span lang="zh-Hans">${esc(q.it.fullSentence)}</span><br><small>${esc(q.it.english)}</small></section>`}).join('')}
 <div class="tools">${wrong.length?`<button class="btn red" data-exact="retrythis">Retry Mistakes (${wrong.length})</button>`:''}<button class="btn" data-exact="again">Try Again</button><a class="btn" href="#exercises/${E.kind}">Back to Exercises</a></div>`}
 function exDraw(){const a=$('#exarea');if(!a)return;a.innerHTML=exBody();tcPass(a);const g=$('#gin');if(g)g.focus({preventScroll:true})}
 function exRecord(id,ok){if(ok){if(S.exw[id]){delete S.exw[id];tomb('y:'+id)}}else{S.exw[id]=1;touch('y:'+id)}}
@@ -320,7 +320,7 @@ routes.translate=()=>{const T=D.trn,tp=T.topics;
 return `<h1>Translation Practice</h1><p class="dim">${T.en_to_zh.length+T.zh_to_en.length} sentences and A-level passages in both directions. Write your own version, then compare with the model answer. Other translations can be correct.</p>
 <div class="fmrow"><span class="seg" role="group" aria-label="Direction">${[['en','English to Chinese'],['zh','Chinese to English']].map(([k,l])=>`<button class="btn small ${TF.dir===k?'on':''}" data-tf="dir:${k}">${l}</button>`).join('')}</span>${fmHTML('t-tp','Topic',Object.entries(tp).map(([k,v])=>[k,v.en]))}${fmHTML('t-lv','Level',[[1,'Level 1'],[2,'Level 2'],[3,'Level 3']])}</div>
 <div id="trres">${trBody()}</div>`};
-const LVC={1:'#8fd4c0',2:'#8ab6f5',3:'#f2b38a',4:'#d78fd0',5:'#b3b0aa'},GL=n=>n===5?'A-Level Extra':'HSK '+n;
+const LVC={1:'#FFD6A3',2:'#FFB13B',3:'#FF9152',4:'#FF6B57',5:'#b3b0aa'},GL=n=>n===5?'A-Level Extra':'HSK '+n;
 const lvlTag=(n,l)=>`<span class="tag hl" style="--c:${LVC[n]||'#b3b0aa'}">${l}</span>`;
 const exHTML=e=>`<p class="ex"><span lang="zh-Hans">${esc(e.zh)}</span><br><span class="py">${esc(e.py)}</span><br><span class="en">${esc(e.en)}</span></p>`;
 const hasEn=t=>/[A-Za-z]{3}/.test(t);
@@ -488,7 +488,7 @@ const DECO={home:'汉',speaking:'说',setworks:'书',articles:'读',practice:'�
 $$('.tab a,.ib[data-nav],.menu a').forEach(x=>x.classList.toggle('on',x.dataset.nav===(NAMES[top]?top:'home')));$('#mb,#mb2')&&$$('#mb,#mb2').forEach(b=>b.classList.toggle('on',!!$('.menu a.on')));closeMenu();
 if(r==='account')accountInit();if(r==='grammar'&&a[0]){const e=document.getElementById('g-'+a[0]);if(e){e.classList.add('flash');setTimeout(()=>e.scrollIntoView({block:'center'}),60)}}
 if(r==='speaking'&&a[1]){const d=document.getElementById('q-'+a[1]);if(d){d.open=true;setTimeout(()=>d.scrollIntoView({block:'start'}),50)}}else if(KEEPY!==null)scrollTo(0,KEEPY);else scrollTo(0,0);
-tcPass(main);placeGlow();recHist(r,a);document.body.classList.toggle('nopy',!S.py);document.body.classList.toggle('noen',!S.en)}
+tcPass(main);recHist(r,a);document.body.classList.toggle('nopy',!S.py);document.body.classList.toggle('noen',!S.en)}
 let timer;
 /* ---------- selection popup ---------- */
 let pop=null,cur=null,selT;
@@ -696,8 +696,6 @@ const TC_SEL='h1,h2,h3,h4,.btn,button:not(.star),.tag,.card b,.crumb a,.menu a s
 function tcPass(root=document){root.querySelectorAll(TC_SEL).forEach(el=>{if(el.closest('[lang|=zh],textarea,.deco,.read')||(el.tagName==='SUMMARY'&&/[?？]$/.test(el.textContent.trim())))return;
 const nodes=[],w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);for(let n;n=w.nextNode();)if(!n.parentElement.closest('[lang|=zh]')&&n.data.trim())nodes.push(n);if(!nodes.length)return;
 const all=nodes.map(n=>n.data).join(''),out=tcStr(all);if(out===all)return;let p=0;nodes.forEach(n=>{n.data=out.slice(p,p+n.data.length);p+=n.data.length})})}
-function placeGlow(){const d=$('.deco'),r=document.documentElement.style;if(!d){r.setProperty('--dr','0px');return}const b=d.getBoundingClientRect();r.setProperty('--dx',b.left+scrollX+b.width/2+'px');r.setProperty('--dy',b.top+scrollY+b.height/2+'px');r.setProperty('--dr',Math.max(b.width,b.height)*.62+'px')}
-addEventListener('resize',placeGlow);document.fonts?.ready.then(placeGlow);addEventListener('load',placeGlow);
 addEventListener('hashchange',route);route();initAuth();
 
 /* drag and drop for sentence ordering (desktop); taps work everywhere */
@@ -705,7 +703,7 @@ document.addEventListener('dragstart',e=>{const b=e.target.closest?.('[data-ox]'
 document.addEventListener('dragover',e=>{if(e.target.closest?.('[data-zone]')&&EXS?.kind==='order'){e.preventDefault();e.dataTransfer.dropEffect='move'}});
 document.addEventListener('drop',e=>{const z=e.target.closest?.('[data-zone]');if(!z||EXS?.kind!=='order')return;e.preventDefault();const[from,i]=(e.dataTransfer.getData('text/plain')||'').split(':'),n=+i;if(isNaN(n))return;
 EXS.placed=EXS.placed.filter(x=>x!==n);if(z.dataset.zone==='ans'){const t=e.target.closest('[data-pos]'),pos=t?Math.min(+t.dataset.pos,EXS.placed.length):EXS.placed.length;EXS.placed.splice(pos,0,n)}exDraw()});
-/* Colour wash behind the page: three blurred splashes drift on their own and ease toward the pointer at a medium pace. */
+/* Blood Orange streaks behind the page (drawn in style.css): they drift on their own and ease toward the pointer at a medium pace. */
 (()=>{const o=[...document.querySelectorAll('.sky i')];if(!o.length)return;const base=[[-6,-10],[56,6],[26,56]],sp=[[.00031,.00022],[.00025,.00034],[.00036,.0002]],k=[.011,.007,.005],m={x:.5,y:.5},p=o.map(()=>({x:.5,y:.5}));
 if(matchMedia('(prefers-reduced-motion:reduce)').matches){o.forEach((e,i)=>e.style.transform=`translate(${base[i][0]}vw,${base[i][1]}vh)`);return}
 addEventListener('pointermove',e=>{m.x=e.clientX/innerWidth;m.y=e.clientY/innerHeight},{passive:true});

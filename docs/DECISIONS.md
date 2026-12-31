@@ -119,3 +119,12 @@ Source: `Downloads/HANZI_handoff_bundle` (teacher-made notes plus exam-board mat
 
 ## Mobile bar position (Dec 2026)
 The mobile bar stays at the bottom everywhere except the home page. There it sits at the top while unscrolled and glides to the bottom once scrolled (more than 8px). `html.home` is set by `route()` and `html.scrolled` by `barPos()` in `src/app.js`; the menu and search box follow the bar.
+
+## Blood Orange (31 Dec 2026, requested)
+Replaces every colour above; shapes, glass, fonts, grain, glyphs and fire borders are unchanged.
+- HA*NZI now uses Forever's Blood Orange scheme (ForeverHub, `brand/brand-guide.md`). Tokens are at the top of `src/style.css`: `--red` `#C92A1E` (white text on it is 5.5:1), `--rt` `#FF8A5C` for text, `--gold` `#FFA82E`, `--blood` (the brand gradient, for the line under titles) and `--fire` (the turning border).
+- Themes 1 to 4 are scarlet `#FF6B57`, orange `#FF9152`, amber `#FFB13B` and apricot `#FFD6A3`, told apart by lightness as well as hue. All are above 5:1 on the glass. HSK 1 to 4 use the same four, light to deep.
+- The four home tiles share one fire border; only the icon, title and corner wash differ.
+- Background: `#0b0807` with three broad and three thin diagonal streaks, like 8cd.org. The isometric grid and `placeGlow()` are gone. The streaks keep the old drift and pointer movement. They are masked gradients, not blur filters, so moving them is cheap. The static pages show them standing still.
+- Kept: green for correct answers, the teal, blue, pink and grey bank swatches (people choose those as labels), and the logo.
+- Page colour changes must also go in ForeverHub's `public/tree.js` (`bg`), then run `node arrive/make.mjs` there, so that the opening animation from 8cd.org still matches.

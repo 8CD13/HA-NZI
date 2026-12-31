@@ -6,8 +6,8 @@
   "description": "Edexcel A-level Chinese revision",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#202020",
-  "theme_color": "#202020",
+  "background_color": "#0b0807",
+  "theme_color": "#0b0807",
   "icons": [
     {
       "src": "assets/brand/favicon-192.png",

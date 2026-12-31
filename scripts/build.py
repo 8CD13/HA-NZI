@@ -214,7 +214,7 @@ def main():
     (ROOT / 'index.html').write_text(html, encoding='utf-8')
     brand = ['favicon-16.png', 'favicon-32.png', 'favicon-48.png', 'favicon-192.png', 'favicon-512.png', 'favicon.ico', 'apple-touch-icon.png', 'maskable-512.png', 'og-image.png', 'lockup-light.png', 'icon-light.png', 'wordmark-light.png']
     shutil.copytree(ROOT / 'assets/fonts', ROOT / 'dist/assets/fonts', dirs_exist_ok=True)
-    manifest = json.dumps({'id': './', 'lang': 'en-GB', 'name': 'HA*NZI', 'short_name': 'HA*NZI', 'description': 'Edexcel A-level Chinese revision', 'start_url': './', 'display': 'standalone', 'background_color': '#202020', 'theme_color': '#202020',
+    manifest = json.dumps({'id': './', 'lang': 'en-GB', 'name': 'HA*NZI', 'short_name': 'HA*NZI', 'description': 'Edexcel A-level Chinese revision', 'start_url': './', 'display': 'standalone', 'background_color': '#0b0807', 'theme_color': '#0b0807',
                            'icons': [{'src': 'assets/brand/favicon-192.png', 'sizes': '192x192', 'type': 'image/png'}, {'src': 'assets/brand/favicon-512.png', 'sizes': '512x512', 'type': 'image/png'}, {'src': 'assets/brand/maskable-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'maskable'}]}, indent=2)
     (ROOT / 'manifest.webmanifest').write_text(manifest, encoding='utf-8'); (ROOT / 'dist/manifest.webmanifest').write_text(manifest, encoding='utf-8')
     (ROOT / 'dist/assets/brand').mkdir(parents=True, exist_ok=True)
