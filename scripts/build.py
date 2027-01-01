@@ -219,7 +219,7 @@ def main():
     (ROOT / 'manifest.webmanifest').write_text(manifest, encoding='utf-8'); (ROOT / 'dist/manifest.webmanifest').write_text(manifest, encoding='utf-8')
     (ROOT / 'dist/assets/brand').mkdir(parents=True, exist_ok=True)
     for f in brand: shutil.copyfile(ROOT / 'assets/brand' / f, ROOT / 'dist/assets/brand' / f)
-    shutil.copyfile(ROOT / 'assets/arrive.js', ROOT / 'dist/assets/arrive.js')  # Forever's opening animation, made by ForeverHub's arrive/make.mjs
+    shutil.copyfile(ROOT / 'assets/arrive.js', ROOT / 'dist/assets/arrive.js')  # Forever's opening animation, made by Forever's arrive/make.mjs
     if not quiet:
         words = sum(len(''.join(t for _, t in s['body'])) for s in stories)
         print(f'dist/index.html  {len(html.encode())//1024} KB + {len(packs)} packs | {len(stories)} stories ({words} chars) | {len(spk["qs"])} questions | {len(D)} dict entries')
