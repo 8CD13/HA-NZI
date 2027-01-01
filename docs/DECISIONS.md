@@ -130,3 +130,9 @@ Replaces every colour above; shapes, glass, fonts, grain, glyphs and fire border
 - Nunito, Forever's font, replaces Bricolage Grotesque everywhere. Both files are self-hosted: `nunito-latin-ext` holds the pinyin tone marks. Chinese stays in Noto Sans SC.
 - Kept: green for correct answers, the teal, blue, pink and grey bank swatches (people choose those as labels), and the logo.
 - Page colour changes must also go in ForeverHub's `public/tree.js` (`bg`), then run `node arrive/make.mjs` there, so that the opening animation from 8cd.org still matches.
+
+## Forever Accounts (31 December 2026)
+- Replaces the site's own Google sign-in, usernames and pictures (Phase 4, and the username lock and Google picture notes above). They are managed on Forever Hub, 8cd.org. How it works: docs/SETUP_ACCOUNTS.md.
+- Items moved to `hanzi_items` in the shared accounts database. The sync model is unchanged. A new sign-in fetches the whole account once; only changes never sent before are pushed, so changing account on a shared device does not copy one person's work to the other.
+- The profile icon is the Forever Account's picture, else its fruit. `FACES` in `src/app.js` must match the Hub's list.
+- Old accounts are carried over at first sign-in, and the old copy is kept.

@@ -1,7 +1,6 @@
-import { json, getCookie, sha256, sessionCookie, sameOrigin } from '../../_lib.js';
+// POST: ends the session and the Forever sign-in it came from, which also signs this browser out of the other services.
+import { json, fail, signOut, sameOrigin } from '../../_lib.js';
 export async function onRequestPost({ request, env }) {
-  if (!sameOrigin(request)) return json({ error: 'Bad origin' }, 403);
-  const t = getCookie(request, 'hz_session');
-  if (t && env.DB) await env.DB.prepare('DELETE FROM sessions WHERE token_hash = ?1').bind(await sha256(t)).run();
-  return json({ ok: true }, 200, { 'set-cookie': sessionCookie('', 0) });
+  if (!sameOrigin(request)) return fail('Bad origin', 403);
+  return json({ ok: true }, 200, { 'set-cookie': await signOut(env, request) });
 }

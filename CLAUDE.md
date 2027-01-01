@@ -1,6 +1,6 @@
 # HA*NZI - project guide for Claude Code
 
-An all-in-one **Edexcel A-level Chinese (9CN0)** revision site for one student (Connor, Oxbridge applicant). Built as **one self-contained `dist/index.html`**, deployed by GitHub upload to **Cloudflare Pages**. Simplified characters only for now. **Dark mode only** (no light mode yet, by request). Accounts (Google sign-in, sync) are optional; guests keep everything in the browser.
+An all-in-one **Edexcel A-level Chinese (9CN0)** revision site for one student (Connor, Oxbridge applicant). Built as **one self-contained `dist/index.html`**, deployed by GitHub upload to **Cloudflare Pages**. Simplified characters only for now. **Dark mode only** (no light mode yet, by request). Accounts (Forever Accounts, run by 8cd.org) and sync are optional; guests keep everything in the browser.
 
 ## Product rules (decided by the user - do not change without asking)
 1. **All navigation and main content is English.** Only the learning content is Chinese (reading texts, speaking key vocabulary, Chinese examples). Never put Chinese in menus, headings, buttons or explanations. One exception: large faint decorative glyphs behind page headers (`.deco`, `aria-hidden`).
@@ -39,8 +39,8 @@ assets/brand/             logo pack, cut by scripts/make_brand.py (pillow, numpy
 content/swaps.txt         "word|easier;alternatives|note" for the Swap button
 content/resources.json    Resources page data (NOT yet wired into the app - see ROADMAP)
 dict/ (+ dist/dict/)      64 CC-CEDICT shards, fetched lazily by the popup
-functions/api/            Cloudflare Pages Functions (Google login, profile, sync) on D1
-migrations/               D1 schema; manual setup steps in docs/SETUP_ACCOUNTS.md
+functions/api/            Cloudflare Pages Functions (Forever sign-in, sync) on D1
+migrations/               D1 schema; how accounts fit together in docs/SETUP_ACCOUNTS.md
 content/planned/          story backlog (briefs, not yet written)
 assets/                   logo data URIs (.b64) and the brand pack PNG
 scripts/build.py          the whole build; scripts/validate.py content checks
@@ -50,7 +50,7 @@ docs/                     ARCHITECTURE, CONTENT_GUIDE, ROADMAP, DEPLOY, STORY_BA
 
 ## How things work (read docs/ARCHITECTURE.md for detail)
 - Build injects all data as one JSON blob (`<script id="data">`), then `src/content.js` + `src/app.js` run in a single `<script>`. Router is hash-based (`#speaking/1/1.1a`).
-- State is one object `S`, saved to `localStorage['hanzi3']` (vocab bank, notes, marks, passages, read, time, settings). Optional Google sign-in syncs it to D1 via `functions/api` (newest change per key wins; see docs/DECISIONS.md Phase 4).
+- State is one object `S`, saved to `localStorage['hanzi3']` (vocab bank, notes, marks, passages, read, time, settings). Signing in with a Forever Account syncs it to D1 via `functions/api` (newest change per key wins; see "Forever Accounts" in docs/DECISIONS.md).
 - **Dictionary rule that matters:** the popup segments Chinese greedily using only dictionary keys. A non-HSK word is a key only if it has an English gloss (story `glossary` or speaking gloss). Un-glossed compounds are deliberately left out so they split into known parts. `scripts/build.py:seg` must mirror `seg()` in `app.js`.
 - Selection popup (Translate / Swap for easier / Add to bank / Save passage) listens to `selectionchange` with a 500 ms debounce so it works with touch selection. Chips (`.chip`) open the same popup on tap.
 - Anki export: no BOM, **no header row**, comma separated, quote only where needed, `english,chinese,pinyin` or `chinese,pinyin,english`.

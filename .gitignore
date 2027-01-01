@@ -5,3 +5,4 @@ __pycache__/
 test-results/
 data/cedict_raw/
 dist/single.html
+.wrangler/

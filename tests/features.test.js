@@ -7,9 +7,9 @@ const server = http.createServer((q, r) => {
   const url = new URL(q.url, 'http://x'), cookie = q.headers.cookie || '', me = /sid=1/.test(cookie);
   const J = (o, h = {}) => { r.writeHead(200, { 'content-type': 'application/json', ...h }); r.end(JSON.stringify(o)); };
   if (url.pathname === '/') { r.writeHead(200, { 'content-type': 'text/html' }); return r.end(HTML); }
-  if (url.pathname === '/api/config') return J({ configured: true, clientId: 'test' });
-  if (url.pathname === '/api/me') return J({ me: me ? { username: 'tester', name: 'Test User', avatar: null, usernameNext: 0, avatarNext: 0 } : null });
-  if (url.pathname === '/api/auth/google') return J({ me: {} }, { 'set-cookie': 'sid=1; Path=/' });
+  if (url.pathname === '/api/config') return J({ configured: true });
+  if (url.pathname === '/api/me') return J({ me: me ? { username: 'tester', name: 'Test User', picture: null, face: 'a3' } : null });
+  if (url.pathname === '/api/auth/start') { r.writeHead(302, { location: '/?signin=ok#account', 'set-cookie': 'sid=1; Path=/' }); return r.end(); }   // stands in for the trip to Forever Hub and back
   if (url.pathname.startsWith('/packs/')) { const f = path.resolve('dist' + url.pathname); if (!fs.existsSync(f)) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'content-type': 'application/json' }); return r.end(fs.readFileSync(f)); }
   if (url.pathname === '/nope.png') { r.writeHead(404); return r.end(); }
   if (url.pathname === '/api/sync') { let b = ''; q.on('data', c => b += c); q.on('end', () => { const body = JSON.parse(b), now = Date.now();
@@ -146,14 +146,20 @@ const server = http.createServer((q, r) => {
   await p.click('.swp'); await p.waitForTimeout(200);
   ok((await p.$$('.swp')).length === 0 && (await p.evaluate(K => document.querySelector('[data-sp="' + K + '"]').textContent, pick)) === before, 'swap: clicking the gold word restores the original');
 
-  // --- username lock + sign-in row (signed in via fake API)
+  // --- signing in with a Forever Account (fake API)
   const [A, ca] = await mk({ width: 1280, height: 900 });
-  await go(A, 'home'); await A.evaluate(() => fetch('/api/auth/google', { method: 'POST', body: '{}' })); await A.reload(); await A.waitForTimeout(600); await go(A, 'account');
-  ok(await A.evaluate(() => !!document.querySelector('.acct .pl') && document.querySelector('.acct .pl').textContent === 'T'), 'profile icon: first letter when signed in without a picture');
-  await A.evaluate(() => { S.gpic = location.origin + '/nope.png'; renderAcct(); }); await A.waitForTimeout(400);
+  await go(A, 'account'); await A.waitForTimeout(400);
+  ok((await A.textContent('section.signin')).includes('Forever Account'), 'signed out: the account page offers a Forever Account');
+  await A.evaluate(() => { S.syncAt = S.sentAt = 5; persist(); }); await A.click('section.signin a.btn'); await A.waitForSelector('section.prof');
+  ok(!A.url().includes('signin') && A.url().endsWith('#account') && (await A.textContent('body')).includes('Signed in'), 'signing in: lands on the account page with a clean address');
+  ok(await A.evaluate(() => S.syncAt !== 5), 'signing in: starts a full sync');
+  ok(await A.evaluate(() => document.querySelector('.prof a').href === 'https://8cd.org/profile' && !document.querySelector('.prof input')), 'account page: username and picture are managed on Forever Hub');
+  await A.waitForTimeout(500);
+  ok(await A.evaluate(() => !!document.querySelector('.acct .pl') && document.querySelector('.acct .pl').textContent === '🫐'), 'profile icon: the chosen fruit when there is no picture');
+  await A.evaluate(() => { ME.picture = location.origin + '/nope.png'; renderAcct(); }); await A.waitForTimeout(400);
   ok(await A.evaluate(() => !document.querySelector('.acct img') && !!document.querySelector('.acct svg')), 'profile icon: generic icon if the picture fails to load');
-  await A.evaluate(() => { S.gpic = 'data:image/gif;base64,R0lGODlhAQABAIAAAAUEBAAAACwAAAAAAQABAAACAkQBADs='; renderAcct(); });
-  ok(await A.evaluate(() => { const i = document.querySelector('.acct img.pf'); const a = document.querySelector('.acct').getBoundingClientRect(); return i && Math.abs(i.getBoundingClientRect().width - a.width) < 4 && getComputedStyle(i).borderRadius.includes('50%'); }), 'profile icon: round Google picture at icon size');
+  await A.evaluate(() => { ME.picture = 'data:image/gif;base64,R0lGODlhAQABAIAAAAUEBAAAACwAAAAAAQABAAACAkQBADs='; renderAcct(); });
+  ok(await A.evaluate(() => { const i = document.querySelector('.acct img.pf'); const a = document.querySelector('.acct').getBoundingClientRect(); return i && Math.abs(i.getBoundingClientRect().width - a.width) < 4 && getComputedStyle(i).borderRadius.includes('50%'); }), 'profile icon: round picture at icon size');
 
   // --- sync to a second device: vocab, swaps, flashcards, bookmarks, notes, progress
   await A.evaluate(() => { addWord('学习', 'xuéxí', 'to study', '', 'test'); addWord('朋友', 'péngyou', 'friend', '', 'test'); S.marks.push('q:1.1a'); touch('m:q:1.1a'); S.read.push(5); touch('r:5'); S.notes['w:pigeon'] = 'my note'; touch('n:w:pigeon'); S.swaps['1:1'] = [[0, '我', '你']]; touch('w:1:1'); save(); });
@@ -208,10 +214,9 @@ const server = http.createServer((q, r) => {
   ok((await A.textContent('#ankimsg')).startsWith('1 new word sent to Anki, 1 already there'), 'anki: push reports added and skipped: ' + await A.textContent('#ankimsg'));
   await A.unroute('http://127.0.0.1:8765/**'); await A.route('http://127.0.0.1:8765/**', r => r.abort()); await A.click('[data-act="ankitest"]'); await A.waitForTimeout(500);
   ok((await A.textContent('#ankimsg')).includes('Could not reach Anki'), 'anki: clear message when Anki is not reachable');
-  // locked username
-  await A.evaluate(() => { ME.usernameNext = Date.now() + 36e5; }); await go(A, 'account'); await A.evaluate(() => { ME = { ...ME, usernameNext: Date.now() + 36e5 }; route(); });
-  ok(await A.evaluate(() => !!document.querySelector('.lock[data-tip]') && !document.querySelector('[data-act="saveun"]')), 'username: lock icon replaces Save while locked');
-  await A.evaluate(() => { ME = { ...ME, usernameNext: 0 }; route(); }); ok(await A.evaluate(() => !document.getElementById('un') && !!document.querySelector('[data-act="unedit"]')), 'username: hidden behind a Change Username button'); await A.click('[data-act="unedit"]'); ok(await A.evaluate(() => !!document.querySelector('[data-act="saveun"]') && !document.querySelector('.lock')), 'username: Save returns when allowed');
+  // signing out
+  await go(A, 'account'); await A.click('[data-act="logout"]'); await A.waitForSelector('section.signin');
+  ok(await A.evaluate(() => ME === null && !!document.querySelector('.acct svg') && S.vocab.length > 0), 'signing out: back to the guest page, with the words still in this browser');
 
   // --- lazy packs (the split build, as deployed)
   const [Z] = await mk({ width: 1280, height: 900 }); const asked = []; Z.on('request', q => { if (q.url().includes('/packs/')) { const n = q.url().split('/packs/')[1].split('?')[0]; if (!/^(data|app)\.js$/.test(n)) asked.push(n); } });

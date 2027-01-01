@@ -2,91 +2,91 @@
 import { DatabaseSync } from 'node:sqlite';
 import { readFileSync } from 'node:fs';
 import * as L from '../functions/_lib.js';
-import * as google from '../functions/api/auth/google.js';
-import * as profile from '../functions/api/profile.js';
+import * as start from '../functions/api/auth/start.js';
+import * as callback from '../functions/api/auth/callback.js';
 import * as sync from '../functions/api/sync.js';
 import * as me from '../functions/api/me.js';
-import * as uname from '../functions/api/username.js';
 import * as logout from '../functions/api/auth/logout.js';
 
 let fails = 0;
 const ok = (c, m) => { console.log(c ? 'ok  ' : 'FAIL', m); if (!c) fails++; };
 
-// --- D1 shim
-const sqlite = new DatabaseSync(':memory:');
-sqlite.exec(readFileSync(new URL('../migrations/0001_init.sql', import.meta.url), 'utf8'));
-const stmt = (sql, args = []) => ({
-  bind: (...a) => stmt(sql, a),
-  first: async () => sqlite.prepare(sql).get(...args) ?? null,
-  run: async () => { sqlite.prepare(sql).run(...args); return {}; },
-  all: async () => ({ results: sqlite.prepare(sql).all(...args) }),
-  _run: () => sqlite.prepare(sql).run(...args),
-});
-const DB = { prepare: sql => stmt(sql), batch: async ss => { for (const s of ss) s._run(); return []; } };
-
-// --- fake Google: real RSA key, JWT signed with it, fetch stubbed to serve the JWKS
-const kp = await crypto.subtle.generateKey({ name: 'RSASSA-PKCS1-v1_5', modulusLength: 2048, publicExponent: new Uint8Array([1, 0, 1]), hash: 'SHA-256' }, true, ['sign', 'verify']);
-const jwk = { ...(await crypto.subtle.exportKey('jwk', kp.publicKey)), kid: 'k1', alg: 'RS256', use: 'sig' };
-const b64u = b => Buffer.from(b).toString('base64url');
-async function jwt(claims, key = kp.privateKey) {
-  const h = b64u(JSON.stringify({ alg: 'RS256', kid: 'k1' })), p = b64u(JSON.stringify(claims));
-  const sig = await crypto.subtle.sign('RSASSA-PKCS1-v1_5', key, new TextEncoder().encode(h + '.' + p));
-  return h + '.' + p + '.' + b64u(sig);
-}
-const realFetch = globalThis.fetch;
-globalThis.fetch = async u => String(u).includes('oauth2/v3/certs') ? new Response(JSON.stringify({ keys: [jwk] })) : realFetch(u);
-const CID = 'test-client.apps.googleusercontent.com', env = { DB, GOOGLE_CLIENT_ID: CID };
-const good = (sub, extra = {}) => ({ iss: 'https://accounts.google.com', aud: CID, sub, name: 'Test User', exp: Math.floor(Date.now() / 1000) + 600, ...extra });
-
-// --- pure helpers
-ok(L.checkUsername('ab') !== '', 'username: too short rejected');
-ok(L.checkUsername('has space') !== '', 'username: spaces rejected');
-ok(L.checkUsername('Admin') !== '', 'username: reserved word rejected');
-ok(L.checkUsername('sh1t_head') !== '', 'username: basic profanity (leet) rejected');
-ok(L.checkUsername('Connor_99') === '', 'username: valid accepted');
-const webp = 'data:image/webp;base64,' + Buffer.concat([Buffer.from('RIFF'), Buffer.alloc(4), Buffer.from('WEBP'), Buffer.alloc(40)]).toString('base64');
-ok(L.checkAvatar(webp) === '', 'avatar: small webp accepted');
-ok(L.checkAvatar('data:image/png;base64,AAAA') !== '', 'avatar: png rejected');
-ok(L.checkAvatar('data:image/webp;base64,' + Buffer.alloc(70000).toString('base64')) !== '', 'avatar: over 60 KB rejected');
-
-// --- token verification
-ok((await L.verifyGoogle(await jwt(good('s1')), CID)).sub === 's1', 'google token: valid token verifies');
-for (const [name, tok] of [['wrong audience', await jwt(good('s1', { aud: 'other' }))], ['expired', await jwt(good('s1', { exp: 1 }))], ['wrong issuer', await jwt(good('s1', { iss: 'evil.com' }))],
-  ['forged signature', await jwt(good('s1'), (await crypto.subtle.generateKey({ name: 'RSASSA-PKCS1-v1_5', modulusLength: 2048, publicExponent: new Uint8Array([1, 0, 1]), hash: 'SHA-256' }, true, ['sign'])).privateKey)]]) {
-  let threw = false; try { await L.verifyGoogle(tok, CID); } catch { threw = true; }
-  ok(threw, 'google token: ' + name + ' rejected');
-}
+// --- D1 shim: the shared Forever Accounts database, and HA*NZI's own from before it
+const d1 = sqlite => {
+  const stmt = (sql, args = []) => ({
+    bind: (...a) => stmt(sql, a),
+    first: async () => sqlite.prepare(sql).get(...args) ?? null,
+    run: async () => { sqlite.prepare(sql).run(...args); return {}; },
+    all: async () => ({ results: sqlite.prepare(sql).all(...args) }),
+    _run: () => sqlite.prepare(sql).run(...args),
+  });
+  return { prepare: sql => stmt(sql), batch: async ss => { for (const s of ss) s._run(); return []; } };
+};
+const sql = f => readFileSync(new URL('../migrations/' + f, import.meta.url), 'utf8');
+const old = new DatabaseSync(':memory:'), acc = new DatabaseSync(':memory:');
+old.exec(sql('0001_init.sql'));
+// users, sessions and sso_codes belong to Forever Hub; these are the columns the live database has
+acc.exec(`CREATE TABLE users (id TEXT PRIMARY KEY, google_sub TEXT NOT NULL UNIQUE, email TEXT NOT NULL, name TEXT NOT NULL DEFAULT '', created_at INTEGER NOT NULL, last_login INTEGER NOT NULL, username TEXT, username_lc TEXT, username_changed_at INTEGER, avatar TEXT, avatar_img TEXT);
+CREATE UNIQUE INDEX u_name ON users (username_lc);
+CREATE TABLE sessions (id_hash TEXT PRIMARY KEY, user_id TEXT NOT NULL, expires_at INTEGER NOT NULL, family TEXT, app TEXT, device TEXT, created_at INTEGER);
+CREATE TABLE sso_codes (code_hash TEXT PRIMARY KEY, user_id TEXT NOT NULL, family TEXT NOT NULL, device TEXT, app TEXT NOT NULL, expires_at INTEGER NOT NULL);`);
+acc.exec(sql('0002_forever.sql'));
+const env = { ACCOUNTS: d1(acc), DB: d1(old) }, secs = () => Math.floor(Date.now() / 1000);
 
 // --- request helpers
-const URLB = 'https://hanzi.test';
+const URLB = 'https://learnhanzi.uk';
 const req = (path, body, cookie, method = 'POST') => new Request(URLB + path, { method, headers: { 'content-type': 'application/json', origin: URLB, ...(cookie ? { cookie } : {}) }, body: body ? JSON.stringify(body) : undefined });
-async function login(sub) {
-  const r = await google.onRequestPost({ request: req('/api/auth/google', { credential: await jwt(good(sub)) }), env });
-  return { status: r.status, cookie: (r.headers.get('set-cookie') || '').split(';')[0], body: await r.json(), raw: r.headers.get('set-cookie') };
-}
-const A = await login('sub-A'), B = await login('sub-B');
-ok(A.status === 200 && A.cookie.startsWith('hz_session='), 'login: session cookie issued');
+const cookies = r => r.headers.getSetCookie();
+const user = (id, extra = {}) => { const u = { username: null, avatar: null, avatar_img: null, ...extra }; acc.prepare('INSERT INTO users (id, google_sub, email, name, created_at, last_login, username, username_lc, avatar, avatar_img) VALUES (?, ?, ?, ?, 1, 1, ?, ?, ?, ?)').run(id, 'sub-' + id, id + '@example.com', 'Test User', u.username, u.username && u.username.toLowerCase(), u.avatar, u.avatar_img); };
+const code = async (id, o = {}) => { const c = L.random(32); acc.prepare('INSERT INTO sso_codes VALUES (?, ?, ?, ?, ?, ?)').run(await L.sha256(c), id, o.family || 'fam-' + id, 'Chrome on Windows', o.app || 'hanzi', o.expires || secs() + 60); return c; };
+const begin = () => { const r = start.onRequestGet({ request: req('/api/auth/start', null, '', 'GET') }); return { r, state: new URL(r.headers.get('location')).searchParams.get('state'), jar: cookies(r)[0].split(';')[0] }; };
+const finish = (q, jar, e = env) => callback.onRequestGet({ request: req('/api/auth/callback?' + q, null, jar, 'GET'), env: e });
+const result = r => new URL(r.headers.get('location'), URLB).searchParams.get('signin');
+async function login(id, o) { const b = begin(), r = await finish(`code=${await code(id, o)}&state=${b.state}`, b.jar), raw = cookies(r).find(c => c.startsWith('hz_session=')) || ''; return { r, raw, cookie: raw.split(';')[0] }; }
+const who = async c => (await (await me.onRequestGet({ request: req('/api/me', null, c, 'GET'), env })).json()).me;
+
+// --- signing in through Forever Hub
+user('A', { username: 'Ay', avatar: 'a3' }); user('B');
+const b0 = begin();
+ok(/^https:\/\/8cd\.org\/authorize\?app=hanzi&state=[0-9a-f]{32}$/.test(b0.r.headers.get('location')) && /HttpOnly; Secure; SameSite=Lax/.test(cookies(b0.r)[0]), 'start: goes to Forever Hub with a state kept in a cookie');
+ok(start.onRequestGet({ request: new Request('https://www.learnhanzi.uk/api/auth/start') }).headers.get('location') === URLB + '/api/auth/start', 'start: www begins again on the main address');
+const A = await login('A'), B = await login('B');
+ok(result(A.r) === 'ok' && /^hz_session=[0-9a-f]{64}$/.test(A.cookie), 'login: session cookie issued');
 ok(/HttpOnly/.test(A.raw) && /Secure/.test(A.raw) && /SameSite=Lax/.test(A.raw), 'login: cookie is HttpOnly, Secure, SameSite=Lax');
-ok((await (await google.onRequestPost({ request: req('/api/auth/google', { credential: 'x.y.z' }), env })).json()).error !== undefined, 'login: garbage token rejected');
-ok((await (await me.onRequestGet({ request: req('/api/me', null, A.cookie, 'GET'), env })).json()).me.name === 'Test User', 'me: returns the signed-in user');
-ok((await (await me.onRequestGet({ request: req('/api/me', null, '', 'GET'), env })).json()).me === null, 'me: null without a session');
+ok(JSON.stringify(await who(A.cookie)) === JSON.stringify({ username: 'Ay', name: 'Test User', picture: null, face: 'a3' }), 'me: the Forever name and picture, and no email address');
+ok(await who('') === null && await who('hz_session=' + '0'.repeat(64)) === null, 'me: null without a session');
+{ const b = begin(), c = await code('A'), q = `code=${c}&state=${b.state}`;
+  ok(result(await finish(q, '')) === 'failed' && result(await finish(q, 'hz_oauth=' + 'a'.repeat(32))) === 'failed', 'login: refused if the state is not the one this browser was given');
+  ok(result(await finish(q, b.jar)) === 'ok' && result(await finish(q, b.jar)) === 'failed', 'login: a code works once');
+  ok(result((await login('A', { app: 'vetted' })).r) === 'failed', "login: another service's code refused");
+  ok(result((await login('A', { expires: secs() - 1 })).r) === 'failed', 'login: an old code refused');
+  ok(result(await finish('error=cancelled&state=' + b.state, b.jar)) === 'cancelled', 'login: cancelling is passed on'); }
+acc.prepare("INSERT INTO sessions VALUES (?, 'A', ?, 'x', 'vetted', '', 1)").run(await L.sha256('f'.repeat(64)), secs() + 99);
+ok(await who('hz_session=' + 'f'.repeat(64)) === null, "me: another service's session is no good here");
 const evil = new Request(URLB + '/api/sync', { method: 'POST', headers: { origin: 'https://evil.example', cookie: A.cookie }, body: '{}' });
 ok((await sync.onRequestPost({ request: evil, env })).status === 403, 'sync: cross-origin POST refused');
 
-// --- username: validation, uniqueness (case-insensitive), 24 hour limit
-const setName = (c, n) => profile.onRequestPost({ request: req('/api/profile', { username: n }, c), env });
-ok((await setName(A.cookie, 'Connor_99')).status === 200, 'profile: first username is accepted');
-ok((await setName(B.cookie, 'connor_99')).status === 409, 'profile: same name in another case is taken (NOCASE unique)');
-ok((await setName(A.cookie, 'Another_1')).status === 429, 'profile: second change within 24 hours refused');
-sqlite.prepare('UPDATE users SET username_changed_at = ? WHERE google_sub = ?').run(Date.now() - 25 * 3600 * 1000, 'sub-A');
-ok((await setName(A.cookie, 'Another_1')).status === 200, 'profile: change allowed after 24 hours');
-const chk = async (c, n) => (await (await uname.onRequestGet({ request: req('/api/username?name=' + n, null, c, 'GET'), env })).json());
-ok((await chk(B.cookie, 'another_1')).available === false, 'availability check: taken name reported');
-ok((await chk(B.cookie, 'FreshName')).available === true, 'availability check: free name reported');
-ok((await setName(B.cookie, 'fuck_you')).status === 400, 'profile: profanity refused');
-const me2 = await (await profile.onRequestPost({ request: req('/api/profile', { avatar: webp }, A.cookie), env })).json();
-ok(me2.me.avatar === webp && me2.me.avatarNext > Date.now(), 'profile: avatar saved and next-change time returned');
-ok((await profile.onRequestPost({ request: req('/api/profile', { avatar: webp }, A.cookie), env })).status === 429, 'profile: second avatar change within 24 hours refused');
+// --- carrying over an account from before Forever
+const pic = 'data:image/webp;base64,AAAA', before = (sub, name) => old.prepare('INSERT INTO users (google_sub, name, username, avatar, created_at) VALUES (?, ?, ?, ?, 1) RETURNING id').get(sub, 'Old', name, pic).id;
+const had = (id, k, d, u, x = 0) => old.prepare('INSERT INTO items VALUES (?, ?, ?, ?, 5, ?)').run(id, k, JSON.stringify(d), u, x);
+const oc = before('sub-C', 'Cee_1'), od = before('sub-D', 'ay'), other = before('sub-Z', 'Zed');
+for (let i = 0; i < 1500; i++) had(oc, 'n:' + i, '笔记'.repeat(200) + i, 10);
+had(oc, 'v:好', { c: '好', e: 'old' }, 10); had(oc, 'm:gone', null, 10, 1); had(oc, 's:gpic', 'https://example.com/p', 10); had(od, 'v:你', { c: '你' }, 10); had(other, 'v:他', { c: '他' }, 10);
+user('C'); user('D', { avatar_img: 'data:image/jpeg;base64,BBBB' });
+acc.prepare("INSERT INTO hanzi_items VALUES ('C', 'v:好', '{\"c\":\"好\",\"e\":\"newer\"}', 20, 1, 0)").run();
+const down = await login('C', {}).then(async () => 0, e => e);   // a normal first sign-in
+const has = id => acc.prepare('SELECT COUNT(*) n FROM hanzi_items WHERE user_id = ?').get(id).n, row = (id, k) => acc.prepare('SELECT * FROM hanzi_items WHERE user_id = ? AND k = ?').get(id, k);
+ok(down === 0 && has('C') === 1502, 'carry over: everything arrives, without the old Google picture link (' + has('C') + ')');
+ok(row('C', 'n:7').data === JSON.stringify('笔记'.repeat(200) + 7) && row('C', 'm:gone').deleted === 1, 'carry over: contents and deletions are intact');
+ok(JSON.parse(row('C', 'v:好').data).e === 'newer', 'carry over: does not overwrite something newer');
+const cu = acc.prepare("SELECT * FROM users WHERE id = 'C'").get(); ok(cu.username === 'Cee_1' && cu.username_lc === 'cee_1' && cu.avatar_img === pic, 'carry over: username and picture fill the gaps');
+ok(old.prepare('SELECT COUNT(*) n FROM items WHERE user_id = ?').get(oc).n === 1503 && old.prepare('SELECT google_sub g FROM users WHERE id = ?').get(oc).g === 'moved:sub-C', 'carry over: the old copy is kept and marked as moved');
+acc.prepare("DELETE FROM hanzi_items WHERE user_id = 'C'").run(); await login('C'); ok(has('C') === 0, 'carry over: happens once');
+const D = await login('D'), du = await who(D.cookie); ok(du.username === null && du.picture === 'data:image/jpeg;base64,BBBB' && has('D') === 1, 'carry over: a taken username is left out, and a Forever picture is kept');
+ok(old.prepare("SELECT COUNT(*) n FROM users WHERE google_sub = 'sub-Z'").get().n === 1, "carry over: nobody else's account is touched");
+user('E'); before('sub-E', 'Eee'); const broken = { ACCOUNTS: env.ACCOUNTS, DB: { prepare: s => /FROM items/.test(s) ? { bind: () => ({ all: async () => { throw new Error('down'); } }) } : env.DB.prepare(s) } };
+{ const b = begin(), log = console.error; console.error = () => {}; const r = await finish(`code=${await code('E')}&state=${b.state}`, b.jar, broken); console.error = log;
+  ok(result(r) === 'ok' && old.prepare("SELECT COUNT(*) n FROM users WHERE google_sub = 'sub-E'").get().n === 1, 'carry over: if it fails, sign-in still works and it is left for next time'); }
 
 // --- sync: newest updated_at wins, deletions propagate, users are isolated
 const push = async (c, since, items) => await (await sync.onRequestPost({ request: req('/api/sync', { since, items }, c), env })).json();
@@ -105,9 +105,12 @@ ok((await push(A.cookie, 0, [{ k: 'bad key', d: 1, u: t0 }])).items.every(i => i
 const rd = await push(A.cookie, r4.now + 1000, []);
 ok(rd.items.length === 0, 'sync: pulling since the last timestamp returns only newer changes');
 
-// --- logout invalidates the session
+// --- signing out ends the whole Forever sign-in, here and on the other services
+acc.prepare("INSERT INTO sessions VALUES ('hub', 'A', ?, 'fam-A', 'hub', '', 1), ('else', 'A', ?, 'fam-2', 'hub', '', 1)").run(secs() + 99, secs() + 99);
 await logout.onRequestPost({ request: req('/api/auth/logout', {}, A.cookie), env });
-ok((await (await me.onRequestGet({ request: req('/api/me', null, A.cookie, 'GET'), env })).json()).me === null, 'logout: session no longer valid');
+ok(await who(A.cookie) === null, 'logout: session no longer valid');
+ok(acc.prepare("SELECT GROUP_CONCAT(id_hash) g FROM sessions WHERE id_hash IN ('hub', 'else')").get().g === 'else', 'logout: ends that Forever sign-in and no other');
+ok(await who(B.cookie) !== null, 'logout: other people stay signed in');
 ok((await sync.onRequestPost({ request: req('/api/sync', { since: 0, items: [] }, A.cookie), env })).status === 401, 'sync: 401 after logout');
 
 console.log(fails ? `\n${fails} FAILURE(S)` : '\nALL PASSED'); process.exit(fails ? 1 : 0);

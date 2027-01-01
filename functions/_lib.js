@@ -1,86 +1,80 @@
 // Shared helpers for the account API (Cloudflare Pages Functions + D1). Not a route: no onRequest export.
-export const DAY = 24 * 60 * 60 * 1000;
-const enc = new TextEncoder();
+// Accounts are Forever Accounts, run by Forever Hub (8cd.org). ACCOUNTS is the database all its services share: users, sessions, sso_codes, and our hanzi_items.
+// DB is HA*NZI's own database from before Forever. It is only used to carry an old account over (see claim).
+const COOKIE = 'hz_session', DAYS = 30;
+const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
+export const sha256 = async s => hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)));
+export const random = n => hex(crypto.getRandomValues(new Uint8Array(n)));
+const secs = () => Math.floor(Date.now() / 1000);   // the shared tables count in seconds
 
 export const json = (o, status = 200, headers = {}) =>
   new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store', ...headers } });
 export const fail = (error, status = 400) => json({ error }, status);
-export const configured = env => !!(env.DB && env.GOOGLE_CLIENT_ID);
-
-export async function sha256(s) {
-  const b = await crypto.subtle.digest('SHA-256', enc.encode(s));
-  return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
-}
-export const randomToken = () => [...crypto.getRandomValues(new Uint8Array(32))].map(x => x.toString(16).padStart(2, '0')).join('');
+export const configured = env => !!env.ACCOUNTS;
 
 export function getCookie(request, name) {
   const m = (request.headers.get('cookie') || '').split(/;\s*/).find(c => c.startsWith(name + '='));
-  return m ? m.slice(name.length + 1) : null;
+  return m ? m.slice(name.length + 1) : '';
 }
-export const sessionCookie = (token, maxAge) =>
-  `hz_session=${token}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${maxAge}`;
+const sessionCookie = (token, maxAge) => `${COOKIE}=${token}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${maxAge}`;
 
 /** State-changing requests must come from this site (the cookie is SameSite=Lax as well). */
 export function sameOrigin(request) {
   const o = request.headers.get('origin');
-  return !o || new URL(o).host === new URL(request.url).host;
+  return !o || o === new URL(request.url).origin;
 }
 
 export async function currentUser(request, env) {
-  const t = getCookie(request, 'hz_session');
-  if (!t || !env.DB) return null;
-  return await env.DB.prepare(
-    'SELECT u.* FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.token_hash = ?1 AND s.expires_at > ?2'
-  ).bind(await sha256(t), Date.now()).first();
+  const t = getCookie(request, COOKIE);
+  if (!/^[0-9a-f]{64}$/.test(t) || !env.ACCOUNTS) return null;
+  return env.ACCOUNTS.prepare(
+    "SELECT u.id, u.name, u.username, u.avatar, u.avatar_img FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.id_hash = ?1 AND s.app = 'hanzi' AND s.expires_at > ?2"
+  ).bind(await sha256(t), secs()).first();
+}
+// picture: an uploaded one, if any. face: the chosen fruit, "a0" to "a11".
+export const publicUser = u => ({ username: u.username, name: u.name, picture: u.avatar_img || null, face: u.avatar || null });
+
+/** Uses up one of Forever Hub's codes. Deleting the row as it is read makes a code work once. */
+export const redeem = async (env, code) => env.ACCOUNTS.prepare(
+  "DELETE FROM sso_codes WHERE code_hash = ?1 AND app = 'hanzi' AND expires_at > ?2 RETURNING user_id, family, device"
+).bind(await sha256(code), secs()).first();
+
+/** The family ties this session to the Forever sign-in it came from, so signing out of one ends them all. */
+export async function signIn(env, from) {
+  const t = random(32), now = secs(), age = DAYS * 86400;
+  await env.ACCOUNTS.prepare("INSERT INTO sessions (id_hash, user_id, expires_at, family, app, device, created_at) VALUES (?1, ?2, ?3, ?4, 'hanzi', ?5, ?6)")
+    .bind(await sha256(t), from.user_id, now + age, from.family, from.device, now).run();
+  return sessionCookie(t, age);
+}
+export async function signOut(env, request) {
+  const t = getCookie(request, COOKIE);
+  if (t && env.ACCOUNTS) await env.ACCOUNTS.prepare('DELETE FROM sessions WHERE id_hash = ?1 OR family = (SELECT family FROM sessions WHERE id_hash = ?1)').bind(await sha256(t)).run();
+  return sessionCookie('', 0);
 }
 
-export const publicUser = u => ({
-  username: u.username, name: u.name, avatar: u.avatar,
-  usernameNext: u.username_changed_at ? u.username_changed_at + DAY : 0,
-  avatarNext: u.avatar_changed_at ? u.avatar_changed_at + DAY : 0,
-});
-
-/* ---- usernames ---- */
-const RESERVED = new Set(['admin', 'administrator', 'root', 'support', 'hanzi', 'hanzi_admin', 'moderator', 'mod', 'staff', 'system',
-  'null', 'undefined', 'api', 'www', 'help', 'official', 'login', 'logout', 'signin', 'signup', 'account', 'me', 'anonymous', 'guest', 'owner']);
-// Basic block list only. It will not catch everything; report abuse by hand.
-const BAD = ['fuck', 'shit', 'cunt', 'bitch', 'nigg', 'fag', 'rape', 'nazi', 'whore', 'slut', 'dick', 'cock', 'pussy', 'twat', 'wank', 'bastard'];
-export function checkUsername(name) {
-  if (typeof name !== 'string' || !/^[A-Za-z0-9_]{3,20}$/.test(name)) return 'Use 3 to 20 letters, numbers or underscores.';
-  const low = name.toLowerCase();
-  if (RESERVED.has(low)) return 'That username is reserved.';
-  const flat = low.replace(/_/g, '').replace(/0/g, 'o').replace(/[1!]/g, 'i').replace(/3/g, 'e').replace(/4/g, 'a').replace(/5/g, 's');
-  if (BAD.some(b => flat.includes(b))) return 'Please choose a different username.';
-  return '';
-}
-
-/* ---- avatars: a small WebP data URL, at most 60 KB ---- */
-export function checkAvatar(url) {
-  const m = /^data:image\/webp;base64,([A-Za-z0-9+/]+=*)$/.exec(url || '');
-  if (!m) return 'The picture must be a WebP image.';
-  const bytes = Math.floor(m[1].length * 3 / 4) - (m[1].endsWith('==') ? 2 : m[1].endsWith('=') ? 1 : 0);
-  if (bytes > 60 * 1024) return 'The picture is too big (60 KB at most).';
-  const head = atob(m[1].slice(0, 24));
-  if (head.slice(0, 4) !== 'RIFF' || head.slice(8, 12) !== 'WEBP') return 'That is not a valid WebP image.';
-  return '';
-}
-
-/* ---- Google ID token: verify the RS256 signature against Google's keys, then the claims ---- */
-const b64uBytes = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/').padEnd(Math.ceil(s.length / 4) * 4, '=')), c => c.charCodeAt(0));
-const b64uJson = s => JSON.parse(new TextDecoder().decode(b64uBytes(s)));
-export async function verifyGoogle(idToken, clientId, fetchFn = fetch) {
-  const parts = String(idToken || '').split('.');
-  if (parts.length !== 3) throw new Error('Bad token');
-  const header = b64uJson(parts[0]), p = b64uJson(parts[1]);
-  if (header.alg !== 'RS256') throw new Error('Bad token');
-  const jwks = await (await fetchFn('https://www.googleapis.com/oauth2/v3/certs')).json();
-  const jwk = jwks.keys.find(k => k.kid === header.kid);
-  if (!jwk) throw new Error('Unknown signing key');
-  const key = await crypto.subtle.importKey('jwk', jwk, { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' }, false, ['verify']);
-  if (!(await crypto.subtle.verify('RSASSA-PKCS1-v1_5', key, b64uBytes(parts[2]), enc.encode(parts[0] + '.' + parts[1])))) throw new Error('Bad signature');
-  if (p.aud !== clientId) throw new Error('Wrong audience');
-  if (!['accounts.google.com', 'https://accounts.google.com'].includes(p.iss)) throw new Error('Wrong issuer');
-  if (!(p.exp * 1000 > Date.now())) throw new Error('Token expired');
-  if (!p.sub) throw new Error('No subject');
-  return p;
+/** Moves an account from before Forever into the shared database, the first time its owner signs in: the same Google account means the same person.
+    The old copy stays where it is. It is marked as moved only once everything has arrived, so if anything fails the next sign-in tries again. */
+export async function claim(env, userId) {
+  if (!env.DB) return;
+  const u = await env.ACCOUNTS.prepare('SELECT google_sub, username, avatar_img FROM users WHERE id = ?1').bind(userId).first();
+  const old = u && await env.DB.prepare('SELECT * FROM users WHERE google_sub = ?1').bind(u.google_sub).first();
+  if (!old) return;
+  const rows = (await env.DB.prepare("SELECT k, data, updated_at, deleted FROM items WHERE user_id = ?1 AND k != 's:gpic'").bind(old.id).all()).results;
+  const now = Date.now();
+  for (let i = 0; i < rows.length;) {
+    const part = [];   // one statement for many rows, up to about 500 KB
+    for (let size = 0; i < rows.length && size < 5e5; i++) { const r = rows[i]; part.push([r.k, r.data, r.updated_at, r.deleted]); size += (r.data || '').length + r.k.length + 40; }
+    await env.ACCOUNTS.prepare(
+      `INSERT INTO hanzi_items (user_id, k, data, updated_at, rev, deleted)
+       SELECT ?1, json_extract(value, '$[0]'), json_extract(value, '$[1]'), json_extract(value, '$[2]'), ?3, json_extract(value, '$[3]') FROM json_each(?2) WHERE true
+       ON CONFLICT(user_id, k) DO UPDATE SET data = excluded.data, updated_at = excluded.updated_at, rev = excluded.rev, deleted = excluded.deleted
+       WHERE excluded.updated_at > hanzi_items.updated_at`
+    ).bind(userId, JSON.stringify(part), now).run();
+  }
+  const there = await env.ACCOUNTS.prepare('SELECT COUNT(*) AS n FROM hanzi_items WHERE user_id = ?1 AND k IN (SELECT value FROM json_each(?2))').bind(userId, JSON.stringify(rows.map(r => r.k))).first();
+  if (there.n !== rows.length) throw new Error(`Only ${there.n} of ${rows.length} items arrived`);
+  // Their old username and picture, if they have none on Forever. A username someone else has since taken is left out.
+  if (old.username && !u.username) await env.ACCOUNTS.prepare('UPDATE users SET username = ?1, username_lc = ?2 WHERE id = ?3 AND username IS NULL').bind(old.username, old.username.toLowerCase(), userId).run().catch(() => {});
+  if (old.avatar && !u.avatar_img && old.avatar.length <= 60000) await env.ACCOUNTS.prepare('UPDATE users SET avatar_img = ?1 WHERE id = ?2').bind(old.avatar, userId).run();
+  await env.DB.prepare("UPDATE users SET google_sub = 'moved:' || google_sub WHERE id = ?1").bind(old.id).run();
 }
