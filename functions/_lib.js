@@ -1,5 +1,5 @@
 // Shared helpers for the account API (Cloudflare Pages Functions + D1). Not a route: no onRequest export.
-// Accounts are Forever Accounts, run by Forever Hub (8cd.org). ACCOUNTS is the database all its services share: users, sessions, sso_codes, and our hanzi_items.
+// Accounts are Forever Accounts, run by Forever (8cd.org). ACCOUNTS is the database all its services share: users, sessions, sso_codes, and our hanzi_items.
 // DB is HA*NZI's own database from before Forever. It is only used to carry an old account over (see claim).
 const COOKIE = 'hz_session', DAYS = 30;
 const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
@@ -34,7 +34,7 @@ export async function currentUser(request, env) {
 // picture: an uploaded one, if any. face: the chosen fruit, "a0" to "a11".
 export const publicUser = u => ({ username: u.username, name: u.name, picture: u.avatar_img || null, face: u.avatar || null });
 
-/** Uses up one of Forever Hub's codes. Deleting the row as it is read makes a code work once. */
+/** Uses up one of Forever's codes. Deleting the row as it is read makes a code work once. */
 export const redeem = async (env, code) => env.ACCOUNTS.prepare(
   "DELETE FROM sso_codes WHERE code_hash = ?1 AND app = 'hanzi' AND expires_at > ?2 RETURNING user_id, family, device"
 ).bind(await sha256(code), secs()).first();

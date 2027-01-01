@@ -1,6 +1,6 @@
 # Accounts
 
-HA*NZI uses **Forever Accounts**, run by Forever Hub (https://8cd.org, the `ForeverHub` repo). The Hub handles Google, usernames, pictures and deleting an account. This site only asks "who is this?" and stores what they study. Guests need no account.
+HA*NZI uses **Forever Accounts**, run by Forever (https://8cd.org, the `ForeverHub` repo). The Hub handles Google, usernames, pictures and deleting an account. This site only asks "who is this?" and stores what they study. Guests need no account.
 
 ## How signing in works
 1. `/api/auth/start` sends the browser to `https://8cd.org/authorize?app=hanzi&state=...` and remembers the state in a cookie.

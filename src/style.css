@@ -40,7 +40,7 @@ main section{margin:.8rem 0;padding:1rem 1.2rem;border-radius:var(--r-md);border
 
 .card:after{content:'→';position:absolute;right:.9rem;top:.8rem;color:var(--c);opacity:.8}
 .card b{display:block;font-size:1.1rem;color:var(--c);margin-bottom:.2rem;padding-right:1.5rem}.card:hover{transform:translateY(-2px);background:var(--s2)}
-.sq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;max-width:34rem}
+.sq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
 .sq .card{aspect-ratio:1;display:flex;flex-direction:column;justify-content:flex-start;gap:1.2rem;border-radius:var(--r-lg);padding:1.2rem;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 22%,var(--s1)),var(--s1) 70%);border-color:color-mix(in srgb,var(--c) 45%,transparent);box-shadow:var(--sh2)}.sq .card:before,.sq .card:after{display:none}
 .sq svg.i{width:34px;height:34px;color:var(--c)}.sq p{margin:.2rem 0;font-size:.9rem;color:#dedbd6}
 .cards.two{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:1.6rem 0 1rem}.hero h1:after{display:none}.hero p{font-size:1.15rem;max-width:36rem;color:#dedbd6}
@@ -216,7 +216,6 @@ header.top,.tab,.pop,.menu{background:var(--glass),rgba(24,17,15,.62)}
 @media(prefers-reduced-motion:reduce){.sq .card:before{animation:none}}
 .btn{background:rgba(255,236,220,.07);border-color:var(--glass-line);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}.btn.on,.btn.red{background:var(--red)}
 
-.sq{margin-left:auto;margin-right:auto}
 .sq .card{box-shadow:0 0 30px color-mix(in srgb,var(--c) 32%,transparent),inset 0 1px 0 rgba(255,240,225,.14)}
 
 /* bank: bottom selection bar (liquid glass) */
@@ -230,8 +229,8 @@ header.top,.tab,.pop,.menu{background:var(--glass),rgba(24,17,15,.62)}
 
 .btn.bkc{border-color:var(--bc);background:color-mix(in srgb,var(--bc) 20%,transparent)}.btn.bkc.on{background:color-mix(in srgb,var(--bc) 62%,#000);color:#fff}
 .bksw{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.7rem 0}.swb{width:2.1rem;height:2.1rem;border-radius:50%;border:2px solid transparent;cursor:pointer;padding:0}.swb.on{border-color:#fff;box-shadow:0 0 0 2px rgba(0,0,0,.5)}
-/* home tiles: wide and condensed instead of square (still 2x2, centred) */
-.sq .card{aspect-ratio:2/1;gap:.5rem;padding:1rem 1.2rem}.sq svg.i{width:28px;height:28px}
+/* home tiles: 2x2, as wide as the rest of the page */
+.sq .card{aspect-ratio:auto;min-height:8.5rem;gap:.5rem;padding:1rem 1.2rem}.sq svg.i{width:28px;height:28px}
 @media(max-width:640px){.sq .card{aspect-ratio:auto;min-height:7.6rem;gap:.35rem;padding:.7rem .8rem}.sq svg.i{width:24px;height:24px}}
 
 footer a[href^=mailto]{display:inline-block;padding:.5rem .4rem;margin:0;text-decoration:underline;font-weight:700}

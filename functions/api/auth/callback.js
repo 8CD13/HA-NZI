@@ -1,4 +1,4 @@
-// GET ?code=&state=: swaps Forever Hub's single-use code for a session here.
+// GET ?code=&state=: swaps Forever's single-use code for a session here.
 import { getCookie, redeem, signIn, claim, configured } from '../../_lib.js';
 export async function onRequestGet({ request, env }) {
   const q = new URL(request.url).searchParams, code = q.get('code'), state = q.get('state'), sent = getCookie(request, 'hz_oauth');

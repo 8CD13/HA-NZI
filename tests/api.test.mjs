@@ -25,7 +25,7 @@ const d1 = sqlite => {
 const sql = f => readFileSync(new URL('../migrations/' + f, import.meta.url), 'utf8');
 const old = new DatabaseSync(':memory:'), acc = new DatabaseSync(':memory:');
 old.exec(sql('0001_init.sql'));
-// users, sessions and sso_codes belong to Forever Hub; these are the columns the live database has
+// users, sessions and sso_codes belong to Forever; these are the columns the live database has
 acc.exec(`CREATE TABLE users (id TEXT PRIMARY KEY, google_sub TEXT NOT NULL UNIQUE, email TEXT NOT NULL, name TEXT NOT NULL DEFAULT '', created_at INTEGER NOT NULL, last_login INTEGER NOT NULL, username TEXT, username_lc TEXT, username_changed_at INTEGER, avatar TEXT, avatar_img TEXT);
 CREATE UNIQUE INDEX u_name ON users (username_lc);
 CREATE TABLE sessions (id_hash TEXT PRIMARY KEY, user_id TEXT NOT NULL, expires_at INTEGER NOT NULL, family TEXT, app TEXT, device TEXT, created_at INTEGER);
@@ -45,10 +45,10 @@ const result = r => new URL(r.headers.get('location'), URLB).searchParams.get('s
 async function login(id, o) { const b = begin(), r = await finish(`code=${await code(id, o)}&state=${b.state}`, b.jar), raw = cookies(r).find(c => c.startsWith('hz_session=')) || ''; return { r, raw, cookie: raw.split(';')[0] }; }
 const who = async c => (await (await me.onRequestGet({ request: req('/api/me', null, c, 'GET'), env })).json()).me;
 
-// --- signing in through Forever Hub
+// --- signing in through Forever
 user('A', { username: 'Ay', avatar: 'a3' }); user('B');
 const b0 = begin();
-ok(/^https:\/\/8cd\.org\/authorize\?app=hanzi&state=[0-9a-f]{32}$/.test(b0.r.headers.get('location')) && /HttpOnly; Secure; SameSite=Lax/.test(cookies(b0.r)[0]), 'start: goes to Forever Hub with a state kept in a cookie');
+ok(/^https:\/\/8cd\.org\/authorize\?app=hanzi&state=[0-9a-f]{32}$/.test(b0.r.headers.get('location')) && /HttpOnly; Secure; SameSite=Lax/.test(cookies(b0.r)[0]), 'start: goes to Forever with a state kept in a cookie');
 ok(start.onRequestGet({ request: new Request('https://www.learnhanzi.uk/api/auth/start') }).headers.get('location') === URLB + '/api/auth/start', 'start: www begins again on the main address');
 const A = await login('A'), B = await login('B');
 ok(result(A.r) === 'ok' && /^hz_session=[0-9a-f]{64}$/.test(A.cookie), 'login: session cookie issued');

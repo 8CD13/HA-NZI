@@ -1,4 +1,4 @@
-// GET: asks Forever Hub (8cd.org) who this is. The answer comes back to ./callback.js, always on learnhanzi.uk, so www and pages.dev go there first.
+// GET: asks Forever (8cd.org) who this is. The answer comes back to ./callback.js, always on learnhanzi.uk, so www and pages.dev go there first.
 import { random } from '../../_lib.js';
 export function onRequestGet({ request }) {
   const host = new URL(request.url).hostname;

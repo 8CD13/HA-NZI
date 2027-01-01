@@ -1,6 +1,6 @@
 -- HA*NZI's data in the shared Forever Accounts database ("wikinova"), keyed by the Forever user id. Run once:
 --   npx wrangler d1 execute wikinova --remote --file migrations/0002_forever.sql
--- Forever Hub empties this table for a user when they delete their account (src/apps.js there).
+-- Forever empties this table for a user when they delete their account (src/apps.js there).
 CREATE TABLE IF NOT EXISTS hanzi_items (
   user_id TEXT NOT NULL,
   k TEXT NOT NULL,                  -- see functions/api/sync.js for the key types

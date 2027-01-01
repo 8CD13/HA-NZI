@@ -9,7 +9,7 @@ const server = http.createServer((q, r) => {
   if (url.pathname === '/') { r.writeHead(200, { 'content-type': 'text/html' }); return r.end(HTML); }
   if (url.pathname === '/api/config') return J({ configured: true });
   if (url.pathname === '/api/me') return J({ me: me ? { username: 'tester', name: 'Test User', picture: null, face: 'a3' } : null });
-  if (url.pathname === '/api/auth/start') { r.writeHead(302, { location: '/?signin=ok#account', 'set-cookie': 'sid=1; Path=/' }); return r.end(); }   // stands in for the trip to Forever Hub and back
+  if (url.pathname === '/api/auth/start') { r.writeHead(302, { location: '/?signin=ok#account', 'set-cookie': 'sid=1; Path=/' }); return r.end(); }   // stands in for the trip to Forever and back
   if (url.pathname.startsWith('/packs/')) { const f = path.resolve('dist' + url.pathname); if (!fs.existsSync(f)) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'content-type': 'application/json' }); return r.end(fs.readFileSync(f)); }
   if (url.pathname === '/nope.png') { r.writeHead(404); return r.end(); }
   if (url.pathname === '/api/sync') { let b = ''; q.on('data', c => b += c); q.on('end', () => { const body = JSON.parse(b), now = Date.now();
@@ -153,7 +153,7 @@ const server = http.createServer((q, r) => {
   await A.evaluate(() => { S.syncAt = S.sentAt = 5; persist(); }); await A.click('section.signin a.btn'); await A.waitForSelector('section.prof');
   ok(!A.url().includes('signin') && A.url().endsWith('#account') && (await A.textContent('body')).includes('Signed in'), 'signing in: lands on the account page with a clean address');
   ok(await A.evaluate(() => S.syncAt !== 5), 'signing in: starts a full sync');
-  ok(await A.evaluate(() => document.querySelector('.prof a').href === 'https://8cd.org/profile' && !document.querySelector('.prof input')), 'account page: username and picture are managed on Forever Hub');
+  ok(await A.evaluate(() => document.querySelector('.prof a').href === 'https://8cd.org/profile' && !document.querySelector('.prof input')), 'account page: username and picture are managed on Forever');
   await A.waitForTimeout(500);
   ok(await A.evaluate(() => !!document.querySelector('.acct .pl') && document.querySelector('.acct .pl').textContent === '🫐'), 'profile icon: the chosen fruit when there is no picture');
   await A.evaluate(() => { ME.picture = location.origin + '/nope.png'; renderAcct(); }); await A.waitForTimeout(400);
