@@ -8,7 +8,7 @@
 6. **Privacy** tab: paste the answers below. Privacy policy URL: `https://learnhanzi.uk/extension-privacy.html`.
 7. **Distribution** tab: free; Public, or Unlisted if only people with the link should find it.
 8. **Submit for review.** Reviews usually take a few days; access to all sites can make it longer.
-9. When approved, copy the listing URL into `STORE_URL` in `src/app.js` and rebuild.
+9. Done: it is live, and `STORE_URL` in `src/app.js` is the listing the site's Install button opens.
 
 Updating later: raise `version` in `extension/manifest.json`, run `npm run build`, upload the new zip.
 

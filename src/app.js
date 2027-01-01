@@ -401,9 +401,9 @@ return `<section class="prof"><div class="pf-top"><div class="pf-who">${avatarHT
 <div class="pf-acts"><a class="btn small" href="https://8cd.org/profile">Manage Forever Account</a></div></div>
 <p><small>Change your username or picture, see where you are signed in, or delete your account on Forever Hub (8cd.org). Signing out here also signs this browser out of your other Forever services.</small></p>
 <div class="pf-foot"><button class="btn small" data-act="syncnow">Sync now</button> <button class="btn small redglass" data-act="logout">Sign out</button></div></section>`}
-/* Browser extension. STORE_URL: paste the Chrome Web Store link here once it is approved; until then the button downloads the zip. */
-const STORE_URL='';
-const extHTML=()=>`<section><b>Browser Extension</b><p class="dim">Highlight Chinese on any website to translate it, swap it or add it to your bank. For Chrome and Edge on a computer.</p>${STORE_URL?`<a class="next-liquid start getext" href="${STORE_URL}" target="_blank" rel="noopener"><b class="gl"></b><span>Install Extension</span></a>`:`<a class="next-liquid start getext" href="hanzi-extension.zip" download><b class="gl"></b><span>Install Extension</span></a><details><summary>How to install</summary><ol><li>Unzip the downloaded file into a folder you will keep.</li><li>Open <code>chrome://extensions</code> (or <code>edge://extensions</code>).</li><li>Turn on Developer mode.</li><li>Choose Load unpacked and pick that folder.</li></ol></details>`}</section>`;
+/* Browser extension, on the Chrome Web Store. */
+const STORE_URL='https://chromewebstore.google.com/detail/hanzi-highlighter/nkcifpjalkcnhnlcmefmacncggjgnffb';
+const extHTML=()=>`<section><b>Browser Extension</b><p class="dim">Highlight Chinese on any website to translate it, swap it or add it to your bank. For Chrome and Edge on a computer.</p><a class="next-liquid start getext" href="${STORE_URL}" target="_blank" rel="noopener"><b class="gl"></b><span>Install Extension</span></a></section>`;
 const bar=(n,t,c)=>`<div class="bar" style="--c:${c}"><i style="width:${t?Math.round(100*n/t):0}%"></i></div>`;
 function dashHTML(){
 const st=[1,2,3,4].map(n=>{const l=ST.filter(x=>x.edx===n),r=l.filter(x=>S.read.includes(x.id)).length;return `<div class="dr"><span>Theme ${n} articles</span><b>${r} of ${l.length}</b>${bar(r,l.length,COL[n-1])}</div>`}).join('');
